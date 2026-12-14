@@ -195,6 +195,7 @@ function genererAccueil(publies) {
     <button type="submit" class="btn">Rechercher</button>
   </form>
   <p><a class="button-link" href="bilan.html">Mon bilan : où j'en suis</a></p>
+  <p id="revoir-bandeau" hidden></p>
 </section>
 <ul class="cartes-niveaux" aria-label="Niveaux">
   ${niveaux.map((n) => {
@@ -208,13 +209,19 @@ function genererAccueil(publies) {
   </li>`;
   }).join("\n  ")}
 </ul>
+${evaluations.some((e) => e.proche) ? `<section class="bloc evaluations-a-venir">
+  <h2>Évaluations à venir</h2>
+  <ul class="link-list">
+    ${evaluations.filter((e) => e.proche).sort((a, b) => (a.date < b.date ? -1 : 1)).map((e) => `<li data-niveau="${teinte(e.niveau)}"><a href="${e.href}"><span class="pastille" aria-hidden="true"></span>${esc(e.titre)} – ${esc(e.label)}<span class="muted"> · ${jourFr(e.date)}</span></a></li>`).join("\n    ")}
+  </ul>
+</section>` : ""}
 <section class="bloc">
   <h2>Dernières séances en ligne</h2>
   <ul class="link-list">
       ${derniers || "<li>Aucune séance publiée pour l'instant.</li>"}
   </ul>
 </section>`;
-  ecrire(join(ROOT, "index.html"), page({ titre: "Les maths, séance après séance", racine: "", contenu }));
+  ecrire(join(ROOT, "index.html"), page({ titre: "Les maths, séance après séance", racine: "", contenu, scripts: ["js/revoir.js"] }));
 }
 
 // ---------- Page « 1ère » : choix de la filière ----------
@@ -343,6 +350,68 @@ function genererEssentiel({ niveau, slug, titre, label, capacites, items, pieges
   return true;
 }
 
+// ---------- « Prépare ton évaluation » ----------
+// "evaluation": "AAAA-MM-JJ" dans chapitre.json (ou un dossier « Évaluation (jj/mm/aa) » sur le Drive).
+// La page existe jusqu'au jour de l'évaluation inclus ; l'accueil l'annonce 3 semaines avant.
+
+const evaluations = [];
+const JOURS = ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"];
+function decalerJour(iso, n) {
+  const d = new Date(`${iso}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+const jourFr = (iso) => `${JOURS[new Date(`${iso}T12:00:00Z`).getUTCDay()]} ${dateFr(iso)}`;
+
+function genererEvaluation({ niveau, slug, ch, label, seances, aEssentiel, aQcm, gens }) {
+  const date = ch.evaluation;
+  const auj = NOW.slice(0, 10);
+  const nom = `${slug}-evaluation.html`;
+  if (!date || date < auj) return "";
+  evaluations.push({ niveau, label, titre: ch.titre, date, href: `cours/${niveau}/${nom}`, proche: decalerJour(date, -21) <= auj });
+  const etapes = [
+    [-7, "Relire l'essentiel du cours et repérer ce qui n'est pas clair.", aEssentiel ? `${slug}-essentiel.html` : `${slug}.html`, "L'essentiel"],
+    [-5, "Faire le QCM du chapitre, puis relire les explications des questions ratées.", aQcm ? `${slug}.html#qcm` : "", "Le QCM"],
+    [-3, "Refaire des exercices : vert pour vérifier, bleu et rouge pour s'entraîner comme le jour J.", gens.length ? `${slug}.html#entrainement` : `${slug}.html`, "Les exercices"],
+    [-2, "Refaire sans regarder un exercice de chaque séance, puis comparer avec le corrigé.", `${slug}.html`, "Les séances"],
+    [-1, "Faire « À revoir aujourd'hui » et relire la liste « Je dois savoir ».", "../../bilan.html#revoir", "À revoir"],
+  ].filter(([, , lien]) => lien)
+    // Évaluation proche : les étapes déjà passées sont à faire aujourd'hui.
+    .map(([d, ...reste]) => [decalerJour(date, d) < auj ? auj : decalerJour(date, d), d, ...reste]);
+  const contenu = `<section class="bloc evaluation-tete">
+  <h2>Évaluation le ${jourFr(date)}</h2>
+  <p class="evaluation-compte" data-date="${date}"></p>
+  <p class="liens-chapitre">${[
+    aEssentiel ? `<a class="button-link" href="${slug}-essentiel.html">L'essentiel du chapitre</a>` : "",
+    aQcm ? `<a class="button-link" href="${slug}.html#qcm">Faire le QCM</a>` : "",
+    gens.length ? `<a class="button-link" href="${slug}.html#entrainement">S'entraîner</a>` : "",
+    `<a class="button-link" href="${slug}.html">Revoir les séances</a>`,
+  ].filter(Boolean).join(" ")}</p>
+</section>
+${ch.jeSais?.length ? `<section class="bloc evaluation-capacites" data-cle="${esc(`mmc-eval-${niveau}-${slug}`)}">
+  <h2>Je fais le point</h2>
+  <p class="consigne">Pour chaque ligne, sois honnête : c'est pour toi. Tes réponses restent dans ce navigateur.</p>
+  <ul class="evaluation-liste">
+    ${ch.jeSais.map((j, i) => `<li data-i="${i}"><span class="evaluation-capacite">${couperFormules(esc(j))}</span>
+      <span class="evaluation-choix" role="group" aria-label="Où j'en suis"><button type="button" class="btn-secondaire" data-v="oui" aria-pressed="false">Je sais</button><button type="button" class="btn-secondaire" data-v="bof" aria-pressed="false">À revoir</button></span></li>`).join("\n    ")}
+  </ul>
+  <p class="evaluation-resume" aria-live="polite"></p>
+</section>` : ""}
+${etapes.length ? `<section class="bloc evaluation-plan">
+  <h2>Mon plan de révision</h2>
+  <ol>
+    ${etapes.map(([jour, d, texte, lien, nomLien]) => `<li><strong>${jour === auj ? "Aujourd'hui" : d === -1 ? "La veille" : `J−${-d}`}, ${jourFr(jour)} :</strong> ${esc(texte)} <a href="${lien}">${esc(nomLien)}</a></li>`).join("\n    ")}
+  </ol>
+</section>` : ""}
+${seances.length ? `<section class="bloc"><h2>Ce qui a été vu en classe</h2><ul class="link-list">${seances.map((s) => `<li><a href="${slug}.html#seance-${s.numero}">Séance ${s.numero} – ${esc(s.titre)} <span class="muted">· ${dateFr(s.date)}</span></a></li>`).join("")}</ul></section>` : ""}`;
+  ecrire(join(ROOT, "cours", niveau, nom), page({
+    titre: `Prépare ton évaluation : ${ch.titre}`, sousTitre: `${esc(label)} · évaluation le ${jourFr(date)}`,
+    racine: "../../", contenu, niveau, scripts: ["js/mathjax.js", "js/evaluation.js"],
+    description: `Préparer l'évaluation « ${ch.titre} » (${label})`,
+  }));
+  return nom;
+}
+
 function genererChapitre(niveau, infoNiveau, cheminJson, publies) {
   const dossier = dirname(cheminJson);
   const ch = lireJson(cheminJson);
@@ -435,6 +504,10 @@ function genererChapitre(niveau, infoNiveau, cheminJson, publies) {
   const itemsEssentiel = seances.flatMap((s) => s.blocs.filter((b) => b.type === "cours" && b.fichier?.endsWith(".html"))
     .map((b) => lire(join(dossier, b.fichier)))).flatMap(extraireEssentiel);
   const aEssentiel = genererEssentiel({ niveau, slug, titre: ch.titre, label: infoNiveau.label, capacites: ch.jeSais || [], items: itemsEssentiel, pieges: piegesQcm(questionsQcm) });
+  const pageEval = genererEvaluation({ niveau, slug, ch, label: infoNiveau.label, seances, aEssentiel, aQcm, gens });
+  const bandeauEval = pageEval
+    ? `<p class="bloc evaluation-bandeau"><strong>Évaluation le ${jourFr(ch.evaluation)}.</strong> <a class="button-link" href="${pageEval}">Prépare ton évaluation</a></p>`
+    : "";
   const liens = [
     aEssentiel ? `<a class="button-link" href="${slug}-essentiel.html">L'essentiel du chapitre</a>` : "",
     figures ? `<a class="button-link" href="#figures">Manipuler la figure</a>` : "",
@@ -444,7 +517,8 @@ function genererChapitre(niveau, infoNiveau, cheminJson, publies) {
   ].filter(Boolean);
   const blocLiens = liens.length ? `<p class="liens-chapitre">${liens.join(" ")}</p>` : "";
 
-  const contenu = `${jeSais.replace("</section>", `${blocLiens}</section>`)}
+  const contenu = `${bandeauEval}
+${jeSais.replace("</section>", `${blocLiens}</section>`)}
 ${sommaire}
 ${sections || `<section class="bloc"><p>Le chapitre commence le ${dateFr(ch.seances[0].date)}. Les documents seront en ligne au fil des séances.</p></section>`}
 ${figures}
@@ -690,9 +764,10 @@ function genererBilan() {
   <h2>Où j'en suis</h2>
   <p>Cette page rassemble tes résultats aux QCM, aux exercices en ligne et aux questions flash, chapitre par chapitre. Ils sont gardés uniquement dans ce navigateur : rien n'est envoyé sur internet. Sur un autre appareil, tu repars de zéro.</p>
 </section>
+<section class="bloc revoir" id="revoir" data-racine="" aria-live="polite"><h2>À revoir aujourd'hui</h2><p>Chargement…</p></section>
 <div id="bilan" aria-live="polite"><p>Chargement de ton bilan…</p></div>
 <script type="application/json" id="bilan-data">${JSON.stringify(donnees).replace(/</g, "\\u003c")}</script>`;
-  ecrire(join(ROOT, "bilan.html"), page({ titre: "Mon bilan", sousTitre: "Mes résultats, chapitre par chapitre", racine: "", contenu, scripts: ["js/bilan.js"], description: "Bilan personnel des QCM et exercices" }));
+  ecrire(join(ROOT, "bilan.html"), page({ titre: "Mon bilan", sousTitre: "Mes résultats, chapitre par chapitre", racine: "", contenu, scripts: ["js/mathjax.js", "js/bilan.js", "js/revoir.js"], description: "Bilan personnel des QCM et exercices" }));
 }
 
 // ---------- Questions flash (automatismes) ----------

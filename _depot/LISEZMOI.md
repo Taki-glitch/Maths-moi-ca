@@ -47,8 +47,13 @@ Exemples :
 Du lundi au vendredi à 6 h 47, une tâche programmée regarde les dossiers 6e, 5e, 3e et 1re du Drive et dépose ici les documents nouveaux ou modifiés, avec un nom que le site comprend. Règles :
 
 - seuls les fichiers rangés dans un dossier `Séance N (jj/mm/aa, …)`, lui-même dans un dossier `Chapitre … : titre`, sont publiés, à la date du dossier Séance ;
+- un fichier dont le nom contient `entraînement`, `préparation` ou `révision` est publié même s'il parle du contrôle ou de l'évaluation (« entraînement contrôle ») ;
 - un fichier dont le nom contient `professeur`, `prof`, `séquence`, `progression`, `évaluation`, `contrôle`, `interro`, `devoir`, `sujet`, `barème`, `grille` ou `brouillon` n'est jamais publié ;
 - le type vient du nom du fichier (Cours, Activité, Flash, Exercices, Tâche complexe, Coups de pouce, Corrigé) ; une présentation ou un PDF devient un document à télécharger ;
 - un corrigé n'apparaît qu'après la fin de la séance (18 h par défaut, ou l'horaire écrit dans le dossier, par exemple `Séance 3 (05/01/27, 10h30-11h25, …)`).
 
 Ce qui n'est pas publié est noté dans `JOURNAL.md` avec la raison. Le suivi des fichiers déjà vus est dans `_contenus/drive-import.json`.
+
+## Date d'une évaluation
+
+Pour annoncer une évaluation, crée dans le dossier du chapitre un dossier `Évaluation (jj/mm/aa)`, par exemple `Évaluation (12/01/27)`, et ranges-y tes sujets : ils ne sont **jamais** publiés, mais la date est reprise. Le site affiche alors « Prépare ton évaluation » sur le chapitre et, trois semaines avant, sur l'accueil. On peut aussi déposer ici un fichier vide nommé `3e Equations 2027-01-12.evaluation`, ou écrire `"evaluation": "2027-01-12"` dans `_contenus/<niveau>/<chapitre>/chapitre.json`.

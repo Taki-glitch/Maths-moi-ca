@@ -163,10 +163,31 @@ def premier_titre(html):
     return t if 4 <= len(t) <= 120 else None
 
 
+def fixer_evaluation(info, niveaux_json):
+    """Fichier « 3e Equations 2027-01-12.evaluation » : date de l'évaluation du chapitre."""
+    if "date" not in info:
+        return "date de l'évaluation introuvable (par exemple 2027-01-12)"
+    ch = trouver_chapitre(info["niveau"], info["reste"], niveaux_json)
+    if ch is None:
+        return "chapitre introuvable : mets dans le nom un mot du titre du chapitre"
+    if ch[0] == "ambigu":
+        return "plusieurs chapitres possibles (" + " ; ".join(ch[1]) + ") : ajoute un mot de plus du titre"
+    slug, _ = ch
+    chemin_json = os.path.join(CONTENUS, info["niveau"], slug, "chapitre.json")
+    if not os.path.exists(chemin_json):
+        return "ce chapitre n'a pas encore de séance en ligne"
+    chapitre = lire_json(chemin_json)
+    chapitre["evaluation"] = info["date"].isoformat()
+    ecrire_json(chemin_json, chapitre)
+    return ("evaluation", info["niveau"], slug, chapitre["evaluation"])
+
+
 def traiter(fichier, info, niveaux_json, nouveaux_chapitres):
     niveau = info.get("niveau")
     if not niveau:
         return "niveau introuvable (écris 6e, 5e, 3e ou 1re dans le nom)"
+    if info["ext"] == ".evaluation":
+        return fixer_evaluation(info, niveaux_json)
     if "type" not in info:
         return "type introuvable (écris Cours, Exercices, Corrigé, Coups de pouce, Flash ou Document)"
     if "seance" not in info:
@@ -259,7 +280,10 @@ def main():
                 res = traiter(chemin, info, niveaux_json, nouveaux_chapitres)
             except Exception as e:  # pandoc absent, document illisible…
                 res = f"erreur pendant la conversion : {e}"
-            if isinstance(res, tuple):
+            if isinstance(res, tuple) and res[0] == "evaluation":
+                journal.append(f"- 📅 {f} → évaluation de {res[1]}/{res[2]} le {res[3]}")
+                os.remove(chemin)
+            elif isinstance(res, tuple):
                 _, niveau, slug, seance = res
                 journal.append(f"- ✅ {f} → {niveau}/{slug}, séance {seance['numero']} du {seance['date']}"
                                + (f" (fin {seance['fin']})" if seance.get("fin") else "")

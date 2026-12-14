@@ -153,3 +153,11 @@ Une tâche programmée (Claude, connecteur Google Drive, du lundi au vendredi à
 ## Recherche
 
 `scripts/build.mjs` écrit `js/recherche-index.js` (texte de toutes les pages en ligne, sans les pages « L'essentiel ») et la page `recherche.html`. `js/recherche.js` cherche sans tenir compte des accents ni des majuscules, garde les pages qui contiennent tous les mots, classe d'abord celles dont le titre correspond, et permet de filtrer par niveau. Le lien « Rechercher » est dans le menu, et un champ de recherche est sur l'accueil. L'index est un fichier .js pour marcher hors ligne ; il n'entre pas dans le calcul de la version du service worker.
+
+## À revoir aujourd'hui (révision espacée)
+
+`js/qcm.js` garde dans `localStorage` (clé `mmc-revoir`) chaque question de QCM ratée, avec sa prochaine date. Une question ratée revient le lendemain ; réussie du premier coup, elle revient après 3, 7 puis 15 jours, puis sort de la liste. `js/revoir.js` repose les questions du jour dans la page « Mon bilan » (section `#revoir`) et affiche un bouton sur l'accueil quand il y en a.
+
+## Prépare ton évaluation
+
+Avec `"evaluation": "AAAA-MM-JJ"` dans `chapitre.json`, `build.mjs` crée `cours/<niveau>/<chapitre>-evaluation.html` jusqu'au jour J. On y trouve : le compte à rebours, « Je fais le point » sur les capacités (`js/evaluation.js`, gardé dans le navigateur), un plan de révision daté (J−7 à la veille ; les étapes déjà passées sont à faire le jour même) et les séances vues. Un bandeau s'affiche en haut du chapitre, et l'accueil liste les évaluations des trois semaines à venir. La date peut venir du Drive (dossier « Évaluation (jj/mm/aa) ») ou d'un fichier `… .evaluation` déposé dans `_depot/` (voir `_depot/LISEZMOI.md`).

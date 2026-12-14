@@ -38,6 +38,10 @@ INTERDITS = {"prof", "professeur", "professeurs", "enseignant", "sequence", "pro
 MOT_TYPE = {"cours": "Cours", "activite": "Activité", "flash": "Flash", "exercices": "Exercices",
             "coups-de-pouce": "Coups de pouce", "corrige": "Corrigé", "document": "Document"}
 RE_SEANCE = re.compile(r"s[ée]ance\s*(\d{1,2})\s*\(\s*(\d{1,2})\s*/\s*(\d{1,2})\s*/\s*(\d{2,4})(?:[^)]*?\b(\d{1,2})\s*h\s*(\d{2})?\s*-\s*(\d{1,2})\s*h\s*(\d{2})?)?", re.I)
+# Dossier « Évaluation (jj/mm/aa…) » rangé dans un chapitre : donne la date de l'évaluation.
+RE_EVALUATION = re.compile(r"^\s*[ée]valuation\b[^(]*\(\s*(\d{1,2})\s*/\s*(\d{1,2})\s*/\s*(\d{2,4})", re.I)
+# Un document d'entraînement ou de préparation reste publiable même s'il parle du contrôle.
+PERMIS = {"entrainement", "preparation", "revision", "revisions", "reviser"}
 RE_CHAPITRE = re.compile(r"^\s*chapitre\s*\d*\s*[:.\-–]?\s*(.+)$", re.I)
 
 
@@ -52,7 +56,10 @@ def raison_ignorer(f):
         return "format non publié"
     if f.get("niveau") not in NIVEAU_DEPOT:
         return "niveau inconnu"
-    interdit = INTERDITS & set(mots(f["titre"]))
+    m = set(mots(f["titre"]))
+    interdit = INTERDITS & m
+    if interdit and PERMIS & m:
+        interdit -= {"evaluation", "evaluations", "eval", "controle", "interro", "interrogation", "devoir", "ds", "dm"}
     if interdit:
         return f"document réservé au professeur (« {sorted(interdit)[0]} » dans le nom)"
     if not any(RE_SEANCE.search(d) for d in f.get("dossiers", [])):
@@ -76,6 +83,22 @@ def main():
     deja = etat.setdefault("fichiers", {})
     os.makedirs(DEPOT, exist_ok=True)
     journal, utilises = [], {}
+    # Dates d'évaluation : un dossier « Évaluation (jj/mm/aa) » dans un dossier « Chapitre … ».
+    for f in manifeste:
+        ch = next((RE_CHAPITRE.match(d)[1] for d in f.get("dossiers", []) if RE_CHAPITRE.match(d)), None)
+        ev = next((RE_EVALUATION.match(d) for d in f.get("dossiers", []) if RE_EVALUATION.match(d)), None)
+        if not ch or not ev or f.get("niveau") not in NIVEAU_DEPOT:
+            continue
+        a = int(ev[3]) + (2000 if int(ev[3]) < 100 else 0)
+        date = datetime.date(a, int(ev[2]), int(ev[1])).isoformat()
+        cle = f"evaluation:{f['niveau']}:{ch}"
+        if deja.get(cle, {}).get("date") == date:
+            continue
+        nom = re.sub(r"[\\/:*?\"<>|]+", " ", f"{NIVEAU_DEPOT[f['niveau']]} {ch} {date}.evaluation")
+        with open(os.path.join(DEPOT, re.sub(r"\s+", " ", nom)), "w", encoding="utf-8") as fe:
+            fe.write("Date d'évaluation trouvée sur le Drive.\n")
+        deja[cle] = {"date": date}
+        journal.append(f"- 📅 {ch} ({f['niveau']}) : évaluation le {date[8:]}/{date[5:7]}/{date[:4]}")
     for f in sorted(manifeste, key=lambda x: x["titre"]):
         ancien = deja.get(f["id"])
         if ancien and ancien.get("modifie") == f["modifie"]:
