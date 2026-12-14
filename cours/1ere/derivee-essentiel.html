@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>L'essentiel : Dérivation – Maths-moi-ça</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dérivation : l'essentiel du cours en une page (1ère spécialité)">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../../icones/icone-192.png">
+  <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
+</head>
+<body data-niveau="1ere">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>L'essentiel : Dérivation</h1>
+  <p>1ère spécialité · À coller dans le cahier ou à relire avant l'évaluation</p>
+</header>
+<div id="site-menu" data-root="../../"></div>
+<main id="contenu">
+<section class="bloc essentiel">
+  <p class="liens-chapitre no-print"><a class="button-link" href="derivee.html">Retour au chapitre</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer</button></p>
+  <div class="essentiel-capacites"><h2>Je dois savoir</h2><ul><li>Je sais calculer un nombre dérivé comme limite d'un taux de variation.</li><li>Je connais les dérivées des fonctions usuelles et les règles de calcul.</li><li>Je sais déterminer l'équation d'une tangente et l'utiliser comme approximation affine.</li><li>Je sais étudier les variations d'une fonction grâce au signe de sa dérivée.</li></ul></div>
+  <div class="essentiel-grille">
+    <div class="definition"><p>Le <strong>nombre dérivé</strong> de \(f\) en \(a\) est \(f'(a)\) \(= \displaystyle\lim_{h \to 0} \frac{f(a + h) - f(a)}{h}\) quand cette limite existe. C'est le coefficient directeur de la tangente en \(a\).</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Dérivées usuelles et règles</strong></p><p>\((x^n)' = nx^{n-1}\) ; \(\left(\frac{1}{x}\right)'\) \(= -\frac{1}{x^2}\) ; \((\sqrt{x})'\) \(= \frac{1}{2\sqrt{x}}\) pour \(x > 0\) ; \((e^x)' = e^x\).</p><p>\((u + v)' = u' + v'\) ; \((ku)' = ku'\) ; \((uv)' = u'v + uv'\) ; \(\left(\frac{u}{v}\right)'\) \(= \frac{u'v - uv'}{v^2}\) ; \((g(ax + b))' = a\,g'(ax + b)\).</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Tangente</strong></p><p>Tangente en \(a\) : \(y = f'(a)(x - a) + f(a)\). Pour \(x\) proche de \(a\) : \(f(x)\) \(\approx f(a) + f'(a)(x - a)\) (approximation affine).</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Variations</strong></p><p>Sur un intervalle : si \(f' > 0\) (sauf en des points isolés), \(f\) est strictement croissante ; si \(f' < 0\), strictement décroissante. Un extremum local en \(a\) (intérieur) implique \(f'(a) = 0\).</p></div>
+  </div>
+  <div class="essentiel-pieges"><h2>Pièges à éviter</h2><ul><li>Dériver un produit en multipliant les dérivées.</li><li>Confondre le signe de \(f'\) et le signe de \(f\).</li><li>Oublier le facteur \(a\) en dérivant \(g(ax + b)\).</li></ul></div>
+</section>
+</main>
+<footer>
+  <p>© 2026 – Maths-moi-ça</p>
+</footer>
+<script src="../../js/menu-data.js"></script>
+<script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>L'essentiel : Continuité – Maths-moi-ça</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Continuité : l'essentiel du cours en une page (Terminale)">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../../icones/icone-192.png">
+  <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
+</head>
+<body data-niveau="terminale">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>L'essentiel : Continuité</h1>
+  <p>Terminale · À coller dans le cahier ou à relire avant l'évaluation</p>
+</header>
+<div id="site-menu" data-root="../../"></div>
+<main id="contenu">
+<section class="bloc essentiel">
+  <p class="liens-chapitre no-print"><a class="button-link" href="continuite.html">Retour au chapitre</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer</button></p>
+  <div class="essentiel-capacites"><h2>Je dois savoir</h2><ul><li>Je sais justifier qu'une fonction est continue.</li><li>J'applique le théorème des valeurs intermédiaires et son corollaire (stricte monotonie).</li><li>Je sais encadrer une solution par balayage ou dichotomie.</li><li>J'étudie une suite \(u_{n+1} = f(u_n)\) avec \(f\) continue.</li></ul></div>
+  <div class="essentiel-grille">
+    <div class="definition"><p>\(f\) est <strong>continue</strong> en \(a\) si \(\lim_{x \to a} f(x) = f(a)\). Les fonctions usuelles (polynômes, rationnelles, racine, exponentielle, logarithme) et leurs sommes, produits, quotients, composées sont continues sur leur ensemble de définition. Toute fonction dérivable est continue.</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Théorème des valeurs intermédiaires</strong></p><p>Si \(f\) est continue sur \([a\,;\,b]\), pour tout \(k\) entre \(f(a)\) et \(f(b)\), l'équation \(f(x) = k\) a au moins une solution dans \([a\,;\,b]\).</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Corollaire</strong></p><p>Si de plus \(f\) est strictement monotone sur \([a\,;\,b]\), cette solution est unique.</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Suites et continuité</strong></p><p>Si \(u_{n+1} = f(u_n)\), \((u_n)\) converge vers \(\ell\) et \(f\) est continue en \(\ell\), alors \(f(\ell) = \ell\).</p></div>
+  </div>
+  <div class="essentiel-pieges"><h2>Pièges à éviter</h2><ul><li>Appliquer le TVI sans vérifier la continuité.</li><li>Conclure à l'unicité sans la stricte monotonie.</li></ul></div>
+</section>
+</main>
+<footer>
+  <p>© 2026 – Maths-moi-ça</p>
+</footer>
+<script src="../../js/menu-data.js"></script>
+<script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+</body>
+</html>

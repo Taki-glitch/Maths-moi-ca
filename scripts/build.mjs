@@ -189,6 +189,11 @@ function genererAccueil(publies) {
   const contenu = `
 <section class="intro-accueil">
   <p>Retrouve le cours, les exercices par parcours (vert, bleu, rouge), les coups de pouce et les corrigés de chaque séance.</p>
+  <form class="recherche-form recherche-accueil" role="search" action="recherche.html" method="get">
+    <label for="accueil-q" class="sr-only">Rechercher dans le site</label>
+    <input id="accueil-q" name="q" type="search" placeholder="Rechercher une notion : fraction, Pythagore…">
+    <button type="submit" class="btn">Rechercher</button>
+  </form>
   <p><a class="button-link" href="bilan.html">Mon bilan : où j'en suis</a></p>
 </section>
 <ul class="cartes-niveaux" aria-label="Niveaux">
@@ -284,6 +289,60 @@ function couperFormules(texte) {
   });
 }
 
+// ---------- « L'essentiel » : une page à imprimer par chapitre ----------
+// Reprend les définitions, propriétés et « À retenir » du cours déjà en ligne,
+// les capacités du chapitre et quelques pièges tirés du QCM.
+
+const MOTS_ESSENTIEL = /^(Définitions?|Propriétés?|Théorèmes?|Réciproque|À retenir|A retenir|Règles?|Formules?|Vocabulaire|Notation|Critères?|Préfixes)(?![A-Za-zÀ-ÿ])/i;
+
+function extraireEssentiel(html) {
+  const items = [];
+  let titre = "";
+  // Parcourt les titres h3/h4, les encadrés definition/propriete et les paragraphes « Définition. … ».
+  const motif = /<h[34][^>]*>([\s\S]*?)<\/h[34]>|<div class="(definition|propriete|retenir)">([\s\S]*?)<\/div>|<p>\s*<strong>([\s\S]*?)<\/strong>([\s\S]*?)<\/p>/g;
+  for (const m of html.matchAll(motif)) {
+    if (m[1] !== undefined) { titre = m[1].replace(/<[^>]+>/g, "").trim(); continue; }
+    if (m[2]) { items.push({ type: m[2] === "retenir" ? "propriete" : m[2], titre, html: m[3].trim() }); titre = ""; continue; }
+    const tete = m[4].replace(/<[^>]+>/g, "").trim();
+    if (!MOTS_ESSENTIEL.test(tete)) continue;
+    items.push({ type: /^d[ée]fini|^vocab|^notation/i.test(tete) ? "definition" : "propriete", titre, html: `<p><strong>${m[4]}</strong>${m[5]}</p>` });
+    titre = "";
+  }
+  return items;
+}
+
+function piegesQcm(questions, max = 4) {
+  const vus = new Set();
+  const out = [];
+  for (const q of questions) {
+    const p = q.pieges?.[0]?.[1];
+    // On garde les remarques générales, pas celles qui parlent des nombres ou des points de la question.
+    if (!p || vus.has(p) || /\d|\b[A-Z]\b|\[|\\\(/.test(p)) continue;
+    vus.add(p);
+    out.push(p);
+    if (out.length >= max) break;
+  }
+  return out;
+}
+
+function genererEssentiel({ niveau, slug, titre, label, capacites, items, pieges }) {
+  if (items.length < 2) return false;
+  const contenu = `<section class="bloc essentiel">
+  <p class="liens-chapitre no-print"><a class="button-link" href="${slug}.html">Retour au chapitre</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer</button></p>
+  ${capacites.length ? `<div class="essentiel-capacites"><h2>Je dois savoir</h2><ul>${capacites.map((c) => `<li>${couperFormules(c)}</li>`).join("")}</ul></div>` : ""}
+  <div class="essentiel-grille">
+    ${items.map((it) => `<div class="${esc(it.type)}">${it.titre ? `<p class="bloc-titre"><strong>${esc(it.titre)}</strong></p>` : ""}${couperFormules(it.html)}</div>`).join("\n    ")}
+  </div>
+  ${pieges.length ? `<div class="essentiel-pieges"><h2>Pièges à éviter</h2><ul>${pieges.map((p) => `<li>${couperFormules(p)}</li>`).join("")}</ul></div>` : ""}
+</section>`;
+  ecrire(join(ROOT, "cours", niveau, `${slug}-essentiel.html`), page({
+    titre: `L'essentiel : ${titre}`, sousTitre: `${esc(label)} · À coller dans le cahier ou à relire avant l'évaluation`,
+    racine: "../../", contenu, niveau, scripts: ["js/mathjax.js"],
+    description: `${titre} : l'essentiel du cours en une page (${label})`,
+  }));
+  return true;
+}
+
 function genererChapitre(niveau, infoNiveau, cheminJson, publies) {
   const dossier = dirname(cheminJson);
   const ch = lireJson(cheminJson);
@@ -373,7 +432,11 @@ function genererChapitre(niveau, infoNiveau, cheminJson, publies) {
   const figures = listeFigures.length ? sectionFigures(listeFigures) : "";
   if (aQcm || gens.length)
     suivi.push({ niveau, titre: ch.titre, href: `cours/${niveau}/${slug}.html`, qcm: aQcm ? `${niveau}-${slug}` : null, gens });
+  const itemsEssentiel = seances.flatMap((s) => s.blocs.filter((b) => b.type === "cours" && b.fichier?.endsWith(".html"))
+    .map((b) => lire(join(dossier, b.fichier)))).flatMap(extraireEssentiel);
+  const aEssentiel = genererEssentiel({ niveau, slug, titre: ch.titre, label: infoNiveau.label, capacites: ch.jeSais || [], items: itemsEssentiel, pieges: piegesQcm(questionsQcm) });
   const liens = [
+    aEssentiel ? `<a class="button-link" href="${slug}-essentiel.html">L'essentiel du chapitre</a>` : "",
     figures ? `<a class="button-link" href="#figures">Manipuler la figure</a>` : "",
     lienEntrainement,
     aQcm ? `<a class="button-link" href="#qcm">Faire le QCM</a>` : "",
@@ -489,7 +552,13 @@ function genererFiches() {
       ${couperFormules(e.enonce)}
       <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">${couperFormules(e.corrige)}</div></details>
     </li>`).join("\n    ");
+      const aEssentiel = genererEssentiel({
+        niveau: niv, slug: pg, titre, label: n?.label || niv, capacites: fi.objectifs,
+        items: fi.cours.filter((b) => ["definition", "propriete"].includes(b.type)).map((b) => ({ type: b.type, titre: b.titre || "", html: b.html })),
+        pieges: (fi.erreurs || []).slice(0, 4),
+      });
       const liens = [
+        aEssentiel ? `<a class="button-link" href="${pg}-essentiel.html">L'essentiel du chapitre</a>` : "",
         listeFig.length ? `<a class="button-link" href="#figures">Manipuler la figure</a>` : "",
         `<a class="button-link" href="#exercices">Exercices corrigés</a>`,
         gens.length ? `<a class="button-link" href="#entrainement">S'entraîner</a>` : "",
@@ -679,13 +748,67 @@ function ajouterTeteAppliAuxFiches() {
     ecrire(f, html.replace("</head>", `  ${teteAppli(racine)}\n</head>`));
   }
 }
+// ---------- Recherche dans le site ----------
+// Index de toutes les pages en ligne (texte sans balises), lu par js/recherche.js.
+// C'est un fichier .js (et pas .json) pour marcher aussi hors ligne et en ouvrant le site en local.
+function texteDePage(html) {
+  const m = html.match(/<main[^>]*>([\s\S]*?)<\/main>/);
+  return (m ? m[1] : html)
+    .replace(/<(script|style|noscript|svg)[\s\S]*?<\/\1>/g, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;|&#160;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;|&rsquo;|’/g, "'")
+    .replace(/\\[()[\],;:! ]/g, " ")
+    .replace(/\\(?:dfrac|frac|tfrac)\{([^{}]*)\}\{([^{}]*)\}/g, "$1/$2")
+    .replace(/\\(?:times)/g, "×").replace(/\\(?:div)/g, "÷").replace(/\\(?:leqslant|leq|le)\b/g, "≤").replace(/\\(?:geqslant|geq|ge)\b/g, "≥")
+    .replace(/\^\{?2\}?/g, "²").replace(/\^\{?3\}?/g, "³")
+    .replace(/\\[a-zA-Z]+/g, " ").replace(/[{}^_$]/g, "")
+    .replace(/\s+/g, " ").trim();
+}
+
+function genererRecherche() {
+  const pages = [];
+  for (const dossier of ["niveaux", "cours", "preparation", "automatismes"]) {
+    const base = join(ROOT, dossier);
+    if (!existsSync(base)) continue;
+    for (const f of fichiersDuSite(base).filter((x) => x.endsWith(".html") && !x.endsWith("-essentiel.html"))) {
+      const chemin = relative(ROOT, f).split(sep).join("/");
+      const html = lire(f);
+      const titre = (html.match(/<title>([\s\S]*?)<\/title>/)?.[1] || chemin).replace(/\s*[–-]\s*Maths-moi-ça\s*$/, "").replace(/&#39;/g, "'").replace(/&amp;/g, "&").trim();
+      const slug = chemin.match(/^(?:cours|automatismes)\/([^/.]+)/)?.[1] || chemin.match(/^niveaux\/([^/.]+)\.html$/)?.[1] || "";
+      const nv = niveaux.find((n) => n.slug === slug);
+      const texte = texteDePage(html);
+      if (texte.length < 40) continue;
+      pages.push({ u: chemin, t: titre, n: nv ? nv.slug : "", l: nv ? nv.label : "", x: texte.slice(0, 20000) });
+    }
+  }
+  pages.sort((a, b) => (a.u < b.u ? -1 : 1));
+  ecrire(join(ROOT, "js", "recherche-index.js"),
+    `// Fichier généré par scripts/build.mjs : index de la recherche (ne pas modifier à la main).\nwindow.MMC_RECHERCHE = ${JSON.stringify(pages)};\n`);
+  const contenu = `<section class="bloc recherche">
+  <form class="recherche-form" role="search" action="recherche.html" method="get">
+    <label for="recherche-q" class="sr-only">Rechercher dans le site</label>
+    <input id="recherche-q" name="q" type="search" placeholder="Par exemple : fraction, Pythagore, médiane…" autocomplete="off">
+    <label for="recherche-niveau" class="sr-only">Niveau</label>
+    <select id="recherche-niveau" name="niveau">
+      <option value="">Tous les niveaux</option>
+      ${niveaux.map((n) => `<option value="${n.slug}">${esc(n.label)}</option>`).join("")}
+    </select>
+    <button type="submit" class="btn">Rechercher</button>
+  </form>
+  <p class="recherche-etat" role="status" aria-live="polite"></p>
+  <ul class="link-list recherche-resultats"></ul>
+</section>`;
+  ecrire(join(ROOT, "recherche.html"), page({ titre: "Rechercher", sousTitre: "Un mot, une notion, un chapitre", racine: "", contenu, scripts: ["js/recherche-index.js", "js/recherche.js"], description: "Rechercher une notion dans les cours, exercices et fiches" }));
+}
+
 function genererServiceWorker() {
   const fichiers = fichiersDuSite().map((f) => relative(ROOT, f).split(sep).join("/")).sort();
   // La version ne change que si un fichier autre qu'une page change (style, scripts,
   // polices, images) ou si la liste des pages change : pas de gros retéléchargement
   // à chaque nouvelle séance.
   const h = createHash("sha256").update(fichiers.join("\n"));
-  for (const f of fichiers) if (!f.endsWith(".html")) h.update(readFileSync(join(ROOT, f)));
+  // L'index de recherche change à chaque séance, comme les pages : il ne compte pas non plus.
+  for (const f of fichiers) if (!f.endsWith(".html") && f !== "js/recherche-index.js") h.update(readFileSync(join(ROOT, f)));
   h.update(lire(join(ROOT, "scripts", "sw-modele.js")));
   const version = h.digest("hex").slice(0, 12);
   ecrire(join(ROOT, "sw.js"), lire(join(ROOT, "scripts", "sw-modele.js"))
@@ -724,5 +847,6 @@ injecterFiguresFiches();
 genererBilan();
 genererExamens();
 ajouterTeteAppliAuxFiches();
+genererRecherche();
 genererServiceWorker();
 console.log("Terminé.");

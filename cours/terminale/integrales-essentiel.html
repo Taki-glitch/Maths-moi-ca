@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>L'essentiel : Intégrales – Maths-moi-ça</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Intégrales : l'essentiel du cours en une page (Terminale)">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../../icones/icone-192.png">
+  <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
+</head>
+<body data-niveau="terminale">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>L'essentiel : Intégrales</h1>
+  <p>Terminale · À coller dans le cahier ou à relire avant l'évaluation</p>
+</header>
+<div id="site-menu" data-root="../../"></div>
+<main id="contenu">
+<section class="bloc essentiel">
+  <p class="liens-chapitre no-print"><a class="button-link" href="integrales.html">Retour au chapitre</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer</button></p>
+  <div class="essentiel-capacites"><h2>Je dois savoir</h2><ul><li>Je sais déterminer des primitives des fonctions usuelles.</li><li>Je sais calculer une intégrale et l'interpréter comme une aire.</li><li>J'utilise la linéarité, la relation de Chasles et la positivité.</li><li>Je sais calculer une valeur moyenne et utiliser l'intégration par parties.</li></ul></div>
+  <div class="essentiel-grille">
+    <div class="definition"><p>\(F\) est une <strong>primitive</strong> de \(f\) sur \(I\) si \(F' = f\). Les primitives de \(f\) sont les \(F + C\). Exemples : \(x^n \to \frac{x^{n+1}}{n + 1}\), \(\frac{1}{x} \to \ln x\) (\(x > 0\)), \(e^{ax} \to \frac{1}{a}e^{ax}\), \(u'e^u \to e^u\), \(\frac{u'}{u} \to \ln u\) (\(u > 0\)).</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Calcul d'une intégrale</strong></p><p>Si \(f\) est continue sur \([a\,;\,b]\) et \(F\) une primitive : \(\displaystyle\int_a^b f(x)\,dx\) \(= F(b) - F(a)\). Si \(f \geqslant 0\), c'est l'aire sous la courbe, en unités d'aire.</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Propriétés</strong></p><p>Linéarité ; Chasles : \(\int_a^b f + \int_b^c f\) \(= \int_a^c f\) ; positivité : si \(f \geqslant 0\) sur \([a\,;\,b]\) (\(a \leqslant b\)), \(\int_a^b f \geqslant 0\).</p></div>
+    <div class="definition"><p>Valeur moyenne de \(f\) sur \([a\,;\,b]\) : \(\mu\) \(= \dfrac{1}{b - a}\displaystyle\int_a^b f(x)\,dx\).</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Intégration par parties</strong></p><p>\(\displaystyle\int_a^b u(x)v'(x)\,dx\) \(= \big[u(x)v(x)\big]_a^b - \int_a^b u'(x)v(x)\,dx\).</p></div>
+  </div>
+  <div class="essentiel-pieges"><h2>Pièges à éviter</h2><ul><li>Oublier de diviser par \(a\) pour la primitive de \(e^{ax}\).</li><li>Calculer \(F(a) - F(b)\).</li></ul></div>
+</section>
+</main>
+<footer>
+  <p>© 2026 – Maths-moi-ça</p>
+</footer>
+<script src="../../js/menu-data.js"></script>
+<script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+</body>
+</html>

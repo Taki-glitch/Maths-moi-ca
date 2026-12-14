@@ -145,3 +145,11 @@ Le QCM vient toujours de `_contenus/fiches-qcm/` et les figures de `_contenus/fi
 ## Mise à jour automatique depuis le Drive
 
 Une tâche programmée (Claude, connecteur Google Drive, du lundi au vendredi à 6 h 47 heure de Paris) cherche les fichiers nouveaux ou modifiés dans les dossiers de niveau du Drive, les télécharge (Google Docs exportés en .docx, présentations en .pdf), écrit un manifeste et lance `python3 scripts/drive_vers_depot.py manifeste.json`. Le script filtre (versions élèves dans un dossier « Séance N (date, …) » seulement), nomme les fichiers pour `scripts/depot.py` et les copie dans `_depot/` ; la fusion dans `main` déclenche ensuite `publier.yml`. Règles détaillées : `_depot/LISEZMOI.md`.
+
+## L'essentiel d'un chapitre
+
+`scripts/build.mjs` crée `cours/<niveau>/<chapitre>-essentiel.html` pour chaque chapitre : capacités (« Je dois savoir »), définitions, propriétés et « À retenir » des cours déjà en ligne, puis quelques pièges tirés du QCM (seulement les remarques générales). Il repère les encadrés `<div class="definition">` / `propriete` / `retenir` et les paragraphes qui commencent par **Définition**, **Propriété**, **Théorème**, **À retenir**, **Règle**, **Formule**… La page s'imprime sur deux colonnes. Pour les fiches de révision, elle reprend les blocs `definition` et `propriete` et les erreurs fréquentes.
+
+## Recherche
+
+`scripts/build.mjs` écrit `js/recherche-index.js` (texte de toutes les pages en ligne, sans les pages « L'essentiel ») et la page `recherche.html`. `js/recherche.js` cherche sans tenir compte des accents ni des majuscules, garde les pages qui contiennent tous les mots, classe d'abord celles dont le titre correspond, et permet de filtrer par niveau. Le lien « Rechercher » est dans le menu, et un champ de recherche est sur l'accueil. L'index est un fichier .js pour marcher hors ligne ; il n'entre pas dans le calcul de la version du service worker.

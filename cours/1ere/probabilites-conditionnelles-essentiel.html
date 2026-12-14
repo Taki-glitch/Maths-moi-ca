@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>L'essentiel : Probabilités conditionnelles – Maths-moi-ça</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Probabilités conditionnelles : l'essentiel du cours en une page (1ère spécialité)">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../../icones/icone-192.png">
+  <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
+</head>
+<body data-niveau="1ere">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>L'essentiel : Probabilités conditionnelles</h1>
+  <p>1ère spécialité · À coller dans le cahier ou à relire avant l'évaluation</p>
+</header>
+<div id="site-menu" data-root="../../"></div>
+<main id="contenu">
+<section class="bloc essentiel">
+  <p class="liens-chapitre no-print"><a class="button-link" href="probabilites-conditionnelles.html">Retour au chapitre</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer</button></p>
+  <div class="essentiel-capacites"><h2>Je dois savoir</h2><ul><li>Je sais calculer et interpréter \(P_A(B)\), et ne pas la confondre avec \(P_B(A)\).</li><li>Je sais construire et utiliser un arbre pondéré.</li><li>J'utilise la formule des probabilités totales dans des cas simples.</li><li>Je sais reconnaître deux événements indépendants.</li></ul></div>
+  <div class="essentiel-grille">
+    <div class="definition"><p>Si \(P(A) \neq 0\) : \(P_A(B)\) \(= \dfrac{P(A \cap B)}{P(A)}\), donc \(P(A \cap B)\) \(= P(A) \times P_A(B)\).</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Probabilités totales</strong></p><p>Si \(A\) et \(\overline{A}\) partagent l'univers : \(P(B)\) \(= P(A \cap B) + P(\overline{A} \cap B)\).</p></div>
+    <div class="definition"><p class="bloc-titre"><strong>Indépendance</strong></p><p>\(A\) et \(B\) sont <strong>indépendants</strong> si \(P(A \cap B)\) \(= P(A) \times P(B)\), c'est-à-dire \(P_A(B) = P(B)\) quand \(P(A) \neq 0\).</p></div>
+  </div>
+  <div class="essentiel-pieges"><h2>Pièges à éviter</h2><ul><li>Confondre « incompatibles » (\(A \cap B = \varnothing\)) et « indépendants ».</li><li>Prendre \(P_A(B)\) pour \(P(A \cap B)\).</li></ul></div>
+</section>
+</main>
+<footer>
+  <p>© 2026 – Maths-moi-ça</p>
+</footer>
+<script src="../../js/menu-data.js"></script>
+<script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+</body>
+</html>

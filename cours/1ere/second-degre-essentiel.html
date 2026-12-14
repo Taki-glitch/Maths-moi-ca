@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>L'essentiel : Second degré – Maths-moi-ça</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Second degré : l'essentiel du cours en une page (1ère spécialité)">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../../icones/icone-192.png">
+  <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
+</head>
+<body data-niveau="1ere">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>L'essentiel : Second degré</h1>
+  <p>1ère spécialité · À coller dans le cahier ou à relire avant l'évaluation</p>
+</header>
+<div id="site-menu" data-root="../../"></div>
+<main id="contenu">
+<section class="bloc essentiel">
+  <p class="liens-chapitre no-print"><a class="button-link" href="second-degre.html">Retour au chapitre</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer</button></p>
+  <div class="essentiel-capacites"><h2>Je dois savoir</h2><ul><li>Je sais passer d'une forme à l'autre : développée, canonique, factorisée.</li><li>Je sais calculer le discriminant et résoudre \(ax^2 + bx + c = 0\).</li><li>Je sais étudier le signe d'un trinôme et ses variations.</li><li>Je sais utiliser la somme et le produit des racines.</li></ul></div>
+  <div class="essentiel-grille">
+    <div class="definition"><p>Un <strong>trinôme</strong> est une fonction \(f(x) = ax^2 + bx + c\) avec \(a \neq 0\). Sa forme canonique est \(f(x)\) \(= a(x - \alpha)^2 + \beta\), avec \(\alpha = -\dfrac{b}{2a}\) et \(\beta = f(\alpha)\).</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Racines</strong></p><p>Discriminant \(\Delta = b^2 - 4ac\).</p><ul><li>\(\Delta > 0\) : deux racines \(x_{1,2}\) \(= \dfrac{-b \pm \sqrt{\Delta}}{2a}\) et \(f(x) = a(x - x_1)(x - x_2)\).</li><li>\(\Delta = 0\) : une racine double \(-\dfrac{b}{2a}\).</li><li>\(\Delta < 0\) : aucune racine réelle.</li></ul></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Signe du trinôme</strong></p><p>\(f(x)\) est du signe de \(a\) sauf entre les racines (quand il y en a).</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Variations</strong></p><p>Si \(a > 0\), \(f\) est décroissante sur \(]-\infty\,;\,\alpha]\) puis croissante : minimum \(\beta\) en \(\alpha\). Si \(a < 0\), c'est l'inverse : maximum. La parabole a pour axe de symétrie \(x = \alpha\).</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Somme et produit</strong></p><p>Si \(f\) a deux racines : \(x_1 + x_2 = -\dfrac{b}{a}\) et \(x_1 x_2 = \dfrac{c}{a}\).</p></div>
+  </div>
+  <div class="essentiel-pieges"><h2>Pièges à éviter</h2><ul><li>Se tromper de signe dans \(\Delta\) quand \(c < 0\).</li><li>Oublier le coefficient \(a\) dans la forme factorisée.</li><li>Dire « signe de \(a\) entre les racines ».</li></ul></div>
+</section>
+</main>
+<footer>
+  <p>© 2026 – Maths-moi-ça</p>
+</footer>
+<script src="../../js/menu-data.js"></script>
+<script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+</body>
+</html>

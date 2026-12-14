@@ -859,7 +859,8 @@ fieldset.question {
   color: var(--primary-dark);
 }
 
-.contenu-doc mjx-container[display="true"] {
+.contenu-doc mjx-container[display="true"],
+.essentiel mjx-container[display="true"] {
   overflow-x: auto;
   overflow-y: hidden;
   max-width: 100%;
@@ -1391,3 +1392,37 @@ button, input, select, textarea { font-family: inherit; }
 .niveaux-menu .menu-premiere .submenu li[data-niveau] a.current-page { background: var(--niv-clair); }
 .carte-niveau-texte { margin: 0; padding: 14px 18px; color: #3b4555; }
 .cartes-filieres { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+
+/* « L'essentiel » : une page par chapitre, pensée pour tenir sur une feuille A4 */
+.essentiel-grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; margin: 16px 0; }
+.essentiel-grille > div { margin: 0; padding: 10px 14px; }
+.essentiel-grille > div > p:first-child { margin-top: 0; }
+.essentiel-grille > div > :last-child { margin-bottom: 0; }
+.essentiel-capacites ul, .essentiel-pieges ul { margin: 6px 0 0; }
+.essentiel-pieges { background: #fff4f2; border-left: 5px solid #c0392b; border-radius: 8px; padding: 10px 14px; }
+.essentiel-pieges h2, .essentiel-capacites h2 { font-size: 1.1rem; margin: 0; }
+@media print {
+  .essentiel .no-print { display: none !important; }
+  .essentiel { font-size: 9.5pt; line-height: 1.3; box-shadow: none; border: none; padding: 0; }
+  .essentiel-grille { display: block; column-count: 2; column-gap: 14px; margin: 8px 0; }
+  .essentiel-grille > div { break-inside: avoid; margin: 0 0 8px; padding: 6px 9px; }
+  .essentiel h2 { font-size: 11pt; }
+  .essentiel-pieges { padding: 6px 9px; }
+}
+.essentiel-grille > div { min-width: 0; overflow-x: auto; }
+.essentiel table { display: block; overflow-x: auto; max-width: 100%; }
+
+/* Recherche dans le site */
+.recherche-form { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; margin: 0 0 12px; }
+.recherche-form input[type="search"] { flex: 1 1 240px; min-width: 0; font-size: 1.05rem; padding: 10px 14px; border: 2px solid #c9ced8; border-radius: 10px; }
+.recherche-form input[type="search"]:focus { border-color: var(--niv); outline: 3px solid var(--niv-clair); }
+.recherche-form select { padding: 8px 10px; border: 2px solid #c9ced8; border-radius: 10px; background: #fff; font-size: 1rem; }
+.recherche-accueil { max-width: 640px; }
+.recherche-etat { color: #3b4555; margin: 8px 0 14px; }
+.recherche-resultats li a { display: block; }
+.recherche-resultats .recherche-tete { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.recherche-extrait { display: block; margin-top: 4px; font-weight: 400; color: #3b4555; font-size: .95rem; overflow-wrap: anywhere; }
+.recherche-extrait mark { background: var(--niv-clair); color: inherit; font-weight: 700; padding: 0 2px; border-radius: 3px; }
+.recherche-resultats li[data-niveau] a::after { display: none; }
+.niveaux-menu .menu-recherche > a::before { display: none; }
+.niveaux-menu .menu-recherche svg { flex: none; }

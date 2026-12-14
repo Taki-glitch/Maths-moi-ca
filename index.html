@@ -23,6 +23,11 @@
 
 <section class="intro-accueil">
   <p>Retrouve le cours, les exercices par parcours (vert, bleu, rouge), les coups de pouce et les corrigés de chaque séance.</p>
+  <form class="recherche-form recherche-accueil" role="search" action="recherche.html" method="get">
+    <label for="accueil-q" class="sr-only">Rechercher dans le site</label>
+    <input id="accueil-q" name="q" type="search" placeholder="Rechercher une notion : fraction, Pythagore…">
+    <button type="submit" class="btn">Rechercher</button>
+  </form>
   <p><a class="button-link" href="bilan.html">Mon bilan : où j'en suis</a></p>
 </section>
 <ul class="cartes-niveaux" aria-label="Niveaux">

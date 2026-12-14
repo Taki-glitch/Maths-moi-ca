@@ -86,6 +86,17 @@
       ul.appendChild(li);
     });
 
+    // Lien vers la recherche dans le site.
+    var lr = document.createElement("li");
+    lr.className = "menu-recherche";
+    var ar = document.createElement("a");
+    ar.href = root + "recherche.html";
+    ar.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>';
+    ar.appendChild(document.createTextNode("Rechercher"));
+    if (/\/recherche\.html$/.test(chemin)) { ar.setAttribute("aria-current", "page"); ar.classList.add("active"); }
+    lr.appendChild(ar);
+    ul.appendChild(lr);
+
     // Lien vers la page « Mon bilan » (résultats de l'élève).
     var lb = document.createElement("li");
     lb.className = "menu-bilan";
