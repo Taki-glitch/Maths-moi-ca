@@ -1,6 +1,6 @@
 // Service worker de Maths-moi-ça : le site reste consultable sans réseau.
 // Fichier généré par scripts/build.mjs à partir de scripts/sw-modele.js : ne pas modifier sw.js.
-const VERSION = "9deacc8e80c8";
+const VERSION = "8808370b13f9";
 const CACHE = "mmc-" + VERSION;
 const FICHIERS = [
  "automatismes/1ere-tc.html",
@@ -162,6 +162,8 @@ const FICHIERS = [
  "js/progression.js",
  "js/qcm-flashcards.js",
  "js/qcm.js",
+ "js/recherche-index.js",
+ "js/recherche.js",
  "js/site-menu.js",
  "lib/mathjax/output/chtml/fonts/woff-v2/MathJax_AMS-Regular.woff",
  "lib/mathjax/output/chtml/fonts/woff-v2/MathJax_Calligraphic-Bold.woff",
@@ -198,7 +200,8 @@ const FICHIERS = [
  "niveaux/premiere.html",
  "niveaux/terminale.html",
  "preparation/brevet.html",
- "preparation/epreuve-anticipee.html"
+ "preparation/epreuve-anticipee.html",
+ "recherche.html"
 ];
 
 // Installation : copie de tout le site (environ 4 Mo).

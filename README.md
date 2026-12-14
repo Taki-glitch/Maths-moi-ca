@@ -149,3 +149,7 @@ Une tâche programmée (Claude, connecteur Google Drive, du lundi au vendredi à
 ## L'essentiel d'un chapitre
 
 `scripts/build.mjs` crée `cours/<niveau>/<chapitre>-essentiel.html` pour chaque chapitre : capacités (« Je dois savoir »), définitions, propriétés et « À retenir » des cours déjà en ligne, puis quelques pièges tirés du QCM (seulement les remarques générales). Il repère les encadrés `<div class="definition">` / `propriete` / `retenir` et les paragraphes qui commencent par **Définition**, **Propriété**, **Théorème**, **À retenir**, **Règle**, **Formule**… La page s'imprime sur deux colonnes. Pour les fiches de révision, elle reprend les blocs `definition` et `propriete` et les erreurs fréquentes.
+
+## Recherche
+
+`scripts/build.mjs` écrit `js/recherche-index.js` (texte de toutes les pages en ligne, sans les pages « L'essentiel ») et la page `recherche.html`. `js/recherche.js` cherche sans tenir compte des accents ni des majuscules, garde les pages qui contiennent tous les mots, classe d'abord celles dont le titre correspond, et permet de filtrer par niveau. Le lien « Rechercher » est dans le menu, et un champ de recherche est sur l'accueil. L'index est un fichier .js pour marcher hors ligne ; il n'entre pas dans le calcul de la version du service worker.

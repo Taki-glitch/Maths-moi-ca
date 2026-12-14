@@ -189,6 +189,11 @@ function genererAccueil(publies) {
   const contenu = `
 <section class="intro-accueil">
   <p>Retrouve le cours, les exercices par parcours (vert, bleu, rouge), les coups de pouce et les corrigés de chaque séance.</p>
+  <form class="recherche-form recherche-accueil" role="search" action="recherche.html" method="get">
+    <label for="accueil-q" class="sr-only">Rechercher dans le site</label>
+    <input id="accueil-q" name="q" type="search" placeholder="Rechercher une notion : fraction, Pythagore…">
+    <button type="submit" class="btn">Rechercher</button>
+  </form>
   <p><a class="button-link" href="bilan.html">Mon bilan : où j'en suis</a></p>
 </section>
 <ul class="cartes-niveaux" aria-label="Niveaux">
@@ -743,13 +748,67 @@ function ajouterTeteAppliAuxFiches() {
     ecrire(f, html.replace("</head>", `  ${teteAppli(racine)}\n</head>`));
   }
 }
+// ---------- Recherche dans le site ----------
+// Index de toutes les pages en ligne (texte sans balises), lu par js/recherche.js.
+// C'est un fichier .js (et pas .json) pour marcher aussi hors ligne et en ouvrant le site en local.
+function texteDePage(html) {
+  const m = html.match(/<main[^>]*>([\s\S]*?)<\/main>/);
+  return (m ? m[1] : html)
+    .replace(/<(script|style|noscript|svg)[\s\S]*?<\/\1>/g, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;|&#160;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;|&rsquo;|’/g, "'")
+    .replace(/\\[()[\],;:! ]/g, " ")
+    .replace(/\\(?:dfrac|frac|tfrac)\{([^{}]*)\}\{([^{}]*)\}/g, "$1/$2")
+    .replace(/\\(?:times)/g, "×").replace(/\\(?:div)/g, "÷").replace(/\\(?:leqslant|leq|le)\b/g, "≤").replace(/\\(?:geqslant|geq|ge)\b/g, "≥")
+    .replace(/\^\{?2\}?/g, "²").replace(/\^\{?3\}?/g, "³")
+    .replace(/\\[a-zA-Z]+/g, " ").replace(/[{}^_$]/g, "")
+    .replace(/\s+/g, " ").trim();
+}
+
+function genererRecherche() {
+  const pages = [];
+  for (const dossier of ["niveaux", "cours", "preparation", "automatismes"]) {
+    const base = join(ROOT, dossier);
+    if (!existsSync(base)) continue;
+    for (const f of fichiersDuSite(base).filter((x) => x.endsWith(".html") && !x.endsWith("-essentiel.html"))) {
+      const chemin = relative(ROOT, f).split(sep).join("/");
+      const html = lire(f);
+      const titre = (html.match(/<title>([\s\S]*?)<\/title>/)?.[1] || chemin).replace(/\s*[–-]\s*Maths-moi-ça\s*$/, "").replace(/&#39;/g, "'").replace(/&amp;/g, "&").trim();
+      const slug = chemin.match(/^(?:cours|automatismes)\/([^/.]+)/)?.[1] || chemin.match(/^niveaux\/([^/.]+)\.html$/)?.[1] || "";
+      const nv = niveaux.find((n) => n.slug === slug);
+      const texte = texteDePage(html);
+      if (texte.length < 40) continue;
+      pages.push({ u: chemin, t: titre, n: nv ? nv.slug : "", l: nv ? nv.label : "", x: texte.slice(0, 20000) });
+    }
+  }
+  pages.sort((a, b) => (a.u < b.u ? -1 : 1));
+  ecrire(join(ROOT, "js", "recherche-index.js"),
+    `// Fichier généré par scripts/build.mjs : index de la recherche (ne pas modifier à la main).\nwindow.MMC_RECHERCHE = ${JSON.stringify(pages)};\n`);
+  const contenu = `<section class="bloc recherche">
+  <form class="recherche-form" role="search" action="recherche.html" method="get">
+    <label for="recherche-q" class="sr-only">Rechercher dans le site</label>
+    <input id="recherche-q" name="q" type="search" placeholder="Par exemple : fraction, Pythagore, médiane…" autocomplete="off">
+    <label for="recherche-niveau" class="sr-only">Niveau</label>
+    <select id="recherche-niveau" name="niveau">
+      <option value="">Tous les niveaux</option>
+      ${niveaux.map((n) => `<option value="${n.slug}">${esc(n.label)}</option>`).join("")}
+    </select>
+    <button type="submit" class="btn">Rechercher</button>
+  </form>
+  <p class="recherche-etat" role="status" aria-live="polite"></p>
+  <ul class="link-list recherche-resultats"></ul>
+</section>`;
+  ecrire(join(ROOT, "recherche.html"), page({ titre: "Rechercher", sousTitre: "Un mot, une notion, un chapitre", racine: "", contenu, scripts: ["js/recherche-index.js", "js/recherche.js"], description: "Rechercher une notion dans les cours, exercices et fiches" }));
+}
+
 function genererServiceWorker() {
   const fichiers = fichiersDuSite().map((f) => relative(ROOT, f).split(sep).join("/")).sort();
   // La version ne change que si un fichier autre qu'une page change (style, scripts,
   // polices, images) ou si la liste des pages change : pas de gros retéléchargement
   // à chaque nouvelle séance.
   const h = createHash("sha256").update(fichiers.join("\n"));
-  for (const f of fichiers) if (!f.endsWith(".html")) h.update(readFileSync(join(ROOT, f)));
+  // L'index de recherche change à chaque séance, comme les pages : il ne compte pas non plus.
+  for (const f of fichiers) if (!f.endsWith(".html") && f !== "js/recherche-index.js") h.update(readFileSync(join(ROOT, f)));
   h.update(lire(join(ROOT, "scripts", "sw-modele.js")));
   const version = h.digest("hex").slice(0, 12);
   ecrire(join(ROOT, "sw.js"), lire(join(ROOT, "scripts", "sw-modele.js"))
@@ -788,5 +847,6 @@ injecterFiguresFiches();
 genererBilan();
 genererExamens();
 ajouterTeteAppliAuxFiches();
+genererRecherche();
 genererServiceWorker();
 console.log("Terminé.");

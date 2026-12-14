@@ -1411,3 +1411,18 @@ button, input, select, textarea { font-family: inherit; }
 }
 .essentiel-grille > div { min-width: 0; overflow-x: auto; }
 .essentiel table { display: block; overflow-x: auto; max-width: 100%; }
+
+/* Recherche dans le site */
+.recherche-form { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; margin: 0 0 12px; }
+.recherche-form input[type="search"] { flex: 1 1 240px; min-width: 0; font-size: 1.05rem; padding: 10px 14px; border: 2px solid #c9ced8; border-radius: 10px; }
+.recherche-form input[type="search"]:focus { border-color: var(--niv); outline: 3px solid var(--niv-clair); }
+.recherche-form select { padding: 8px 10px; border: 2px solid #c9ced8; border-radius: 10px; background: #fff; font-size: 1rem; }
+.recherche-accueil { max-width: 640px; }
+.recherche-etat { color: #3b4555; margin: 8px 0 14px; }
+.recherche-resultats li a { display: block; }
+.recherche-resultats .recherche-tete { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.recherche-extrait { display: block; margin-top: 4px; font-weight: 400; color: #3b4555; font-size: .95rem; overflow-wrap: anywhere; }
+.recherche-extrait mark { background: var(--niv-clair); color: inherit; font-weight: 700; padding: 0 2px; border-radius: 3px; }
+.recherche-resultats li[data-niveau] a::after { display: none; }
+.niveaux-menu .menu-recherche > a::before { display: none; }
+.niveaux-menu .menu-recherche svg { flex: none; }
