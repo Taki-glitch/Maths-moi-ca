@@ -1,0 +1,22 @@
+{
+  "slug": "espace-volumes",
+  "code": "B",
+  "titre": "Pythagore et sections de solides",
+  "boRef": "Programme de mathématiques du cycle 4 (2020), thème « Espace et géométrie » : théorème de Pythagore et sa réciproque, sections de solides.",
+  "jeSais": [
+    "B1 – Je calcule la longueur d’un côté d’un triangle rectangle à partir des deux autres.",
+    "B2 – Je sais démontrer qu’un triangle est rectangle ou qu’il ne l’est pas.",
+    "B3 – Je connais la nature des sections de solides (pavé, cube, cylindre, pyramide, cône, sphère).",
+    "B4 – Je calcule une longueur dans l’espace."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Le cours du chapitre",
+      "date": "2026-09-14",
+      "blocs": [
+        { "type": "cours", "titre": "Cours complété, avec les applications corrigées", "fichier": "cours.html" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+<h4>B1. Calculer une longueur dans un triangle rectangle</h4>
+<div class="propriete">
+<p><strong>Théorème de Pythagore.</strong> Si un triangle est rectangle, alors le carré de la longueur de l’hypoténuse est égal à la somme des carrés des longueurs des deux autres côtés.</p>
+</div>
+<div class="exemple">
+<p><strong>Exemple.</strong> RAS est un triangle rectangle en A tel que RS = 9,7 cm et RA = 7,2 cm. Calculer AS.</p>
+<p>Le triangle RAS est rectangle en A, son hypoténuse est [RS]. D’après le théorème de Pythagore :</p>
+<p>\(RS^2 = RA^2 + AS^2\), soit \(9{,}7^2 = 7{,}2^2 + AS^2\), soit \(94{,}09 = 51{,}84 + AS^2\).</p>
+<p>Donc \(AS^2 = 94{,}09 - 51{,}84 = 42{,}25\). La longueur AS est positive, donc \(AS = \sqrt{42{,}25} = 6{,}5\) cm. C’est une valeur exacte car \(6{,}5^2 = 42{,}25\).</p>
+</div>
+<p><strong>Application B1.</strong> ARC est un triangle rectangle en A tel que RC = 13 m et AR = 5 m. Calculer AC.</p>
+<details class="carte"><summary>Correction</summary>
+<p>ARC est rectangle en A, d’hypoténuse [RC]. D’après le théorème de Pythagore : \(RC^2 = AR^2 + AC^2\), soit \(169 = 25 + AC^2\). Donc \(AC^2 = 144\) et \(AC = \sqrt{144} = 12\) m.</p>
+</details>
+
+<h4>B2. Savoir si un triangle est rectangle ou non</h4>
+<div class="propriete">
+<p><strong>Réciproque du théorème de Pythagore.</strong> Si, dans un triangle, le carré de la longueur du plus grand côté est égal à la somme des carrés des longueurs des deux autres côtés, alors ce triangle est rectangle et admet ce plus grand côté pour hypoténuse.</p>
+</div>
+<div class="exemple">
+<p><strong>Exemple 1.</strong> NEZ est un triangle tel que NE = 75 cm, EZ = 45 cm et NZ = 60 cm. Démontrer qu’il est rectangle.</p>
+<p>D’une part, \(NE^2 = 75^2 = 5\,625\). D’autre part, \(EZ^2 + NZ^2 = 45^2 + 60^2 = 2\,025 + 3\,600 = 5\,625\).</p>
+<p>On constate que \(NE^2 = EZ^2 + NZ^2\). Donc, d’après la réciproque du théorème de Pythagore, le triangle NEZ est rectangle en Z.</p>
+<p><strong>Exemple 2.</strong> NUL est un triangle tel que NU = 42 cm, LU = 46 cm et LN = 62 cm.</p>
+<p>D’une part, \(LN^2 = 62^2 = 3\,844\). D’autre part, \(LU^2 + NU^2 = 46^2 + 42^2 = 2\,116 + 1\,764 = 3\,880\).</p>
+<p>On constate que \(LN^2 \neq LU^2 + NU^2\). Donc le triangle NUL n’est pas rectangle.</p>
+</div>
+<p><strong>Applications B2.</strong> 1) UVW est un triangle tel que UV = 20 dm, UW = 2,1 m et VW = 290 cm. Démontrer que UVW est rectangle.<br>
+2) DEF est un triangle tel que DE = 11 cm, EF = 13 cm et DF = 15 cm. Démontrer que ce n’est pas un triangle rectangle.</p>
+<details class="carte"><summary>Correction</summary>
+<p>1) On convertit dans la même unité : UV = 2 m, UW = 2,1 m, VW = 2,9 m (le plus grand côté). D’une part \(VW^2 = 8{,}41\). D’autre part \(UV^2 + UW^2 = 4 + 4{,}41 = 8{,}41\). Donc, d’après la réciproque du théorème de Pythagore, UVW est rectangle en U.</p>
+<p>2) D’une part \(DF^2 = 225\). D’autre part \(DE^2 + EF^2 = 121 + 169 = 290\). Comme \(DF^2 \neq DE^2 + EF^2\), le triangle DEF n’est pas rectangle.</p>
+</details>
+
+<h4>B3. Nature des sections de solides</h4>
+<p>Pour manipuler les sections en 3D : <a href="https://mathix.org/section/" rel="noopener">mathix.org/section</a>.</p>
+<div class="propriete">
+<p><strong>Pavé droit et cube.</strong></p>
+<ul>
+<li>La section d’un pavé droit par un plan parallèle à une face est un rectangle de mêmes dimensions que cette face.</li>
+<li>La section d’un pavé droit ou d’un cube par un plan parallèle à une arête est un rectangle, dont l’une des dimensions est la longueur de cette arête.</li>
+<li>La section d’un cube par un plan parallèle à une face est un carré de même dimension que cette face.</li>
+</ul>
+<p><strong>Cylindre de révolution.</strong> Coupé par un plan perpendiculaire à son axe : un disque de même rayon que la base. Coupé par un plan parallèle à son axe : un rectangle.</p>
+<p><strong>Pyramide et cône.</strong> Coupés par un plan parallèle à la base, la section est une réduction de la base (un polygone pour la pyramide, un disque pour le cône).</p>
+<p><strong>Sphère.</strong> La section d’une sphère de centre O par un plan est un cercle de centre O′, où (OO′) est perpendiculaire au plan. Elle est réduite à un point si OO′ = R.</p>
+</div>
+<div class="exemple">
+<p><strong>Exemple.</strong> Le pavé droit ABCDEFGH (EH = 4 cm) est coupé par un plan parallèle à l’arête [EH], avec EM = 3 cm et EP = 2 cm. La section MNOP est un rectangle et MN = EH = 4 cm. Le triangle MEP est rectangle en E, donc \(MP^2 = ME^2 + EP^2 = 9 + 4 = 13\) et \(MP = \sqrt{13}\) cm. La section mesure 4 cm sur \(\sqrt{13}\) cm.</p>
+</div>
+<p><strong>Application B3.</strong> Un pavé droit ABCDEFGH a pour dimensions AB = 2 cm, AD = 3 cm et AE = 6 cm. Il est coupé par un plan parallèle à l’arête [EH], le long de la diagonale [AF]. Déterminer les dimensions exactes de la section AFGD.</p>
+<details class="carte"><summary>Correction</summary>
+<p>La section est parallèle à [EH], c’est donc un rectangle dont une dimension est AD = EH = 3 cm. Dans le triangle ABF rectangle en B : \(AF^2 = AB^2 + BF^2 = 4 + 36 = 40\), donc \(AF = \sqrt{40}\) cm. La section mesure 3 cm sur \(\sqrt{40}\) cm (environ 6,3 cm).</p>
+</details>
+
+<h4>B4. Calculer une longueur dans l’espace</h4>
+<div class="exemple">
+<p><strong>Exemple 1.</strong> Un cylindre de hauteur 10 cm et de rayon 3 cm est coupé parallèlement à son axe, à 2 cm de celui-ci. La section est un rectangle dont la longueur est la hauteur, 10 cm. Dans la base, le triangle ABC est rectangle en B avec AC = 3 (rayon) et AB = 2 (distance à l’axe) : \(BC^2 = 9 - 4 = 5\), donc \(BC = \sqrt{5}\) cm. B est le milieu de [DC], donc la largeur vaut \(DC = 2\sqrt{5}\) cm.</p>
+<p><strong>Exemple 2.</strong> Une sphère de rayon 4 cm est coupée par un plan à 3 cm de son centre. La section est un cercle. Le triangle OO′M est rectangle en O′ : \(OM^2 = O'M^2 + OO'^2\), soit \(16 = O'M^2 + 9\). Donc \(O'M^2 = 7\) et le rayon de la section mesure \(\sqrt{7}\) cm.</p>
+</div>
+<p><strong>Application B4.</strong> La section d’un cylindre de hauteur 12 cm par un plan parallèle à son axe a pour largeur 8 cm. La distance entre l’axe et la section est 3 cm. Quel est le rayon de la base ?</p>
+<details class="carte"><summary>Correction</summary>
+<p>Dans la base, le rayon est l’hypoténuse d’un triangle rectangle dont les côtés de l’angle droit mesurent 3 cm (distance à l’axe) et 4 cm (la moitié de la largeur). Donc \(r^2 = 3^2 + 4^2 = 25\) et \(r = 5\) cm.</p>
+</details>

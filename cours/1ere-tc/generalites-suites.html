@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Généralités sur les suites – Maths-moi-ça</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Généralités sur les suites – cours, exercices et corrigés (1ère (tronc commun))">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>Généralités sur les suites</h1>
+  <p>1ère (tronc commun) · Chapitre C2</p>
+</header>
+<div id="site-menu" data-root="../../"></div>
+<main id="contenu">
+<section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je calcule des termes d’une suite définie de façon explicite ou par récurrence.</li><li>Je représente une suite par un nuage de points.</li><li>Je détermine le sens de variation d’une suite avec le signe de u(n+1) − u(n).</li></ul>
+  <p class="programme-ref">Programme : Programme de mathématiques intégré à l’enseignement scientifique de 1re générale (BOEN n° 14 du 2 avril 2026), thème « Phénomènes d’évolution » : suites numériques.</p></section>
+
+<section class="bloc seance" id="seance-1">
+  <h2>Séance 1 – Le cours du chapitre <span class="date">13/10/2026</span></h2>
+  <section class="sous-bloc cours"><h3>Cours</h3><div class="contenu-doc"><h4>I. Notion de suite</h4>
+<p>Les suites numériques modélisent des phénomènes <strong>discrets</strong>, qui évoluent palier par palier en prenant des valeurs isolées. Pour un phénomène <strong>continu</strong>, on utilise plutôt une fonction (par exemple une fonction affine).</p>
+<div class="definition">
+<p><strong>Définition.</strong> Une suite numérique \(u\) est une liste ordonnée de nombres. On note son premier terme \(u(0)\), le second \(u(1)\), le troisième \(u(2)\), etc. Le nombre \(u(n)\), noté aussi \(u_n\) (« u indice n »), est le terme de rang \(n\). La suite se note \((u_n)\).</p>
+<p><strong>Remarque.</strong> Il faut distinguer la suite \((u_n)\), qui est une liste, et \(u_n\), qui est un nombre.</p>
+</div>
+<div class="exemple">
+<p><strong>Exemple 1.</strong> La liste 1, 3, 5, 7… est la suite des entiers impairs : \(u(0) = 1\), \(u(1) = 3\), \(u(2) = 5\)…</p>
+<p><strong>Exemple 2.</strong> La liste 1 ; 10 ; 100 ; 1 000… est la suite des puissances de 10 : \(v(0) = 1\), \(v(1) = 10\), \(v(2) = 100\)…</p>
+<p><strong>Exemple 3.</strong> \(w = [-3\,;\,0\,;\,3\,;\,6\,;\,\ldots]\). On ajoute 3 à chaque fois, donc \(w(4) = 9\), \(w(5) = 12\) et \(w(6) = 15\).</p>
+</div>
+
+<h4>II. Différentes façons de définir une suite</h4>
+<h5>1. Par une formule explicite</h5>
+<div class="definition">
+<p>Une suite est définie de façon <strong>explicite</strong> quand \(u_n\) est exprimé en fonction de \(n\) : il existe une fonction \(f\) telle que \(u_n = f(n)\) pour tout \(n\).</p>
+</div>
+<div class="exemple">
+<p>\(u_n = -3n + 5\) : \(u_0 = 5\), \(u_1 = 2\), \(u_5 = -3 \times 5 + 5 = -10\).</p>
+<p>\(v_n = n^2 - 1\) : \(v_0 = -1\), \(v_1 = 0\), \(v_2 = 3\), \(v_3 = 8\).</p>
+<p><strong>Méthode.</strong> Avec une formule explicite, on calcule n’importe quel terme directement : \(v_{10} = 10^2 - 1 = 99\).</p>
+</div>
+<h5>2. Par une relation de récurrence</h5>
+<div class="definition">
+<p>Une suite est définie <strong>par récurrence</strong> quand on connaît le premier terme et une formule qui donne \(u_{n+1}\) en fonction du terme précédent \(u_n\).</p>
+</div>
+<div class="exemple">
+<p>\(v_0 = -2\) et \(v_{n+1} = 3v_n + 2\) : \(v_1 = 3 \times (-2) + 2 = -4\) ; \(v_2 = 3 \times (-4) + 2 = -10\) ; \(v_3 = 3 \times (-10) + 2 = -28\).</p>
+<p>\(w_0 = 5\) et \(w_{n+1} = w_n + 3n\) : \(w_1 = w_0 + 3 \times 0 = 5\) ; \(w_2 = w_1 + 3 \times 1 = 8\) ; \(w_3 = w_2 + 3 \times 2 = 14\).</p>
+<p><strong>Remarque.</strong> Avec une récurrence, il faut connaître tous les termes précédents pour calculer un terme.</p>
+</div>
+<h5>3. Avec un programme</h5>
+<p>Un programme (en Python ou avec le tableur) peut calculer et afficher les termes \(u_0, u_1, \ldots, u_n\) d’une suite, par exemple avec une boucle qui applique la relation de récurrence \(n\) fois.</p>
+
+<h4>III. Représentation graphique</h4>
+<div class="propriete">
+<p>Une suite est représentée par le <strong>nuage de points</strong> de coordonnées \((n\,;\,u_n)\). On <strong>ne relie pas</strong> les points : sinon on passe du discret au continu.</p>
+<p>Exemple : \(u_n = 5 - 2n\) donne les points (0 ; 5), (1 ; 3), (2 ; 1), (3 ; −1)…</p>
+</div>
+
+<h4>IV. Sens de variation</h4>
+<div class="definition">
+<p>La suite \((u_n)\) est <strong>croissante</strong> si, pour tout \(n\), \(u_{n+1} \geqslant u_n\) ; <strong>décroissante</strong> si \(u_{n+1} \leqslant u_n\) ; <strong>constante</strong> si \(u_{n+1} = u_n\).</p>
+</div>
+<div class="methode">
+<p><strong>Méthode.</strong> On étudie le signe de \(u_{n+1} - u_n\). S’il est positif pour tout \(n\), la suite est croissante ; s’il est négatif pour tout \(n\), elle est décroissante. Si le signe change, la suite n’est ni croissante ni décroissante.</p>
+<p>Exemple : \(u_n = 5 - 2n\). \(u_{n+1} - u_n = 5 - 2(n+1) - (5 - 2n) = -2 &lt; 0\), donc la suite est décroissante.</p>
+</div>
+</div></section>
+</section>
+
+</main>
+<footer>
+  <p>© 2026 – Maths-moi-ça</p>
+</footer>
+<script src="../../js/menu-data.js"></script>
+<script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+<script src="../../js/chapitre.js"></script>
+</body>
+</html>

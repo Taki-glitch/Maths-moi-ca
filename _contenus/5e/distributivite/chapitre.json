@@ -1,0 +1,25 @@
+{
+  "slug": "distributivite",
+  "code": "NC4",
+  "titre": "Règles de calcul et distributivité",
+  "boRef": "Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026.",
+  "jeSais": [
+    "J’applique les priorités opératoires, avec ou sans parenthèses.",
+    "J’utilise la distributivité simple pour développer ou factoriser.",
+    "J’utilise la distributivité pour calculer mentalement."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Le cours du chapitre",
+      "date": "2026-11-09",
+      "blocs": [
+        {
+          "type": "cours",
+          "titre": "Fiche de révision (résumé du cours)",
+          "fichier": "cours.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "aires-volumes",
+  "code": "GM1",
+  "titre": "Aires",
+  "boRef": "Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026.",
+  "jeSais": [
+    "Je calcule l’aire d’un rectangle, d’un carré, d’un triangle et d’un parallélogramme.",
+    "Je calcule l’aire d’un disque.",
+    "Je convertis des unités d’aire."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Le cours du chapitre",
+      "date": "2026-11-23",
+      "blocs": [
+        {
+          "type": "cours",
+          "titre": "Fiche de révision (résumé du cours)",
+          "fichier": "cours.html"
+        }
+      ]
+    }
+  ]
+}

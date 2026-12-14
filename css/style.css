@@ -828,3 +828,15 @@ fieldset.question {
 .contenu-doc { max-width: 100%; min-width: 0; overflow-x: auto; }
 .contenu-doc table { max-width: 100%; }
 .bloc { min-width: 0; }
+
+/* Dans les cours importés, le titre du bloc est écrit dans le texte */
+.contenu-doc .definition::before,
+.contenu-doc .propriete::before,
+.contenu-doc .exemple::before { display: none; }
+.methode {
+  background: #eefaf0;
+  border-left: 6px solid #2e7d32;
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  margin: 12px 0 20px;
+}

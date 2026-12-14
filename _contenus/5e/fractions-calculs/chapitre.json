@@ -1,0 +1,26 @@
+{
+  "slug": "fractions-calculs",
+  "code": "NC2",
+  "titre": "Fractions",
+  "boRef": "Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026.",
+  "jeSais": [
+    "Je sais qu’un quotient ne change pas quand on multiplie (ou divise) son numérateur et son dénominateur par un même nombre non nul.",
+    "Je simplifie une fraction et je compare des fractions.",
+    "J’additionne et je soustrais des fractions dont les dénominateurs sont multiples l’un de l’autre.",
+    "Je calcule la fraction d’une quantité."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Le cours du chapitre",
+      "date": "2026-09-28",
+      "blocs": [
+        {
+          "type": "cours",
+          "titre": "Fiche de révision (résumé du cours)",
+          "fichier": "cours.html"
+        }
+      ]
+    }
+  ]
+}

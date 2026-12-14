@@ -1,0 +1,69 @@
+<h4>C1. Vocabulaire, effectifs et fréquences</h4>
+<div class="definition">
+<p>La <strong>population</strong> est l’ensemble des individus étudiés. Le <strong>caractère</strong> est ce que l’on étudie chez chaque individu (une taille, une note, un nombre d’heures…).</p>
+<p>L’<strong>effectif</strong> d’une valeur est le nombre de fois où elle apparaît. L’<strong>effectif total</strong> \(N\) est le nombre total de données.</p>
+<p>La <strong>fréquence</strong> d’une valeur est \(\dfrac{\text{effectif de la valeur}}{\text{effectif total}}\). On l’écrit sous forme de fraction, de nombre décimal ou de pourcentage. La somme des fréquences vaut 1 (soit 100 %).</p>
+</div>
+
+<h4>C2. Moyenne et étendue</h4>
+<div class="definition">
+<p>La <strong>moyenne</strong> d’une série est \(\dfrac{\text{somme de toutes les valeurs}}{\text{effectif total}}\). Avec un tableau d’effectifs, on fait la somme des produits « valeur × effectif », puis on divise par \(N\) : c’est une <strong>moyenne pondérée</strong>.</p>
+<p>L’<strong>étendue</strong> est la différence entre la plus grande et la plus petite valeur. Elle mesure la dispersion de la série.</p>
+</div>
+<p><strong>Exercice 1 : temps de travail à la maison.</strong> Nombre d’heures passées sur les devoirs par 20 élèves de 3e pendant le week-end :<br>
+1 ; 2 ; 3 ; 1 ; 4 ; 2 ; 2 ; 3 ; 1 ; 2 ; 5 ; 2 ; 3 ; 1 ; 2 ; 4 ; 2 ; 3 ; 1 ; 2</p>
+<p>1. Déterminer la population et le caractère étudié. 2. Dresser le tableau des effectifs et des fréquences. 3. Calculer l’étendue. 4. Calculer la durée moyenne de travail.</p>
+<details class="carte"><summary>Correction</summary>
+<p>1. Population : les 20 élèves de 3e. Caractère : le nombre d’heures de devoirs pendant le week-end.</p>
+<table>
+<tr><th>Heures</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>Total</td></tr>
+<tr><th>Effectif</th><td>5</td><td>8</td><td>4</td><td>2</td><td>1</td><td>20</td></tr>
+<tr><th>Fréquence</th><td>\(\frac{5}{20} = 0{,}25\)</td><td>\(\frac{8}{20} = 0{,}4\)</td><td>\(\frac{4}{20} = 0{,}2\)</td><td>\(\frac{2}{20} = 0{,}1\)</td><td>\(\frac{1}{20} = 0{,}05\)</td><td>1</td></tr>
+</table>
+<p>3. Étendue : \(5 - 1 = 4\) heures.</p>
+<p>4. Moyenne : \(\dfrac{1 \times 5 + 2 \times 8 + 3 \times 4 + 4 \times 2 + 5 \times 1}{20} = \dfrac{46}{20} = 2{,}3\) heures, soit 2 h 18 min.</p>
+</details>
+<p><strong>Exercice 2 : températures.</strong> Températures maximales (°C) d’une semaine : 12 ; 14 ; 15 ; 11 ; 14 ; 18 ; 17. Calculer la moyenne, l’étendue, et la fréquence (en %) des jours à plus de 14 °C.</p>
+<details class="carte"><summary>Correction</summary>
+<p>Moyenne : \(\dfrac{101}{7} \approx 14{,}4\) °C. Étendue : \(18 - 11 = 7\) °C. Jours strictement au-dessus de 14 °C : 15, 18 et 17, donc \(\dfrac{3}{7} \approx 42{,}9\ \%\).</p>
+</details>
+<p><strong>Exercice 3 : pointures.</strong> Dans un groupe de 25 personnes :</p>
+<table>
+<tr><th>Pointure</th><td>37</td><td>38</td><td>40</td><td>41</td><td>42</td><td>43</td><td>Total</td></tr>
+<tr><th>Effectif</th><td>5</td><td>7</td><td>?</td><td>2</td><td>4</td><td>1</td><td>25</td></tr>
+</table>
+<p>1. Retrouver l’effectif manquant. 2. Calculer l’étendue. 3. Calculer la pointure moyenne.</p>
+<details class="carte"><summary>Correction</summary>
+<p>1. \(25 - (5 + 7 + 2 + 4 + 1) = 6\) personnes chaussent du 40. 2. Étendue : \(43 - 37 = 6\).</p>
+<p>3. \(\dfrac{37 \times 5 + 38 \times 7 + 40 \times 6 + 41 \times 2 + 42 \times 4 + 43 \times 1}{25} = \dfrac{984}{25} = 39{,}36\).</p>
+</details>
+
+<h4>C3. La médiane</h4>
+<p><strong>Activité : pourquoi un nouvel indicateur ?</strong> Dans une entreprise de 9 salariés, les salaires mensuels nets sont : 1 400 € ; 1 450 € ; 1 500 € ; 1 550 € ; 1 600 € ; 1 650 € ; 1 700 € ; 1 750 € ; 9 000 € (le directeur). Le salaire moyen est de \(\dfrac{21\,600}{9} = 2\,400\) €, alors que 8 salariés sur 9 gagnent moins de 1 800 €. La valeur centrale, 1 600 €, représente mieux la majorité. Si le directeur passe à 15 000 €, la moyenne monte à environ 3 067 €, mais la valeur centrale reste 1 600 €.</p>
+<div class="definition">
+<p><strong>Définition.</strong> La <strong>médiane</strong>, notée \(Me\), d’une série statistique ordonnée est une valeur qui partage cette série en deux groupes de même effectif.</p>
+</div>
+<div class="methode">
+<p><strong>Méthode.</strong> On range <strong>toujours</strong> les données dans l’ordre croissant. Soit \(N\) l’effectif total.</p>
+<ul>
+<li>Si \(N\) est <strong>impair</strong>, la médiane est la valeur de rang \(\dfrac{N+1}{2}\).</li>
+<li>Si \(N\) est <strong>pair</strong>, la médiane est la moyenne des valeurs de rangs \(\dfrac{N}{2}\) et \(\dfrac{N}{2} + 1\).</li>
+<li>Avec un tableau, on calcule les <strong>effectifs cumulés croissants</strong> (ECC). La médiane est la première valeur dont l’ECC atteint ou dépasse \(\dfrac{N}{2}\).</li>
+</ul>
+<p><strong>Phrase d’interprétation :</strong> « Au moins 50 % des données sont inférieures ou égales à \(Me\). »</p>
+</div>
+<p><strong>Exercice 4.</strong> a) Temps de parcours (min) de 7 coureurs : 24 ; 19 ; 31 ; 22 ; 28 ; 20 ; 25. Déterminer la médiane et l’interpréter.<br>
+b) Notes d’un élève : 12 ; 8 ; 15 ; 14 ; 9 ; 18 ; 11 ; 13. Déterminer la médiane.</p>
+<details class="carte"><summary>Correction</summary>
+<p>a) Série rangée : 19 ; 20 ; 22 ; <strong>24</strong> ; 25 ; 28 ; 31. \(N = 7\) est impair, la médiane est la 4<sup>e</sup> valeur : \(Me = 24\) min. Au moins 50 % des coureurs ont mis 24 minutes ou moins.</p>
+<p>b) Série rangée : 8 ; 9 ; 11 ; <strong>12 ; 13</strong> ; 14 ; 15 ; 18. \(N = 8\) est pair, la médiane est la moyenne des 4<sup>e</sup> et 5<sup>e</sup> valeurs : \(Me = \dfrac{12 + 13}{2} = 12{,}5\).</p>
+</details>
+<p><strong>Exercice 5.</strong> Nombre d’écrans dans 25 foyers :</p>
+<table>
+<tr><th>Nombre d’écrans</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
+<tr><th>Effectif</th><td>3</td><td>7</td><td>8</td><td>5</td><td>2</td></tr>
+</table>
+<p>Calculer les ECC, puis déterminer le nombre médian d’écrans par foyer.</p>
+<details class="carte"><summary>Correction</summary>
+<p>ECC : 3 ; 10 ; 18 ; 23 ; 25. On a \(\dfrac{N}{2} = 12{,}5\) : le premier ECC supérieur ou égal à 12,5 est 18, qui correspond à 3 écrans. Donc \(Me = 3\) : au moins 50 % des foyers ont 3 écrans ou moins.</p>
+</details>

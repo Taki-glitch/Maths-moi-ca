@@ -1,0 +1,25 @@
+{
+  "slug": "proportionnalite",
+  "code": "OG1",
+  "titre": "Situations de proportionnalité",
+  "boRef": "Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026.",
+  "jeSais": [
+    "Je reconnais une situation de proportionnalité.",
+    "J’utilise les propriétés de linéarité et le coefficient de proportionnalité.",
+    "Je complète un tableau de proportionnalité, y compris avec un passage à l’unité."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Le cours du chapitre",
+      "date": "2026-11-16",
+      "blocs": [
+        {
+          "type": "cours",
+          "titre": "Cours : synthèse de l’activité et méthodes",
+          "fichier": "cours.html"
+        }
+      ]
+    }
+  ]
+}

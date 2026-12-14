@@ -1,0 +1,66 @@
+<h4>I. Proportions et évolutions</h4>
+<h5>1. Proportion</h5>
+<div class="definition">
+<p>Soit une population E de \(N\) individus et une sous-population A de \(n\) individus. La <strong>proportion</strong> (ou fréquence) de A dans E est \(p = \dfrac{n}{N}\).</p>
+<p>Elle s’écrit en fraction (\(\frac{1}{4}\)), en décimal (0,25) ou en pourcentage (25 %), et elle est toujours comprise entre 0 et 1 (entre 0 % et 100 %).</p>
+</div>
+<h5>2. Proportions d’ensembles emboîtés</h5>
+<div class="propriete">
+<p>Si C est incluse dans B avec la proportion \(p_1\), et B incluse dans E avec la proportion \(p_2\), alors la proportion de C dans E est \(p = p_1 \times p_2\).</p>
+<p>Exemple : dans une librairie, 84 % des livres sont des romans, et parmi eux 45 % sont des policiers. La proportion de romans policiers dans la librairie est \(0{,}84 \times 0{,}45 = 0{,}378\), soit 37,8 %.</p>
+</div>
+<h5>3. Variation et coefficient multiplicateur</h5>
+<div class="propriete">
+<p>Une grandeur passe d’une valeur de départ \(V_D\) à une valeur d’arrivée \(V_A\).</p>
+<ul>
+<li>Variation absolue : \(V_A - V_D\).</li>
+<li>Taux d’évolution (variation relative) : \(t = \dfrac{V_A - V_D}{V_D}\), en décimal ou en %.</li>
+<li>Coefficient multiplicateur : \(CM = 1 + t\). Une hausse de \(t\ \%\) donne \(CM = 1 + \frac{t}{100} > 1\) ; une baisse de \(t\ \%\) donne \(CM = 1 - \frac{t}{100}\), entre 0 et 1.</li>
+<li>Calcul direct : \(V_A = V_D \times CM\) et \(V_D = \dfrac{V_A}{CM}\).</li>
+</ul>
+</div>
+<h5>4. Évolutions successives et évolution réciproque</h5>
+<div class="propriete">
+<p><strong>Évolutions successives.</strong> Le coefficient global est le <strong>produit</strong> des coefficients : \(CM_{\text{global}} = CM_1 \times CM_2 \times \cdots \times CM_n\), et \(t_{\text{global}} = CM_{\text{global}} - 1\).</p>
+<p>Piège classique : on n’additionne jamais les pourcentages. Une hausse de 10 % suivie d’une baisse de 10 % donne \(1{,}10 \times 0{,}90 = 0{,}99\), soit une <strong>baisse</strong> globale de 1 %.</p>
+<p><strong>Évolution réciproque.</strong> Pour revenir de \(V_A\) à \(V_D\), le coefficient est l’inverse : \(CM' = \dfrac{1}{CM}\) et \(t' = \dfrac{1}{CM} - 1\).</p>
+<p>Exemple : après une hausse de 25 % (\(CM = 1{,}25\)), il faut appliquer \(CM' = \frac{1}{1{,}25} = 0{,}80\), soit une baisse de 20 % (et non de 25 %).</p>
+</div>
+
+<h4>II. Tableaux croisés d’effectifs</h4>
+<p>On étudie deux caractères en même temps chez les mêmes individus. Exemple : élèves répartis par niveau et par pratique sportive.</p>
+<table>
+<tr><th>Niveau / Pratique</th><th>Régulière</th><th>Occasionnelle</th><th>Total</th></tr>
+<tr><th>Seconde</th><td>80</td><td>40</td><td>120</td></tr>
+<tr><th>Première</th><td>60</td><td>20</td><td>80</td></tr>
+<tr><th>Total</th><td>140</td><td>60</td><td>200</td></tr>
+</table>
+<div class="definition">
+<p><strong>Fréquence marginale</strong> : proportion d’une sous-population par rapport à l’effectif total. Exemple : fréquence des élèves de Seconde : \(\frac{120}{200} = 0{,}60\), soit 60 %.</p>
+<p><strong>Fréquence conditionnelle</strong> : proportion calculée au sein d’une sous-population (une ligne ou une colonne). Exemple : parmi les élèves de Première, la fréquence des sportifs réguliers est \(\frac{60}{80} = 0{,}75\), soit 75 %.</p>
+<p>Toujours repérer le groupe de référence (« parmi qui ? ») pour choisir le bon dénominateur.</p>
+</div>
+
+<h4>III. Représentations graphiques</h4>
+<ul>
+<li><strong>Diagrammes en bâtons ou en barres</strong> : comparer les effectifs de différentes catégories. Les hauteurs sont proportionnelles aux effectifs. Des barres côte à côte permettent de comparer deux séries.</li>
+<li><strong>Diagrammes circulaires</strong> : répartition des parties d’un tout. Angle \(= f \times 360°\) (ou \(f \times 180°\) pour un semi-circulaire).</li>
+<li><strong>Nuages de points</strong> : relation entre deux caractères quantitatifs. Chaque point est un individu. On y repère une tendance (alignement, croissance).</li>
+</ul>
+
+<h4>IV. Indicateurs de position et de dispersion</h4>
+<div class="definition">
+<p><strong>Moyenne</strong> : somme des valeurs divisée par l’effectif total ; sensible aux valeurs extrêmes.</p>
+<p><strong>Médiane</strong> : valeur qui partage la série ordonnée en deux groupes de même effectif ; peu sensible aux valeurs extrêmes.</p>
+<p><strong>Premier quartile \(Q_1\)</strong> : plus petite valeur telle qu’au moins 25 % des données lui sont inférieures ou égales. <strong>Troisième quartile \(Q_3\)</strong> : même chose avec 75 %.</p>
+<p><strong>Écart interquartile</strong> : \(Q_3 - Q_1\). Il mesure la dispersion des 50 % centraux.</p>
+<p><strong>Diagramme en boîte</strong> : il résume Min, \(Q_1\), Me, \(Q_3\) et Max.</p>
+</div>
+
+<h4>V. Tableur et esprit critique</h4>
+<ul>
+<li>Une formule commence par « = » : <code>=SOMME(A1:A50)</code>, <code>=MOYENNE(B1:B50)</code>, <code>=SI(test;valeur_si_vrai;valeur_si_faux)</code>, <code>=ET(…)</code>, <code>=OU(…)</code>.</li>
+<li>Pour les gros fichiers : filtres, tris et tableaux croisés dynamiques.</li>
+<li><strong>Points de pourcentage</strong> : passer de 10 % à 15 %, c’est une hausse de 5 points, mais un taux d’évolution de +50 %.</li>
+<li><strong>Échelle tronquée</strong> : un axe qui ne commence pas à 0 peut exagérer une petite variation.</li>
+</ul>

@@ -10,6 +10,22 @@ window.MMC_MENU = [
         "Nombres entiers et décimaux"
       ],
       [
+        "droites.html",
+        "Droites perpendiculaires, droites parallèles"
+      ],
+      [
+        "angles.html",
+        "Les angles"
+      ],
+      [
+        "cercle.html",
+        "Cercles et disques"
+      ],
+      [
+        "division.html",
+        "Divisions"
+      ],
+      [
         "triangles.html",
         "Les triangles"
       ],
@@ -53,12 +69,24 @@ window.MMC_MENU = [
         "Nombres relatifs"
       ],
       [
+        "symetrie-axiale.html",
+        "Symétrie axiale"
+      ],
+      [
         "fractions-calculs.html",
         "Fractions"
       ],
       [
         "symetrie-centrale.html",
         "Symétrie centrale"
+      ],
+      [
+        "arithmetique.html",
+        "Arithmétique"
+      ],
+      [
+        "distributivite.html",
+        "Règles de calcul et distributivité"
       ],
       [
         "proportionnalite.html",
@@ -88,8 +116,28 @@ window.MMC_MENU = [
     "groupe": "mes-classes",
     "chapitres": [
       [
+        "racines-puissances.html",
+        "Racines carrées et puissances"
+      ],
+      [
         "espace-volumes.html",
-        "Sections de solides et calculs dans l'espace"
+        "Pythagore et sections de solides"
+      ],
+      [
+        "statistiques.html",
+        "Statistiques"
+      ],
+      [
+        "calcul-litteral.html",
+        "Calcul littéral"
+      ],
+      [
+        "fractions-ratios.html",
+        "Fractions et ratios"
+      ],
+      [
+        "reperage-espace.html",
+        "Repérage dans l'espace"
       ],
       [
         "equations.html",
@@ -122,6 +170,18 @@ window.MMC_MENU = [
     "label": "1ère (tronc commun)",
     "groupe": "mes-classes",
     "chapitres": [
+      [
+        "information-chiffree.html",
+        "Information chiffrée et automatismes"
+      ],
+      [
+        "generalites-suites.html",
+        "Généralités sur les suites"
+      ],
+      [
+        "fonctions-affines.html",
+        "Fonctions affines (variation linéaire)"
+      ],
       [
         "suites-arithmetiques.html",
         "Suites arithmétiques"

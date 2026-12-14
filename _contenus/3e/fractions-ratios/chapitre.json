@@ -1,0 +1,20 @@
+{
+  "slug": "fractions-ratios",
+  "code": "E",
+  "titre": "Fractions et ratios",
+  "boRef": "Programme de mathématiques du cycle 4 (2020), thème « Nombres et calculs » : calculer avec des nombres rationnels ; thème « Proportionnalité » : ratios.",
+  "jeSais": [
+    "E1 – Je calcule avec des nombres relatifs en écriture fractionnaire (somme, produit, quotient, produits en croix).",
+    "E2 – Je calcule et j’interprète un ratio."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Le cours du chapitre",
+      "date": "2026-11-16",
+      "blocs": [
+        { "type": "cours", "titre": "Cours complété, avec les applications corrigées", "fichier": "cours.html" }
+      ]
+    }
+  ]
+}

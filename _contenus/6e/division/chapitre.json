@@ -1,0 +1,25 @@
+{
+  "slug": "division",
+  "code": "Ch. 6",
+  "titre": "Divisions",
+  "boRef": "Programme de mathématiques du cycle 3 (arrêté du 17 avril 2025, BOEN n° 16), classe de 6e. Thème « Nombres, calcul et résolution de problèmes ».",
+  "jeSais": [
+    "Je pose et j’effectue une division euclidienne et j’écris l’égalité correspondante.",
+    "Je connais les critères de divisibilité par 2, 3, 5, 9 et 10.",
+    "J’effectue une division décimale (quotient décimal)."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Le cours du chapitre",
+      "date": "2026-11-30",
+      "blocs": [
+        {
+          "type": "cours",
+          "titre": "Fiche de révision (résumé du cours)",
+          "fichier": "cours.html"
+        }
+      ]
+    }
+  ]
+}

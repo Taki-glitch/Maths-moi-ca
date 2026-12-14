@@ -1,0 +1,26 @@
+{
+  "slug": "cercle",
+  "code": "Ch. 5",
+  "titre": "Cercles et disques",
+  "boRef": "Programme de mathématiques du cycle 3 (arrêté du 17 avril 2025, BOEN n° 16), classe de 6e. Thèmes « Espace et géométrie » et « Grandeurs et mesures ».",
+  "jeSais": [
+    "Je connais le vocabulaire du cercle : centre, rayon, diamètre, corde.",
+    "Je trace un cercle connaissant son centre et son rayon (ou son diamètre).",
+    "Je distingue cercle et disque.",
+    "Je calcule la longueur d’un cercle avec la formule du périmètre."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Le cours du chapitre",
+      "date": "2026-11-12",
+      "blocs": [
+        {
+          "type": "cours",
+          "titre": "Fiche de révision (résumé du cours)",
+          "fichier": "cours.html"
+        }
+      ]
+    }
+  ]
+}

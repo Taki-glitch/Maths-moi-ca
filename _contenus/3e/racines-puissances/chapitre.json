@@ -1,0 +1,23 @@
+{
+  "slug": "racines-puissances",
+  "code": "A",
+  "titre": "Racines carrées et puissances",
+  "boRef": "Programme de mathématiques du cycle 4 (2020), thème « Nombres et calculs » : racines carrées, puissances, notation scientifique.",
+  "jeSais": [
+    "A1 – Je connais et j’utilise la définition de la racine carrée d’un nombre positif.",
+    "A2 – Je reconnais un carré parfait.",
+    "A3 – J’utilise les puissances d’un nombre relatif.",
+    "A4 – Je calcule avec des puissances et je respecte les priorités opératoires.",
+    "A5 – J’écris un nombre en notation scientifique et je connais les préfixes de nano à giga."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Le cours du chapitre",
+      "date": "2026-09-07",
+      "blocs": [
+        { "type": "cours", "titre": "Cours complété, avec les applications corrigées", "fichier": "cours.html" }
+      ]
+    }
+  ]
+}

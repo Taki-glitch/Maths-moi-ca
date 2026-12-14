@@ -1,0 +1,32 @@
+{
+  "slug": "nombres-entiers",
+  "code": "Ch. 1 et 3",
+  "titre": "Nombres entiers et décimaux",
+  "boRef": "Programme de mathématiques du cycle 3 (arrêté du 17 avril 2025, BOEN n° 16), classe de 6e. Thème « Nombres, calcul et résolution de problèmes ».",
+  "jeSais": [
+    "Je connais la valeur de chaque chiffre selon son rang (système décimal de position).",
+    "J’écris un nombre décimal de plusieurs façons (écriture à virgule, fraction décimale, décomposition).",
+    "Je compare, je range, j’encadre et j’intercale des nombres décimaux.",
+    "Je pose une addition ou une soustraction de décimaux et j’estime un ordre de grandeur.",
+    "Je multiplie et je divise par 10, 100, 1 000 et par 0,1 ; 0,01 ; 0,001."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Le cours du chapitre",
+      "date": "2026-09-07",
+      "blocs": [
+        {
+          "type": "cours",
+          "titre": "Cours : numération et comparaison",
+          "fichier": "cours.html"
+        },
+        {
+          "type": "cours",
+          "titre": "Cours : opérations avec les décimaux",
+          "fichier": "operations.html"
+        }
+      ]
+    }
+  ]
+}

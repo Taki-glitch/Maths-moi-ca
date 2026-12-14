@@ -2,87 +2,87 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Symétrie centrale – 5ème</title>
+  <title>Symétrie centrale – Maths-moi-ça</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Symétrie centrale – cours, exercices et corrigés (5ème)">
   <link rel="stylesheet" href="../../css/style.css">
 </head>
-
 <body>
-
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <header>
-  <h1>🪞 Symétrie centrale</h1>
-  <p>Niveau : 5ème</p>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>Symétrie centrale</h1>
+  <p>5ème · Chapitre EG2</p>
 </header>
-
 <div id="site-menu" data-root="../../"></div>
+<main id="contenu">
+<section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je sais reconnaître et construire une figure par symétrie centrale.</li><li>Je sais démontrer avec les propriétés de la symétrie centrale.</li><li>Je reconnais un centre de symétrie d’une figure.</li></ul>
+  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026.</p></section>
 
-
-
-
-<main>
-
-
-<section class="bloc cours"><h2>📘 Cours</h2>
-<div class="definition">La symétrie centrale de centre O envoie chaque point A sur A’ tel que O soit le milieu de [AA’].</div>
-<div class="propriete">L’image d’un segment est un segment parallèle et de même longueur.</div>
-<div class="propriete">L’image d’une droite est une droite parallèle (ou elle-même si elle passe par O).</div>
-<div class="propriete">La symétrie centrale équivaut à une rotation de 180°.</div>
-<div class="exemple">Si OA = 3 cm alors OA’ = 3 cm et O, A, A’ sont alignés.</div></section>
-<section class="bloc exercices"><h2>✏️ Exercices d’entraînement</h2><ol>
-<li>Placer A’ image de A par symétrie de centre O avec OA=2,5 cm.</li>
-<li>Le point M(2; -1) a pour image M’ par symétrie de centre O(0;0). Donner M’.</li>
-<li>Quelle est l’image d’un rectangle par symétrie centrale ?</li>
-<li>Une droite d passe par O. Quelle est son image ?</li>
-</ol><button class="btn" onclick="toggleCorrection()">Voir / cacher le corrigé</button><div id="correction" class="correction hidden"><ol>
-<li>A’ est sur la droite (OA), de l’autre côté de O, avec OA’=2,5 cm.</li>
-<li>M’(-2; 1).</li>
-<li>Un rectangle congruent (mêmes dimensions), « retourné » de 180°.</li>
-<li>La droite d est son propre symétrique.</li>
-</ol></div></section>
-
-
-<section class="bloc qcm">
-  <h2>📝 QCM – Symétrie centrale</h2>
-
-  <fieldset class="question">
-    <legend>1. Quelle affirmation est correcte ?</legend>
-    <label><input type="radio" name="q1" data-correct="true"> La symétrie centrale correspond à une rotation de 180°.</label><br>
-    <label><input type="radio" name="q1"> Toutes les réponses sont fausses.</label>
-  </fieldset>
-
-  
-
-  <button class="btn" onclick="verifierQCM('5e-symetrie-centrale')">Vérifier mes réponses</button>
-
-  <p id="qcm-result" aria-live="polite"></p>
-</section>
-
-<section class="bloc flashcards">
-  <h2>🗂 Flashcards – Symétrie centrale</h2>
-
-  <div class="flashcard">
-    <p>Définition clé</p>
-    <div class="reponse">La symétrie centrale correspond à une rotation de 180°.</div>
-  </div>
-
-  <div class="flashcard">
-    <p>À retenir</p>
-    <div class="reponse">Le centre est le milieu de chaque segment joignant un point et son image.</div>
-  </div>
+<section class="bloc seance" id="seance-1">
+  <h2>Séance 1 – Le cours du chapitre <span class="date">07/10/2026</span></h2>
+  <section class="sous-bloc cours"><h3>Cours : construction de la symétrie centrale</h3><div class="contenu-doc"><h4>I. Définition</h4>
+<div class="definition">
+<p>Dire que le point A′ est le symétrique du point A par rapport au point O signifie que O est le <strong>milieu</strong> du segment [AA′].</p>
+<p>Autrement dit, la symétrie centrale de centre O correspond à un <strong>demi-tour</strong> (180°) autour du point O. Le centre O est son propre symétrique.</p>
+</div>
+<h4>II. Construire le symétrique d’un point A par rapport à O</h4>
+<div class="methode">
+<ol>
+<li>Tracer la demi-droite [AO) d’origine A passant par O.</li>
+<li>Piquer le compas en O et prendre l’écartement jusqu’à A.</li>
+<li>Reporter cet écartement de l’autre côté de O sur [AO) et tracer un arc.</li>
+<li>Le point d’intersection est A′, symétrique de A par rapport à O.</li>
+<li>Coder l’égalité de longueurs : OA = OA′.</li>
+</ol>
+<p>On peut aussi mesurer OA à la règle graduée et reporter la même longueur, mais le compas est plus précis.</p>
+</div>
+<h4>III. Symétrique d’une figure</h4>
+<ul>
+<li><strong>Segment [AB] :</strong> on construit A′ et B′, puis on trace [A′B′].</li>
+<li><strong>Droite (d) :</strong> on place deux points M et N sur (d), on construit M′ et N′, puis on trace (M′N′). La droite (M′N′) est <strong>parallèle</strong> à (d).</li>
+<li><strong>Polygone :</strong> on construit le symétrique de chaque sommet, puis on relie dans le même ordre.</li>
+<li><strong>Cercle de centre I et de rayon r :</strong> on construit I′, symétrique de I, puis on trace le cercle de centre I′ et de même rayon r.</li>
+</ul>
+</div></section>
+<section class="sous-bloc cours"><h3>Cours : propriétés de la symétrie centrale</h3><div class="contenu-doc"><h4>I. Les propriétés de conservation</h4>
+<table>
+<tr><th>Élément</th><th>Propriété</th></tr>
+<tr><td>Alignement et droites</td><td>La symétrie centrale conserve l’alignement. Le symétrique d’une droite est une droite qui lui est parallèle.</td></tr>
+<tr><td>Longueurs</td><td>La symétrie centrale conserve les longueurs.</td></tr>
+<tr><td>Angles</td><td>La symétrie centrale conserve la mesure des angles.</td></tr>
+<tr><td>Cercles</td><td>Deux cercles symétriques ont le même rayon ; le centre du cercle image est le symétrique du centre.</td></tr>
+<tr><td>Périmètres et aires</td><td>La symétrie centrale conserve les périmètres et les aires.</td></tr>
+</table>
+<h4>II. Rédiger une démonstration</h4>
+<div class="methode">
+<p>On utilise le schéma <strong>Données → Propriété → Conclusion</strong>.</p>
+<p>Exemple : [A′B′] est le symétrique de [AB] par rapport à O, et AB = 6 cm.</p>
+<ul>
+<li><strong>On sait que</strong> [A′B′] est le symétrique de [AB] par rapport à O et AB = 6 cm.</li>
+<li><strong>Or</strong> la symétrie centrale conserve les longueurs.</li>
+<li><strong>Donc</strong> A′B′ = AB = 6 cm.</li>
+</ul>
+</div>
+<h4>III. Centre de symétrie d’une figure</h4>
+<div class="definition">
+<p>Une figure admet le point O comme <strong>centre de symétrie</strong> si elle se transforme en elle-même par le demi-tour autour de O.</p>
+<ul>
+<li>Un segment a pour centre de symétrie son milieu.</li>
+<li>Un parallélogramme (donc aussi le rectangle, le losange et le carré) a pour centre de symétrie le point d’intersection de ses diagonales.</li>
+<li>Un cercle a pour centre de symétrie son centre.</li>
+</ul>
+</div>
+</div></section>
 </section>
 
 </main>
-
 <footer>
   <p>© 2026 – Maths-moi-ça</p>
 </footer>
-
-<script src="../../js/progression.js"></script>
-<script src="../../js/qcm-flashcards.js"></script>
-<script>
-function toggleCorrection(){document.getElementById("correction").classList.toggle("hidden");}
-</script>
-
+<script src="../../js/menu-data.js"></script>
 <script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+<script src="../../js/chapitre.js"></script>
 </body>
 </html>
