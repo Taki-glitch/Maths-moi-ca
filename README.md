@@ -2,7 +2,7 @@
 
 Site de mathématiques pour les élèves : cours, exercices par parcours (vert, bleu, rouge), coups de pouce, questions flash et corrigés, séance après séance.
 
-Classes suivies en 2026-2027 : 6e, 5e, 3e et 1re (tronc commun, mathématiques de l'enseignement scientifique). Les autres niveaux (4e, 2nde, 1re spécialité, Terminale) restent en ligne comme fiches de révision.
+Classes suivies en 2026-2027 : 6e, 5e, 3e et 1re (tronc commun, mathématiques de l'enseignement scientifique). Les autres niveaux (4e, 2nde, 1re spécialité, Terminale) ont des fiches de révision ; tous les niveaux sont au même rang dans le menu et sur l'accueil, dans l'ordre de la scolarité (`ORDRE_NIVEAUX` dans `scripts/build.mjs`). Le champ `groupe` de `niveaux.json` ne sert plus qu'à distinguer « Chapitres 2026-2027 » (mes classes) de « Fiches de révision ».
 
 ## Organisation
 
@@ -101,7 +101,7 @@ Chaque chapitre peut avoir un fichier `qcm.json` dans son dossier (`_contenus/<n
 
 ## Style
 
-- Chaque niveau a sa couleur : 6e vert `#2f7d4f`, 5e orange `#b8501a`, 3e bleu `#2457a6`, 1re tronc commun violet `#7a3fb0`, autres niveaux gris-bleu `#3d4a5c`. La page reçoit `data-niveau` sur `<body>` (posé par `scripts/build.mjs`, ou par `js/site-menu.js` d'après l'adresse pour les anciennes fiches), et `css/style.css` en déduit les variables `--niv` et `--niv-clair` (section « Thème une couleur par niveau »).
+- Chaque niveau a sa couleur : 6e vert `#2f7d4f`, 5e orange `#b8501a`, 3e bleu `#2457a6`, 4e sarcelle `#0e7268`, 2nde rouge `#b3261e`, 1re tronc commun violet `#7a3fb0`, 1re spécialité prune `#a3266b`, Terminale olive `#5b6b1e`, accueil gris-bleu `#3d4a5c`. La page reçoit `data-niveau` sur `<body>` (posé par `scripts/build.mjs`, ou par `js/site-menu.js` d'après l'adresse pour les anciennes fiches), et `css/style.css` en déduit les variables `--niv` et `--niv-clair` (section « Thème une couleur par niveau »).
 - Police : Atkinson Hyperlegible, conçue pour la lisibilité (fichiers dans `fonts/`, licence SIL OFL).
 
 ## Accessibilité

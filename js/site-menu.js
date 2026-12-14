@@ -15,7 +15,7 @@
     var ajouterNiveau = function (niveau, parent) {
       var li = document.createElement("li");
       li.className = "has-submenu";
-      li.dataset.niveau = niveau.groupe === "mes-classes" ? niveau.slug : "autre";
+      li.dataset.niveau = niveau.slug;
       var lien = document.createElement("a");
       lien.href = root + "niveaux/" + niveau.slug + ".html";
       lien.textContent = niveau.label;
@@ -44,30 +44,8 @@
       parent.appendChild(li);
     };
 
-    menu.filter(function (n) { return n.groupe === "mes-classes"; }).forEach(function (n) { ajouterNiveau(n, ul); });
-
-    var autres = menu.filter(function (n) { return n.groupe !== "mes-classes"; });
-    if (autres.length) {
-      var li = document.createElement("li");
-      li.className = "has-submenu autres-niveaux";
-      li.dataset.niveau = "autre";
-      var bouton = document.createElement("a");
-      bouton.href = root + "index.html#autres-niveaux";
-      bouton.textContent = "Autres niveaux";
-      li.appendChild(bouton);
-      var sub = document.createElement("ul");
-      sub.className = "submenu";
-      autres.forEach(function (n) {
-        var cli = document.createElement("li");
-        var ca = document.createElement("a");
-        ca.href = root + "niveaux/" + n.slug + ".html";
-        ca.textContent = n.label;
-        cli.appendChild(ca);
-        sub.appendChild(cli);
-      });
-      li.appendChild(sub);
-      ul.appendChild(li);
-    }
+    // Tous les niveaux au même rang (ordre fixé par scripts/build.mjs).
+    menu.forEach(function (n) { ajouterNiveau(n, ul); });
 
     // Lien vers la page « Mon bilan » (résultats de l'élève).
     var lb = document.createElement("li");
@@ -87,7 +65,7 @@
       var m = chemin.match(/\/(?:cours\/([^/]+)\/|niveaux\/([^/.]+)\.html)/);
       var slug = m ? (m[1] || m[2]) : "";
       var n = menu.filter(function (x) { return x.slug === slug; })[0];
-      document.body.dataset.niveau = n ? (n.groupe === "mes-classes" ? n.slug : "autre") : (slug ? "autre" : "accueil");
+      document.body.dataset.niveau = n ? n.slug : (slug ? "autre" : "accueil");
     }
     document.dispatchEvent(new CustomEvent("mmc:menu-pret"));
   }
