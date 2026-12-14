@@ -1383,3 +1383,11 @@ button, input, select, textarea { font-family: inherit; }
 .exo-bleu .exo-parcours { background: #e6eefa; color: #1d4685; }
 .exo-rouge .exo-parcours { background: #fbe4e4; color: #8f1d1d; }
 .erreurs li + li { margin-top: .35rem; }
+
+/* Menu « 1ère » : une entrée, deux filières (tronc commun, spécialité) */
+.niveaux-menu .menu-premiere > a::before { background: linear-gradient(90deg, #7a3fb0 50%, #a3266b 50%); }
+.niveaux-menu .menu-premiere .submenu a { display: flex; align-items: center; gap: 8px; }
+.niveaux-menu .menu-premiere .submenu li[data-niveau] a:hover,
+.niveaux-menu .menu-premiere .submenu li[data-niveau] a.current-page { background: var(--niv-clair); }
+.carte-niveau-texte { margin: 0; padding: 14px 18px; color: #3b4555; }
+.cartes-filieres { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
