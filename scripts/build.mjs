@@ -57,6 +57,10 @@ const dateFr = (iso) => {
   return `${j}/${m}/${a}`;
 };
 
+// Réglages d'affichage (police dys, taille…) appliqués avant le premier rendu.
+// Le panneau qui les modifie est dans js/site-menu.js.
+const SCRIPT_AFFICHAGE = `try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}`;
+
 function page({ titre, sousTitre, racine, contenu, scripts = [], description = "" }) {
   return `<!DOCTYPE html>
 <html lang="fr">
@@ -66,6 +70,7 @@ function page({ titre, sousTitre, racine, contenu, scripts = [], description = "
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   ${description ? `<meta name="description" content="${esc(description)}">` : ""}
   <link rel="stylesheet" href="${racine}css/style.css">
+  <script>${SCRIPT_AFFICHAGE}</script>
 </head>
 <body>
 <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -271,7 +276,12 @@ function genererChapitre(niveau, infoNiveau, cheminJson, publies) {
           if (b.type === "flash") corps = blocFlash(lireJson(join(dossier, b.fichier)), id);
           else if (b.type === "document")
             corps = `<p><a class="button-link" href="${esc(b.lien)}">${esc(b.libelle || "Télécharger")}</a></p>`;
-          else corps = lire(join(dossier, b.fichier));
+          else {
+            corps = lire(join(dossier, b.fichier));
+            for (const img of corps.match(/<img\b[^>]*>/g) || []) {
+              if (!/\balt="[^"]+"/.test(img)) console.warn(`  ⚠ image sans texte alternatif (alt) dans ${niveau}/${slug}/${b.fichier} : ${img}`);
+            }
+          }
           const replie = b.type === "corrige" || b.type === "coups-de-pouce";
           const intro = b.type === "coups-de-pouce"
             ? `<p class="consigne">Cherche d'abord seul(e). Ouvre la carte de ton exercice seulement si tu bloques.</p>`
@@ -339,7 +349,11 @@ function genererChapitre(niveau, infoNiveau, cheminJson, publies) {
   ).replace(/</g, "\\u003c")}</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>`
     : "";
-  const liens = [lienEntrainement, aQcm ? `<a class="button-link" href="#qcm">Faire le QCM</a>` : ""].filter(Boolean);
+  const liens = [
+    lienEntrainement,
+    aQcm ? `<a class="button-link" href="#qcm">Faire le QCM</a>` : "",
+    seances.length ? `<button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer le chapitre</button>` : "",
+  ].filter(Boolean);
   const blocLiens = liens.length ? `<p class="liens-chapitre">${liens.join(" ")}</p>` : "";
 
   const contenu = `${jeSais.replace("</section>", `${blocLiens}</section>`)}
