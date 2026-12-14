@@ -26,7 +26,7 @@
   <div class="definition">Le calcul littéral utilise des lettres (x, y...) pour représenter des nombres inconnus ou variables.</div>
   <div class="propriete">Réduire une expression : regrouper les termes semblables (ex : 3x + 5x = 8x).</div>
   <div class="propriete">Développer : k(a+b)=ka+kb ; Factoriser : ka+kb=k(a+b).</div>
-  <div class="exemple">Exemple : $A=2(3x-4)+x = 6x-8+x = 7x-8$.</div>
+  <div class="exemple">Exemple : $A=2(3x-4)+x$ $= 6x-8+x$ $= 7x-8$.</div>
 </section>
 
 <section class="bloc exercices">
@@ -43,22 +43,18 @@
     <li>$A = (4x-2x)+(7+3)=2x+10$.</li>
     <li>$B = 10x - 5$.</li>
     <li>$C = 9(x+3)$.</li>
-    <li>$D = 3\times4 - (-2) + 4 = 12 + 2 + 4 = 18$.</li>
+    <li>$D = 3\times4 - (-2) + 4$ $= 12 + 2 + 4 = 18$.</li>
     </ol>
   </div>
 </section>
 
-<section class="bloc qcm">
-  <h2><span class="emoji" aria-hidden="true">📝</span> QCM – Calcul littéral</h2>
-  <fieldset class="question">
-    <legend>1. Quelle affirmation est correcte ?</legend>
-    <label><input type="radio" name="q1" data-correct="true"> Réduire une expression : regrouper les termes semblables (ex : 3x + 5x = 8x).</label><br>
-    <label><input type="radio" name="q1"> Toutes les réponses sont fausses.</label>
-  </fieldset>
-  
-  <button class="btn" onclick="verifierQCM('4e-calcul-litteral')">Vérifier mes réponses</button>
-  <p id="qcm-result" aria-live="polite"></p>
+<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="fiche-4e-calcul-litteral"><script type="application/json" class="quiz-data">[{"q":"Quelle est la forme réduite de \\(3x + 2 + 5x - 7\\) ?","bonne":"\\(8x - 5\\)","pieges":[["\\(3x\\)","On ne peut pas additionner des \\(x\\) et des nombres seuls : \\(8x\\) et \\(-5\\) restent séparés."],["\\(8x + 9\\)","\\(2 - 7 = -5\\)."],["\\(15x - 5\\)","On additionne les coefficients : \\(3 + 5 = 8\\)."]],"explication":"On regroupe les termes en \\(x\\) : \\(3x + 5x = 8x\\), et les nombres : \\(2 - 7 = -5\\)."},{"q":"Quelle est la forme développée de \\(4(2x - 3)\\) ?","bonne":"\\(8x - 12\\)","pieges":[["\\(8x - 3\\)","Le 4 multiplie aussi le \\(-3\\)."],["\\(6x - 7\\)","On multiplie, on n'additionne pas."],["\\(8x + 12\\)","\\(4 \\times (-3) = -12\\)."]],"explication":"\\(4(2x - 3)\\) \\(= 4 \\times 2x - 4 \\times 3\\) \\(= 8x - 12\\)."},{"q":"Pour \\(x = -2\\), combien vaut \\(x^2 + 3x\\) ?","bonne":"\\(-2\\)","pieges":[["10","\\((-2)^2 = 4\\) et \\(3 \\times (-2) = -6\\), donc \\(4 - 6\\)."],["\\(-10\\)","\\((-2)^2\\) est positif : \\((-2) \\times (-2) = 4\\)."],["2","\\(4 + (-6) = -2\\)."]],"explication":"\\((-2)^2 + 3 \\times (-2)\\) \\(= 4 - 6\\) \\(= -2\\)."},{"q":"Quelle est la forme développée de \\((x + 1)(x + 4)\\) ?","bonne":"\\(x^2 + 5x + 4\\)","pieges":[["\\(x^2 + 4\\)","Il manque les produits \\(x \\times 4\\) et \\(1 \\times x\\)."],["\\(2x + 5\\)","\\(x \\times x = x^2\\)."],["\\(x^2 + 4x + 5\\)","\\(4x + x = 5x\\) et \\(1 \\times 4 = 4\\)."]],"explication":"\\((x + 1)(x + 4)\\) \\(= x^2 + 4x + x + 4\\) \\(= x^2 + 5x + 4\\)."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
+<!-- qcm-fiche:fin -->
 
 <section class="bloc flashcards">
   <h2><span class="emoji" aria-hidden="true">🗂</span> Flashcards – Calcul littéral</h2>
@@ -78,6 +74,7 @@
 function toggleCorrection(){document.getElementById("correction").classList.toggle("hidden");}
 </script>
 
+<script src="../../js/qcm.js"></script>
 <script src="../../js/site-menu.js"></script>
 </body>
 </html>

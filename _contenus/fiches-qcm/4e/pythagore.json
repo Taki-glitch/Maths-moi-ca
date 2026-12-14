@@ -1,0 +1,78 @@
+[
+  {
+    "q": "ABC est rectangle en B. Quelle est son hypoténuse ?",
+    "bonne": "[AC]",
+    "pieges": [
+      [
+        "[AB]",
+        "L'hypoténuse est le côté opposé à l'angle droit, ici en B."
+      ],
+      [
+        "[BC]",
+        "[BC] part de B : c'est un côté de l'angle droit."
+      ],
+      [
+        "Le côté le plus court",
+        "L'hypoténuse est le plus long côté."
+      ]
+    ],
+    "explication": "L'angle droit est en B : l'hypoténuse est le côté opposé, [AC]."
+  },
+  {
+    "q": "Un triangle rectangle a des côtés de l'angle droit de 5 cm et 12 cm. Combien mesure l'hypoténuse ?",
+    "bonne": "13 cm",
+    "pieges": [
+      [
+        "17 cm",
+        "On additionne les carrés, pas les longueurs."
+      ],
+      [
+        "169 cm",
+        "C'est le carré de l'hypoténuse. Il faut prendre la racine carrée."
+      ],
+      [
+        "\\(\\sqrt{119}\\) cm",
+        "On soustrait seulement pour trouver un côté de l'angle droit."
+      ]
+    ],
+    "explication": "\\(5^2 + 12^2 = 25 + 144 = 169\\), donc l'hypoténuse mesure \\(\\sqrt{169} = 13\\) cm."
+  },
+  {
+    "q": "Hypoténuse 10 cm, un côté de 6 cm. Combien mesure le troisième côté ?",
+    "bonne": "8 cm",
+    "pieges": [
+      [
+        "\\(\\sqrt{136}\\) cm",
+        "On cherche un côté de l'angle droit : on soustrait, \\(100 - 36\\)."
+      ],
+      [
+        "4 cm",
+        "On soustrait les carrés, pas les longueurs."
+      ],
+      [
+        "64 cm",
+        "64 est le carré du côté cherché."
+      ]
+    ],
+    "explication": "\\(10^2 = 6^2 + x^2\\), donc \\(x^2 = 100 - 36 = 64\\) et \\(x = 8\\) cm."
+  },
+  {
+    "q": "Un triangle a des côtés de 6, 8 et 11 cm. Est-il rectangle ?",
+    "bonne": "Non, car \\(11^2 \\neq 6^2 + 8^2\\)",
+    "pieges": [
+      [
+        "Oui, car \\(6 + 8 > 11\\)",
+        "Cette inégalité dit seulement que le triangle existe."
+      ],
+      [
+        "Oui, car \\(6^2 + 8^2 = 100\\)",
+        "On compare 100 au carré du plus grand côté : \\(11^2 = 121\\)."
+      ],
+      [
+        "On ne peut pas savoir",
+        "Si l'égalité de Pythagore est fausse, le triangle n'est pas rectangle."
+      ]
+    ],
+    "explication": "\\(11^2 = 121\\) et \\(6^2 + 8^2 = 100\\). Comme \\(121 \\neq 100\\), le triangle n'est pas rectangle."
+  }
+]

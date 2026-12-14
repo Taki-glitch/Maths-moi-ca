@@ -41,21 +41,13 @@
 </ol></div></section>
 
 
-<section class="bloc qcm">
-  <h2><span class="emoji" aria-hidden="true">📝</span> QCM – Angles et triangles</h2>
-
-  <fieldset class="question">
-    <legend>1. Quelle affirmation est correcte ?</legend>
-    <label><input type="radio" name="q1" data-correct="true"> La somme des angles d’un triangle est égale à 180°.</label><br>
-    <label><input type="radio" name="q1"> Toutes les réponses sont fausses.</label>
-  </fieldset>
-
-  
-
-  <button class="btn" onclick="verifierQCM('5e-angles-triangles')">Vérifier mes réponses</button>
-
-  <p id="qcm-result" aria-live="polite"></p>
+<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="fiche-5e-angles-triangles"><script type="application/json" class="quiz-data">[{"q":"Dans un triangle, deux angles mesurent 45° et 75°. Combien mesure le troisième ?","bonne":"60°","pieges":[["120°","C'est la somme des deux angles donnés ; on la retire de 180°."],["240°","La somme des angles d'un triangle vaut 180°, pas 360°."],["30°","\\(180 - 45 - 75 = 60\\)."]],"explication":"\\(180° - 45° - 75° = 60°\\)."},{"q":"Deux angles opposés par le sommet sont :","bonne":"de même mesure","pieges":[["supplémentaires (somme 180°)","Ce sont les angles adjacents formés par deux droites sécantes qui sont supplémentaires."],["complémentaires (somme 90°)","Les angles opposés par le sommet ont la même mesure."],["toujours droits","Seulement si les droites sont perpendiculaires."]],"explication":"Deux angles opposés par le sommet ont la même mesure."},{"q":"Deux droites parallèles sont coupées par une sécante. Les angles alternes-internes sont :","bonne":"de même mesure","pieges":[["supplémentaires","Ils sont égaux quand les droites sont parallèles."],["toujours de 90°","Seulement si la sécante est perpendiculaire."],["de mesures différentes","C'est justement le parallélisme qui les rend égaux."]],"explication":"Si deux droites parallèles sont coupées par une sécante, les angles alternes-internes ont la même mesure."},{"q":"Un triangle isocèle a un angle principal de 100°. Combien mesurent les angles à la base ?","bonne":"40° chacun","pieges":[["100° chacun","Les angles à la base sont égaux entre eux, pas à l'angle principal."],["80° chacun","\\((180 - 100) \\div 2 = 40\\)."],["50° chacun","Il reste 80° à partager entre deux angles."]],"explication":"\\((180° - 100°) \\div 2 = 40°\\)."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
+<!-- qcm-fiche:fin -->
 
 <section class="bloc flashcards">
   <h2><span class="emoji" aria-hidden="true">🗂</span> Flashcards – Angles et triangles</h2>
@@ -83,6 +75,7 @@
 function toggleCorrection(){document.getElementById("correction").classList.toggle("hidden");}
 </script>
 
+<script src="../../js/qcm.js"></script>
 <script src="../../js/site-menu.js"></script>
 </body>
 </html>

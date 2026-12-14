@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Si \\(P(A) \\neq 0\\), \\(P_A(B) =\\)",
+    "bonne": "\\(\\dfrac{P(A \\cap B)}{P(A)}\\)",
+    "pieges": [
+      [
+        "\\(\\dfrac{P(A \\cap B)}{P(B)}\\)",
+        "C'est \\(P_B(A)\\) : on divise par la probabilité de la condition."
+      ],
+      [
+        "\\(P(A) \\times P(B)\\)",
+        "C'est \\(P(A \\cap B)\\) seulement si \\(A\\) et \\(B\\) sont indépendants."
+      ],
+      [
+        "\\(\\dfrac{P(B)}{P(A)}\\)",
+        "Il faut l'intersection au numérateur."
+      ]
+    ],
+    "explication": "Probabilité de \\(B\\) sachant \\(A\\) : \\(P_A(B) = \\frac{P(A \\cap B)}{P(A)}\\)."
+  },
+  {
+    "q": "Dans un arbre, \\(P(A) = 0{,}4\\) et \\(P_A(B) = 0{,}5\\). Que vaut \\(P(A \\cap B)\\) ?",
+    "bonne": "0,2",
+    "pieges": [
+      [
+        "0,9",
+        "On multiplie le long d'un chemin, on n'additionne pas."
+      ],
+      [
+        "0,8",
+        "\\(0{,}4 \\times 0{,}5 = 0{,}2\\)."
+      ],
+      [
+        "1,25",
+        "On ne divise pas : \\(P(A \\cap B) = P(A) \\times P_A(B)\\)."
+      ]
+    ],
+    "explication": "On multiplie les probabilités le long du chemin : \\(0{,}4 \\times 0{,}5 = 0{,}2\\)."
+  },
+  {
+    "q": "Avec \\(P(A) = 0{,}4\\), \\(P_A(B) = 0{,}5\\) et \\(P_{\\overline{A}}(B) = 0{,}1\\), que vaut \\(P(B)\\) ?",
+    "bonne": "0,26",
+    "pieges": [
+      [
+        "0,6",
+        "On n'additionne pas les probabilités conditionnelles : on additionne les chemins."
+      ],
+      [
+        "0,2",
+        "C'est seulement le chemin \\(A \\cap B\\) ; il faut ajouter \\(\\overline{A} \\cap B\\)."
+      ],
+      [
+        "0,06",
+        "C'est seulement le chemin \\(\\overline{A} \\cap B\\)."
+      ]
+    ],
+    "explication": "Probabilités totales : \\(0{,}4 \\times 0{,}5 + 0{,}6 \\times 0{,}1 = 0{,}2 + 0{,}06 = 0{,}26\\)."
+  },
+  {
+    "q": "\\(A\\) et \\(B\\) sont indépendants quand :",
+    "bonne": "\\(P(A \\cap B) = P(A) \\times P(B)\\)",
+    "pieges": [
+      [
+        "\\(A \\cap B = \\varnothing\\)",
+        "Ce sont des événements incompatibles, ce n'est pas la même chose."
+      ],
+      [
+        "\\(P(A) + P(B) = 1\\)",
+        "Cela ne dit rien du lien entre \\(A\\) et \\(B\\)."
+      ],
+      [
+        "\\(P(A) = P(B)\\)",
+        "Deux événements de même probabilité peuvent être liés."
+      ]
+    ],
+    "explication": "Indépendance : \\(P(A \\cap B) = P(A)P(B)\\), autrement dit \\(P_A(B) = P(B)\\)."
+  }
+]

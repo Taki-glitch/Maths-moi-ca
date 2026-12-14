@@ -15,6 +15,7 @@
     var ajouterNiveau = function (niveau, parent) {
       var li = document.createElement("li");
       li.className = "has-submenu";
+      li.dataset.niveau = niveau.groupe === "mes-classes" ? niveau.slug : "autre";
       var lien = document.createElement("a");
       lien.href = root + "niveaux/" + niveau.slug + ".html";
       lien.textContent = niveau.label;
@@ -49,6 +50,7 @@
     if (autres.length) {
       var li = document.createElement("li");
       li.className = "has-submenu autres-niveaux";
+      li.dataset.niveau = "autre";
       var bouton = document.createElement("a");
       bouton.href = root + "index.html#autres-niveaux";
       bouton.textContent = "Autres niveaux";
@@ -69,6 +71,14 @@
 
     nav.appendChild(ul);
     holder.replaceWith(nav);
+
+    // Couleur de la page (fiches écrites à la main : le <body> n'a pas encore data-niveau).
+    if (!document.body.dataset.niveau) {
+      var m = chemin.match(/\/(?:cours\/([^/]+)\/|niveaux\/([^/.]+)\.html)/);
+      var slug = m ? (m[1] || m[2]) : "";
+      var n = menu.filter(function (x) { return x.slug === slug; })[0];
+      document.body.dataset.niveau = n ? (n.groupe === "mes-classes" ? n.slug : "autre") : (slug ? "autre" : "accueil");
+    }
     document.dispatchEvent(new CustomEvent("mmc:menu-pret"));
   }
 

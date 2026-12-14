@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Quelle est la dérivée de \\(f(x) = x^3 - 4x + 1\\) ?",
+    "bonne": "\\(f'(x) = 3x^2 - 4\\)",
+    "pieges": [
+      [
+        "\\(f'(x) = 3x^2 - 4x\\)",
+        "La dérivée de \\(4x\\) est 4, pas \\(4x\\)."
+      ],
+      [
+        "\\(f'(x) = 3x^2 - 4 + 1\\)",
+        "La dérivée d'une constante est 0."
+      ],
+      [
+        "\\(f'(x) = x^2 - 4\\)",
+        "\\((x^3)' = 3x^2\\)."
+      ]
+    ],
+    "explication": "\\((x^3)' = 3x^2\\), \\((4x)' = 4\\), \\((1)' = 0\\)."
+  },
+  {
+    "q": "Si \\(f'(x) < 0\\) sur un intervalle \\(I\\), alors sur \\(I\\) :",
+    "bonne": "\\(f\\) est décroissante",
+    "pieges": [
+      [
+        "\\(f\\) est négative",
+        "Le signe de \\(f'\\) donne les variations, pas le signe de \\(f\\)."
+      ],
+      [
+        "\\(f\\) est croissante",
+        "C'est quand \\(f' > 0\\)."
+      ],
+      [
+        "\\(f\\) est constante",
+        "C'est quand \\(f' = 0\\)."
+      ]
+    ],
+    "explication": "Signe de \\(f'\\) négatif \\(\\Rightarrow\\) \\(f\\) décroissante."
+  },
+  {
+    "q": "Quelle est l'équation de la tangente à la courbe de \\(f\\) au point d'abscisse \\(a\\) ?",
+    "bonne": "\\(y = f'(a)(x - a) + f(a)\\)",
+    "pieges": [
+      [
+        "\\(y = f(a)(x - a) + f'(a)\\)",
+        "Le coefficient directeur est \\(f'(a)\\), pas \\(f(a)\\)."
+      ],
+      [
+        "\\(y = f'(a)x + f(a)\\)",
+        "Il manque le décalage \\((x - a)\\)."
+      ],
+      [
+        "\\(y = f'(x)(x - a) + f(a)\\)",
+        "On évalue la dérivée en \\(a\\) : c'est un nombre."
+      ]
+    ],
+    "explication": "La tangente passe par \\((a\\,;\\,f(a))\\) avec le coefficient directeur \\(f'(a)\\)."
+  },
+  {
+    "q": "Quelle est la dérivée de \\(g(x) = \\dfrac{1}{x}\\) ?",
+    "bonne": "\\(-\\dfrac{1}{x^2}\\)",
+    "pieges": [
+      [
+        "\\(\\dfrac{1}{x^2}\\)",
+        "Il manque le signe moins."
+      ],
+      [
+        "\\(\\ln x\\)",
+        "C'est une primitive de \\(\\frac{1}{x}\\), pas sa dérivée."
+      ],
+      [
+        "\\(0\\)",
+        "\\(\\frac{1}{x}\\) n'est pas constante."
+      ]
+    ],
+    "explication": "\\(\\left(\\frac{1}{x}\\right)' = -\\frac{1}{x^2}\\) pour \\(x \\neq 0\\)."
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "q": "2 kg de pommes coûtent 6 €. Combien coûtent 5 kg ?",
+    "bonne": "15 €",
+    "pieges": [
+      [
+        "9 €",
+        "On n'ajoute pas 3 € : on passe par le prix d'un kilo, 3 €."
+      ],
+      [
+        "30 €",
+        "Tu as multiplié 6 par 5 : c'est le prix de 10 kg."
+      ],
+      [
+        "12 €",
+        "C'est le prix de 4 kg."
+      ]
+    ],
+    "explication": "1 kg coûte \\(6 \\div 2 = 3\\) €, donc 5 kg coûtent \\(5 \\times 3 = 15\\) €."
+  },
+  {
+    "q": "Lequel de ces tableaux est un tableau de proportionnalité ? (première ligne → deuxième ligne)",
+    "bonne": "1 ; 2 ; 5 → 4 ; 8 ; 20",
+    "pieges": [
+      [
+        "1 ; 2 ; 5 → 3 ; 4 ; 7",
+        "On ajoute 2, on ne multiplie pas par un même nombre."
+      ],
+      [
+        "1 ; 2 ; 5 → 4 ; 8 ; 21",
+        "\\(5 \\times 4 = 20\\), pas 21."
+      ],
+      [
+        "1 ; 2 ; 5 → 1 ; 4 ; 25",
+        "On élève au carré : le coefficient change."
+      ]
+    ],
+    "explication": "On multiplie toujours par 4 : c'est un tableau de proportionnalité."
+  },
+  {
+    "q": "Une recette pour 4 personnes demande 200 g de farine. Combien pour 6 personnes ?",
+    "bonne": "300 g",
+    "pieges": [
+      [
+        "202 g",
+        "On ne rajoute pas 2 g pour 2 personnes."
+      ],
+      [
+        "1 200 g",
+        "Tu as multiplié par 6 : c'est pour 24 personnes."
+      ],
+      [
+        "250 g",
+        "Pour 2 personnes, il faut 100 g, donc 300 g pour 6."
+      ]
+    ],
+    "explication": "Pour 2 personnes : 100 g. Pour 6 personnes : \\(3 \\times 100 = 300\\) g."
+  },
+  {
+    "q": "Un article de 40 € est soldé à 25 %. Combien vaut la réduction ?",
+    "bonne": "10 €",
+    "pieges": [
+      [
+        "25 €",
+        "25 % n'est pas 25 € : c'est le quart du prix."
+      ],
+      [
+        "15 €",
+        "La réduction est \\(40 \\times \\dfrac{25}{100}\\)."
+      ],
+      [
+        "30 €",
+        "30 € est le prix après réduction."
+      ]
+    ],
+    "explication": "25 % de 40 € : \\(40 \\times \\dfrac{25}{100} = 10\\) €."
+  }
+]

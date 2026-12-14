@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Quelle est la moyenne de 10 ; 12 ; 8 ?",
+    "bonne": "10",
+    "pieges": [
+      [
+        "30",
+        "C'est la somme : on divise par 3."
+      ],
+      [
+        "12",
+        "C'est la plus grande valeur."
+      ],
+      [
+        "4",
+        "C'est l'écart entre la plus grande et la plus petite valeur."
+      ]
+    ],
+    "explication": "\\(\\dfrac{10 + 12 + 8}{3} = \\dfrac{30}{3} = 10\\)."
+  },
+  {
+    "q": "Dans un tableau, 7 élèves ont un chien. Que représente 7 ?",
+    "bonne": "L'effectif",
+    "pieges": [
+      [
+        "La fréquence",
+        "La fréquence est une proportion de l'effectif total."
+      ],
+      [
+        "La moyenne",
+        "La moyenne se calcule à partir de toutes les valeurs."
+      ],
+      [
+        "Le pourcentage",
+        "7 est un nombre d'élèves, pas un pourcentage."
+      ]
+    ],
+    "explication": "L'effectif d'une valeur est le nombre de fois où elle apparaît."
+  },
+  {
+    "q": "Quel graphique montre le mieux la part de chaque catégorie dans un total ?",
+    "bonne": "Un diagramme circulaire",
+    "pieges": [
+      [
+        "Un graphique en courbe",
+        "Une courbe montre plutôt une évolution dans le temps."
+      ],
+      [
+        "Un tableau à double entrée seulement",
+        "Un tableau donne les nombres, pas une vision des parts."
+      ],
+      [
+        "Un repère du plan",
+        "Un repère sert à placer des points."
+      ]
+    ],
+    "explication": "Un diagramme circulaire représente chaque catégorie par un secteur proportionnel à sa part."
+  },
+  {
+    "q": "La température passe de 8 °C à 15 °C. De combien a-t-elle augmenté ?",
+    "bonne": "7 °C",
+    "pieges": [
+      [
+        "23 °C",
+        "On cherche l'écart : on soustrait."
+      ],
+      [
+        "15 °C",
+        "C'est la température finale."
+      ],
+      [
+        "8 °C",
+        "C'est la température de départ."
+      ]
+    ],
+    "explication": "\\(15 - 8 = 7\\) °C."
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Le théorème des valeurs intermédiaires s'applique à \\(f\\) sur \\([a\\,;\\,b]\\) si :",
+    "bonne": "\\(f\\) est continue sur \\([a\\,;\\,b]\\)",
+    "pieges": [
+      [
+        "\\(f\\) est croissante sur \\([a\\,;\\,b]\\)",
+        "Une fonction croissante peut « sauter » une valeur : il faut la continuité."
+      ],
+      [
+        "\\(f(a) = f(b)\\)",
+        "Cette condition n'est pas demandée."
+      ],
+      [
+        "\\(f\\) est positive sur \\([a\\,;\\,b]\\)",
+        "Le signe n'intervient pas."
+      ]
+    ],
+    "explication": "Si \\(f\\) est continue sur \\([a\\,;\\,b]\\), elle prend toute valeur comprise entre \\(f(a)\\) et \\(f(b)\\)."
+  },
+  {
+    "q": "\\(f\\) est continue et strictement croissante sur \\([0\\,;\\,2]\\), avec \\(f(0) = -1\\) et \\(f(2) = 3\\). L'équation \\(f(x) = 0\\) a :",
+    "bonne": "exactement une solution",
+    "pieges": [
+      [
+        "au moins deux solutions",
+        "Strictement croissante : elle ne peut pas repasser par 0."
+      ],
+      [
+        "aucune solution",
+        "0 est entre \\(-1\\) et 3, et \\(f\\) est continue."
+      ],
+      [
+        "on ne peut pas savoir",
+        "Continuité + stricte monotonie : c'est le corollaire du TVI."
+      ]
+    ],
+    "explication": "Corollaire du TVI (théorème de la bijection) : une unique solution dans \\(]0\\,;\\,2[\\)."
+  },
+  {
+    "q": "Toute fonction dérivable sur un intervalle est :",
+    "bonne": "continue sur cet intervalle",
+    "pieges": [
+      [
+        "croissante",
+        "Dérivable ne dit rien du sens de variation."
+      ],
+      [
+        "non continue en certains points",
+        "La dérivabilité implique la continuité."
+      ],
+      [
+        "un polynôme",
+        "Beaucoup de fonctions dérivables ne sont pas des polynômes, comme \\(\\exp\\)."
+      ]
+    ],
+    "explication": "Dérivable \\(\\Rightarrow\\) continue. La réciproque est fausse : \\(|x|\\) est continue mais pas dérivable en 0."
+  },
+  {
+    "q": "Si \\(u_{n+1} = f(u_n)\\), que \\((u_n)\\) converge vers \\(\\ell\\) et que \\(f\\) est continue en \\(\\ell\\), alors :",
+    "bonne": "\\(f(\\ell) = \\ell\\)",
+    "pieges": [
+      [
+        "\\(f(\\ell) = 0\\)",
+        "La limite est un point fixe, pas un zéro de \\(f\\)."
+      ],
+      [
+        "\\(\\ell = u_0\\)",
+        "La limite n'est pas le premier terme en général."
+      ],
+      [
+        "\\(f'(\\ell) = 0\\)",
+        "On n'a besoin que de la continuité."
+      ]
+    ],
+    "explication": "En passant à la limite dans \\(u_{n+1} = f(u_n)\\) : \\(\\ell = f(\\ell)\\)."
+  }
+]

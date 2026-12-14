@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Quelle est la moyenne de 12 ; 15 ; 9 ; 14 ?",
+    "bonne": "12,5",
+    "pieges": [
+      [
+        "50",
+        "C'est la somme. Il reste à diviser par 4."
+      ],
+      [
+        "13",
+        "C'est la médiane (moyenne de 12 et 14). La moyenne vaut \\(50 \\div 4\\)."
+      ],
+      [
+        "6",
+        "C'est l'étendue \\(15 - 9\\)."
+      ]
+    ],
+    "explication": "\\(\\dfrac{12 + 15 + 9 + 14}{4} = \\dfrac{50}{4} = 12{,}5\\)."
+  },
+  {
+    "q": "Quelle est la médiane de 3 ; 8 ; 5 ; 10 ; 7 ?",
+    "bonne": "7",
+    "pieges": [
+      [
+        "5",
+        "Il faut ranger la série : 3 ; 5 ; 7 ; 8 ; 10."
+      ],
+      [
+        "6,6",
+        "C'est la moyenne."
+      ],
+      [
+        "10",
+        "La valeur du milieu de la série rangée est la 3e."
+      ]
+    ],
+    "explication": "Série rangée : 3 ; 5 ; 7 ; 8 ; 10. La médiane est la 3e valeur : 7."
+  },
+  {
+    "q": "Dans une classe, 6 élèves sur 24 viennent à vélo. Quelle est la fréquence ?",
+    "bonne": "25 %",
+    "pieges": [
+      [
+        "6 %",
+        "6 est l'effectif, pas la fréquence."
+      ],
+      [
+        "4 %",
+        "\\(24 \\div 6 = 4\\) : c'est l'inverse du bon quotient."
+      ],
+      [
+        "18 %",
+        "18 élèves ne viennent pas à vélo : ce n'est pas la fréquence demandée."
+      ]
+    ],
+    "explication": "\\(\\dfrac{6}{24} = 0{,}25 = 25\\ \\%\\)."
+  },
+  {
+    "q": "Un élève a 12 de moyenne sur 3 notes. Quelle note doit-il avoir au 4e devoir pour avoir 13 de moyenne ?",
+    "bonne": "16",
+    "pieges": [
+      [
+        "14",
+        "Il faut un total de \\(4 \\times 13 = 52\\) points ; il en a \\(3 \\times 12 = 36\\)."
+      ],
+      [
+        "13",
+        "Avec 13, la moyenne serait \\(\\dfrac{36 + 13}{4} = 12{,}25\\)."
+      ],
+      [
+        "1",
+        "La moyenne ne s'obtient pas en ajoutant l'écart souhaité."
+      ]
+    ],
+    "explication": "Total visé : \\(4 \\times 13 = 52\\). Total actuel : \\(3 \\times 12 = 36\\). Il faut \\(52 - 36 = 16\\)."
+  }
+]

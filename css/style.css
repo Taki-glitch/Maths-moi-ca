@@ -1096,3 +1096,179 @@ html.a11y-espace .niveaux-menu { letter-spacing: normal; word-spacing: normal; }
   header { padding-top: 3.8rem; }
 }
 h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
+
+/* =====================================================================
+   THÈME « UNE COULEUR PAR NIVEAU » (choisi par Tim le 14/12/2026)
+   La couleur vient de <body data-niveau="…"> : 6e vert, 5e orange,
+   3e bleu, 1re violet, gris ardoise pour l'accueil et les autres niveaux.
+   Police : Atkinson Hyperlegible (fonts/, licence SIL OFL).
+   ===================================================================== */
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  src: url("../fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  src: url("../fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+body {
+  --niv: #2b3648;
+  --niv-clair: #eef0f4;
+  --texte: #1c2433;
+  --primary: var(--niv);
+  --primary-dark: var(--texte);
+  --primary-soft: var(--niv-clair);
+  --text: var(--texte);
+  font-family: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  font-size: 17px;
+  background: #f3f4f7;
+}
+body[data-niveau="6e"], [data-niveau="6e"] { --niv: #2f7d4f; --niv-clair: #e8f4ec; }
+body[data-niveau="5e"], [data-niveau="5e"] { --niv: #b8501a; --niv-clair: #fbeee5; }
+body[data-niveau="3e"], [data-niveau="3e"] { --niv: #2457a6; --niv-clair: #eaf0fa; }
+body[data-niveau="1ere-tc"], [data-niveau="1ere-tc"] { --niv: #7a3fb0; --niv-clair: #f2eaf9; }
+body[data-niveau="autre"], [data-niveau="autre"] { --niv: #3d4a5c; --niv-clair: #eef0f4; }
+
+/* En-tête : aplat de la couleur du niveau, texte aligné à gauche */
+header {
+  background: var(--niv);
+  box-shadow: none;
+  text-align: left;
+  padding: 26px max(20px, calc((100% - 1060px) / 2)) 30px;
+}
+header .site-name a { font-weight: 700; opacity: 0.92; }
+header h1 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); font-weight: 700; margin: 0.35em 0 0.15em; }
+header p { opacity: 0.92; margin: 0; }
+@media (max-width: 700px) { header { padding-top: 3.6rem; } }
+
+/* Menu des niveaux : barre blanche, une pastille de couleur par niveau */
+.niveaux-menu { background: #fff; border-bottom: 1px solid #e2e5eb; }
+.niveaux-menu ul { justify-content: flex-start; max-width: 1060px; margin: 0 auto; padding: 8px 20px; gap: 4px; }
+.niveaux-menu li + li { margin-top: 0; }
+.niveaux-menu li { padding-bottom: 0; }
+.niveaux-menu > ul > li > a {
+  color: var(--texte);
+  background: none;
+  min-width: 0;
+  gap: 8px;
+  font-weight: 700;
+}
+.niveaux-menu > ul > li > a::before {
+  content: "";
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--niv);
+  flex: none;
+}
+.niveaux-menu > ul > li > a:hover,
+.niveaux-menu > ul > li > a.active { background: var(--niv-clair); color: var(--texte); }
+.niveaux-menu > ul > li > a.active { box-shadow: inset 0 0 0 2px var(--niv); }
+.niveaux-menu .submenu { border-color: #e2e5eb; border-top: 4px solid var(--niv); }
+.niveaux-menu .submenu a:hover,
+.niveaux-menu .submenu a.current-page { background: var(--niv-clair); color: var(--texte); }
+
+/* Cartes de contenu */
+main { max-width: 1060px; }
+.bloc {
+  background: #fff;
+  border: none;
+  border-top: 5px solid var(--niv);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(20, 30, 50, 0.08);
+}
+h2 { color: var(--niv); }
+.sous-bloc { border: 1px solid #e6e8ee; border-radius: 10px; padding: 16px 18px; }
+.sous-bloc h3 { color: var(--texte); }
+.seance h2 .date { color: #5a6478; }
+
+/* Boutons */
+.button-link,
+.btn {
+  background: var(--niv);
+  border-radius: 10px;
+  box-shadow: none;
+}
+.button-link:hover,
+.btn:hover { filter: brightness(1.1); transform: none; }
+.btn-secondaire { border-color: var(--niv); color: var(--niv); border-radius: 10px; }
+
+/* Encadrés du cours */
+.definition { background: var(--niv-clair); border-left: 5px solid var(--niv); border-radius: 8px; }
+.propriete { background: #fff; border: 2px solid var(--niv); border-radius: 8px; font-weight: 400; }
+.methode { background: #fffbea; border-left: 5px solid #c99700; border-radius: 8px; }
+.exemple { background: #f7f8fa; border-left: 5px solid #b9c0cc; border-radius: 8px; }
+.contenu-doc blockquote { border-left-color: var(--niv); background: var(--niv-clair); border-radius: 0 8px 8px 0; }
+
+/* Listes de liens */
+.link-list li a { background: #fff; border: 1px solid #e6e8ee; border-radius: 10px; }
+.link-list li a:hover { border-color: var(--niv); background: var(--niv-clair); }
+.link-list li a::after { color: var(--niv); }
+.link-list li[data-niveau] a { justify-content: flex-start; }
+.link-list li[data-niveau] a::after { margin-left: auto; }
+.pastille { width: 11px; height: 11px; border-radius: 50%; background: var(--niv); flex: none; }
+.link-list .muted { font-weight: 400; }
+.badge { background: var(--niv-clair); color: var(--niv); border: 1px solid var(--niv); }
+
+/* Accueil : une carte par classe */
+.intro-accueil p { font-size: 1.1rem; margin: 0 0 18px; color: #3b4555; }
+.cartes-niveaux {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+.cartes-niveaux li + li { margin-top: 0; }
+.carte-niveau {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(20, 30, 50, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+.carte-niveau-lien {
+  display: block;
+  background: var(--niv);
+  color: #fff;
+  text-decoration: none;
+  padding: 18px 18px 16px;
+}
+.carte-niveau-lien:hover { filter: brightness(1.08); }
+.carte-niveau-nom { display: block; font-size: 1.6rem; font-weight: 700; line-height: 1.2; }
+.carte-niveau-sous { display: block; opacity: 0.92; }
+.carte-niveau-sous::after { content: " →"; }
+.carte-niveau-extra {
+  display: block;
+  padding: 10px 18px;
+  color: var(--texte);
+  text-decoration: none;
+  border-top: 1px solid #eceef2;
+  font-weight: 700;
+}
+.carte-niveau-extra:hover { background: var(--niv-clair); }
+
+footer { background: transparent; border-top: 1px solid #e2e5eb; }
+
+/* Le bouton « Affichage » reste lisible sur tous les en-têtes colorés */
+.affichage-bouton { border-color: rgba(255, 255, 255, 0.7); }
+
+@media print {
+  header { border-bottom-color: var(--niv); }
+  .bloc { border-top: none !important; }
+  /* Anciennes fiches : QCM et corrections dépliées restent en ligne */
+  .qcm, .flashcards, details.solution, .correction { display: none !important; }
+}
+nav.niveaux-menu { background: #fff; box-shadow: none; position: static; }
+.intro-accueil { background: none; box-shadow: none; border: none; padding: 0; margin: 0; }
+.definition::before, .propriete::before { color: var(--niv); }
+button, input, select, textarea { font-family: inherit; }
+.btn.btn-secondaire, .btn-secondaire { background: #fff; color: var(--niv); border: 2px solid var(--niv); }
+.btn.btn-secondaire:disabled, .btn-secondaire:disabled { color: #8a93a3; border-color: #c9ced8; background: #f5f6f8; filter: none; }

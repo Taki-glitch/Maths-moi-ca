@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Après les instructions Python <code>a = 3</code>, puis <code>a = a + 2</code>, puis <code>a = 2 * a</code>, que vaut <code>a</code> ?",
+    "bonne": "10",
+    "pieges": [
+      [
+        "8",
+        "On calcule d'abord \\(a + 2 = 5\\), puis on double : \\(2 \\times 5\\)."
+      ],
+      [
+        "6",
+        "La deuxième instruction modifie \\(a\\) : il vaut 5 avant d'être doublé."
+      ],
+      [
+        "3",
+        "Une variable change de valeur à chaque affectation."
+      ]
+    ],
+    "explication": "\\(a\\) vaut 3, puis \\(3 + 2 = 5\\), puis \\(2 \\times 5 = 10\\)."
+  },
+  {
+    "q": "Combien de fois la boucle <code>for i in range(5):</code> s'exécute-t-elle ?",
+    "bonne": "5",
+    "pieges": [
+      [
+        "4",
+        "<code>range(5)</code> donne 0, 1, 2, 3, 4 : cela fait 5 valeurs."
+      ],
+      [
+        "6",
+        "La valeur 5 n'est pas atteinte : <code>range(5)</code> s'arrête à 4."
+      ],
+      [
+        "une seule",
+        "C'est une boucle : les instructions sont répétées."
+      ]
+    ],
+    "explication": "<code>range(5)</code> parcourt 0, 1, 2, 3, 4, soit 5 passages."
+  },
+  {
+    "q": "Quelle boucle utiliser quand on ne sait pas à l'avance combien de répétitions il faudra ?",
+    "bonne": "une boucle <code>while</code> (tant que)",
+    "pieges": [
+      [
+        "une boucle <code>for</code>",
+        "La boucle <code>for</code> sert quand le nombre de répétitions est connu."
+      ],
+      [
+        "une instruction <code>if</code>",
+        "<code>if</code> teste une condition une seule fois, sans répéter."
+      ],
+      [
+        "une fonction <code>print</code>",
+        "<code>print</code> affiche une valeur, elle ne répète rien."
+      ]
+    ],
+    "explication": "La boucle <code>while</code> répète tant qu'une condition est vraie, par exemple jusqu'à dépasser un seuil."
+  },
+  {
+    "q": "Que renvoie la fonction <code>def f(x): return x**2 - 1</code> pour <code>f(3)</code> ?",
+    "bonne": "8",
+    "pieges": [
+      [
+        "5",
+        "<code>x**2</code> signifie \\(x^2\\), pas \\(2x\\) : \\(3^2 - 1 = 8\\)."
+      ],
+      [
+        "4",
+        "On calcule \\(3^2 = 9\\), puis \\(9 - 1\\)."
+      ],
+      [
+        "10",
+        "On soustrait 1, on n'ajoute pas."
+      ]
+    ],
+    "explication": "\\(3^2 - 1 = 9 - 1 = 8\\)."
+  }
+]

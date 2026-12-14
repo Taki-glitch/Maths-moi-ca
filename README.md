@@ -81,6 +81,12 @@ Chaque chapitre peut avoir un fichier `qcm.json` dans son dossier (`_contenus/<n
 - `seance` est facultatif : la question n'apparaît qu'une fois cette séance en ligne.
 - La section « Tester ma compréhension : QCM » apparaît dès que le chapitre a au moins 3 questions en ligne. Questions et réponses sont mélangées à chaque essai. L'élève a droit à un second essai ; le score compte les réponses justes du premier coup, et le meilleur score reste dans son navigateur.
 - Dans un fichier JSON, chaque antislash de LaTeX s'écrit en double : `\\dfrac`, `\\times`.
+- **Anciennes fiches** (pages `cours/<niveau>/<page>.html` écrites à la main) : leur QCM vient de `_contenus/fiches-qcm/<niveau>/<page>.json`, au même format (sans `seance`). `node scripts/build.mjs` le place dans la page entre les commentaires `<!-- qcm-fiche:debut -->` et `<!-- qcm-fiche:fin -->` : ne pas modifier ce bloc dans la page, mais le fichier JSON.
+
+## Style
+
+- Chaque niveau a sa couleur : 6e vert `#2f7d4f`, 5e orange `#b8501a`, 3e bleu `#2457a6`, 1re tronc commun violet `#7a3fb0`, autres niveaux gris-bleu `#3d4a5c`. La page reçoit `data-niveau` sur `<body>` (posé par `scripts/build.mjs`, ou par `js/site-menu.js` d'après l'adresse pour les anciennes fiches), et `css/style.css` en déduit les variables `--niv` et `--niv-clair` (section « Thème une couleur par niveau »).
+- Police : Atkinson Hyperlegible, conçue pour la lisibilité (fichiers dans `fonts/`, licence SIL OFL).
 
 ## Accessibilité
 

@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Avec \\(A(1\\,;\\,2)\\) et \\(B(4\\,;\\,-1)\\), quelles sont les coordonnées de \\(\\overrightarrow{AB}\\) ?",
+    "bonne": "\\((3\\,;\\,-3)\\)",
+    "pieges": [
+      [
+        "\\((-3\\,;\\,3)\\)",
+        "C'est \\(\\overrightarrow{BA}\\) : on fait \\(x_B - x_A\\)."
+      ],
+      [
+        "\\((5\\,;\\,1)\\)",
+        "On soustrait les coordonnées, on ne les additionne pas."
+      ],
+      [
+        "\\((2{,}5\\,;\\,0{,}5)\\)",
+        "Ce sont les coordonnées du milieu."
+      ]
+    ],
+    "explication": "\\(\\overrightarrow{AB}(x_B - x_A\\,;\\,y_B - y_A) = (3\\,;\\,-3)\\)."
+  },
+  {
+    "q": "D'après la relation de Chasles, \\(\\overrightarrow{AB} + \\overrightarrow{BC} =\\)",
+    "bonne": "\\(\\overrightarrow{AC}\\)",
+    "pieges": [
+      [
+        "\\(\\overrightarrow{CA}\\)",
+        "Le sens compte : on va de \\(A\\) à \\(C\\)."
+      ],
+      [
+        "\\(\\overrightarrow{BB}\\)",
+        "On « enchaîne » les vecteurs : l'extrémité du premier est l'origine du second."
+      ],
+      [
+        "\\(\\overrightarrow{0}\\)",
+        "Ce serait vrai pour \\(\\overrightarrow{AB} + \\overrightarrow{BA}\\)."
+      ]
+    ],
+    "explication": "\\(\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}\\)."
+  },
+  {
+    "q": "Les vecteurs \\(\\vec{u}(2\\,;\\,3)\\) et \\(\\vec{v}(6\\,;\\,9)\\) sont :",
+    "bonne": "colinéaires",
+    "pieges": [
+      [
+        "orthogonaux",
+        "\\(\\vec{v} = 3\\vec{u}\\) : ils ont la même direction."
+      ],
+      [
+        "égaux",
+        "Ils ont la même direction mais pas la même longueur."
+      ],
+      [
+        "ni l'un ni l'autre",
+        "\\(\\det = 2 \\times 9 - 3 \\times 6 = 0\\)."
+      ]
+    ],
+    "explication": "\\(\\det(\\vec{u}, \\vec{v}) = 2 \\times 9 - 3 \\times 6 = 0\\) : ils sont colinéaires (\\(\\vec{v} = 3\\vec{u}\\))."
+  },
+  {
+    "q": "\\(ABDC\\) est un parallélogramme équivaut à :",
+    "bonne": "\\(\\overrightarrow{AB} = \\overrightarrow{CD}\\)",
+    "pieges": [
+      [
+        "\\(\\overrightarrow{AB} = \\overrightarrow{DC}\\)",
+        "Attention à l'ordre des lettres : dans \\(ABDC\\), on va de \\(A\\) à \\(B\\) et de \\(C\\) à \\(D\\)."
+      ],
+      [
+        "\\(AB = CD\\)",
+        "Les longueurs égales ne suffisent pas, il faut aussi même direction et même sens."
+      ],
+      [
+        "\\(\\overrightarrow{AB} = \\overrightarrow{BD}\\)",
+        "Cela signifierait que \\(B\\) est le milieu de \\([AD]\\)."
+      ]
+    ],
+    "explication": "\\(ABDC\\) parallélogramme \\(\\iff \\overrightarrow{AB} = \\overrightarrow{CD}\\)."
+  }
+]

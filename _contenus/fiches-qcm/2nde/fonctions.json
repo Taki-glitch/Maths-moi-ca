@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Soit \\(f(x) = x^2 - 3\\). Quelle est l'image de \\(-2\\) ?",
+    "bonne": "1",
+    "pieges": [
+      [
+        "\\(-7\\)",
+        "\\((-2)^2 = 4\\), pas \\(-4\\)."
+      ],
+      [
+        "\\(-1\\)",
+        "\\((-2)^2 = 4\\), puis \\(4 - 3 = 1\\)."
+      ],
+      [
+        "7",
+        "On soustrait 3 : \\(4 - 3\\)."
+      ]
+    ],
+    "explication": "\\(f(-2) = (-2)^2 - 3 = 4 - 3 = 1\\)."
+  },
+  {
+    "q": "Sur quel intervalle la fonction carré est-elle décroissante ?",
+    "bonne": "\\(]-\\infty\\,;\\,0]\\)",
+    "pieges": [
+      [
+        "\\([0\\,;\\,+\\infty[\\)",
+        "Sur cet intervalle, elle est croissante."
+      ],
+      [
+        "\\(\\mathbb{R}\\)",
+        "\\(1^2 < 2^2\\) : elle n'est pas décroissante partout."
+      ],
+      [
+        "nulle part",
+        "\\((-3)^2 > (-1)^2\\) : elle décroît sur les négatifs."
+      ]
+    ],
+    "explication": "La parabole descend jusqu'à l'origine puis remonte : décroissante sur \\(]-\\infty\\,;\\,0]\\), croissante sur \\([0\\,;\\,+\\infty[\\)."
+  },
+  {
+    "q": "Quelle valeur n'a pas d'image par la fonction inverse \\(x \\mapsto \\dfrac{1}{x}\\) ?",
+    "bonne": "0",
+    "pieges": [
+      [
+        "1",
+        "\\(\\frac{1}{1} = 1\\) existe."
+      ],
+      [
+        "\\(-1\\)",
+        "\\(\\frac{1}{-1} = -1\\) existe."
+      ],
+      [
+        "aucune",
+        "On ne peut pas diviser par 0."
+      ]
+    ],
+    "explication": "La fonction inverse est définie sur \\(\\mathbb{R}^* = ]-\\infty\\,;\\,0[ \\cup ]0\\,;\\,+\\infty[\\)."
+  },
+  {
+    "q": "Si \\(f\\) est croissante sur \\([1\\,;\\,5]\\), alors :",
+    "bonne": "\\(f(2) \\leqslant f(4)\\)",
+    "pieges": [
+      [
+        "\\(f(2) \\geqslant f(4)\\)",
+        "C'est le cas d'une fonction décroissante."
+      ],
+      [
+        "\\(f(2) < 0\\)",
+        "Croissante ne dit rien du signe."
+      ],
+      [
+        "\\(f(4) = 2f(2)\\)",
+        "Croissante ne veut pas dire proportionnelle."
+      ]
+    ],
+    "explication": "Une fonction croissante conserve l'ordre : \\(2 \\leqslant 4\\) donne \\(f(2) \\leqslant f(4)\\)."
+  }
+]

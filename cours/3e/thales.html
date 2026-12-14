@@ -50,21 +50,13 @@
   </div>
 </section>
 
-<section class="bloc qcm">
-  <h2><span class="emoji" aria-hidden="true">📝</span> QCM – Théorème de Thalès</h2>
-
-  <fieldset class="question">
-    <legend>1. Quelle affirmation est correcte ?</legend>
-    <label><input type="radio" name="q1" data-correct="true">Si $(DE) \parallel (BC)$, alors $\dfrac{AD}{AB}=\dfrac{AE}{AC}=\dfrac{DE}{BC}$.</label><br>
-    <label><input type="radio" name="q1"> Toutes les réponses sont fausses.</label>
-  </fieldset>
-
-  
-
-  <button class="btn" onclick="verifierQCM('3e-thales')">Vérifier mes réponses</button>
-
-  <p id="qcm-result" aria-live="polite"></p>
+<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="fiche-3e-thales"><script type="application/json" class="quiz-data">[{"q":"Les points A, D, B et A, E, C sont alignés dans cet ordre, et \\((DE) \\parallel (BC)\\). Quelle égalité est juste ?","bonne":"\\(\\dfrac{AD}{AB}\\) \\(= \\dfrac{AE}{AC}\\) \\(= \\dfrac{DE}{BC}\\)","pieges":[["\\(\\dfrac{AD}{DB}\\) \\(= \\dfrac{AE}{EC}\\) \\(= \\dfrac{DE}{BC}\\)","On compare les côtés du petit triangle ADE à ceux du grand triangle ABC : AB, pas DB."],["\\(\\dfrac{AD}{AB}\\) \\(= \\dfrac{AC}{AE}\\) \\(= \\dfrac{DE}{BC}\\)","Les rapports doivent être dans le même sens : petit triangle sur grand triangle."],["\\(AD + AB = AE + AC\\)","Le théorème de Thalès donne des rapports égaux, pas des sommes."]],"explication":"Les triangles ADE et ABC ont leurs côtés proportionnels : \\(\\dfrac{AD}{AB}\\) \\(= \\dfrac{AE}{AC}\\) \\(= \\dfrac{DE}{BC}\\)."},{"q":"Avec \\((DE) \\parallel (BC)\\), AD = 3, AB = 9 et BC = 12. Combien mesure DE ?","bonne":"4","pieges":[["36","Tu as multiplié par 3 : le petit triangle est 3 fois plus petit, on divise."],["6","\\(\\dfrac{DE}{12} = \\dfrac{3}{9}\\), donc \\(DE = 12 \\times \\dfrac{3}{9}\\)."],["10","Les longueurs sont proportionnelles, on ne retire pas une même quantité."]],"explication":"\\(\\dfrac{DE}{BC}\\) \\(= \\dfrac{AD}{AB}\\), donc \\(DE\\) \\(= 12 \\times \\dfrac{3}{9}\\) \\(= 4\\)."},{"q":"Pour démontrer que deux droites sont parallèles, on utilise :","bonne":"la réciproque du théorème de Thalès","pieges":[["le théorème de Thalès","Le théorème suppose déjà les droites parallèles. Pour le démontrer, on utilise sa réciproque."],["le théorème de Pythagore","Pythagore concerne les triangles rectangles, pas le parallélisme."],["une mesure à la règle","Une mesure ne démontre rien : il faut une propriété."]],"explication":"Si les points sont alignés dans le même ordre et que \\(\\dfrac{AD}{AB}\\) \\(= \\dfrac{AE}{AC}\\), la réciproque du théorème de Thalès prouve que \\((DE) \\parallel (BC)\\)."},{"q":"On a \\(\\dfrac{AD}{AB} = 0{,}4\\) et \\(\\dfrac{AE}{AC} = 0{,}45\\). Que peut-on conclure ?","bonne":"Les droites (DE) et (BC) ne sont pas parallèles","pieges":[["Les droites sont parallèles car les rapports sont proches","Il faut l'égalité exacte des rapports."],["On ne peut rien conclure","Si les rapports sont différents, la conséquence du théorème de Thalès permet de conclure que les droites ne sont pas parallèles."],["Les droites sont perpendiculaires","Le théorème de Thalès ne dit rien sur la perpendicularité."]],"explication":"Si (DE) et (BC) étaient parallèles, les rapports seraient égaux. Comme \\(0{,}4 \\neq 0{,}45\\), elles ne le sont pas."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
+<!-- qcm-fiche:fin -->
 
 <section class="bloc flashcards">
   <h2><span class="emoji" aria-hidden="true">🗂</span> Flashcards – Théorème de Thalès</h2>
@@ -92,6 +84,7 @@
 function toggleCorrection(){document.getElementById("correction").classList.toggle("hidden");}
 </script>
 
+<script src="../../js/qcm.js"></script>
 <script src="../../js/site-menu.js"></script>
 </body>
 </html>

@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Combien vaut \\(10^3 \\times 10^4\\) ?",
+    "bonne": "\\(10^7\\)",
+    "pieges": [
+      [
+        "\\(10^{12}\\)",
+        "On additionne les exposants, on ne les multiplie pas."
+      ],
+      [
+        "\\(100^7\\)",
+        "La base reste 10."
+      ],
+      [
+        "\\(10^1\\)",
+        "On additionne les exposants : \\(3 + 4\\)."
+      ]
+    ],
+    "explication": "\\(10^3 \\times 10^4 = 10^{3+4} = 10^7\\)."
+  },
+  {
+    "q": "Combien vaut \\((-2)^3\\) ?",
+    "bonne": "\\(-8\\)",
+    "pieges": [
+      [
+        "8",
+        "Trois facteurs négatifs : le produit est négatif."
+      ],
+      [
+        "\\(-6\\)",
+        "\\((-2)^3 = (-2) \\times (-2) \\times (-2)\\), pas \\(-2 \\times 3\\)."
+      ],
+      [
+        "6",
+        "Une puissance n'est pas un produit par l'exposant."
+      ]
+    ],
+    "explication": "\\((-2)^3 = (-2) \\times (-2) \\times (-2) = -8\\)."
+  },
+  {
+    "q": "Quelle est l'écriture décimale de \\(3{,}2 \\times 10^{-2}\\) ?",
+    "bonne": "0,032",
+    "pieges": [
+      [
+        "320",
+        "Un exposant négatif déplace la virgule vers la gauche."
+      ],
+      [
+        "0,32",
+        "\\(10^{-2}\\) déplace la virgule de 2 rangs."
+      ],
+      [
+        "\\(-320\\)",
+        "Le nombre reste positif."
+      ]
+    ],
+    "explication": "\\(10^{-2} = 0{,}01\\) et \\(3{,}2 \\times 0{,}01 = 0{,}032\\)."
+  },
+  {
+    "q": "Combien vaut \\(5^0\\) ?",
+    "bonne": "1",
+    "pieges": [
+      [
+        "0",
+        "Par convention, tout nombre non nul à la puissance 0 vaut 1."
+      ],
+      [
+        "5",
+        "C'est \\(5^1\\)."
+      ],
+      [
+        "Il n'existe pas",
+        "\\(5^0\\) existe et vaut 1."
+      ]
+    ],
+    "explication": "Par convention, \\(a^0 = 1\\) pour tout \\(a \\neq 0\\)."
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Quel est le plus grand nombre : 3,9 ou 3,15 ?",
+    "bonne": "3,9",
+    "pieges": [
+      [
+        "3,15",
+        "On compare chiffre par chiffre : au rang des dixièmes, \\(9 > 1\\)."
+      ],
+      [
+        "Ils sont égaux",
+        "\\(3{,}9 = 3{,}90\\) et \\(3{,}90 > 3{,}15\\)."
+      ],
+      [
+        "On ne peut pas comparer",
+        "On peut toujours comparer deux nombres décimaux."
+      ]
+    ],
+    "explication": "\\(3{,}9 = 3{,}90\\) et \\(3{,}90 > 3{,}15\\)."
+  },
+  {
+    "q": "Que vaut \\(4{,}5 \\times 10\\) ?",
+    "bonne": "45",
+    "pieges": [
+      [
+        "4,50",
+        "Ajouter un zéro à droite ne change pas un nombre décimal. On décale les chiffres d'un rang."
+      ],
+      [
+        "40,5",
+        "Chaque chiffre prend une valeur 10 fois plus grande : 4,5 devient 45."
+      ],
+      [
+        "0,45",
+        "Multiplier par 10 rend le nombre plus grand."
+      ]
+    ],
+    "explication": "Multiplier par 10 décale chaque chiffre d'un rang vers la gauche : \\(4{,}5 \\times 10 = 45\\)."
+  },
+  {
+    "q": "Quelle écriture est égale à 0,7 ?",
+    "bonne": "\\(\\dfrac{7}{10}\\)",
+    "pieges": [
+      [
+        "\\(\\dfrac{7}{100}\\)",
+        "\\(\\dfrac{7}{100} = 0{,}07\\)."
+      ],
+      [
+        "\\(\\dfrac{1}{7}\\)",
+        "0,7 signifie 7 dixièmes."
+      ],
+      [
+        "7",
+        "La virgule compte : 0,7 est plus petit que 1."
+      ]
+    ],
+    "explication": "0,7 = 7 dixièmes = \\(\\dfrac{7}{10}\\)."
+  },
+  {
+    "q": "Combien vaut \\(2{,}6 + 1{,}45\\) ?",
+    "bonne": "4,05",
+    "pieges": [
+      [
+        "3,71",
+        "On aligne les virgules : \\(2{,}60 + 1{,}45\\)."
+      ],
+      [
+        "4,5",
+        "\\(0{,}60 + 0{,}45 = 1{,}05\\), il y a une retenue."
+      ],
+      [
+        "1,71",
+        "Tu as oublié de compter les unités."
+      ]
+    ],
+    "explication": "\\(2{,}60 + 1{,}45 = 4{,}05\\)."
+  }
+]

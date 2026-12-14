@@ -20,6 +20,14 @@ function enregistrerScore(chapitre, score, total) {
     },
     options: {
       skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    },
+    startup: {
+      // Prévient js/qcm.js que MathJax est prêt (rendu des questions du QCM).
+      pageReady: function () {
+        return MathJax.startup.defaultPageReady().then(function () {
+          document.dispatchEvent(new Event('mmc:mathjax-pret'));
+        });
+      }
     }
   };
 

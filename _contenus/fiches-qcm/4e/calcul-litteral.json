@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Quelle est la forme réduite de \\(3x + 2 + 5x - 7\\) ?",
+    "bonne": "\\(8x - 5\\)",
+    "pieges": [
+      [
+        "\\(3x\\)",
+        "On ne peut pas additionner des \\(x\\) et des nombres seuls : \\(8x\\) et \\(-5\\) restent séparés."
+      ],
+      [
+        "\\(8x + 9\\)",
+        "\\(2 - 7 = -5\\)."
+      ],
+      [
+        "\\(15x - 5\\)",
+        "On additionne les coefficients : \\(3 + 5 = 8\\)."
+      ]
+    ],
+    "explication": "On regroupe les termes en \\(x\\) : \\(3x + 5x = 8x\\), et les nombres : \\(2 - 7 = -5\\)."
+  },
+  {
+    "q": "Quelle est la forme développée de \\(4(2x - 3)\\) ?",
+    "bonne": "\\(8x - 12\\)",
+    "pieges": [
+      [
+        "\\(8x - 3\\)",
+        "Le 4 multiplie aussi le \\(-3\\)."
+      ],
+      [
+        "\\(6x - 7\\)",
+        "On multiplie, on n'additionne pas."
+      ],
+      [
+        "\\(8x + 12\\)",
+        "\\(4 \\times (-3) = -12\\)."
+      ]
+    ],
+    "explication": "\\(4(2x - 3) = 4 \\times 2x - 4 \\times 3 = 8x - 12\\)."
+  },
+  {
+    "q": "Pour \\(x = -2\\), combien vaut \\(x^2 + 3x\\) ?",
+    "bonne": "\\(-2\\)",
+    "pieges": [
+      [
+        "10",
+        "\\((-2)^2 = 4\\) et \\(3 \\times (-2) = -6\\), donc \\(4 - 6\\)."
+      ],
+      [
+        "\\(-10\\)",
+        "\\((-2)^2\\) est positif : \\((-2) \\times (-2) = 4\\)."
+      ],
+      [
+        "2",
+        "\\(4 + (-6) = -2\\)."
+      ]
+    ],
+    "explication": "\\((-2)^2 + 3 \\times (-2) = 4 - 6 = -2\\)."
+  },
+  {
+    "q": "Quelle est la forme développée de \\((x + 1)(x + 4)\\) ?",
+    "bonne": "\\(x^2 + 5x + 4\\)",
+    "pieges": [
+      [
+        "\\(x^2 + 4\\)",
+        "Il manque les produits \\(x \\times 4\\) et \\(1 \\times x\\)."
+      ],
+      [
+        "\\(2x + 5\\)",
+        "\\(x \\times x = x^2\\)."
+      ],
+      [
+        "\\(x^2 + 4x + 5\\)",
+        "\\(4x + x = 5x\\) et \\(1 \\times 4 = 4\\)."
+      ]
+    ],
+    "explication": "\\((x + 1)(x + 4) = x^2 + 4x + x + 4 = x^2 + 5x + 4\\)."
+  }
+]

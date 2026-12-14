@@ -48,17 +48,13 @@
   </div>
 </section>
 
-<section class="bloc qcm">
-  <h2><span class="emoji" aria-hidden="true">📝</span> QCM – Équations</h2>
-  <fieldset class="question">
-    <legend>1. Quelle affirmation est correcte ?</legend>
-    <label><input type="radio" name="q1" data-correct="true"> On effectue la même opération dans les deux membres pour conserver l’égalité.</label><br>
-    <label><input type="radio" name="q1"> Toutes les réponses sont fausses.</label>
-  </fieldset>
-  
-  <button class="btn" onclick="verifierQCM('4e-equations')">Vérifier mes réponses</button>
-  <p id="qcm-result" aria-live="polite"></p>
+<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="fiche-4e-equations"><script type="application/json" class="quiz-data">[{"q":"Quelle est la solution de \\(x - 7 = 3\\) ?","bonne":"10","pieges":[["4","Pour isoler \\(x\\), on ajoute 7 des deux côtés, on ne soustrait pas."],["\\(-4\\)","\\(x = 3 + 7\\)."],["21","On n'a pas à multiplier : on ajoute 7."]],"explication":"\\(x - 7 = 3\\), donc \\(x = 3 + 7 = 10\\)."},{"q":"Quelle est la solution de \\(4x = 18\\) ?","bonne":"4,5","pieges":[["14","On divise par 4, on ne soustrait pas 4."],["72","On divise par 4, on ne multiplie pas."],["\\(\\dfrac{4}{18}\\)","C'est l'inverse : \\(x = \\dfrac{18}{4}\\)."]],"explication":"\\(x = \\dfrac{18}{4} = 4{,}5\\)."},{"q":"Quelle est la solution de \\(2x + 3 = 5x - 9\\) ?","bonne":"4","pieges":[["\\(-4\\)","\\(2x - 5x = -9 - 3\\) donne \\(-3x = -12\\), donc \\(x = 4\\)."],["\\(\\dfrac{6}{7}\\)","On rassemble les \\(x\\) d'un même côté en soustrayant, pas en additionnant."],["12","On a bien \\(3x = 12\\), il reste à diviser par 3."]],"explication":"\\(3 + 9 = 5x - 2x\\), soit \\(12 = 3x\\), donc \\(x = 4\\). Vérification : \\(2 \\times 4 + 3\\) \\(= 11\\) \\(= 5 \\times 4 - 9\\)."},{"q":"Le nombre 2 est-il solution de \\(3x - 1 = x + 3\\) ?","bonne":"Oui, car \\(3 \\times 2 - 1 = 5\\) et \\(2 + 3 = 5\\)","pieges":[["Non, car \\(3 \\times 2 - 1 \\neq 2\\)","On compare les deux membres de l'équation, pas un membre avec 2."],["On ne peut pas savoir sans résoudre","Il suffit de remplacer \\(x\\) par 2 dans les deux membres."],["Non, car \\(3x\\) et \\(x\\) sont différents","Pour tester une valeur, on calcule chaque membre."]],"explication":"On remplace \\(x\\) par 2 : les deux membres valent 5, donc 2 est solution."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
+<!-- qcm-fiche:fin -->
 
 <section class="bloc flashcards">
   <h2><span class="emoji" aria-hidden="true">🗂</span> Flashcards – Équations</h2>
@@ -78,6 +74,7 @@
 function toggleCorrection(){document.getElementById("correction").classList.toggle("hidden");}
 </script>
 
+<script src="../../js/qcm.js"></script>
 <script src="../../js/site-menu.js"></script>
 </body>
 </html>

@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="css/style.css">
   <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
 </head>
-<body>
+<body data-niveau="accueil">
 <a class="skip-link" href="#contenu">Aller au contenu</a>
 <header>
   <p class="site-name"><a href="index.html">Maths-moi-ça</a></p>
@@ -18,35 +18,40 @@
 <div id="site-menu" data-root=""></div>
 <main id="contenu">
 
-<section class="hero">
-  <h2>Les cours de l'année, séance après séance</h2>
+<section class="intro-accueil">
   <p>Retrouve le cours, les exercices par parcours (vert, bleu, rouge), les coups de pouce et les corrigés de chaque séance.</p>
-  <div class="quick-actions">
-    <a class="button-link" href="niveaux/6e.html">6ème</a>
-    <a class="button-link" href="niveaux/5e.html">5ème</a>
-    <a class="button-link" href="niveaux/3e.html">3ème</a>
-    <a class="button-link" href="niveaux/1ere-tc.html">1ère (tronc commun)</a>
-  </div>
 </section>
-<section class="bloc">
-  <h2>Questions flash</h2>
-  <p>Des séries de questions courtes, corrigées tout de suite, pour garder les automatismes.</p>
-  <ul class="link-list">
-    <li><a href="automatismes/6e.html">6ème</a></li>
-    <li><a href="automatismes/5e.html">5ème</a></li>
-    <li><a href="automatismes/3e.html">3ème : préparer le brevet</a></li>
-    <li><a href="automatismes/1ere-tc.html">1ère (tronc commun) : préparer l'épreuve anticipée</a></li>
-  </ul>
-</section>
+<ul class="cartes-niveaux" aria-label="Mes classes">
+  <li class="carte-niveau" data-niveau="6e">
+    <a class="carte-niveau-lien" href="niveaux/6e.html"><span class="carte-niveau-nom">6ème</span><span class="carte-niveau-sous">Tous les chapitres</span></a>
+    <a class="carte-niveau-extra" href="cours/6e/triangles.html">En ce moment : Les triangles</a>
+    <a class="carte-niveau-extra" href="automatismes/6e.html">Questions flash</a>
+  </li>
+  <li class="carte-niveau" data-niveau="5e">
+    <a class="carte-niveau-lien" href="niveaux/5e.html"><span class="carte-niveau-nom">5ème</span><span class="carte-niveau-sous">Tous les chapitres</span></a>
+    <a class="carte-niveau-extra" href="cours/5e/hauteurs-mediatrices.html">En ce moment : Hauteurs et médiatrices d'un triangle</a>
+    <a class="carte-niveau-extra" href="automatismes/5e.html">Questions flash</a>
+  </li>
+  <li class="carte-niveau" data-niveau="3e">
+    <a class="carte-niveau-lien" href="niveaux/3e.html"><span class="carte-niveau-nom">3ème</span><span class="carte-niveau-sous">Tous les chapitres</span></a>
+    <a class="carte-niveau-extra" href="cours/3e/equations.html">En ce moment : Équations et identité remarquable</a>
+    <a class="carte-niveau-extra" href="automatismes/3e.html">Questions flash</a>
+  </li>
+  <li class="carte-niveau" data-niveau="1ere-tc">
+    <a class="carte-niveau-lien" href="niveaux/1ere-tc.html"><span class="carte-niveau-nom">1ère (tronc commun)</span><span class="carte-niveau-sous">Tous les chapitres</span></a>
+    
+    <a class="carte-niveau-extra" href="automatismes/1ere-tc.html">Automatismes</a>
+  </li>
+</ul>
 <section class="bloc">
   <h2>Dernières séances en ligne</h2>
   <ul class="link-list">
-      <li><a href="cours/6e/triangles.html">Les triangles – 6ème</a> <span class="muted">(séance du 14/12/2026)</span></li>
-      <li><a href="cours/3e/equations.html">Équations et identité remarquable – 3ème</a> <span class="muted">(séance du 11/12/2026)</span></li>
-      <li><a href="cours/6e/division.html">Divisions – 6ème</a> <span class="muted">(séance du 30/11/2026)</span></li>
-      <li><a href="cours/1ere-tc/suites-arithmetiques.html">Suites arithmétiques – 1ère (tronc commun)</a> <span class="muted">(séance du 23/11/2026)</span></li>
-      <li><a href="cours/3e/reperage-espace.html">Repérage dans l’espace – 3ème</a> <span class="muted">(séance du 23/11/2026)</span></li>
-      <li><a href="cours/5e/aires-volumes.html">Aires – 5ème</a> <span class="muted">(séance du 23/11/2026)</span></li>
+      <li data-niveau="6e"><a href="cours/6e/triangles.html"><span class="pastille" aria-hidden="true"></span>Les triangles – 6ème<span class="muted"> · séance du 14/12/2026</span></a></li>
+      <li data-niveau="3e"><a href="cours/3e/equations.html"><span class="pastille" aria-hidden="true"></span>Équations et identité remarquable – 3ème<span class="muted"> · séance du 11/12/2026</span></a></li>
+      <li data-niveau="6e"><a href="cours/6e/division.html"><span class="pastille" aria-hidden="true"></span>Divisions – 6ème<span class="muted"> · séance du 30/11/2026</span></a></li>
+      <li data-niveau="1ere-tc"><a href="cours/1ere-tc/suites-arithmetiques.html"><span class="pastille" aria-hidden="true"></span>Suites arithmétiques – 1ère (tronc commun)<span class="muted"> · séance du 23/11/2026</span></a></li>
+      <li data-niveau="3e"><a href="cours/3e/reperage-espace.html"><span class="pastille" aria-hidden="true"></span>Repérage dans l’espace – 3ème<span class="muted"> · séance du 23/11/2026</span></a></li>
+      <li data-niveau="5e"><a href="cours/5e/aires-volumes.html"><span class="pastille" aria-hidden="true"></span>Aires – 5ème<span class="muted"> · séance du 23/11/2026</span></a></li>
   </ul>
 </section>
 <section class="bloc" id="autres-niveaux">
