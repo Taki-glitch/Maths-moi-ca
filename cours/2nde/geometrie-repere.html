@@ -2,94 +2,86 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Géométrie repérée – Seconde</title>
+  <title>Géométrie repérée – Maths-moi-ça</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Géométrie repérée – fiche de révision, exercices corrigés et QCM (2nde)">
   <link rel="stylesheet" href="../../css/style.css">
   <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="apple-touch-icon" href="../../icones/icone-192.png">
   <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
 </head>
-
-<body>
-
+<body data-niveau="autre">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <header>
-  <h1><span class="emoji" aria-hidden="true">📐</span> Géométrie repérée</h1>
-  <p>Niveau : Seconde</p>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>Géométrie repérée</h1>
+  <p>2nde · Fiche de révision</p>
 </header>
-
 <div id="site-menu" data-root="../../"></div>
-
-
-
-
-<main>
-
-<section class="bloc cours">
-  <div class="definition">
-    Dans un repère, un point est défini par ses coordonnées.
-  </div>
-
-  <div class="propriete">
-    Distance AB = √((xB−xA)²+(yB−yA)²).
-  </div>
-
-  <div class="exemple">
-    Entre $A(1,2)$ et $B(4,6)$, $AB=5$.
-  </div>
+<main id="contenu">
+<section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je sais calculer les coordonnées d'un milieu et une distance dans un repère orthonormé.</li><li>Je sais déterminer l'équation réduite d'une droite et son coefficient directeur.</li><li>Je sais reconnaître des droites parallèles et résoudre un système de deux équations.</li></ul>
+  <p class="programme-ref">Programme : Programme de mathématiques de seconde générale et technologique (BOEN n° 14 du 2 avril 2026)</p>
+  <p class="liens-chapitre"><a class="button-link" href="#exercices">Exercices corrigés</a> <a class="button-link" href="#entrainement">S'entraîner</a> <a class="button-link" href="#qcm">Faire le QCM</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer la fiche</button></p></section>
+<section class="bloc cours" id="cours">
+  <h2>Cours</h2>
+  <div class="propriete"><p class="bloc-titre"><strong>Milieu et distance</strong></p><p>Milieu de \([AB]\) : \(\left(\dfrac{x_A + x_B}{2}\,;\,\dfrac{y_A + y_B}{2}\right)\). Dans un repère orthonormé, \(AB\) \(= \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}\).</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Équation réduite</strong></p><p>Une droite non parallèle à l'axe des ordonnées a une équation \(y = mx + p\) : \(m\) est le <strong>coefficient directeur</strong>, \(p\) l'<strong>ordonnée à l'origine</strong>. Une droite parallèle à l'axe des ordonnées a une équation \(x = c\).</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Coefficient directeur</strong></p><p>Si \(A\) et \(B\) sont sur la droite (avec \(x_A \neq x_B\)) : \(m\) \(= \dfrac{y_B - y_A}{x_B - x_A}\).</p></div>
+  <div class="propriete"><p>Deux droites \(y = mx + p\) et \(y = m'x + p'\) sont parallèles si et seulement si \(m = m'\).</p></div>
+  <div class="methode"><p class="bloc-titre"><strong>Intersection de deux droites</strong></p><p>Le point d'intersection de deux droites sécantes est la solution du système formé par leurs deux équations (par substitution ou par combinaison).</p></div>
 </section>
+<section class="bloc erreurs"><h2>Erreurs fréquentes</h2><ul><li>Inverser le quotient : \(m = \frac{\Delta y}{\Delta x}\), pas \(\frac{\Delta x}{\Delta y}\).</li><li>Oublier la racine carrée dans la distance.</li></ul></section>
 
-<section class="bloc exercices">
-  <h2><span class="emoji" aria-hidden="true">✏️</span> Exercices</h2>
-  <ol>
-    <li>Écrire un exemple lié au chapitre « Géométrie repérée ».</li>
-    <li>Résoudre un exercice simple de ce chapitre.</li>
+<section class="bloc exercices" id="exercices">
+  <h2>Exercices corrigés</h2>
+  <p class="consigne">Cherche d'abord sur ta feuille, puis vérifie avec le corrigé.</p>
+  <ol class="exos-fiche">
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>\(A(-1\,;\,4)\), \(B(3\,;\,-2)\). Milieu \(I\) de \([AB]\) et longueur \(AB\) ?</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(I(1\,;\,1)\) ; \(AB\) \(= \sqrt{16 + 36}\) \(= \sqrt{52}\) \(= 2\sqrt{13}\).</p></div></details>
+    </li>
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>Équation réduite de la droite passant par \(A(1\,;\,3)\) et \(B(3\,;\,7)\) ?</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(m = \frac{4}{2} = 2\) ; \(3 = 2 \times 1 + p\), \(p = 1\) : \(y = 2x + 1\).</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>Les droites \(y = 3x - 1\) et \(6x - 2y + 5 = 0\) sont-elles parallèles ?</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>La seconde s'écrit \(y = 3x + 2{,}5\) : même coefficient directeur 3, elles sont parallèles (et distinctes).</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>Résoudre le système \(\begin{cases} x + y = 7 \\ 2x - y = 2 \end{cases}\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>En additionnant : \(3x = 9\), \(x = 3\), puis \(y = 4\). Solution \((3\,;\,4)\).</p></div></details>
+    </li>
+    <li class="exo exo-rouge">
+      <p class="exo-tete"><span class="exo-parcours">Rouge · je relève le défi</span></p>
+      <p>\(A(0\,;\,0)\), \(B(4\,;\,2)\), \(C(1\,;\,3)\). Montrer que le triangle \(ABC\) est rectangle.</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(AB^2 = 20\), \(AC^2 = 10\), \(BC^2 = 9 + 1 = 10\). \(AC^2 + BC^2 = 20 = AB^2\) : rectangle en \(C\) (et isocèle).</p></div></details>
+    </li>
   </ol>
-
-  <button class="btn" onclick="toggleCorrection()">Voir / cacher le corrigé</button>
-
-  <div id="correction" class="correction hidden">
-    <ol>
-      <li>Réponse possible : Entre $A(1,2)$ et $B(4,6)$, $AB=5$.</li>
-      <li>Utiliser la propriété : Distance AB = √((xB−xA)²+(yB−yA)²).</li>
-    </ol>
-  </div>
 </section>
-
-<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->
+<section class="bloc entrainement" id="entrainement">
+  <h2>S'entraîner : exercices autocorrigés</h2>
+  <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois.</p>
+  <div class="auto" data-generateurs="1re/affine"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
+</section>
 <section class="bloc quiz-bloc" id="qcm">
   <h2>Tester ma compréhension : QCM</h2>
   <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
   <div class="quiz" data-qcm="fiche-2nde-geometrie-repere"><script type="application/json" class="quiz-data">[{"q":"Quel est le milieu de \\([AB]\\) avec \\(A(2\\,;\\,-1)\\) et \\(B(6\\,;\\,5)\\) ?","bonne":"\\((4\\,;\\,2)\\)","pieges":[["\\((8\\,;\\,4)\\)","On additionne puis on divise par 2."],["\\((2\\,;\\,3)\\)","Ce sont les demi-différences, pas les moyennes."],["\\((4\\,;\\,3)\\)","\\(\\frac{-1 + 5}{2} = 2\\)."]],"explication":"\\(\\left(\\frac{2 + 6}{2}\\,;\\,\\frac{-1 + 5}{2}\\right)\\) \\(= (4\\,;\\,2)\\)."},{"q":"Quelle est la distance \\(AB\\) avec \\(A(1\\,;\\,2)\\) et \\(B(4\\,;\\,6)\\) ?","bonne":"5","pieges":[["7","On n'additionne pas les écarts : on utilise Pythagore."],["25","25 est \\(AB^2\\) : il faut prendre la racine."],["\\(\\sqrt{7}\\)","Les écarts se mettent au carré : \\(3^2 + 4^2\\)."]],"explication":"\\(AB\\) \\(= \\sqrt{(4-1)^2 + (6-2)^2}\\) \\(= \\sqrt{9 + 16}\\) \\(= 5\\)."},{"q":"Quel est le coefficient directeur de la droite passant par \\(A(1\\,;\\,3)\\) et \\(B(3\\,;\\,7)\\) ?","bonne":"2","pieges":[["\\(\\dfrac{1}{2}\\)","C'est \\(\\frac{\\Delta y}{\\Delta x}\\), pas l'inverse."],["4","On divise l'écart des ordonnées (4) par l'écart des abscisses (2)."],["\\(-2\\)","Les deux écarts sont positifs."]],"explication":"\\(m\\) \\(= \\frac{7 - 3}{3 - 1}\\) \\(= \\frac{4}{2}\\) \\(= 2\\)."},{"q":"Les droites \\(y = 3x + 1\\) et \\(y = 3x - 4\\) sont :","bonne":"parallèles","pieges":[["sécantes","Elles ont le même coefficient directeur 3."],["confondues","Leurs ordonnées à l'origine sont différentes."],["perpendiculaires","Le coefficient directeur égal donne des droites parallèles."]],"explication":"Même coefficient directeur et ordonnées à l'origine différentes : droites parallèles."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
-<!-- qcm-fiche:fin -->
-
-<section class="bloc flashcards">
-  <h2><span class="emoji" aria-hidden="true">🗂</span> Flashcards – Géométrie repérée</h2>
-
-  <div class="flashcard">
-    <p>Définition clé</p>
-    <div class="reponse">Dans un repère, un point est défini par ses coordonnées.</div>
-  </div>
-
-  <div class="flashcard">
-    <p>Propriété à retenir</p>
-    <div class="reponse">Distance AB = √((xB−xA)²+(yB−yA)²).</div>
-  </div>
-</section>
-
 </main>
-
 <footer>
   <p>© 2026 – Maths-moi-ça</p>
 </footer>
-
-<script src="../../js/progression.js"></script>
-<script src="../../js/qcm-flashcards.js"></script>
-<script>
-function toggleCorrection(){document.getElementById("correction").classList.toggle("hidden");}
-</script>
-
-<script src="../../js/qcm.js"></script>
+<script src="../../js/menu-data.js"></script>
 <script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+<script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

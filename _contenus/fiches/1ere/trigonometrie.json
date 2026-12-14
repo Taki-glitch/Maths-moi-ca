@@ -1,0 +1,62 @@
+{
+ "objectifs": [
+  "Je sais placer un point sur le cercle trigonométrique et convertir degrés et radians.",
+  "Je connais les valeurs remarquables de cosinus et sinus.",
+  "Je connais les propriétés de parité et de périodicité des fonctions cosinus et sinus et je reconnais leurs courbes."
+ ],
+ "cours": [
+  {
+   "type": "definition",
+   "html": "<p>Le <strong>cercle trigonométrique</strong> est le cercle de centre \\(O\\), de rayon 1, orienté dans le sens inverse des aiguilles d'une montre. Au réel \\(x\\) on associe un point \\(M\\) du cercle ; \\(\\cos x\\) et \\(\\sin x\\) sont l'abscisse et l'ordonnée de \\(M\\).</p>"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>\\(\\pi\\) rad \\(= 180^\\circ\\). Pour tout \\(x\\) : \\(\\cos^2 x + \\sin^2 x = 1\\), \\(-1 \\leqslant \\cos x \\leqslant 1\\), \\(-1 \\leqslant \\sin x \\leqslant 1\\).</p>"
+  },
+  {
+   "type": "propriete",
+   "html": "<table class=\\\"petit-tableau\\\"><tr><th>\\(x\\)</th><td>0</td><td>\\(\\frac{\\pi}{6}\\)</td><td>\\(\\frac{\\pi}{4}\\)</td><td>\\(\\frac{\\pi}{3}\\)</td><td>\\(\\frac{\\pi}{2}\\)</td></tr><tr><th>\\(\\cos x\\)</th><td>1</td><td>\\(\\frac{\\sqrt{3}}{2}\\)</td><td>\\(\\frac{\\sqrt{2}}{2}\\)</td><td>\\(\\frac{1}{2}\\)</td><td>0</td></tr><tr><th>\\(\\sin x\\)</th><td>0</td><td>\\(\\frac{1}{2}\\)</td><td>\\(\\frac{\\sqrt{2}}{2}\\)</td><td>\\(\\frac{\\sqrt{3}}{2}\\)</td><td>1</td></tr></table>",
+   "titre": "Valeurs remarquables"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>\\(\\cos(-x) = \\cos x\\) (cosinus est paire) ; \\(\\sin(-x) = -\\sin x\\) (sinus est impaire). \\(\\cos(x + 2\\pi) = \\cos x\\) et \\(\\sin(x + 2\\pi) = \\sin x\\) : périodiques de période \\(2\\pi\\).</p>",
+   "titre": "Parité et périodicité"
+  },
+  {
+   "type": "exemple",
+   "html": "<p>\\(\\cos\\frac{2\\pi}{3} = -\\frac{1}{2}\\) et \\(\\sin\\frac{2\\pi}{3} = \\frac{\\sqrt{3}}{2}\\) (symétrique de \\(\\frac{\\pi}{3}\\) par rapport à l'axe des ordonnées).</p>"
+  }
+ ],
+ "erreurs": [
+  "Utiliser la calculatrice en degrés au lieu de radians.",
+  "Croire que \\(\\sin(-x) = \\sin x\\)."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>Convertir \\(45^\\circ\\) et \\(150^\\circ\\) en radians.</p>",
+   "corrige": "<p>\\(\\frac{\\pi}{4}\\) ; \\(\\frac{5\\pi}{6}\\).</p>"
+  },
+  {
+   "parcours": "vert",
+   "enonce": "<p>Donner \\(\\cos\\frac{\\pi}{3}\\), \\(\\sin\\frac{\\pi}{6}\\), \\(\\cos\\pi\\).</p>",
+   "corrige": "<p>\\(\\frac{1}{2}\\) ; \\(\\frac{1}{2}\\) ; \\(-1\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Calculer \\(\\cos\\left(-\\frac{\\pi}{4}\\right)\\) et \\(\\sin\\frac{7\\pi}{6}\\).</p>",
+   "corrige": "<p>\\(\\frac{\\sqrt{2}}{2}\\) ; \\(\\frac{7\\pi}{6} = \\pi + \\frac{\\pi}{6}\\), donc \\(\\sin = -\\frac{1}{2}\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Sachant \\(\\cos x = \\frac{3}{5}\\) et \\(x \\in \\left[-\\frac{\\pi}{2}\\,;\\,0\\right]\\), calculer \\(\\sin x\\).</p>",
+   "corrige": "<p>\\(\\sin^2 x = 1 - \\frac{9}{25} = \\frac{16}{25}\\) et \\(\\sin x \\leqslant 0\\) : \\(\\sin x = -\\frac{4}{5}\\).</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>Résoudre \\(\\cos x = \\frac{1}{2}\\) sur \\(]-\\pi\\,;\\,\\pi]\\).</p>",
+   "corrige": "<p>\\(x = \\frac{\\pi}{3}\\) ou \\(x = -\\frac{\\pi}{3}\\).</p>"
+  }
+ ]
+}

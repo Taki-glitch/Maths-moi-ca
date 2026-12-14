@@ -249,7 +249,7 @@ function blocFlash(questions, id) {
 // signes = (et ≈) qui ne sont dans aucune accolade ni aucun \left…\right.
 function couperFormules(texte) {
   return texte.replace(/\\\(([\s\S]*?)\\\)/g, (tout, f) => {
-    if (f.length < 30) return tout;
+    if (f.length < 30 || f.includes("\\begin")) return tout;
     const morceaux = [];
     let prof = 0, debut = 0;
     for (let i = 0; i < f.length; i++) {
@@ -258,7 +258,7 @@ function couperFormules(texte) {
       else if (c === "}") prof--;
       else if (f.startsWith("\\left", i)) prof++;
       else if (f.startsWith("\\right", i)) prof--;
-      const egal = c === "=" ? 1 : f.startsWith("\\approx", i) ? 7 : 0;
+      const egal = c === "=" ? 1 : f.startsWith("\\approx", i) ? 7 : f.startsWith("\\iff", i) ? 4 : 0;
       if (egal && prof === 0 && i > debut) {
         morceaux.push(f.slice(debut, i).trim());
         debut = i;
@@ -431,7 +431,7 @@ function injecterFiguresFiches() {
     if (cle.startsWith("_")) continue;
     const chemin = join(ROOT, "cours", `${cle}.html`);
     if (!existsSync(chemin)) { console.warn(`  ! figures.json : la page cours/${cle}.html n'existe pas`); continue; }
-    if (existsSync(join(CONTENUS, cle, "chapitre.json"))) continue; // page générée : figures déjà placées
+    if (existsSync(join(CONTENUS, cle, "chapitre.json")) || ficheGeneree(...cle.split("/"))) continue; // page générée : figures déjà placées
     let html = lire(chemin);
     const bloc = `<!-- figures:debut (généré depuis _contenus/figures.json, ne pas modifier ici) -->\n${sectionFigures(liste)}\n<!-- figures:fin -->`;
     const marque = /<!-- figures:debut[\s\S]*?<!-- figures:fin -->/;
@@ -440,6 +440,76 @@ function injecterFiguresFiches() {
     else html = html.replace("</main>", () => `${bloc}\n</main>`);
     if (!html.includes("js/figures.js")) html = html.replace(/(<script src="\.\.\/\.\.\/js\/site-menu\.js"><\/script>)/, `<script src="../../js/figures.js"></script>\n$1`);
     ecrire(chemin, html);
+  }
+}
+
+// ---------- Fiches de révision des autres niveaux ----------
+// _contenus/fiches/<niveau>/<page>.json décrit une fiche complète (objectifs, cours,
+// erreurs fréquentes, exercices corrigés par parcours, générateurs). La page
+// cours/<niveau>/<page>.html est alors entièrement générée, avec son QCM
+// (_contenus/fiches-qcm) et ses figures (_contenus/figures.json).
+const TITRES_COURS = { definition: "", propriete: "", methode: "Méthode", exemple: "", remarque: "Attention" };
+const PARCOURS = { vert: "Vert · je m'entraîne", bleu: "Bleu · j'approfondis", rouge: "Rouge · je relève le défi" };
+const ficheGeneree = (niv, page) => existsSync(join(CONTENUS, "fiches", niv, `${page}.json`));
+function genererFiches() {
+  const base = join(CONTENUS, "fiches");
+  if (!existsSync(base)) return;
+  for (const niv of readdirSync(base)) {
+    const n = niveaux.find((x) => x.slug === niv);
+    for (const f of readdirSync(join(base, niv)).filter((x) => x.endsWith(".json"))) {
+      const pg = f.slice(0, -5), fi = lireJson(join(base, niv, f));
+      const chapitre = n?.chapitres.find((c) => c.page === `${pg}.html`);
+      const titre = fi.titre || chapitre?.titre || pg;
+      const cheminQcm = join(CONTENUS, "fiches-qcm", niv, f);
+      const questions = existsSync(cheminQcm) ? lireJson(cheminQcm) : [];
+      const listeFig = FIGURES_CHAPITRES[`${niv}/${pg}`] || [];
+      const gens = fi.entrainement || [];
+      if (questions.length || gens.length)
+        suivi.push({ niveau: niv, titre, href: `cours/${niv}/${pg}.html`, qcm: questions.length ? `fiche-${niv}-${pg}` : null, gens });
+      const cours = fi.cours.map((b) => {
+        const t = b.titre ?? TITRES_COURS[b.type] ?? "";
+        return `<div class="${esc(b.type)}">${t ? `<p class="bloc-titre"><strong>${esc(t)}</strong></p>` : ""}${couperFormules(b.html)}</div>`;
+      }).join("\n  ");
+      const exos = fi.exercices.map((e, i) => `<li class="exo exo-${e.parcours}">
+      <p class="exo-tete"><span class="exo-parcours">${PARCOURS[e.parcours]}</span></p>
+      ${couperFormules(e.enonce)}
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">${couperFormules(e.corrige)}</div></details>
+    </li>`).join("\n    ");
+      const liens = [
+        listeFig.length ? `<a class="button-link" href="#figures">Manipuler la figure</a>` : "",
+        `<a class="button-link" href="#exercices">Exercices corrigés</a>`,
+        gens.length ? `<a class="button-link" href="#entrainement">S'entraîner</a>` : "",
+        questions.length ? `<a class="button-link" href="#qcm">Faire le QCM</a>` : "",
+        `<button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer la fiche</button>`,
+      ].filter(Boolean).join(" ");
+      const contenu = `<section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul>${fi.objectifs.map((o) => `<li>${couperFormules(o)}</li>`).join("")}</ul>
+  <p class="programme-ref">Programme : ${esc(fi.programme || n?.programme || "")}</p>
+  <p class="liens-chapitre">${liens}</p></section>
+<section class="bloc cours" id="cours">
+  <h2>Cours</h2>
+  ${cours}
+</section>
+${fi.erreurs?.length ? `<section class="bloc erreurs"><h2>Erreurs fréquentes</h2><ul>${fi.erreurs.map((x) => `<li>${couperFormules(x)}</li>`).join("")}</ul></section>` : ""}
+${listeFig.length ? sectionFigures(listeFig) : ""}
+<section class="bloc exercices" id="exercices">
+  <h2>Exercices corrigés</h2>
+  <p class="consigne">Cherche d'abord sur ta feuille, puis vérifie avec le corrigé.</p>
+  <ol class="exos-fiche">
+    ${exos}
+  </ol>
+</section>
+${gens.length ? `<section class="bloc entrainement" id="entrainement">
+  <h2>S'entraîner : exercices autocorrigés</h2>
+  <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois.</p>
+  <div class="auto" data-generateurs="${esc(gens.join(","))}"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
+</section>` : ""}
+${questions.length ? sectionQcm(`fiche-${niv}-${pg}`, questions) : ""}`;
+      ecrire(join(ROOT, "cours", niv, `${pg}.html`), page({
+        titre, sousTitre: `${esc(n?.label || niv)} · Fiche de révision`, racine: "../../", contenu, niveau: niv,
+        scripts: ["js/mathjax.js", ...(gens.length ? ["js/exercices.js"] : []), ...(questions.length ? ["js/qcm.js"] : []), ...(listeFig.length ? ["js/figures.js"] : [])],
+        description: `${titre} – fiche de révision, exercices corrigés et QCM (${n?.label || niv})`,
+      }));
+    }
   }
 }
 
@@ -454,6 +524,7 @@ function injecterQcmFiches() {
     for (const f of readdirSync(join(base, niv))) {
       if (!f.endsWith(".json")) continue;
       const page = f.slice(0, -5);
+      if (ficheGeneree(niv, page)) continue; // QCM déjà placé par genererFiches
       const chemin = join(ROOT, "cours", niv, `${page}.html`);
       if (!existsSync(chemin)) { console.warn(`  ! fiches-qcm/${niv}/${f} : la page cours/${niv}/${page}.html n'existe pas`); continue; }
       let html = readFileSync(chemin, "utf8");
@@ -632,6 +703,7 @@ for (const n of niveaux) {
   }
 }
 genererAccueil(publies);
+genererFiches();
 injecterQcmFiches();
 injecterFiguresFiches();
 genererBilan();

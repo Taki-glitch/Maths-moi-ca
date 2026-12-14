@@ -1,0 +1,68 @@
+{
+ "objectifs": [
+  "Je sais lire et calculer les coordonnées d'un vecteur.",
+  "Je sais additionner des vecteurs (relation de Chasles) et multiplier un vecteur par un réel.",
+  "Je sais utiliser la colinéarité (déterminant) pour montrer un parallélisme ou un alignement.",
+  "J'utilise les vecteurs pour modéliser un déplacement ou une force."
+ ],
+ "cours": [
+  {
+   "type": "definition",
+   "html": "<p>La translation qui transforme \\(A\\) en \\(B\\) est associée au <strong>vecteur</strong> \\(\\overrightarrow{AB}\\) : une direction, un sens, une norme (longueur \\(AB\\)). Dans un repère, \\(\\overrightarrow{AB}\\begin{pmatrix} x_B - x_A \\\\ y_B - y_A \\end{pmatrix}\\).</p>"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>\\(\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}\\). En coordonnées, on additionne les coordonnées. \\(k\\vec{u}\\) a pour coordonnées \\(\\begin{pmatrix} kx \\\\ ky \\end{pmatrix}\\).</p>",
+   "titre": "Relation de Chasles"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>\\(\\overrightarrow{AB} = \\overrightarrow{DC}\\) si et seulement si \\(ABCD\\) est un parallélogramme (éventuellement aplati).</p>",
+   "titre": "Parallélogramme"
+  },
+  {
+   "type": "definition",
+   "html": "<p>\\(\\vec{u}\\begin{pmatrix} x \\\\ y \\end{pmatrix}\\) et \\(\\vec{v}\\begin{pmatrix} x' \\\\ y' \\end{pmatrix}\\) sont <strong>colinéaires</strong> si et seulement si \\(\\det(\\vec{u}, \\vec{v}) = xy' - yx' = 0\\).</p>",
+   "titre": "Colinéarité"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>\\((AB) \\parallel (CD)\\) si et seulement si \\(\\overrightarrow{AB}\\) et \\(\\overrightarrow{CD}\\) sont colinéaires. \\(A\\), \\(B\\), \\(C\\) sont alignés si et seulement si \\(\\overrightarrow{AB}\\) et \\(\\overrightarrow{AC}\\) sont colinéaires.</p>"
+  },
+  {
+   "type": "exemple",
+   "html": "<p>En physique, deux forces \\(\\vec{F_1}\\) et \\(\\vec{F_2}\\) appliquées au même point ont pour effet commun la force \\(\\vec{F_1} + \\vec{F_2}\\).</p>"
+  }
+ ],
+ "erreurs": [
+  "Calculer \\(x_A - x_B\\) au lieu de \\(x_B - x_A\\).",
+  "Écrire \\(\\overrightarrow{AB} = \\overrightarrow{CD}\\) pour \\(ABCD\\) parallélogramme : c'est \\(\\overrightarrow{AB} = \\overrightarrow{DC}\\)."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>\\(A(1\\,;\\,-2)\\), \\(B(4\\,;\\,3)\\). Coordonnées de \\(\\overrightarrow{AB}\\) ?</p>",
+   "corrige": "<p>\\(\\begin{pmatrix} 3 \\\\ 5 \\end{pmatrix}\\).</p>"
+  },
+  {
+   "parcours": "vert",
+   "enonce": "<p>Simplifier \\(\\overrightarrow{AB} + \\overrightarrow{CA}\\).</p>",
+   "corrige": "<p>\\(\\overrightarrow{CA} + \\overrightarrow{AB} = \\overrightarrow{CB}\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>\\(\\vec{u}\\begin{pmatrix} 2 \\\\ -3 \\end{pmatrix}\\), \\(\\vec{v}\\begin{pmatrix} -4 \\\\ 6 \\end{pmatrix}\\). Sont-ils colinéaires ?</p>",
+   "corrige": "<p>\\(\\det = 2 \\times 6 - (-3)(-4) = 12 - 12 = 0\\) : oui (\\(\\vec{v} = -2\\vec{u}\\)).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>\\(A(0\\,;\\,1)\\), \\(B(2\\,;\\,4)\\), \\(C(6\\,;\\,10)\\). Sont-ils alignés ?</p>",
+   "corrige": "<p>\\(\\overrightarrow{AB}\\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix}\\), \\(\\overrightarrow{AC}\\begin{pmatrix} 6 \\\\ 9 \\end{pmatrix}\\) ; \\(\\det = 18 - 18 = 0\\) : alignés.</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>\\(A(1\\,;\\,1)\\), \\(B(5\\,;\\,2)\\), \\(C(6\\,;\\,5)\\). Trouver \\(D\\) tel que \\(ABCD\\) soit un parallélogramme.</p>",
+   "corrige": "<p>\\(\\overrightarrow{AB} = \\overrightarrow{DC}\\) : \\(\\begin{pmatrix} 4 \\\\ 1 \\end{pmatrix} = \\begin{pmatrix} 6 - x \\\\ 5 - y \\end{pmatrix}\\), donc \\(D(2\\,;\\,4)\\).</p>"
+  }
+ ]
+}

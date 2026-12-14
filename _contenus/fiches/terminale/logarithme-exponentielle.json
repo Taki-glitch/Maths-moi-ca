@@ -1,0 +1,59 @@
+{
+ "objectifs": [
+  "Je connais les propriétés algébriques de l'exponentielle et du logarithme népérien.",
+  "Je sais résoudre des équations et inéquations avec exp et ln.",
+  "Je sais dériver et étudier des fonctions avec exp et ln.",
+  "Je connais les limites et croissances comparées."
+ ],
+ "cours": [
+  {
+   "type": "propriete",
+   "html": "<p>\\(e^{a+b} = e^a e^b\\), \\(e^{-a} = \\frac{1}{e^a}\\), \\((e^a)^n = e^{na}\\), \\(e^x > 0\\). \\((e^{u})' = u'e^u\\).</p>",
+   "titre": "Exponentielle"
+  },
+  {
+   "type": "definition",
+   "html": "<p>Pour \\(x > 0\\), \\(\\ln x\\) est l'unique réel \\(y\\) tel que \\(e^y = x\\). Ainsi \\(e^{\\ln x} = x\\) (\\(x > 0\\)) et \\(\\ln(e^x) = x\\).</p>",
+   "titre": "Logarithme népérien"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Pour \\(a, b > 0\\) : \\(\\ln(ab) = \\ln a + \\ln b\\), \\(\\ln\\frac{a}{b} = \\ln a - \\ln b\\), \\(\\ln(a^n) = n\\ln a\\), \\(\\ln\\sqrt{a} = \\frac{1}{2}\\ln a\\). \\((\\ln u)' = \\frac{u'}{u}\\).</p>",
+   "titre": "Propriétés de ln"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>\\(\\ln\\) est strictement croissante sur \\(]0\\,;\\,+\\infty[\\) : \\(\\ln a < \\ln b \\iff a < b\\). \\(\\ln 1 = 0\\), \\(\\ln e = 1\\).</p>"
+  },
+  {
+   "type": "exemple",
+   "html": "<p>\\(2^n > 1\\,000 \\iff n\\ln 2 > \\ln 1\\,000 \\iff n > \\frac{\\ln 1\\,000}{\\ln 2} \\approx 9{,}97\\), donc \\(n \\geqslant 10\\).</p>"
+  }
+ ],
+ "erreurs": [
+  "Écrire \\(\\ln(a + b) = \\ln a + \\ln b\\).",
+  "Oublier que \\(\\ln\\) n'est défini que sur \\(]0\\,;\\,+\\infty[\\)."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>Simplifier \\(\\ln 8 - \\ln 2\\) et \\(e^{2\\ln 3}\\).</p>",
+   "corrige": "<p>\\(\\ln 4 = 2\\ln 2\\) ; \\(e^{\\ln 9} = 9\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Résoudre \\(e^{2x - 1} = 5\\) et \\(\\ln(x + 1) \\leqslant 2\\).</p>",
+   "corrige": "<p>\\(x = \\frac{1 + \\ln 5}{2}\\). Il faut \\(x > -1\\) et \\(x + 1 \\leqslant e^2\\) : \\(]-1\\,;\\,e^2 - 1]\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Dériver \\(f(x) = x\\ln x - x\\) sur \\(]0\\,;\\,+\\infty[\\).</p>",
+   "corrige": "<p>\\(f'(x) = \\ln x + 1 - 1 = \\ln x\\).</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>Étudier les variations de \\(g(x) = \\dfrac{\\ln x}{x}\\) sur \\(]0\\,;\\,+\\infty[\\).</p>",
+   "corrige": "<p>\\(g'(x) = \\frac{1 - \\ln x}{x^2}\\), positive sur \\(]0\\,;\\,e]\\), négative ensuite. Maximum \\(g(e) = \\frac{1}{e}\\).</p>"
+  }
+ ]
+}

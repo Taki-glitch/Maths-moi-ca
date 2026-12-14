@@ -2,96 +2,81 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Suites et récurrence – Terminale</title>
+  <title>Suites et récurrence – Maths-moi-ça</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Suites et récurrence – fiche de révision, exercices corrigés et QCM (Terminale)">
   <link rel="stylesheet" href="../../css/style.css">
   <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="apple-touch-icon" href="../../icones/icone-192.png">
   <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
 </head>
-
-<body>
-
+<body data-niveau="autre">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <header>
-  <h1><span class="emoji" aria-hidden="true">🔁</span> Suites et récurrence</h1>
-  <p>Niveau : Terminale</p>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>Suites et récurrence</h1>
+  <p>Terminale · Fiche de révision</p>
 </header>
-
-
-
 <div id="site-menu" data-root="../../"></div>
-
-
-
-
-<main>
-
-<section class="bloc cours">
-  <div class="definition">
-    Le raisonnement par récurrence prouve une propriété pour tout entier naturel.
-  </div>
-
-  <div class="propriete">
-    On vérifie l’initialisation puis l’hérédité.
-  </div>
-
-  <div class="exemple">
-    Si P(0) vraie et P(n)=>P(n+1), alors P(n) vraie pour tout n.
-  </div>
+<main id="contenu">
+<section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je sais démontrer une propriété par récurrence.</li><li>Je connais les limites de référence et les théorèmes de comparaison et des gendarmes.</li><li>J'utilise le théorème de convergence monotone.</li><li>Je connais la limite de \(q^n\) selon \(q\).</li></ul>
+  <p class="programme-ref">Programme : Programme de l'enseignement de spécialité de mathématiques de terminale générale (BOEN spécial n° 8 du 25 juillet 2019), en vigueur jusqu'en 2026-2027</p>
+  <p class="liens-chapitre"><a class="button-link" href="#exercices">Exercices corrigés</a> <a class="button-link" href="#entrainement">S'entraîner</a> <a class="button-link" href="#qcm">Faire le QCM</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer la fiche</button></p></section>
+<section class="bloc cours" id="cours">
+  <h2>Cours</h2>
+  <div class="propriete"><p class="bloc-titre"><strong>Raisonnement par récurrence</strong></p><p>Si \(P(n_0)\) est vraie (<strong>initialisation</strong>) et si, pour tout \(n \geqslant n_0\), \(P(n)\) vraie entraîne \(P(n + 1)\) vraie (<strong>hérédité</strong>), alors \(P(n)\) est vraie pour tout \(n \geqslant n_0\).</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Suites géométriques</strong></p><p>Si \(q > 1\), \(q^n \to +\infty\) ; si \(-1 < q < 1\), \(q^n \to 0\) ; si \(q = 1\), \(q^n = 1\) ; si \(q \leqslant -1\), pas de limite.</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Comparaison et gendarmes</strong></p><p>Si \(u_n \leqslant v_n\) et \(u_n \to +\infty\), alors \(v_n \to +\infty\). Si \(v_n \leqslant u_n \leqslant w_n\) et \(v_n\), \(w_n\) tendent vers \(\ell\), alors \(u_n \to \ell\).</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Convergence monotone</strong></p><p>Toute suite croissante majorée converge ; toute suite décroissante minorée converge.</p></div>
+  <div class="exemple"><p>\(u_0 = 1\), \(u_{n+1} = \sqrt{u_n + 2}\). Par récurrence, \(0 \leqslant u_n \leqslant u_{n+1} \leqslant 2\) : la suite est croissante majorée, elle converge vers \(\ell\) avec \(\ell = \sqrt{\ell + 2}\), soit \(\ell = 2\).</p></div>
 </section>
+<section class="bloc erreurs"><h2>Erreurs fréquentes</h2><ul><li>Oublier l'initialisation.</li><li>Confondre majorée et convergente vers le majorant.</li></ul></section>
 
-<section class="bloc exercices">
-  <h2><span class="emoji" aria-hidden="true">✏️</span> Exercices</h2>
-  <ol>
-    <li>Écrire un exemple lié au chapitre « Suites et récurrence ».</li>
-    <li>Résoudre un exercice simple de ce chapitre.</li>
+<section class="bloc exercices" id="exercices">
+  <h2>Exercices corrigés</h2>
+  <p class="consigne">Cherche d'abord sur ta feuille, puis vérifie avec le corrigé.</p>
+  <ol class="exos-fiche">
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>Limites de \(u_n = 3 \times 0{,}8^n + 1\) et \(v_n = 2^n - 5\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(u_n \to 1\) ; \(v_n \to +\infty\).</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>Montrer par récurrence que \(1 + 3 + \cdots + (2n - 1)\) \(= n^2\) pour \(n \geqslant 1\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>Initialisation : \(1 = 1^2\). Hérédité : si la somme jusqu'à \(2n - 1\) vaut \(n^2\), en ajoutant \(2n + 1\) on obtient \(n^2 + 2n + 1 = (n + 1)^2\).</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>Limite de \(u_n = \dfrac{\cos n}{n}\) ?</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(-\frac{1}{n} \leqslant u_n \leqslant \frac{1}{n}\) ; gendarmes : \(u_n \to 0\).</p></div></details>
+    </li>
+    <li class="exo exo-rouge">
+      <p class="exo-tete"><span class="exo-parcours">Rouge · je relève le défi</span></p>
+      <p>\(u_0 = 0\), \(u_{n+1} = 0{,}5u_n + 3\). Montrer que \(v_n = u_n - 6\) est géométrique et en déduire la limite de \((u_n)\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(v_{n+1}\) \(= 0{,}5u_n + 3 - 6\) \(= 0{,}5(u_n - 6)\) \(= 0{,}5v_n\). \(v_n = -6 \times 0{,}5^n \to 0\), donc \(u_n \to 6\).</p></div></details>
+    </li>
   </ol>
-
-  <button class="btn" onclick="toggleCorrection()">Voir / cacher le corrigé</button>
-
-  <div id="correction" class="correction hidden">
-    <ol>
-      <li>Réponse possible : Si P(0) vraie et P(n)=>P(n+1), alors P(n) vraie pour tout n.</li>
-      <li>Utiliser la propriété : On vérifie l’initialisation puis l’hérédité.</li>
-    </ol>
-  </div>
 </section>
-
-<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->
+<section class="bloc entrainement" id="entrainement">
+  <h2>S'entraîner : exercices autocorrigés</h2>
+  <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois.</p>
+  <div class="auto" data-generateurs="1re/suite"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
+</section>
 <section class="bloc quiz-bloc" id="qcm">
   <h2>Tester ma compréhension : QCM</h2>
   <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
   <div class="quiz" data-qcm="fiche-terminale-suites"><script type="application/json" class="quiz-data">[{"q":"Une suite croissante et majorée est :","bonne":"convergente","pieges":[["divergente vers \\(+\\infty\\)","Elle est majorée : elle ne peut pas dépasser le majorant."],["constante","Elle peut augmenter tout en restant sous le majorant."],["on ne peut rien dire","C'est le théorème de convergence monotone."]],"explication":"Théorème de convergence monotone : croissante et majorée \\(\\Rightarrow\\) convergente."},{"q":"Que vaut \\(\\displaystyle\\lim_{n \\to +\\infty} 0{,}5^n\\) ?","bonne":"0","pieges":[["0,5","On multiplie par 0,5 à chaque fois : les termes deviennent minuscules."],["\\(+\\infty\\)","\\(q^n \\to +\\infty\\) seulement si \\(q > 1\\)."],["1","\\(0{,}5^{10} \\approx 0{,}001\\)."]],"explication":"Si \\(-1 \u003c q \u003c 1\\), \\(\\lim q^n = 0\\)."},{"q":"Si \\(u_n \\leqslant v_n \\leqslant w_n\\) et si \\((u_n)\\) et \\((w_n)\\) tendent vers 4, alors :","bonne":"\\((v_n)\\) tend vers 4","pieges":[["\\((v_n)\\) tend vers 8","On n'additionne pas les limites ici."],["\\((v_n)\\) diverge","\\((v_n)\\) est coincée entre deux suites qui tendent vers 4."],["\\((v_n)\\) est constante égale à 4","Elle tend vers 4 sans forcément être égale à 4."]],"explication":"Théorème des gendarmes : \\(\\lim v_n = 4\\)."},{"q":"On veut démontrer par récurrence que \\(P(n)\\) est vraie pour tout \\(n \\geqslant 0\\). L'hérédité consiste à prouver :","bonne":"si \\(P(n)\\) est vraie, alors \\(P(n+1)\\) est vraie","pieges":[["\\(P(0)\\) est vraie","C'est l'initialisation."],["\\(P(n+1)\\) est vraie pour tout \\(n\\)","On suppose \\(P(n)\\) vraie pour en déduire \\(P(n+1)\\)."],["\\(P(n)\\) est vraie pour \\(n = 1, 2, 3\\)","Vérifier quelques cas ne démontre rien pour tout \\(n\\)."]],"explication":"Initialisation (\\(P(0)\\)) + hérédité (\\(P(n) \\Rightarrow P(n+1)\\)) : \\(P(n)\\) est vraie pour tout \\(n\\)."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
-<!-- qcm-fiche:fin -->
-
-<section class="bloc flashcards">
-  <h2><span class="emoji" aria-hidden="true">🗂</span> Flashcards – Suites et récurrence</h2>
-
-  <div class="flashcard">
-    <p>Définition clé</p>
-    <div class="reponse">Le raisonnement par récurrence prouve une propriété pour tout entier naturel.</div>
-  </div>
-
-  <div class="flashcard">
-    <p>Propriété à retenir</p>
-    <div class="reponse">On vérifie l’initialisation puis l’hérédité.</div>
-  </div>
-</section>
-
 </main>
-
 <footer>
   <p>© 2026 – Maths-moi-ça</p>
 </footer>
-
-<script src="../../js/progression.js"></script>
-<script src="../../js/qcm-flashcards.js"></script>
-<script>
-function toggleCorrection(){document.getElementById("correction").classList.toggle("hidden");}
-</script>
-
-<script src="../../js/qcm.js"></script>
+<script src="../../js/menu-data.js"></script>
 <script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+<script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

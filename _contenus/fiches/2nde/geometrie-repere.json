@@ -1,0 +1,67 @@
+{
+ "objectifs": [
+  "Je sais calculer les coordonnées d'un milieu et une distance dans un repère orthonormé.",
+  "Je sais déterminer l'équation réduite d'une droite et son coefficient directeur.",
+  "Je sais reconnaître des droites parallèles et résoudre un système de deux équations."
+ ],
+ "cours": [
+  {
+   "type": "propriete",
+   "html": "<p>Milieu de \\([AB]\\) : \\(\\left(\\dfrac{x_A + x_B}{2}\\,;\\,\\dfrac{y_A + y_B}{2}\\right)\\). Dans un repère orthonormé, \\(AB = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}\\).</p>",
+   "titre": "Milieu et distance"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Une droite non parallèle à l'axe des ordonnées a une équation \\(y = mx + p\\) : \\(m\\) est le <strong>coefficient directeur</strong>, \\(p\\) l'<strong>ordonnée à l'origine</strong>. Une droite parallèle à l'axe des ordonnées a une équation \\(x = c\\).</p>",
+   "titre": "Équation réduite"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Si \\(A\\) et \\(B\\) sont sur la droite (avec \\(x_A \\neq x_B\\)) : \\(m = \\dfrac{y_B - y_A}{x_B - x_A}\\).</p>",
+   "titre": "Coefficient directeur"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Deux droites \\(y = mx + p\\) et \\(y = m'x + p'\\) sont parallèles si et seulement si \\(m = m'\\).</p>"
+  },
+  {
+   "type": "methode",
+   "html": "<p>Le point d'intersection de deux droites sécantes est la solution du système formé par leurs deux équations (par substitution ou par combinaison).</p>",
+   "titre": "Intersection de deux droites"
+  }
+ ],
+ "erreurs": [
+  "Inverser le quotient : \\(m = \\frac{\\Delta y}{\\Delta x}\\), pas \\(\\frac{\\Delta x}{\\Delta y}\\).",
+  "Oublier la racine carrée dans la distance."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>\\(A(-1\\,;\\,4)\\), \\(B(3\\,;\\,-2)\\). Milieu \\(I\\) de \\([AB]\\) et longueur \\(AB\\) ?</p>",
+   "corrige": "<p>\\(I(1\\,;\\,1)\\) ; \\(AB = \\sqrt{16 + 36} = \\sqrt{52} = 2\\sqrt{13}\\).</p>"
+  },
+  {
+   "parcours": "vert",
+   "enonce": "<p>Équation réduite de la droite passant par \\(A(1\\,;\\,3)\\) et \\(B(3\\,;\\,7)\\) ?</p>",
+   "corrige": "<p>\\(m = \\frac{4}{2} = 2\\) ; \\(3 = 2 \\times 1 + p\\), \\(p = 1\\) : \\(y = 2x + 1\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Les droites \\(y = 3x - 1\\) et \\(6x - 2y + 5 = 0\\) sont-elles parallèles ?</p>",
+   "corrige": "<p>La seconde s'écrit \\(y = 3x + 2{,}5\\) : même coefficient directeur 3, elles sont parallèles (et distinctes).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Résoudre le système \\(\\begin{cases} x + y = 7 \\\\ 2x - y = 2 \\end{cases}\\).</p>",
+   "corrige": "<p>En additionnant : \\(3x = 9\\), \\(x = 3\\), puis \\(y = 4\\). Solution \\((3\\,;\\,4)\\).</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>\\(A(0\\,;\\,0)\\), \\(B(4\\,;\\,2)\\), \\(C(1\\,;\\,3)\\). Montrer que le triangle \\(ABC\\) est rectangle.</p>",
+   "corrige": "<p>\\(AB^2 = 20\\), \\(AC^2 = 10\\), \\(BC^2 = 9 + 1 = 10\\). \\(AC^2 + BC^2 = 20 = AB^2\\) : rectangle en \\(C\\) (et isocèle).</p>"
+  }
+ ],
+ "entrainement": [
+  "1re/affine"
+ ]
+}

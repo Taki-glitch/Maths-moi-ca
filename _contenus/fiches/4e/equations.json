@@ -1,0 +1,67 @@
+{
+ "objectifs": [
+  "Je sais vérifier si un nombre est solution d'une équation.",
+  "Je sais résoudre une équation du premier degré \\(ax + b = cx + d\\).",
+  "Je sais mettre un problème en équation."
+ ],
+ "cours": [
+  {
+   "type": "definition",
+   "html": "<p>Une <strong>équation</strong> est une égalité qui contient une inconnue. Une <strong>solution</strong> est une valeur de l'inconnue qui rend l'égalité vraie.</p><p>Exemple : 4 est solution de \\(2x + 1 = 9\\) car \\(2 \\times 4 + 1 = 9\\).</p>"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>On obtient une équation qui a les mêmes solutions si l'on :</p><ul><li>ajoute ou soustrait le même nombre aux deux membres ;</li><li>multiplie ou divise les deux membres par le même nombre <strong>non nul</strong>.</li></ul>",
+   "titre": "Règles de transformation"
+  },
+  {
+   "type": "methode",
+   "html": "<ol><li>Regrouper les termes en \\(x\\) dans un membre, les nombres dans l'autre.</li><li>Réduire.</li><li>Diviser par le coefficient de \\(x\\).</li><li>Vérifier.</li></ol>",
+   "titre": "Résoudre une équation"
+  },
+  {
+   "type": "exemple",
+   "html": "<p>\\(5x - 3 = 2x + 9\\) ; \\(5x - 2x = 9 + 3\\) ; \\(3x = 12\\) ; \\(x = 4\\). Vérification : \\(5 \\times 4 - 3 = 17\\) et \\(2 \\times 4 + 9 = 17\\).</p>"
+  },
+  {
+   "type": "methode",
+   "html": "<ol><li>Choisir l'inconnue et l'écrire (« soit \\(x\\) le prix… »).</li><li>Traduire l'énoncé par une équation.</li><li>Résoudre.</li><li>Répondre par une phrase et vérifier que la réponse a du sens.</li></ol>",
+   "titre": "Mettre un problème en équation"
+  }
+ ],
+ "erreurs": [
+  "Changer de membre sans changer le signe : \\(x + 5 = 8\\) donne \\(x = 8 - 5\\), pas \\(8 + 5\\).",
+  "Diviser seulement un des deux membres.",
+  "Oublier la phrase de réponse dans un problème."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>Le nombre 3 est-il solution de \\(4x - 5 = 2x + 1\\) ?</p>",
+   "corrige": "<p>\\(4 \\times 3 - 5 = 7\\) et \\(2 \\times 3 + 1 = 7\\) : oui.</p>"
+  },
+  {
+   "parcours": "vert",
+   "enonce": "<p>Résoudre \\(x + 7 = 2\\) puis \\(3x = -12\\).</p>",
+   "corrige": "<p>\\(x = 2 - 7 = -5\\) ; \\(x = -12 \\div 3 = -4\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Résoudre \\(7x - 4 = 3x + 10\\).</p>",
+   "corrige": "<p>\\(4x = 14\\), donc \\(x = 3{,}5\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Résoudre \\(2(x - 3) = 5x + 9\\).</p>",
+   "corrige": "<p>\\(2x - 6 = 5x + 9\\), \\(-3x = 15\\), \\(x = -5\\).</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>Léa a 3 fois l'âge de son frère. Dans 10 ans, elle n'aura plus que 2 fois son âge. Quel âge ont-ils ?</p>",
+   "corrige": "<p>Soit \\(x\\) l'âge du frère. \\(3x + 10 = 2(x + 10)\\), donc \\(3x + 10 = 2x + 20\\), \\(x = 10\\). Le frère a 10 ans et Léa 30 ans. Vérification : dans 10 ans, 40 = 2 × 20.</p>"
+  }
+ ],
+ "entrainement": [
+  "3e/equation"
+ ]
+}

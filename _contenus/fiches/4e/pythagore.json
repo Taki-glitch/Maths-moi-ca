@@ -1,0 +1,71 @@
+{
+ "objectifs": [
+  "Je sais repérer l'hypoténuse d'un triangle rectangle.",
+  "Je sais calculer une longueur avec le théorème de Pythagore.",
+  "Je sais démontrer qu'un triangle est rectangle ou ne l'est pas."
+ ],
+ "cours": [
+  {
+   "type": "definition",
+   "html": "<p>Dans un triangle rectangle, l'<strong>hypoténuse</strong> est le côté opposé à l'angle droit. C'est le plus long côté.</p>"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Si le triangle \\(ABC\\) est rectangle en \\(A\\), alors \\(BC^2 = AB^2 + AC^2\\).</p>",
+   "titre": "Théorème de Pythagore"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Dans un triangle \\(ABC\\) dont \\([BC]\\) est le plus long côté : si \\(BC^2 = AB^2 + AC^2\\), alors le triangle est rectangle en \\(A\\). Si \\(BC^2 \\neq AB^2 + AC^2\\), il n'est pas rectangle.</p>",
+   "titre": "Réciproque et contraposée"
+  },
+  {
+   "type": "exemple",
+   "html": "<p>\\(ABC\\) rectangle en \\(A\\), \\(AB = 6\\) cm, \\(AC = 8\\) cm. \\(BC^2 = 36 + 64 = 100\\), donc \\(BC = \\sqrt{100} = 10\\) cm.</p>"
+  },
+  {
+   "type": "methode",
+   "html": "<ol><li>Citer le triangle rectangle et l'angle droit.</li><li>Écrire l'égalité de Pythagore avec les bonnes lettres.</li><li>Remplacer et calculer.</li><li>Prendre la racine carrée (valeur exacte, puis arrondie si demandé).</li></ol>",
+   "titre": "Rédiger"
+  },
+  {
+   "type": "remarque",
+   "html": "<p>Pour un côté de l'angle droit, on soustrait : \\(AB^2 = BC^2 - AC^2\\).</p>"
+  }
+ ],
+ "erreurs": [
+  "Additionner les longueurs au lieu de leurs carrés.",
+  "Utiliser la réciproque sans prendre le plus long côté.",
+  "Oublier la racine carrée à la fin."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>\\(EFG\\) est rectangle en \\(E\\), \\(EF = 5\\) cm, \\(EG = 12\\) cm. Calculer \\(FG\\).</p>",
+   "corrige": "<p>\\(FG^2 = 25 + 144 = 169\\), donc \\(FG = 13\\) cm.</p>"
+  },
+  {
+   "parcours": "vert",
+   "enonce": "<p>\\(RST\\) est rectangle en \\(R\\), \\(ST = 10\\) cm, \\(RS = 6\\) cm. Calculer \\(RT\\).</p>",
+   "corrige": "<p>\\(RT^2 = 100 - 36 = 64\\), donc \\(RT = 8\\) cm.</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Un triangle a des côtés de 9 cm, 12 cm et 15 cm. Est-il rectangle ?</p>",
+   "corrige": "<p>Plus grand côté : 15. \\(15^2 = 225\\) et \\(9^2 + 12^2 = 81 + 144 = 225\\). D'après la réciproque du théorème de Pythagore, le triangle est rectangle.</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Un triangle a des côtés de 6 cm, 7 cm et 9 cm. Est-il rectangle ?</p>",
+   "corrige": "<p>\\(9^2 = 81\\) et \\(6^2 + 7^2 = 85\\). \\(81 \\neq 85\\) : le triangle n'est pas rectangle.</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>Une télévision « 50 pouces » a une diagonale de 127 cm et une largeur de 111 cm. Quelle est sa hauteur, arrondie au cm ?</p>",
+   "corrige": "<p>\\(h^2 = 127^2 - 111^2 = 16\\,129 - 12\\,321 = 3\\,808\\), donc \\(h = \\sqrt{3\\,808} \\approx 62\\) cm.</p>"
+  }
+ ],
+ "entrainement": [
+  "3e/pythagore"
+ ]
+}

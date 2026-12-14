@@ -1,0 +1,54 @@
+{
+ "objectifs": [
+  "Je sais justifier qu'une fonction est continue.",
+  "J'applique le théorème des valeurs intermédiaires et son corollaire (stricte monotonie).",
+  "Je sais encadrer une solution par balayage ou dichotomie.",
+  "J'étudie une suite \\(u_{n+1} = f(u_n)\\) avec \\(f\\) continue."
+ ],
+ "cours": [
+  {
+   "type": "definition",
+   "html": "<p>\\(f\\) est <strong>continue</strong> en \\(a\\) si \\(\\lim_{x \\to a} f(x) = f(a)\\). Les fonctions usuelles (polynômes, rationnelles, racine, exponentielle, logarithme) et leurs sommes, produits, quotients, composées sont continues sur leur ensemble de définition. Toute fonction dérivable est continue.</p>"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Si \\(f\\) est continue sur \\([a\\,;\\,b]\\), pour tout \\(k\\) entre \\(f(a)\\) et \\(f(b)\\), l'équation \\(f(x) = k\\) a au moins une solution dans \\([a\\,;\\,b]\\).</p>",
+   "titre": "Théorème des valeurs intermédiaires"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Si de plus \\(f\\) est strictement monotone sur \\([a\\,;\\,b]\\), cette solution est unique.</p>",
+   "titre": "Corollaire"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Si \\(u_{n+1} = f(u_n)\\), \\((u_n)\\) converge vers \\(\\ell\\) et \\(f\\) est continue en \\(\\ell\\), alors \\(f(\\ell) = \\ell\\).</p>",
+   "titre": "Suites et continuité"
+  },
+  {
+   "type": "exemple",
+   "html": "<p>\\(f(x) = x^3 + x - 1\\) est continue et strictement croissante sur \\([0\\,;\\,1]\\), \\(f(0) = -1 < 0 < f(1) = 1\\) : \\(f(x) = 0\\) a une unique solution \\(\\alpha\\). Par balayage : \\(0{,}68 < \\alpha < 0{,}69\\).</p>"
+  }
+ ],
+ "erreurs": [
+  "Appliquer le TVI sans vérifier la continuité.",
+  "Conclure à l'unicité sans la stricte monotonie."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>Montrer que \\(x^3 - 3x + 1 = 0\\) a au moins une solution dans \\([0\\,;\\,1]\\).</p>",
+   "corrige": "<p>\\(f\\) polynôme, donc continue ; \\(f(0) = 1 > 0\\), \\(f(1) = -1 < 0\\) : TVI.</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>\\(g(x) = e^x + x\\). Montrer que \\(g(x) = 0\\) a une unique solution sur \\(\\mathbb{R}\\).</p>",
+   "corrige": "<p>\\(g\\) est continue, \\(g'(x) = e^x + 1 > 0\\) : strictement croissante. \\(\\lim_{-\\infty} g = -\\infty\\), \\(\\lim_{+\\infty} g = +\\infty\\) : unique solution (environ \\(-0{,}567\\)).</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>\\(u_0 = 1\\), \\(u_{n+1} = \\dfrac{u_n + 4}{2}\\). On admet que \\((u_n)\\) converge. Trouver sa limite.</p>",
+   "corrige": "<p>\\(f(x) = \\frac{x + 4}{2}\\) est continue ; \\(\\ell = \\frac{\\ell + 4}{2}\\) donne \\(\\ell = 4\\).</p>"
+  }
+ ]
+}

@@ -2,94 +2,82 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Vecteurs – Seconde</title>
+  <title>Vecteurs – Maths-moi-ça</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vecteurs – fiche de révision, exercices corrigés et QCM (2nde)">
   <link rel="stylesheet" href="../../css/style.css">
   <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="apple-touch-icon" href="../../icones/icone-192.png">
   <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
 </head>
-
-<body>
-
+<body data-niveau="autre">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <header>
-  <h1><span class="emoji" aria-hidden="true">➡️</span> Vecteurs</h1>
-  <p>Niveau : Seconde</p>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>Vecteurs</h1>
+  <p>2nde · Fiche de révision</p>
 </header>
-
 <div id="site-menu" data-root="../../"></div>
-
-
-
-
-<main>
-
-<section class="bloc cours">
-  <div class="definition">
-    Un vecteur est défini par une direction, un sens et une norme.
-  </div>
-
-  <div class="propriete">
-    Deux vecteurs sont égaux s’ils ont même direction, même sens et même norme.
-  </div>
-
-  <div class="exemple">
-    AB et CD peuvent représenter le même vecteur.
-  </div>
+<main id="contenu">
+<section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je sais lire et calculer les coordonnées d'un vecteur.</li><li>Je sais additionner des vecteurs (relation de Chasles) et multiplier un vecteur par un réel.</li><li>Je sais utiliser la colinéarité (déterminant) pour montrer un parallélisme ou un alignement.</li><li>J'utilise les vecteurs pour modéliser un déplacement ou une force.</li></ul>
+  <p class="programme-ref">Programme : Programme de mathématiques de seconde générale et technologique (BOEN n° 14 du 2 avril 2026)</p>
+  <p class="liens-chapitre"><a class="button-link" href="#exercices">Exercices corrigés</a> <a class="button-link" href="#qcm">Faire le QCM</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer la fiche</button></p></section>
+<section class="bloc cours" id="cours">
+  <h2>Cours</h2>
+  <div class="definition"><p>La translation qui transforme \(A\) en \(B\) est associée au <strong>vecteur</strong> \(\overrightarrow{AB}\) : une direction, un sens, une norme (longueur \(AB\)). Dans un repère, \(\overrightarrow{AB}\begin{pmatrix} x_B - x_A \\ y_B - y_A \end{pmatrix}\).</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Relation de Chasles</strong></p><p>\(\overrightarrow{AB} + \overrightarrow{BC}\) \(= \overrightarrow{AC}\). En coordonnées, on additionne les coordonnées. \(k\vec{u}\) a pour coordonnées \(\begin{pmatrix} kx \\ ky \end{pmatrix}\).</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Parallélogramme</strong></p><p>\(\overrightarrow{AB}\) \(= \overrightarrow{DC}\) si et seulement si \(ABCD\) est un parallélogramme (éventuellement aplati).</p></div>
+  <div class="definition"><p class="bloc-titre"><strong>Colinéarité</strong></p><p>\(\vec{u}\begin{pmatrix} x \\ y \end{pmatrix}\) et \(\vec{v}\begin{pmatrix} x' \\ y' \end{pmatrix}\) sont <strong>colinéaires</strong> si et seulement si \(\det(\vec{u}, \vec{v})\) \(= xy' - yx'\) \(= 0\).</p></div>
+  <div class="propriete"><p>\((AB) \parallel (CD)\) si et seulement si \(\overrightarrow{AB}\) et \(\overrightarrow{CD}\) sont colinéaires. \(A\), \(B\), \(C\) sont alignés si et seulement si \(\overrightarrow{AB}\) et \(\overrightarrow{AC}\) sont colinéaires.</p></div>
+  <div class="exemple"><p>En physique, deux forces \(\vec{F_1}\) et \(\vec{F_2}\) appliquées au même point ont pour effet commun la force \(\vec{F_1} + \vec{F_2}\).</p></div>
 </section>
+<section class="bloc erreurs"><h2>Erreurs fréquentes</h2><ul><li>Calculer \(x_A - x_B\) au lieu de \(x_B - x_A\).</li><li>Écrire \(\overrightarrow{AB}\) \(= \overrightarrow{CD}\) pour \(ABCD\) parallélogramme : c'est \(\overrightarrow{AB}\) \(= \overrightarrow{DC}\).</li></ul></section>
 
-<section class="bloc exercices">
-  <h2><span class="emoji" aria-hidden="true">✏️</span> Exercices</h2>
-  <ol>
-    <li>Écrire un exemple lié au chapitre « Vecteurs ».</li>
-    <li>Résoudre un exercice simple de ce chapitre.</li>
+<section class="bloc exercices" id="exercices">
+  <h2>Exercices corrigés</h2>
+  <p class="consigne">Cherche d'abord sur ta feuille, puis vérifie avec le corrigé.</p>
+  <ol class="exos-fiche">
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>\(A(1\,;\,-2)\), \(B(4\,;\,3)\). Coordonnées de \(\overrightarrow{AB}\) ?</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(\begin{pmatrix} 3 \\ 5 \end{pmatrix}\).</p></div></details>
+    </li>
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>Simplifier \(\overrightarrow{AB} + \overrightarrow{CA}\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(\overrightarrow{CA} + \overrightarrow{AB}\) \(= \overrightarrow{CB}\).</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>\(\vec{u}\begin{pmatrix} 2 \\ -3 \end{pmatrix}\), \(\vec{v}\begin{pmatrix} -4 \\ 6 \end{pmatrix}\). Sont-ils colinéaires ?</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(\det\) \(= 2 \times 6 - (-3)(-4)\) \(= 12 - 12\) \(= 0\) : oui (\(\vec{v} = -2\vec{u}\)).</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>\(A(0\,;\,1)\), \(B(2\,;\,4)\), \(C(6\,;\,10)\). Sont-ils alignés ?</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(\overrightarrow{AB}\begin{pmatrix} 2 \\ 3 \end{pmatrix}\), \(\overrightarrow{AC}\begin{pmatrix} 6 \\ 9 \end{pmatrix}\) ; \(\det = 18 - 18 = 0\) : alignés.</p></div></details>
+    </li>
+    <li class="exo exo-rouge">
+      <p class="exo-tete"><span class="exo-parcours">Rouge · je relève le défi</span></p>
+      <p>\(A(1\,;\,1)\), \(B(5\,;\,2)\), \(C(6\,;\,5)\). Trouver \(D\) tel que \(ABCD\) soit un parallélogramme.</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(\overrightarrow{AB}\) \(= \overrightarrow{DC}\) : \(\begin{pmatrix} 4 \\ 1 \end{pmatrix} = \begin{pmatrix} 6 - x \\ 5 - y \end{pmatrix}\), donc \(D(2\,;\,4)\).</p></div></details>
+    </li>
   </ol>
-
-  <button class="btn" onclick="toggleCorrection()">Voir / cacher le corrigé</button>
-
-  <div id="correction" class="correction hidden">
-    <ol>
-      <li>Réponse possible : AB et CD peuvent représenter le même vecteur.</li>
-      <li>Utiliser la propriété : Deux vecteurs sont égaux s’ils ont même direction, même sens et même norme.</li>
-    </ol>
-  </div>
 </section>
 
-<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->
 <section class="bloc quiz-bloc" id="qcm">
   <h2>Tester ma compréhension : QCM</h2>
   <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
   <div class="quiz" data-qcm="fiche-2nde-vecteurs"><script type="application/json" class="quiz-data">[{"q":"Avec \\(A(1\\,;\\,2)\\) et \\(B(4\\,;\\,-1)\\), quelles sont les coordonnées de \\(\\overrightarrow{AB}\\) ?","bonne":"\\((3\\,;\\,-3)\\)","pieges":[["\\((-3\\,;\\,3)\\)","C'est \\(\\overrightarrow{BA}\\) : on fait \\(x_B - x_A\\)."],["\\((5\\,;\\,1)\\)","On soustrait les coordonnées, on ne les additionne pas."],["\\((2{,}5\\,;\\,0{,}5)\\)","Ce sont les coordonnées du milieu."]],"explication":"\\(\\overrightarrow{AB}(x_B - x_A\\,;\\,y_B - y_A)\\) \\(= (3\\,;\\,-3)\\)."},{"q":"D'après la relation de Chasles, \\(\\overrightarrow{AB} + \\overrightarrow{BC}\\) \\(=\\)","bonne":"\\(\\overrightarrow{AC}\\)","pieges":[["\\(\\overrightarrow{CA}\\)","Le sens compte : on va de \\(A\\) à \\(C\\)."],["\\(\\overrightarrow{BB}\\)","On « enchaîne » les vecteurs : l'extrémité du premier est l'origine du second."],["\\(\\overrightarrow{0}\\)","Ce serait vrai pour \\(\\overrightarrow{AB} + \\overrightarrow{BA}\\)."]],"explication":"\\(\\overrightarrow{AB} + \\overrightarrow{BC}\\) \\(= \\overrightarrow{AC}\\)."},{"q":"Les vecteurs \\(\\vec{u}(2\\,;\\,3)\\) et \\(\\vec{v}(6\\,;\\,9)\\) sont :","bonne":"colinéaires","pieges":[["orthogonaux","\\(\\vec{v} = 3\\vec{u}\\) : ils ont la même direction."],["égaux","Ils ont la même direction mais pas la même longueur."],["ni l'un ni l'autre","\\(\\det\\) \\(= 2 \\times 9 - 3 \\times 6\\) \\(= 0\\)."]],"explication":"\\(\\det(\\vec{u}, \\vec{v})\\) \\(= 2 \\times 9 - 3 \\times 6\\) \\(= 0\\) : ils sont colinéaires (\\(\\vec{v} = 3\\vec{u}\\))."},{"q":"\\(ABDC\\) est un parallélogramme équivaut à :","bonne":"\\(\\overrightarrow{AB}\\) \\(= \\overrightarrow{CD}\\)","pieges":[["\\(\\overrightarrow{AB}\\) \\(= \\overrightarrow{DC}\\)","Attention à l'ordre des lettres : dans \\(ABDC\\), on va de \\(A\\) à \\(B\\) et de \\(C\\) à \\(D\\)."],["\\(AB = CD\\)","Les longueurs égales ne suffisent pas, il faut aussi même direction et même sens."],["\\(\\overrightarrow{AB}\\) \\(= \\overrightarrow{BD}\\)","Cela signifierait que \\(B\\) est le milieu de \\([AD]\\)."]],"explication":"\\(ABDC\\) parallélogramme \\(\\iff \\overrightarrow{AB}\\) \\(= \\overrightarrow{CD}\\)."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
-<!-- qcm-fiche:fin -->
-
-<section class="bloc flashcards">
-  <h2><span class="emoji" aria-hidden="true">🗂</span> Flashcards – Vecteurs</h2>
-
-  <div class="flashcard">
-    <p>Définition clé</p>
-    <div class="reponse">Un vecteur est défini par une direction, un sens et une norme.</div>
-  </div>
-
-  <div class="flashcard">
-    <p>Propriété à retenir</p>
-    <div class="reponse">Deux vecteurs sont égaux s’ils ont même direction, même sens et même norme.</div>
-  </div>
-</section>
-
 </main>
-
 <footer>
   <p>© 2026 – Maths-moi-ça</p>
 </footer>
-
-<script src="../../js/progression.js"></script>
-<script src="../../js/qcm-flashcards.js"></script>
-<script>
-function toggleCorrection(){document.getElementById("correction").classList.toggle("hidden");}
-</script>
-
-<script src="../../js/qcm.js"></script>
+<script src="../../js/menu-data.js"></script>
 <script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

@@ -1,0 +1,74 @@
+{
+ "objectifs": [
+  "Je sais produire et utiliser une expression littérale.",
+  "Je sais réduire une expression.",
+  "Je sais développer avec la simple distributivité \\(k(a + b)\\) et la double distributivité \\((a + b)(c + d)\\).",
+  "Je sais factoriser par un facteur commun simple.",
+  "Je sais tester une égalité en remplaçant la lettre par un nombre."
+ ],
+ "cours": [
+  {
+   "type": "definition",
+   "html": "<p>Une <strong>expression littérale</strong> contient une ou plusieurs lettres qui désignent des nombres. Par exemple, le périmètre d'un carré de côté \\(c\\) est \\(4c\\).</p><p>On peut supprimer le signe \\(\\times\\) devant une lettre ou une parenthèse : \\(3 \\times x = 3x\\), \\(a \\times b = ab\\), \\(2 \\times (x + 1) = 2(x + 1)\\).</p>"
+  },
+  {
+   "type": "propriete",
+   "html": "<p><strong>Réduire</strong>, c'est regrouper les termes de même nature : \\(5x + 3 - 2x + 4 = 3x + 7\\) et \\(x \\times x = x^2\\).</p>",
+   "titre": "Réduire une expression"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Pour tous nombres \\(k\\), \\(a\\), \\(b\\) : \\(k(a + b) = ka + kb\\) et \\(k(a - b) = ka - kb\\).</p><p>Pour tous nombres \\(a\\), \\(b\\), \\(c\\), \\(d\\) : \\((a + b)(c + d) = ac + ad + bc + bd\\).</p>",
+   "titre": "Distributivité"
+  },
+  {
+   "type": "exemple",
+   "html": "<p>\\(3(2x - 5) = 6x - 15\\).</p><p>\\((x + 2)(x - 3) = x^2 - 3x + 2x - 6 = x^2 - x - 6\\).</p>"
+  },
+  {
+   "type": "methode",
+   "html": "<p><strong>Factoriser</strong>, c'est transformer une somme en produit. On repère un facteur commun : \\(6x + 9 = 3 \\times 2x + 3 \\times 3 = 3(2x + 3)\\).</p>"
+  },
+  {
+   "type": "remarque",
+   "html": "<p>Un signe moins devant une parenthèse change tous les signes à l'intérieur : \\(-(x - 4) = -x + 4\\).</p>"
+  }
+ ],
+ "erreurs": [
+  "Écrire \\(2x + 3x = 5x^2\\) : on additionne des \\(x\\), on obtient \\(5x\\).",
+  "Oublier un produit dans la double distributivité : il y a toujours 4 produits.",
+  "Écrire \\(x \\times x = 2x\\) au lieu de \\(x^2\\).",
+  "Oublier de distribuer le facteur au deuxième terme : \\(3(x + 2) \\neq 3x + 2\\)."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>Réduire \\(A = 4x + 7 - x + 2\\) et \\(B = 3x \\times 2x\\).</p>",
+   "corrige": "<p>\\(A = 3x + 9\\) et \\(B = 6x^2\\).</p>"
+  },
+  {
+   "parcours": "vert",
+   "enonce": "<p>Développer \\(C = 5(2x - 3)\\) et \\(D = -2(x + 4)\\).</p>",
+   "corrige": "<p>\\(C = 10x - 15\\) et \\(D = -2x - 8\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Développer et réduire \\(E = (x + 3)(2x - 1)\\).</p>",
+   "corrige": "<p>\\(E = 2x^2 - x + 6x - 3 = 2x^2 + 5x - 3\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Factoriser \\(F = 12x - 8\\) et \\(G = x^2 + 5x\\).</p>",
+   "corrige": "<p>\\(F = 4(3x - 2)\\) et \\(G = x(x + 5)\\).</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>Un rectangle a pour longueur \\(x + 5\\) et pour largeur \\(x\\). Exprimer son aire et son périmètre en fonction de \\(x\\), sous forme développée et réduite. Calculer l'aire pour \\(x = 3\\).</p>",
+   "corrige": "<p>Aire : \\(x(x + 5) = x^2 + 5x\\). Périmètre : \\(2(x + 5) + 2x = 4x + 10\\). Pour \\(x = 3\\) : aire \\(= 9 + 15 = 24\\).</p>"
+  }
+ ],
+ "entrainement": [
+  "5e/distributivite",
+  "3e/developper"
+ ]
+}

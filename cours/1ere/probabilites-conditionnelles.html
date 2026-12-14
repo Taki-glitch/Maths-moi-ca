@@ -2,94 +2,76 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Probabilités conditionnelles – Première</title>
+  <title>Probabilités conditionnelles – Maths-moi-ça</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Probabilités conditionnelles – fiche de révision, exercices corrigés et QCM (1ère spécialité)">
   <link rel="stylesheet" href="../../css/style.css">
   <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="apple-touch-icon" href="../../icones/icone-192.png">
   <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
 </head>
-
-<body>
-
+<body data-niveau="autre">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <header>
-  <h1><span class="emoji" aria-hidden="true">🎲</span> Probabilités conditionnelles</h1>
-  <p>Niveau : Première</p>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>Probabilités conditionnelles</h1>
+  <p>1ère spécialité · Fiche de révision</p>
 </header>
-
 <div id="site-menu" data-root="../../"></div>
-
-
-
-
-<main>
-
-<section class="bloc cours">
-  <div class="definition">
-    $P(A\mid B)$ est la probabilité de $A$ sachant $B$.
-  </div>
-
-  <div class="propriete">
-    $$P(A\cap B)=P(B)\times P(A\mid B).$$
-  </div>
-
-  <div class="exemple">
-    Si $P(B)=0{,}4$ et $P(A\mid B)=0{,}5$ alors $P(A\cap B)=0{,}2$.
-  </div>
+<main id="contenu">
+<section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je sais calculer et interpréter \(P_A(B)\), et ne pas la confondre avec \(P_B(A)\).</li><li>Je sais construire et utiliser un arbre pondéré.</li><li>J'utilise la formule des probabilités totales dans des cas simples.</li><li>Je sais reconnaître deux événements indépendants.</li></ul>
+  <p class="programme-ref">Programme : Programme de l'enseignement de spécialité de mathématiques de 1re générale (BOEN n° 14 du 2 avril 2026)</p>
+  <p class="liens-chapitre"><a class="button-link" href="#exercices">Exercices corrigés</a> <a class="button-link" href="#qcm">Faire le QCM</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer la fiche</button></p></section>
+<section class="bloc cours" id="cours">
+  <h2>Cours</h2>
+  <div class="definition"><p>Si \(P(A) \neq 0\) : \(P_A(B)\) \(= \dfrac{P(A \cap B)}{P(A)}\), donc \(P(A \cap B)\) \(= P(A) \times P_A(B)\).</p></div>
+  <div class="methode"><p class="bloc-titre"><strong>Arbre pondéré</strong></p><p>Sur un arbre : la somme des probabilités issues d'un même nœud vaut 1 ; la probabilité d'un chemin est le produit des probabilités de ses branches.</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Probabilités totales</strong></p><p>Si \(A\) et \(\overline{A}\) partagent l'univers : \(P(B)\) \(= P(A \cap B) + P(\overline{A} \cap B)\).</p></div>
+  <div class="definition"><p class="bloc-titre"><strong>Indépendance</strong></p><p>\(A\) et \(B\) sont <strong>indépendants</strong> si \(P(A \cap B)\) \(= P(A) \times P(B)\), c'est-à-dire \(P_A(B) = P(B)\) quand \(P(A) \neq 0\).</p></div>
+  <div class="exemple"><p>Test : 2 % des personnes sont malades ; le test est positif pour 95 % des malades et 3 % des non-malades. \(P(T)\) \(= 0{,}02 \times 0{,}95 + 0{,}98 \times 0{,}03\) \(= 0{,}0484\). \(P_T(M)\) \(= \frac{0{,}019}{0{,}0484}\) \(\approx 0{,}39\).</p></div>
 </section>
+<section class="bloc erreurs"><h2>Erreurs fréquentes</h2><ul><li>Confondre « incompatibles » (\(A \cap B = \varnothing\)) et « indépendants ».</li><li>Prendre \(P_A(B)\) pour \(P(A \cap B)\).</li></ul></section>
 
-<section class="bloc exercices">
-  <h2><span class="emoji" aria-hidden="true">✏️</span> Exercices</h2>
-  <ol>
-    <li>Écrire un exemple lié au chapitre « Probabilités conditionnelles ».</li>
-    <li>Résoudre un exercice simple de ce chapitre.</li>
+<section class="bloc exercices" id="exercices">
+  <h2>Exercices corrigés</h2>
+  <p class="consigne">Cherche d'abord sur ta feuille, puis vérifie avec le corrigé.</p>
+  <ol class="exos-fiche">
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>\(P(A) = 0{,}6\), \(P(A \cap B) = 0{,}24\). Calculer \(P_A(B)\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(0{,}24 \div 0{,}6 = 0{,}4\).</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>\(P(A) = 0{,}3\), \(P_A(B) = 0{,}5\), \(P_{\overline{A}}(B) = 0{,}2\). Calculer \(P(B)\) puis \(P_B(A)\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(P(B)\) \(= 0{,}15 + 0{,}7 \times 0{,}2\) \(= 0{,}29\). \(P_B(A)\) \(= \frac{0{,}15}{0{,}29}\) \(\approx 0{,}52\).</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>\(P(A) = 0{,}5\), \(P(B) = 0{,}4\), \(P(A \cap B) = 0{,}2\). \(A\) et \(B\) sont-ils indépendants ?</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(0{,}5 \times 0{,}4\) \(= 0{,}2\) \(= P(A \cap B)\) : oui.</p></div></details>
+    </li>
+    <li class="exo exo-rouge">
+      <p class="exo-tete"><span class="exo-parcours">Rouge · je relève le défi</span></p>
+      <p>Dans l'exemple du test, que vaut \(P_{\overline{T}}(\overline{M})\) ? Interpréter.</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(P(\overline{T} \cap \overline{M})\) \(= 0{,}98 \times 0{,}97\) \(= 0{,}9506\) ; \(P(\overline{T})\) \(= 1 - 0{,}0484\) \(= 0{,}9516\). Rapport \(\approx 0{,}999\) : un test négatif est très fiable.</p></div></details>
+    </li>
   </ol>
-
-  <button class="btn" onclick="toggleCorrection()">Voir / cacher le corrigé</button>
-
-  <div id="correction" class="correction hidden">
-    <ol>
-      <li>Réponse possible : Si $P(B)=0{,}4$ et $P(A\mid B)=0{,}5$ alors $P(A\cap B)=0{,}2$.</li>
-      <li>Utiliser la propriété : $P(A\cap B)=P(B)\times P(A\mid B)$.</li>
-    </ol>
-  </div>
 </section>
 
-<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->
 <section class="bloc quiz-bloc" id="qcm">
   <h2>Tester ma compréhension : QCM</h2>
   <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
   <div class="quiz" data-qcm="fiche-1ere-probabilites-conditionnelles"><script type="application/json" class="quiz-data">[{"q":"Si \\(P(A) \\neq 0\\), \\(P_A(B) =\\)","bonne":"\\(\\dfrac{P(A \\cap B)}{P(A)}\\)","pieges":[["\\(\\dfrac{P(A \\cap B)}{P(B)}\\)","C'est \\(P_B(A)\\) : on divise par la probabilité de la condition."],["\\(P(A) \\times P(B)\\)","C'est \\(P(A \\cap B)\\) seulement si \\(A\\) et \\(B\\) sont indépendants."],["\\(\\dfrac{P(B)}{P(A)}\\)","Il faut l'intersection au numérateur."]],"explication":"Probabilité de \\(B\\) sachant \\(A\\) : \\(P_A(B)\\) \\(= \\frac{P(A \\cap B)}{P(A)}\\)."},{"q":"Dans un arbre, \\(P(A) = 0{,}4\\) et \\(P_A(B) = 0{,}5\\). Que vaut \\(P(A \\cap B)\\) ?","bonne":"0,2","pieges":[["0,9","On multiplie le long d'un chemin, on n'additionne pas."],["0,8","\\(0{,}4 \\times 0{,}5 = 0{,}2\\)."],["1,25","On ne divise pas : \\(P(A \\cap B)\\) \\(= P(A) \\times P_A(B)\\)."]],"explication":"On multiplie les probabilités le long du chemin : \\(0{,}4 \\times 0{,}5 = 0{,}2\\)."},{"q":"Avec \\(P(A) = 0{,}4\\), \\(P_A(B) = 0{,}5\\) et \\(P_{\\overline{A}}(B) = 0{,}1\\), que vaut \\(P(B)\\) ?","bonne":"0,26","pieges":[["0,6","On n'additionne pas les probabilités conditionnelles : on additionne les chemins."],["0,2","C'est seulement le chemin \\(A \\cap B\\) ; il faut ajouter \\(\\overline{A} \\cap B\\)."],["0,06","C'est seulement le chemin \\(\\overline{A} \\cap B\\)."]],"explication":"Probabilités totales : \\(0{,}4 \\times 0{,}5 + 0{,}6 \\times 0{,}1\\) \\(= 0{,}2 + 0{,}06\\) \\(= 0{,}26\\)."},{"q":"\\(A\\) et \\(B\\) sont indépendants quand :","bonne":"\\(P(A \\cap B)\\) \\(= P(A) \\times P(B)\\)","pieges":[["\\(A \\cap B = \\varnothing\\)","Ce sont des événements incompatibles, ce n'est pas la même chose."],["\\(P(A) + P(B) = 1\\)","Cela ne dit rien du lien entre \\(A\\) et \\(B\\)."],["\\(P(A) = P(B)\\)","Deux événements de même probabilité peuvent être liés."]],"explication":"Indépendance : \\(P(A \\cap B) = P(A)P(B)\\), autrement dit \\(P_A(B) = P(B)\\)."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
-<!-- qcm-fiche:fin -->
-
-<section class="bloc flashcards">
-  <h2><span class="emoji" aria-hidden="true">🗂</span> Flashcards – Probabilités conditionnelles</h2>
-
-  <div class="flashcard">
-    <p>Définition clé</p>
-    <div class="reponse">$P(A\mid B)$ est la probabilité de $A$ sachant $B$.</div>
-  </div>
-
-  <div class="flashcard">
-    <p>Propriété à retenir</p>
-    <div class="reponse">$P(A\cap B)=P(B)\times P(A\mid B)$.</div>
-  </div>
-</section>
-
 </main>
-
 <footer>
   <p>© 2026 – Maths-moi-ça</p>
 </footer>
-
-<script src="../../js/progression.js"></script>
-<script src="../../js/qcm-flashcards.js"></script>
-<script>
-function toggleCorrection(){document.getElementById("correction").classList.toggle("hidden");}
-</script>
-
-<script src="../../js/qcm.js"></script>
+<script src="../../js/menu-data.js"></script>
 <script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

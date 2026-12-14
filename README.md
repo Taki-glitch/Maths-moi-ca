@@ -128,3 +128,16 @@ python3 -m http.server 8000                     # puis ouvrir http://localhost:8
 ## Fiches de révision écrites à la main
 
 `modele-chapitre.html` sert de modèle. Une page peut aussi contenir un bloc JSON `#course-config` (définition, méthodes, exercices, QCM, flashcards) que `js/qcm-flashcards.js` affiche. Dans un QCM, l'attribut `data-explication` d'une mauvaise réponse est affiché à l'élève quand il la choisit.
+
+## Fiches des niveaux sans classe (4e, 2nde, 1re spécialité, Terminale)
+
+Ces fiches sont générées depuis `_contenus/fiches/<niveau>/<page>.json` (elles remplacent les pages écrites à la main du même nom). Champs :
+
+- `titre`, `intro`, `programme` (référence au programme en vigueur) ;
+- `objectifs` : liste de capacités (« Ce que je dois savoir faire ») ;
+- `cours` : liste de blocs `{ "type": "definition" | "propriete" | "methode" | "exemple" | "remarque", "titre": "…" (facultatif), "html": "…" }` ;
+- `erreurs` : erreurs fréquentes ;
+- `exercices` : `{ "parcours": "vert" | "bleu" | "rouge", "enonce": "…", "corrige": "…" }` (le corrigé est replié) ;
+- `entrainement` (facultatif) : noms de générateurs de `js/exercices.js`.
+
+Le QCM vient toujours de `_contenus/fiches-qcm/` et les figures de `_contenus/figures.json`. Les formules s'écrivent entre `\( … \)` ; les longues sont coupées automatiquement aux signes `=`, `\approx` et `\iff`.

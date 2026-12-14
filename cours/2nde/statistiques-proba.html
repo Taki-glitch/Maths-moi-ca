@@ -2,94 +2,87 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Statistiques et probabilités – Seconde</title>
+  <title>Statistiques et probabilités – Maths-moi-ça</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Statistiques et probabilités – fiche de révision, exercices corrigés et QCM (2nde)">
   <link rel="stylesheet" href="../../css/style.css">
   <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="apple-touch-icon" href="../../icones/icone-192.png">
   <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
 </head>
-
-<body>
-
+<body data-niveau="autre">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <header>
-  <h1><span class="emoji" aria-hidden="true">🎲</span> Statistiques et probabilités</h1>
-  <p>Niveau : Seconde</p>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>Statistiques et probabilités</h1>
+  <p>2nde · Fiche de révision</p>
 </header>
-
 <div id="site-menu" data-root="../../"></div>
-
-
-
-
-<main>
-
-<section class="bloc cours">
-  <div class="definition">
-    On utilise fréquences, moyenne, médiane et probabilités simples.
-  </div>
-
-  <div class="propriete">
-    La probabilité d’un événement contraire vaut $1-P(E)$.
-  </div>
-
-  <div class="exemple">
-    Si $P(E)=0{,}3$ alors $P(\overline{E})=0{,}7$.
-  </div>
+<main id="contenu">
+<section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je sais calculer moyenne, médiane, écart-type d'une série, y compris par classes.</li><li>Je sais lire un tableau croisé et calculer des fréquences conditionnelles.</li><li>Je sais calculer un taux d'évolution, un coefficient multiplicateur, une évolution réciproque.</li><li>Je sais calculer des probabilités, y compris conditionnelles, avec un tableau ou un arbre.</li></ul>
+  <p class="programme-ref">Programme : Programme de mathématiques de seconde générale et technologique (BOEN n° 14 du 2 avril 2026)</p>
+  <p class="liens-chapitre"><a class="button-link" href="#exercices">Exercices corrigés</a> <a class="button-link" href="#entrainement">S'entraîner</a> <a class="button-link" href="#qcm">Faire le QCM</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer la fiche</button></p></section>
+<section class="bloc cours" id="cours">
+  <h2>Cours</h2>
+  <div class="definition"><p>L'<strong>écart-type</strong> \(\sigma\) mesure la dispersion autour de la moyenne : plus il est grand, plus les valeurs sont dispersées. On le calcule à la calculatrice ou au tableur.</p></div>
+  <div class="methode"><p class="bloc-titre"><strong>Tableaux croisés</strong></p><p>Dans un tableau croisé, la <strong>fréquence conditionnelle</strong> de \(B\) parmi \(A\) est \(\dfrac{\text{effectif de } A \text{ et } B}{\text{effectif de } A}\).</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Évolutions</strong></p><p>Une évolution de \(t\,\%\) correspond au coefficient \(CM = 1 + \frac{t}{100}\). Évolutions successives : on multiplie les coefficients. L'évolution réciproque a pour coefficient \(\frac{1}{CM}\).</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Probabilités</strong></p><p>\(P(\overline{A}) = 1 - P(A)\) ; \(P(A \cup B)\) \(= P(A) + P(B) - P(A \cap B)\).</p></div>
+  <div class="definition"><p class="bloc-titre"><strong>Probabilités conditionnelles</strong></p><p>La probabilité de \(B\) <strong>sachant</strong> \(A\) est \(P_A(B)\) \(= \dfrac{P(A \cap B)}{P(A)}\). Dans un arbre, on multiplie les probabilités le long d'un chemin.</p></div>
+  <div class="exemple"><p>Sur 200 élèves, 120 font du sport, dont 45 au club de foot. Fréquence du foot parmi les sportifs : \(\frac{45}{120} = 0{,}375\).</p></div>
 </section>
+<section class="bloc erreurs"><h2>Erreurs fréquentes</h2><ul><li>Additionner des pourcentages successifs : \(+10\,\%\) puis \(-10\,\%\) ne fait pas \(0\,\%\) mais \(-1\,\%\).</li><li>Confondre \(P_A(B)\) et \(P_B(A)\).</li></ul></section>
 
-<section class="bloc exercices">
-  <h2><span class="emoji" aria-hidden="true">✏️</span> Exercices</h2>
-  <ol>
-    <li>Écrire un exemple lié au chapitre « Statistiques et probabilités ».</li>
-    <li>Résoudre un exercice simple de ce chapitre.</li>
+<section class="bloc exercices" id="exercices">
+  <h2>Exercices corrigés</h2>
+  <p class="consigne">Cherche d'abord sur ta feuille, puis vérifie avec le corrigé.</p>
+  <ol class="exos-fiche">
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>Un prix passe de 80 € à 92 €. Quel est le taux d'évolution ?</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(\frac{92 - 80}{80} = 0{,}15\), soit \(+15\,\%\).</p></div></details>
+    </li>
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>Une hausse de 20 % puis une baisse de 20 %. Évolution globale ?</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(1{,}2 \times 0{,}8 = 0{,}96\) : baisse de \(4\,\%\).</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>Dans un lycée : 300 élèves, 180 filles dont 54 internes, 120 garçons dont 30 internes. Fréquence des internes parmi les filles ? Parmi les internes, fréquence des filles ?</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(\frac{54}{180} = 0{,}3\). Internes : 84 ; \(\frac{54}{84} \approx 0{,}64\).</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>\(P(A) = 0{,}4\), \(P_A(B) = 0{,}3\). Calculer \(P(A \cap B)\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(0{,}4 \times 0{,}3 = 0{,}12\).</p></div></details>
+    </li>
+    <li class="exo exo-rouge">
+      <p class="exo-tete"><span class="exo-parcours">Rouge · je relève le défi</span></p>
+      <p>Après une baisse de 25 %, quelle hausse permet de revenir au prix initial ?</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(\frac{1}{0{,}75}\) \(= \frac{4}{3}\) \(\approx 1{,}333\) : hausse d'environ \(33{,}3\,\%\).</p></div></details>
+    </li>
   </ol>
-
-  <button class="btn" onclick="toggleCorrection()">Voir / cacher le corrigé</button>
-
-  <div id="correction" class="correction hidden">
-    <ol>
-      <li>Réponse possible : Si $P(E)=0{,}3$ alors $P(\overline{E})=0{,}7$.</li>
-      <li>Utiliser la propriété : La probabilité d’un événement contraire vaut $1-P(E)$.</li>
-    </ol>
-  </div>
 </section>
-
-<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->
+<section class="bloc entrainement" id="entrainement">
+  <h2>S'entraîner : exercices autocorrigés</h2>
+  <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois.</p>
+  <div class="auto" data-generateurs="1re/coefficient,1re/taux,1re/proportion"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
+</section>
 <section class="bloc quiz-bloc" id="qcm">
   <h2>Tester ma compréhension : QCM</h2>
   <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
   <div class="quiz" data-qcm="fiche-2nde-statistiques-proba"><script type="application/json" class="quiz-data">[{"q":"Quelle est la moyenne de la série 4 ; 8 ; 9 ; 11 ; 13 ?","bonne":"9","pieges":[["8","Somme : 45, divisée par 5."],["11","Tu as peut-être pris une valeur au hasard ; on calcule \\(\\frac{45}{5}\\)."],["45","C'est la somme ; il faut diviser par l'effectif."]],"explication":"\\(\\frac{4 + 8 + 9 + 11 + 13}{5}\\) \\(= \\frac{45}{5}\\) \\(= 9\\)."},{"q":"Quelle est la médiane de la série 2 ; 3 ; 7 ; 10 ; 15 ; 20 ?","bonne":"8,5","pieges":[["7","Avec 6 valeurs, la médiane est entre la 3e et la 4e."],["9,5","C'est la moyenne, pas la médiane."],["10","On prend la moyenne de 7 et 10."]],"explication":"Effectif pair : médiane \\(= \\frac{7 + 10}{2} = 8{,}5\\)."},{"q":"Pour deux événements \\(A\\) et \\(B\\), on a \\(P(A \\cup B) =\\)","bonne":"\\(P(A) + P(B) - P(A \\cap B)\\)","pieges":[["\\(P(A) + P(B)\\)","Seulement si \\(A\\) et \\(B\\) sont incompatibles ; sinon l'intersection est comptée deux fois."],["\\(P(A) \\times P(B)\\)","Ce n'est pas une formule de réunion."],["\\(P(A) - P(B)\\)","La réunion contient \\(A\\) et \\(B\\), on n'enlève pas \\(B\\)."]],"explication":"On retire \\(P(A \\cap B)\\) pour ne pas compter deux fois les issues communes."},{"q":"Si \\(P(A) = 0{,}3\\), que vaut \\(P(\\overline{A})\\) ?","bonne":"0,7","pieges":[["0,3","\\(\\overline{A}\\) est l'événement contraire."],["\\(-0{,}3\\)","Une probabilité est toujours entre 0 et 1."],["1,3","On calcule \\(1 - 0{,}3\\)."]],"explication":"\\(P(\\overline{A})\\) \\(= 1 - P(A)\\) \\(= 0{,}7\\)."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
-<!-- qcm-fiche:fin -->
-
-<section class="bloc flashcards">
-  <h2><span class="emoji" aria-hidden="true">🗂</span> Flashcards – Statistiques et probabilités</h2>
-
-  <div class="flashcard">
-    <p>Définition clé</p>
-    <div class="reponse">On utilise fréquences, moyenne, médiane et probabilités simples.</div>
-  </div>
-
-  <div class="flashcard">
-    <p>Propriété à retenir</p>
-    <div class="reponse">La probabilité d’un événement contraire vaut $1-P(E)$.</div>
-  </div>
-</section>
-
 </main>
-
 <footer>
   <p>© 2026 – Maths-moi-ça</p>
 </footer>
-
-<script src="../../js/progression.js"></script>
-<script src="../../js/qcm-flashcards.js"></script>
-<script>
-function toggleCorrection(){document.getElementById("correction").classList.toggle("hidden");}
-</script>
-
-<script src="../../js/qcm.js"></script>
+<script src="../../js/menu-data.js"></script>
 <script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+<script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>
