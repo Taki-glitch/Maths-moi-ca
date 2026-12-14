@@ -10,6 +10,9 @@
     "Je sais utiliser les propriétés des triangles rectangles, isocèles et équilatéraux.",
     "Je sais construire les médiatrices d’un triangle et son cercle circonscrit."
   ],
+  "entrainement": [
+    "6e/triangle-constructible"
+  ],
   "seances": [
     {
       "numero": 1,

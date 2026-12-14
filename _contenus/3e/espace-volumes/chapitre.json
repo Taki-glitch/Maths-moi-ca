@@ -9,13 +9,20 @@
     "B3 – Je connais la nature des sections de solides (pavé, cube, cylindre, pyramide, cône, sphère).",
     "B4 – Je calcule une longueur dans l’espace."
   ],
+  "entrainement": [
+    "3e/pythagore"
+  ],
   "seances": [
     {
       "numero": 1,
       "titre": "Le cours du chapitre",
       "date": "2026-09-14",
       "blocs": [
-        { "type": "cours", "titre": "Cours complété, avec les applications corrigées", "fichier": "cours.html" }
+        {
+          "type": "cours",
+          "titre": "Cours complété, avec les applications corrigées",
+          "fichier": "cours.html"
+        }
       ]
     }
   ]

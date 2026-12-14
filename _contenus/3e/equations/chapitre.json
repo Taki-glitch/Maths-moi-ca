@@ -8,6 +8,11 @@
     "Je sais résoudre une équation produit nul.",
     "Je sais reconnaître et utiliser l’identité remarquable  a² − b² = (a + b)(a − b)."
   ],
+  "entrainement": [
+    "3e/equation",
+    "3e/identite",
+    "3e/produit-nul"
+  ],
   "seances": [
     {
       "numero": 1,

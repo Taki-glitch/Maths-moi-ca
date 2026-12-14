@@ -8,6 +8,9 @@
     "Je reconnais un nombre premier.",
     "Je décompose un entier en produit de facteurs premiers."
   ],
+  "entrainement": [
+    "5e/arithmetique"
+  ],
   "seances": [
     {
       "numero": 1,

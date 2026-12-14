@@ -10,13 +10,22 @@
     "A4 – Je calcule avec des puissances et je respecte les priorités opératoires.",
     "A5 – J’écris un nombre en notation scientifique et je connais les préfixes de nano à giga."
   ],
+  "entrainement": [
+    "3e/puissances",
+    "3e/racine",
+    "3e/notation-scientifique"
+  ],
   "seances": [
     {
       "numero": 1,
       "titre": "Le cours du chapitre",
       "date": "2026-09-07",
       "blocs": [
-        { "type": "cours", "titre": "Cours complété, avec les applications corrigées", "fichier": "cours.html" }
+        {
+          "type": "cours",
+          "titre": "Cours complété, avec les applications corrigées",
+          "fichier": "cours.html"
+        }
       ]
     }
   ]

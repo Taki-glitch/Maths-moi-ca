@@ -9,6 +9,9 @@
     "J’additionne et je soustrais des fractions dont les dénominateurs sont multiples l’un de l’autre.",
     "Je calcule la fraction d’une quantité."
   ],
+  "entrainement": [
+    "5e/fractions"
+  ],
   "seances": [
     {
       "numero": 1,

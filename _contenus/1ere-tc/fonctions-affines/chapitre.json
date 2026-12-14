@@ -8,13 +8,20 @@
     "Je détermine l’expression d’une fonction affine à partir de deux valeurs.",
     "Je représente une fonction affine et je lis graphiquement son coefficient directeur et son ordonnée à l’origine."
   ],
+  "entrainement": [
+    "1re/affine"
+  ],
   "seances": [
     {
       "numero": 1,
       "titre": "Le cours du chapitre",
       "date": "2026-11-10",
       "blocs": [
-        { "type": "cours", "titre": "Cours", "fichier": "cours.html" }
+        {
+          "type": "cours",
+          "titre": "Cours",
+          "fichier": "cours.html"
+        }
       ]
     }
   ]

@@ -9,13 +9,20 @@
     "D3 – Je développe et je réduis une expression (simple et double distributivité).",
     "D4 – Je factorise une expression en repérant un facteur commun."
   ],
+  "entrainement": [
+    "3e/developper"
+  ],
   "seances": [
     {
       "numero": 1,
       "titre": "Le cours du chapitre",
       "date": "2026-11-09",
       "blocs": [
-        { "type": "cours", "titre": "Cours complété, avec les applications corrigées", "fichier": "cours.html" }
+        {
+          "type": "cours",
+          "titre": "Cours complété, avec les applications corrigées",
+          "fichier": "cours.html"
+        }
       ]
     }
   ]

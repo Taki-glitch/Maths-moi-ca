@@ -8,13 +8,20 @@
     "Je représente une suite par un nuage de points.",
     "Je détermine le sens de variation d’une suite avec le signe de u(n+1) − u(n)."
   ],
+  "entrainement": [
+    "1re/suite"
+  ],
   "seances": [
     {
       "numero": 1,
       "titre": "Le cours du chapitre",
       "date": "2026-10-13",
       "blocs": [
-        { "type": "cours", "titre": "Cours", "fichier": "cours.html" }
+        {
+          "type": "cours",
+          "titre": "Cours",
+          "fichier": "cours.html"
+        }
       ]
     }
   ]

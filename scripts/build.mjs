@@ -125,7 +125,12 @@ function genererNiveau(n) {
       ? `<li>${code}<a href="../cours/${n.slug}/${c.page}">${esc(c.titre)}</a>${badge}</li>`
       : `<li class="a-venir">${code}${esc(c.titre)} <span class="badge badge-muted">pas encore en ligne</span>${badge}</li>`;
   };
-  const contenu = `
+  const flash = n.aFlash
+    ? `<section class="bloc flash-lien"><h2>${n.slug === "1ere-tc" ? "Automatismes" : "Questions flash"}</h2>
+  <p>Des séries de 10 questions corrigées automatiquement, tirées des chapitres déjà vus.</p>
+  <p><a class="button-link" href="../automatismes/${n.slug}.html">Faire une série</a></p></section>`
+    : "";
+  const contenu = `${flash}
 <section class="bloc sommaire">
   <h2>${n.groupe === "mes-classes" ? `Chapitres ${anneeScolaire}` : "Chapitres"}</h2>
   <ol class="progression">
@@ -164,6 +169,13 @@ function genererAccueil(publies) {
     ${mesClasses.map((n) => `<a class="button-link" href="niveaux/${n.slug}.html">${esc(n.label)}</a>`).join("\n    ")}
   </div>
 </section>
+${mesClasses.some((n) => n.aFlash) ? `<section class="bloc">
+  <h2>Questions flash</h2>
+  <p>Des séries de questions courtes, corrigées tout de suite, pour garder les automatismes.</p>
+  <ul class="link-list">
+    ${mesClasses.filter((n) => n.aFlash).map((n) => `<li><a href="automatismes/${n.slug}.html">${esc(n.label)}${n.slug === "1ere-tc" ? " : préparer l'épreuve anticipée" : n.slug === "3e" ? " : préparer le brevet" : ""}</a></li>`).join("\n    ")}
+  </ul>
+</section>` : ""}
 <section class="bloc">
   <h2>Dernières séances en ligne</h2>
   <ul class="link-list">
@@ -265,9 +277,24 @@ function genererChapitre(niveau, infoNiveau, cheminJson, publies) {
     ? `<p class="bloc a-venir-seance">Prochaine séance le ${dateFr(prochaine.date)} : ${esc(prochaine.titre)}.</p>`
     : "";
 
-  const contenu = `${jeSais}
+  // Exercices autocorrigés : seulement une fois le chapitre commencé.
+  const gens = seances.length ? ch.entrainement || [] : [];
+  if (gens.length) entrainements.push({ niveau, gens });
+  const entrainement = gens.length
+    ? `<section class="bloc entrainement" id="entrainement">
+  <h2>S'entraîner : exercices autocorrigés</h2>
+  <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois. Le coup de pouce se débloque après un premier essai.</p>
+  <div class="auto" data-generateurs="${esc(gens.join(","))}"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
+</section>`
+    : "";
+  const lienEntrainement = gens.length
+    ? `<p><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a></p>`
+    : "";
+
+  const contenu = `${jeSais.replace("</section>", `${lienEntrainement}</section>`)}
 ${sommaire}
 ${sections || `<section class="bloc"><p>Le chapitre commence le ${dateFr(ch.seances[0].date)}. Les documents seront en ligne au fil des séances.</p></section>`}
+${entrainement}
 ${aVenir}`;
 
   ecrire(
@@ -277,7 +304,7 @@ ${aVenir}`;
       sousTitre: `${esc(infoNiveau.label)}${ch.code ? ` · Chapitre ${esc(ch.code)}` : ""}`,
       racine: "../../",
       contenu,
-      scripts: ["js/mathjax.js", "js/chapitre.js"],
+      scripts: ["js/mathjax.js", "js/chapitre.js", ...(gens.length ? ["js/exercices.js"] : [])],
       description: `${ch.titre} – cours, exercices et corrigés (${infoNiveau.label})`,
     })
   );
@@ -292,18 +319,48 @@ ${aVenir}`;
   }
 }
 
+// ---------- Questions flash (automatismes) ----------
+
+const entrainements = [];
+const TITRES_FLASH = {
+  "3e": ["Questions flash – préparer le brevet", "Des séries de questions courtes sur les chapitres déjà vus, pour garder les automatismes du brevet."],
+  "1ere-tc": ["Automatismes – préparer l'épreuve anticipée", "L'épreuve anticipée de juin dure 2 heures, sans calculatrice, et commence par 6 points de questions d'automatismes. Entraîne-toi ici sur les chapitres déjà vus."],
+};
+
+function pageFlash(n) {
+  const gens = [...new Set([...(n.automatismes || []), ...entrainements.filter((e) => e.niveau === n.slug).flatMap((e) => e.gens)])];
+  if (!gens.length) return false;
+  const [titre, intro] = TITRES_FLASH[n.slug] || [`Questions flash – ${n.label}`, "Des séries de questions courtes sur les chapitres déjà vus."];
+  const contenu = `<section class="bloc">
+  <h2>Série de questions flash</h2>
+  <p>${esc(intro)}</p>
+  <div class="serie-flash" data-generateurs="${esc(gens.join(","))}" data-nombre="10"><noscript>Cette page a besoin de JavaScript.</noscript></div>
+</section>
+<section class="bloc">
+  <h2>S'entraîner chapitre par chapitre</h2>
+  <div class="auto" data-generateurs="${esc(gens.join(","))}"></div>
+</section>`;
+  ecrire(join(ROOT, "automatismes", `${n.slug}.html`), page({
+    titre, sousTitre: esc(n.label), racine: "../", contenu,
+    scripts: ["js/mathjax.js", "js/exercices.js"],
+    description: `${titre} (${n.label}) : questions corrigées automatiquement`,
+  }));
+  return true;
+}
+
 // ---------- Lancement ----------
 
 console.log(`Génération du site (date de référence : ${NOW.replace("T", " ")}, heure de Paris)`);
 genererMenu();
 const publies = [];
 for (const n of niveaux) {
-  genererNiveau(n);
   for (const c of n.chapitres) {
     if (!c.page) continue;
     const p = chapitreGenere(n.slug, c.page);
     if (p) genererChapitre(n.slug, n, p, publies);
   }
+  n.aFlash = pageFlash(n);
+  genererNiveau(n);
 }
 // Chapitres présents dans _contenus mais absents de niveaux.json : on prévient.
 for (const n of niveaux) {

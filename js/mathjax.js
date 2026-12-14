@@ -5,6 +5,13 @@ window.MathJax = {
     displayMath: [["\\[", "\\]"], ["$$", "$$"]],
   },
   options: { skipHtmlTags: ["script", "noscript", "style", "textarea", "pre", "code"] },
+  startup: {
+    pageReady: function () {
+      return MathJax.startup.defaultPageReady().then(function () {
+        document.dispatchEvent(new Event("mmc:mathjax-pret"));
+      });
+    },
+  },
 };
 (function () {
   var s = document.createElement("script");

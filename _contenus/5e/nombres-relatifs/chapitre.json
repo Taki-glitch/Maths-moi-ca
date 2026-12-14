@@ -8,6 +8,9 @@
     "Je repère un point sur une droite graduée par son abscisse.",
     "Je compare et je range des nombres relatifs."
   ],
+  "entrainement": [
+    "5e/relatifs"
+  ],
   "seances": [
     {
       "numero": 1,

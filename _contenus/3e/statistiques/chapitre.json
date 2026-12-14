@@ -8,13 +8,20 @@
     "C2 – Je calcule une moyenne (simple ou pondérée) et une étendue.",
     "C3 – Je détermine une médiane et je l’interprète."
   ],
+  "entrainement": [
+    "3e/statistiques"
+  ],
   "seances": [
     {
       "numero": 1,
       "titre": "Le cours du chapitre",
       "date": "2026-10-12",
       "blocs": [
-        { "type": "cours", "titre": "Cours et exercices corrigés", "fichier": "cours.html" }
+        {
+          "type": "cours",
+          "titre": "Cours et exercices corrigés",
+          "fichier": "cours.html"
+        }
       ]
     }
   ]
