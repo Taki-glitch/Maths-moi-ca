@@ -1272,3 +1272,8 @@ nav.niveaux-menu { background: #fff; box-shadow: none; position: static; }
 button, input, select, textarea { font-family: inherit; }
 .btn.btn-secondaire, .btn-secondaire { background: #fff; color: var(--niv); border: 2px solid var(--niv); }
 .btn.btn-secondaire:disabled, .btn-secondaire:disabled { color: #8a93a3; border-color: #c9ced8; background: #f5f6f8; filter: none; }
+
+/* Bandeau affiché sans réseau (js/site-menu.js) */
+.bandeau-hors-ligne { margin: 0; padding: .6rem 1rem; background: #fff4d6; color: #5c4200; border-bottom: 2px solid #c99700; text-align: center; font-weight: 700; }
+.bandeau-hors-ligne[hidden] { display: none; }
+@media print { .bandeau-hors-ligne { display: none !important; } }

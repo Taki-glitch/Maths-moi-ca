@@ -95,6 +95,12 @@ Chaque chapitre peut avoir un fichier `qcm.json` dans son dossier (`_contenus/<n
 - **Impression.** Le bouton « Imprimer le chapitre » (ou Ctrl+P) imprime le titre, les objectifs et les séances, sans le menu, les exercices interactifs, les corrigés ni les coups de pouce.
 - Les emojis des titres sont masqués aux lecteurs d'écran (`<span class="emoji" aria-hidden="true">`).
 
+## Hors ligne et application
+
+- **Formules.** MathJax 3.2.2 est hébergé dans `lib/mathjax/` (licence Apache 2.0) : aucune page ne dépend d'un serveur externe. Le dossier s'appelle `lib` et non `vendor`, que GitHub Pages ignore.
+- **Hors ligne.** `scripts/build.mjs` génère `sw.js` (service worker) à partir de `scripts/sw-modele.js` : ne pas modifier `sw.js` à la main. À la première visite, le navigateur garde une copie de tout le site (environ 3,5 Mo). Les pages sont toujours redemandées au serveur d'abord, pour que les séances et les corrigés restent à jour ; sans réseau (ou si le réseau met plus de 4 secondes), la copie s'affiche avec un bandeau « Hors ligne ».
+- **Installer sur un téléphone.** Grâce à `manifest.webmanifest` et aux icônes de `icones/`, les élèves peuvent ajouter le site à leur écran d'accueil (Android : menu ⋮ puis « Installer l'application » ; iPhone : Partager puis « Sur l'écran d'accueil »).
+
 ## Générer le site à la main
 
 ```bash

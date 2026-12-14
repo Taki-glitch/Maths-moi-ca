@@ -187,3 +187,37 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", monter);
   else monter();
 })();
+
+/* ===== Mode hors ligne =====
+   sw.js (généré par scripts/build.mjs) garde une copie du site dans le navigateur.
+   Sans réseau, un bandeau prévient que la page affichée est la dernière copie
+   enregistrée (les séances et corrigés récents peuvent manquer). */
+(function () {
+  var script = document.currentScript;
+  var racine = script ? script.src.replace(/js\/[^\/]*$/, "") : "";
+  if ("serviceWorker" in navigator && racine && location.protocol !== "file:") {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register(racine + "sw.js", { scope: racine }).catch(function () {});
+    });
+  }
+
+  var bandeau;
+  function majBandeau() {
+    if (navigator.onLine) {
+      if (bandeau) bandeau.hidden = true;
+      return;
+    }
+    if (!bandeau) {
+      bandeau = document.createElement("p");
+      bandeau.className = "bandeau-hors-ligne";
+      bandeau.setAttribute("role", "status");
+      bandeau.textContent = "Hors ligne : tu consultes la dernière version enregistrée. Reconnecte-toi pour voir les nouvelles séances et les corrigés.";
+      document.body.insertBefore(bandeau, document.body.firstChild);
+    }
+    bandeau.hidden = false;
+  }
+  window.addEventListener("online", majBandeau);
+  window.addEventListener("offline", majBandeau);
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", majBandeau);
+  else majBandeau();
+})();

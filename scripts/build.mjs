@@ -15,7 +15,8 @@
 // Les fichiers de _contenus/ ne sont pas publiés (dossier ignoré par GitHub Pages).
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from "node:fs";
-import { join, dirname } from "node:path";
+import { join, dirname, relative, sep } from "node:path";
+import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -64,6 +65,12 @@ const SCRIPT_AFFICHAGE = `try{var r=JSON.parse(localStorage.getItem("mmc-afficha
 // Couleur de la page : celle du niveau pour mes classes, neutre pour les autres niveaux.
 const teinte = (slug) => (slug ? (niveaux.find((n) => n.slug === slug)?.groupe === "mes-classes" ? slug : "autre") : "accueil");
 
+// Liens de l'application installable (manifeste, icône, couleur de la barre du téléphone).
+const teteAppli = (racine) =>
+  `<link rel="manifest" href="${racine}manifest.webmanifest">
+  <link rel="apple-touch-icon" href="${racine}icones/icone-192.png">
+  <meta name="theme-color" content="#2b3648">`;
+
 function page({ titre, sousTitre, racine, contenu, scripts = [], description = "", niveau = "" }) {
   return `<!DOCTYPE html>
 <html lang="fr">
@@ -73,6 +80,7 @@ function page({ titre, sousTitre, racine, contenu, scripts = [], description = "
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   ${description ? `<meta name="description" content="${esc(description)}">` : ""}
   <link rel="stylesheet" href="${racine}css/style.css">
+  ${teteAppli(racine)}
   <script>${SCRIPT_AFFICHAGE}</script>
 </head>
 <body data-niveau="${teinte(niveau)}">
@@ -447,6 +455,42 @@ function pageFlash(n) {
   return true;
 }
 
+// ---------- Mode hors ligne ----------
+// sw.js (service worker) garde une copie du site dans le navigateur : les pages
+// s'affichent sans réseau, avec la dernière version consultée. Les pages HTML sont
+// toujours redemandées au serveur d'abord, pour que séances et corrigés restent à jour.
+const EXCLUS_HORS_LIGNE = new Set(["_contenus", "scripts", ".git", ".github", "node_modules", "README.md", "modele-chapitre.html", "sw.js"]);
+function fichiersDuSite(dossier = ROOT) {
+  return readdirSync(dossier, { withFileTypes: true }).flatMap((e) => {
+    if (EXCLUS_HORS_LIGNE.has(e.name) || e.name.startsWith(".")) return [];
+    const p = join(dossier, e.name);
+    if (e.isDirectory()) return fichiersDuSite(p);
+    return /\.(html|css|js|woff2?|png|jpe?g|svg|gif|webp|pdf|webmanifest)$/i.test(e.name) ? [p] : [];
+  });
+}
+function ajouterTeteAppliAuxFiches() {
+  // Les pages écrites à la main reçoivent aussi le manifeste.
+  for (const f of fichiersDuSite().filter((f) => f.endsWith(".html"))) {
+    const html = lire(f);
+    if (html.includes('rel="manifest"') || !html.includes("</head>")) continue;
+    const racine = "../".repeat(relative(ROOT, f).split(sep).length - 1);
+    ecrire(f, html.replace("</head>", `  ${teteAppli(racine)}\n</head>`));
+  }
+}
+function genererServiceWorker() {
+  const fichiers = fichiersDuSite().map((f) => relative(ROOT, f).split(sep).join("/")).sort();
+  // La version ne change que si un fichier autre qu'une page change (style, scripts,
+  // polices, images) ou si la liste des pages change : pas de gros retéléchargement
+  // à chaque nouvelle séance.
+  const h = createHash("sha256").update(fichiers.join("\n"));
+  for (const f of fichiers) if (!f.endsWith(".html")) h.update(readFileSync(join(ROOT, f)));
+  h.update(lire(join(ROOT, "scripts", "sw-modele.js")));
+  const version = h.digest("hex").slice(0, 12);
+  ecrire(join(ROOT, "sw.js"), lire(join(ROOT, "scripts", "sw-modele.js"))
+    .replace("__VERSION__", version)
+    .replace("__FICHIERS__", JSON.stringify(fichiers, null, 1)));
+}
+
 // ---------- Lancement ----------
 
 console.log(`Génération du site (date de référence : ${NOW.replace("T", " ")}, heure de Paris)`);
@@ -472,4 +516,6 @@ for (const n of niveaux) {
 }
 genererAccueil(publies);
 injecterQcmFiches();
+ajouterTeteAppliAuxFiches();
+genererServiceWorker();
 console.log("Terminé.");
