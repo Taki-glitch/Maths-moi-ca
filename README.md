@@ -16,6 +16,10 @@ Classes suivies en 2026-2027 : 6e, 5e, 3e et 1re (tronc commun, mathématiques d
 
 ## Ajouter une séance
 
+**Le plus simple : déposer ses Word dans `_depot/`** (voir [_depot/LISEZMOI.md](_depot/LISEZMOI.md)). Le nom du fichier indique niveau, chapitre, séance, type et date ; l'action « Publier les séances » lance `scripts/depot.py` (conversion avec pandoc, mise à jour de `chapitre.json` et de `niveaux.json`), régénère le site et écrit le résultat dans `_depot/JOURNAL.md`.
+
+À la main :
+
 1. Convertir chaque document Word de la séance (nécessite [pandoc](https://pandoc.org)) :
 
    ```bash

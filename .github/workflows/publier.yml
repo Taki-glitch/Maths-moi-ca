@@ -1,5 +1,6 @@
 # Régénère le site à partir de _contenus/ :
 #  - à chaque modification de _contenus/ ou des scripts ;
+#  - à chaque dépôt de document dans _depot/ (converti et rangé par scripts/depot.py) ;
 #  - toutes les heures en journée (heure de Paris), pour mettre en ligne
 #    les séances du jour et les corrigés une fois la séance terminée.
 name: Publier les séances
@@ -9,7 +10,9 @@ on:
     branches: [main]
     paths:
       - "_contenus/**"
+      - "_depot/**"
       - "scripts/build.mjs"
+      - "scripts/depot.py"
   schedule:
     # Du lundi au samedi, de 7 h à 20 h UTC (8 h à 21 h à Paris l'hiver).
     - cron: "5 7-20 * * 1-6"
@@ -30,6 +33,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Ranger les documents déposés dans _depot/
+        # Pas aux passages horaires : un fichier mal nommé n'est retenté qu'après un nouveau dépôt.
+        if: github.event_name != 'schedule'
+        run: |
+          if [ -n "$(find _depot -maxdepth 1 -type f \( -iname '*.docx' -o -iname '*.pdf' \) 2>/dev/null)" ]; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq pandoc
+            python3 scripts/depot.py
+          else
+            echo "Aucun document dans _depot/."
+          fi
       - name: Générer les pages
         run: node scripts/build.mjs
       - name: Enregistrer les pages modifiées
@@ -38,7 +51,7 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add -A
-            git commit -m "Publication automatique des séances"
+            git commit -m "Publication automatique des séances et des documents déposés"
             git push
           else
             echo "Rien de nouveau à publier."
