@@ -157,3 +157,7 @@ Une tâche programmée (Claude, connecteur Google Drive, du lundi au vendredi à
 ## À revoir aujourd'hui (révision espacée)
 
 `js/qcm.js` garde dans `localStorage` (clé `mmc-revoir`) chaque question de QCM ratée, avec sa prochaine date. Une question ratée revient le lendemain ; réussie du premier coup, elle revient après 3, 7 puis 15 jours, puis sort de la liste. `js/revoir.js` repose les questions du jour dans la page « Mon bilan » (section `#revoir`) et affiche un bouton sur l'accueil quand il y en a.
+
+## Prépare ton évaluation
+
+Avec `"evaluation": "AAAA-MM-JJ"` dans `chapitre.json`, `build.mjs` crée `cours/<niveau>/<chapitre>-evaluation.html` jusqu'au jour J. On y trouve : le compte à rebours, « Je fais le point » sur les capacités (`js/evaluation.js`, gardé dans le navigateur), un plan de révision daté (J−7 à la veille ; les étapes déjà passées sont à faire le jour même) et les séances vues. Un bandeau s'affiche en haut du chapitre, et l'accueil liste les évaluations des trois semaines à venir. La date peut venir du Drive (dossier « Évaluation (jj/mm/aa) ») ou d'un fichier `… .evaluation` déposé dans `_depot/` (voir `_depot/LISEZMOI.md`).

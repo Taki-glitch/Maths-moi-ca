@@ -1433,3 +1433,17 @@ button, input, select, textarea { font-family: inherit; }
 .revoir-source { margin: 0 0 8px; font-size: .95rem; }
 .revoir-lien { background: #c0392b; }
 @media print { .revoir { display: none !important; } }
+
+/* « Prépare ton évaluation » */
+.evaluation-bandeau { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; background: #fff4f2; border-top-color: #c0392b !important; }
+.evaluation-compte { font-size: 1.15rem; font-weight: 700; color: var(--niv); }
+.evaluation-liste { list-style: none; padding: 0; margin: 0; }
+.evaluation-liste li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; padding: 10px 12px; border: 1px solid #e6e8ee; border-radius: 10px; margin-bottom: 8px; }
+.evaluation-liste li.eval-oui { background: #e9f6ee; border-color: #2f7d4f; }
+.evaluation-liste li.eval-bof { background: #fff4f2; border-color: #c0392b; }
+.evaluation-capacite { flex: 1 1 260px; }
+.evaluation-choix { display: inline-flex; gap: 6px; }
+.evaluation-choix button { padding: 6px 12px; font-size: .95rem; }
+.evaluation-choix button[aria-pressed="true"] { background: var(--niv); color: #fff; }
+.evaluation-resume { font-weight: 700; }
+.evaluation-plan ol li { margin-bottom: 6px; }
