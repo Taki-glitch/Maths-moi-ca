@@ -52,23 +52,13 @@
   </div>
 </section>
 
-<section class="bloc qcm">
-  <h2><span class="emoji" aria-hidden="true">📝</span> QCM – Géométrie repérée</h2>
-
-  
-
-  <fieldset class="question">
-    <legend>2. La bonne affirmation est :</legend>
-    <label><input type="radio" name="q2" data-correct="true"> Distance AB = √((xB−xA)²+(yB−yA)²).</label><br>
-    <label><input type="radio" name="q2"> Toutes les réponses sont fausses.</label>
-  </fieldset>
-
-  <button class="btn" onclick="verifierQCM('2nde-geometrie-repere')">
-    Vérifier mes réponses
-  </button>
-
-  <p id="qcm-result" aria-live="polite"></p>
+<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="fiche-2nde-geometrie-repere"><script type="application/json" class="quiz-data">[{"q":"Quel est le milieu de \\([AB]\\) avec \\(A(2\\,;\\,-1)\\) et \\(B(6\\,;\\,5)\\) ?","bonne":"\\((4\\,;\\,2)\\)","pieges":[["\\((8\\,;\\,4)\\)","On additionne puis on divise par 2."],["\\((2\\,;\\,3)\\)","Ce sont les demi-différences, pas les moyennes."],["\\((4\\,;\\,3)\\)","\\(\\frac{-1 + 5}{2} = 2\\)."]],"explication":"\\(\\left(\\frac{2 + 6}{2}\\,;\\,\\frac{-1 + 5}{2}\\right)\\) \\(= (4\\,;\\,2)\\)."},{"q":"Quelle est la distance \\(AB\\) avec \\(A(1\\,;\\,2)\\) et \\(B(4\\,;\\,6)\\) ?","bonne":"5","pieges":[["7","On n'additionne pas les écarts : on utilise Pythagore."],["25","25 est \\(AB^2\\) : il faut prendre la racine."],["\\(\\sqrt{7}\\)","Les écarts se mettent au carré : \\(3^2 + 4^2\\)."]],"explication":"\\(AB\\) \\(= \\sqrt{(4-1)^2 + (6-2)^2}\\) \\(= \\sqrt{9 + 16}\\) \\(= 5\\)."},{"q":"Quel est le coefficient directeur de la droite passant par \\(A(1\\,;\\,3)\\) et \\(B(3\\,;\\,7)\\) ?","bonne":"2","pieges":[["\\(\\dfrac{1}{2}\\)","C'est \\(\\frac{\\Delta y}{\\Delta x}\\), pas l'inverse."],["4","On divise l'écart des ordonnées (4) par l'écart des abscisses (2)."],["\\(-2\\)","Les deux écarts sont positifs."]],"explication":"\\(m\\) \\(= \\frac{7 - 3}{3 - 1}\\) \\(= \\frac{4}{2}\\) \\(= 2\\)."},{"q":"Les droites \\(y = 3x + 1\\) et \\(y = 3x - 4\\) sont :","bonne":"parallèles","pieges":[["sécantes","Elles ont le même coefficient directeur 3."],["confondues","Leurs ordonnées à l'origine sont différentes."],["perpendiculaires","Le coefficient directeur égal donne des droites parallèles."]],"explication":"Même coefficient directeur et ordonnées à l'origine différentes : droites parallèles."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
+<!-- qcm-fiche:fin -->
 
 <section class="bloc flashcards">
   <h2><span class="emoji" aria-hidden="true">🗂</span> Flashcards – Géométrie repérée</h2>
@@ -96,6 +86,7 @@
 function toggleCorrection(){document.getElementById("correction").classList.toggle("hidden");}
 </script>
 
+<script src="../../js/qcm.js"></script>
 <script src="../../js/site-menu.js"></script>
 </body>
 </html>

@@ -1,0 +1,78 @@
+[
+  {
+    "q": "La probabilité d'un événement impossible est :",
+    "bonne": "0",
+    "pieges": [
+      [
+        "1",
+        "1 correspond à un événement certain."
+      ],
+      [
+        "0,5",
+        "0,5 correspond à une chance sur deux."
+      ],
+      [
+        "\\(-1\\)",
+        "Une probabilité n'est jamais négative."
+      ]
+    ],
+    "explication": "Une probabilité est comprise entre 0 (impossible) et 1 (certain)."
+  },
+  {
+    "q": "On lance un dé à 6 faces. Quelle est la probabilité d'obtenir 5 ?",
+    "bonne": "\\(\\dfrac{1}{6}\\)",
+    "pieges": [
+      [
+        "\\(\\dfrac{5}{6}\\)",
+        "C'est la probabilité de ne pas obtenir 5."
+      ],
+      [
+        "\\(\\dfrac{1}{5}\\)",
+        "Le dé a 6 faces."
+      ],
+      [
+        "5",
+        "Une probabilité est inférieure ou égale à 1."
+      ]
+    ],
+    "explication": "1 issue favorable sur 6 issues équiprobables."
+  },
+  {
+    "q": "Une roue a 4 secteurs égaux : 3 bleus et 1 rouge. Quelle couleur a le plus de chances de sortir ?",
+    "bonne": "Bleu",
+    "pieges": [
+      [
+        "Rouge",
+        "Le rouge n'occupe qu'un secteur sur 4."
+      ],
+      [
+        "Les deux ont autant de chances",
+        "Il y a 3 secteurs bleus contre 1 rouge."
+      ],
+      [
+        "On ne peut pas savoir",
+        "On compare le nombre de secteurs de chaque couleur."
+      ]
+    ],
+    "explication": "Bleu : 3 chances sur 4 ; rouge : 1 chance sur 4."
+  },
+  {
+    "q": "« Il y a une chance sur deux » correspond à la probabilité :",
+    "bonne": "0,5",
+    "pieges": [
+      [
+        "2",
+        "Une probabilité ne dépasse jamais 1."
+      ],
+      [
+        "0,2",
+        "Une chance sur deux, c'est \\(\\dfrac{1}{2} = 0{,}5\\)."
+      ],
+      [
+        "1",
+        "1 correspond à un événement certain."
+      ]
+    ],
+    "explication": "\\(\\dfrac{1}{2} = 0{,}5 = 50\\ \\%\\)."
+  }
+]

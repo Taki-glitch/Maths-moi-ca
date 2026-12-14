@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Quel intervalle correspond aux réels \\(x\\) tels que \\(-2 \\leqslant x < 5\\) ?",
+    "bonne": "\\([-2\\,;\\,5[\\)",
+    "pieges": [
+      [
+        "\\(]-2\\,;\\,5]\\)",
+        "Les crochets sont inversés : \\(-2\\) est inclus, 5 est exclu."
+      ],
+      [
+        "\\([-2\\,;\\,5]\\)",
+        "5 n'est pas inclus car l'inégalité est stricte."
+      ],
+      [
+        "\\(]-2\\,;\\,5[\\)",
+        "\\(-2\\) est inclus car l'inégalité est large."
+      ]
+    ],
+    "explication": "Le crochet est tourné vers le nombre quand il est inclus : \\([-2\\,;\\,5[\\)."
+  },
+  {
+    "q": "Le nombre \\(\\dfrac{1}{3}\\) appartient à :",
+    "bonne": "\\(\\mathbb{Q}\\) mais pas à \\(\\mathbb{D}\\)",
+    "pieges": [
+      [
+        "\\(\\mathbb{D}\\)",
+        "\\(\\frac{1}{3} = 0{,}333\\ldots\\) n'a pas d'écriture décimale finie."
+      ],
+      [
+        "\\(\\mathbb{Z}\\)",
+        "Ce n'est pas un entier."
+      ],
+      [
+        "aucun de ces ensembles, il est irrationnel",
+        "C'est un quotient de deux entiers : il est rationnel."
+      ]
+    ],
+    "explication": "\\(\\frac{1}{3}\\) est un quotient d'entiers (rationnel) mais son écriture décimale est infinie : il n'est pas décimal."
+  },
+  {
+    "q": "Lequel de ces nombres est irrationnel ?",
+    "bonne": "\\(\\sqrt{2}\\)",
+    "pieges": [
+      [
+        "\\(\\sqrt{9}\\)",
+        "\\(\\sqrt{9} = 3\\), c'est un entier."
+      ],
+      [
+        "\\(0{,}25\\)",
+        "\\(0{,}25 = \\frac{1}{4}\\), c'est un décimal."
+      ],
+      [
+        "\\(-\\dfrac{7}{3}\\)",
+        "C'est un quotient d'entiers : il est rationnel."
+      ]
+    ],
+    "explication": "\\(\\sqrt{2}\\) ne peut pas s'écrire comme quotient de deux entiers : il est irrationnel."
+  },
+  {
+    "q": "Que vaut \\([0\\,;\\,4] \\cap [2\\,;\\,6]\\) ?",
+    "bonne": "\\([2\\,;\\,4]\\)",
+    "pieges": [
+      [
+        "\\([0\\,;\\,6]\\)",
+        "C'est la réunion \\(\\cup\\). L'intersection garde ce qui est commun aux deux."
+      ],
+      [
+        "\\([4\\,;\\,2]\\)",
+        "Un intervalle s'écrit de la plus petite borne à la plus grande."
+      ],
+      [
+        "\\(\\varnothing\\)",
+        "Les deux intervalles se chevauchent entre 2 et 4."
+      ]
+    ],
+    "explication": "Les réels communs aux deux intervalles sont ceux de 2 à 4 : \\([2\\,;\\,4]\\)."
+  }
+]

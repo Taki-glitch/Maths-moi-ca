@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Quelle est l'aire d'un carré de côté 4 cm ?",
+    "bonne": "16 cm²",
+    "pieges": [
+      [
+        "16 cm",
+        "Une aire s'exprime en cm², pas en cm."
+      ],
+      [
+        "8 cm²",
+        "\\(4 \\times 2\\) : on multiplie le côté par lui-même."
+      ],
+      [
+        "16 cm et 16 cm²",
+        "Un carré de 4 cm a un périmètre de 16 cm et une aire de 16 cm² : ce sont deux grandeurs différentes."
+      ]
+    ],
+    "explication": "Aire = côté × côté = \\(4 \\times 4 = 16\\) cm²."
+  },
+  {
+    "q": "Quel est le périmètre d'un rectangle de 7 cm sur 3 cm ?",
+    "bonne": "20 cm",
+    "pieges": [
+      [
+        "21 cm",
+        "C'est l'aire (21 cm²). Le périmètre est la longueur du tour."
+      ],
+      [
+        "10 cm",
+        "Il faut faire tout le tour : deux longueurs et deux largeurs."
+      ],
+      [
+        "20 cm²",
+        "Un périmètre s'exprime en cm."
+      ]
+    ],
+    "explication": "\\(2 \\times (7 + 3) = 20\\) cm."
+  },
+  {
+    "q": "Quelle est l'aire d'un rectangle de 7 cm sur 3 cm ?",
+    "bonne": "21 cm²",
+    "pieges": [
+      [
+        "20 cm²",
+        "20 cm est le périmètre. L'aire vaut longueur × largeur."
+      ],
+      [
+        "10 cm²",
+        "On multiplie, on n'additionne pas."
+      ],
+      [
+        "42 cm²",
+        "On ne multiplie pas par 2 pour l'aire."
+      ]
+    ],
+    "explication": "\\(7 \\times 3 = 21\\) cm²."
+  },
+  {
+    "q": "Combien de cm font 2,5 m ?",
+    "bonne": "250 cm",
+    "pieges": [
+      [
+        "25 cm",
+        "1 m = 100 cm, donc on multiplie par 100."
+      ],
+      [
+        "2 500 cm",
+        "Tu as multiplié par 1 000 : c'est pour passer en mm."
+      ],
+      [
+        "0,025 cm",
+        "On passe à une unité plus petite : le nombre augmente."
+      ]
+    ],
+    "explication": "\\(2{,}5 \\times 100 = 250\\) cm."
+  }
+]

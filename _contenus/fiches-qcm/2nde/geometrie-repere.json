@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Quel est le milieu de \\([AB]\\) avec \\(A(2\\,;\\,-1)\\) et \\(B(6\\,;\\,5)\\) ?",
+    "bonne": "\\((4\\,;\\,2)\\)",
+    "pieges": [
+      [
+        "\\((8\\,;\\,4)\\)",
+        "On additionne puis on divise par 2."
+      ],
+      [
+        "\\((2\\,;\\,3)\\)",
+        "Ce sont les demi-différences, pas les moyennes."
+      ],
+      [
+        "\\((4\\,;\\,3)\\)",
+        "\\(\\frac{-1 + 5}{2} = 2\\)."
+      ]
+    ],
+    "explication": "\\(\\left(\\frac{2 + 6}{2}\\,;\\,\\frac{-1 + 5}{2}\\right) = (4\\,;\\,2)\\)."
+  },
+  {
+    "q": "Quelle est la distance \\(AB\\) avec \\(A(1\\,;\\,2)\\) et \\(B(4\\,;\\,6)\\) ?",
+    "bonne": "5",
+    "pieges": [
+      [
+        "7",
+        "On n'additionne pas les écarts : on utilise Pythagore."
+      ],
+      [
+        "25",
+        "25 est \\(AB^2\\) : il faut prendre la racine."
+      ],
+      [
+        "\\(\\sqrt{7}\\)",
+        "Les écarts se mettent au carré : \\(3^2 + 4^2\\)."
+      ]
+    ],
+    "explication": "\\(AB = \\sqrt{(4-1)^2 + (6-2)^2} = \\sqrt{9 + 16} = 5\\)."
+  },
+  {
+    "q": "Quel est le coefficient directeur de la droite passant par \\(A(1\\,;\\,3)\\) et \\(B(3\\,;\\,7)\\) ?",
+    "bonne": "2",
+    "pieges": [
+      [
+        "\\(\\dfrac{1}{2}\\)",
+        "C'est \\(\\frac{\\Delta y}{\\Delta x}\\), pas l'inverse."
+      ],
+      [
+        "4",
+        "On divise l'écart des ordonnées (4) par l'écart des abscisses (2)."
+      ],
+      [
+        "\\(-2\\)",
+        "Les deux écarts sont positifs."
+      ]
+    ],
+    "explication": "\\(m = \\frac{7 - 3}{3 - 1} = \\frac{4}{2} = 2\\)."
+  },
+  {
+    "q": "Les droites \\(y = 3x + 1\\) et \\(y = 3x - 4\\) sont :",
+    "bonne": "parallèles",
+    "pieges": [
+      [
+        "sécantes",
+        "Elles ont le même coefficient directeur 3."
+      ],
+      [
+        "confondues",
+        "Leurs ordonnées à l'origine sont différentes."
+      ],
+      [
+        "perpendiculaires",
+        "Le coefficient directeur égal donne des droites parallèles."
+      ]
+    ],
+    "explication": "Même coefficient directeur et ordonnées à l'origine différentes : droites parallèles."
+  }
+]

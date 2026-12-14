@@ -50,21 +50,13 @@
   </div>
 </section>
 
-<section class="bloc qcm">
-  <h2><span class="emoji" aria-hidden="true">📝</span> QCM – Fonctions affines</h2>
-
-  <fieldset class="question">
-    <legend>1. Quelle affirmation est correcte ?</legend>
-    <label><input type="radio" name="q1" data-correct="true">Le coefficient a est la pente (variation) et b est l’ordonnée à l’origine.</label><br>
-    <label><input type="radio" name="q1"> Toutes les réponses sont fausses.</label>
-  </fieldset>
-
-  
-
-  <button class="btn" onclick="verifierQCM('3e-fonctions-affines')">Vérifier mes réponses</button>
-
-  <p id="qcm-result" aria-live="polite"></p>
+<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="fiche-3e-fonctions-affines"><script type="application/json" class="quiz-data">[{"q":"Soit \\(f(x) = 3x - 2\\). Quelle est l'image de 4 ?","bonne":"10","pieges":[["2","Tu as cherché l'antécédent de 10 ? L'image de 4, c'est \\(f(4)\\) : on remplace \\(x\\) par 4."],["14","\\(3 \\times 4 = 12\\), puis \\(12 - 2 = 10\\)."],["\\(\\dfrac{4}{3}\\)","On ne divise pas : on calcule \\(3 \\times 4 - 2\\)."]],"explication":"\\(f(4)\\) \\(= 3 \\times 4 - 2\\) \\(= 12 - 2\\) \\(= 10\\)."},{"q":"Soit \\(f(x) = 2x + 5\\). Quel est l'antécédent de 11 ?","bonne":"3","pieges":[["27","27 est l'image de 11. On cherche \\(x\\) tel que \\(2x + 5 = 11\\)."],["8","\\(2x + 5 = 11\\) donne \\(2x = 6\\), puis \\(x = 3\\)."],["5,5","Il faut d'abord retirer 5 : \\(2x = 6\\)."]],"explication":"\\(2x + 5 = 11\\), donc \\(2x = 6\\), donc \\(x = 3\\). Vérification : \\(f(3) = 11\\)."},{"q":"La droite d'équation \\(y = -2x + 3\\) coupe l'axe des ordonnées au point :","bonne":"\\((0\\,;\\,3)\\)","pieges":[["\\((3\\,;\\,0)\\)","Sur l'axe des ordonnées, l'abscisse vaut 0 : on calcule \\(f(0)\\)."],["\\((0\\,;\\,-2)\\)","\\(-2\\) est le coefficient directeur, pas l'ordonnée à l'origine."],["\\((1{,}5\\,;\\,0)\\)","C'est le point où la droite coupe l'axe des abscisses."]],"explication":"\\(f(0) = -2 \\times 0 + 3 = 3\\) : la droite passe par \\((0\\,;\\,3)\\). C'est l'ordonnée à l'origine."},{"q":"Une fonction linéaire \\(f\\) vérifie \\(f(5) = 15\\). Que vaut \\(f(2)\\) ?","bonne":"6","pieges":[["12","Une fonction linéaire traduit la proportionnalité : on ne retire pas 3. Le coefficient est \\(15 \\div 5 = 3\\)."],["30","On ne multiplie pas 15 par 2 : on multiplie 2 par le coefficient 3."],["7,5","Le coefficient est 3, pas 3,75."]],"explication":"\\(f(x) = ax\\) avec \\(a = \\dfrac{15}{5} = 3\\), donc \\(f(2) = 3 \\times 2 = 6\\)."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
+<!-- qcm-fiche:fin -->
 
 <section class="bloc flashcards">
   <h2><span class="emoji" aria-hidden="true">🗂</span> Flashcards – Fonctions affines</h2>
@@ -92,6 +84,7 @@
 function toggleCorrection(){document.getElementById("correction").classList.toggle("hidden");}
 </script>
 
+<script src="../../js/qcm.js"></script>
 <script src="../../js/site-menu.js"></script>
 </body>
 </html>

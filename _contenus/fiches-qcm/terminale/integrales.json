@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Si \\(F\\) est une primitive de \\(f\\) sur \\([a\\,;\\,b]\\), \\(\\displaystyle\\int_a^b f(x)\\,dx =\\)",
+    "bonne": "\\(F(b) - F(a)\\)",
+    "pieges": [
+      [
+        "\\(F(a) - F(b)\\)",
+        "L'ordre est inversé : borne du haut moins borne du bas."
+      ],
+      [
+        "\\(f(b) - f(a)\\)",
+        "On utilise la primitive \\(F\\), pas \\(f\\)."
+      ],
+      [
+        "\\(F(b) + F(a)\\)",
+        "C'est une différence."
+      ]
+    ],
+    "explication": "\\(\\int_a^b f(x)\\,dx = \\big[F(x)\\big]_a^b = F(b) - F(a)\\)."
+  },
+  {
+    "q": "Que vaut \\(\\displaystyle\\int_0^2 3x^2\\,dx\\) ?",
+    "bonne": "8",
+    "pieges": [
+      [
+        "12",
+        "C'est \\(f(2) = 3 \\times 4\\). Il faut une primitive : \\(x^3\\)."
+      ],
+      [
+        "6",
+        "Une primitive de \\(3x^2\\) est \\(x^3\\) : \\(2^3 - 0^3\\)."
+      ],
+      [
+        "24",
+        "La primitive de \\(3x^2\\) est \\(x^3\\), pas \\(3x^3\\)."
+      ]
+    ],
+    "explication": "\\(\\int_0^2 3x^2\\,dx = \\big[x^3\\big]_0^2 = 8 - 0 = 8\\)."
+  },
+  {
+    "q": "Quelle est une primitive de \\(f(x) = e^{2x}\\) ?",
+    "bonne": "\\(\\dfrac{1}{2}e^{2x}\\)",
+    "pieges": [
+      [
+        "\\(2e^{2x}\\)",
+        "C'est la dérivée de \\(e^{2x}\\)."
+      ],
+      [
+        "\\(e^{2x}\\)",
+        "Sa dérivée vaut \\(2e^{2x}\\), pas \\(e^{2x}\\)."
+      ],
+      [
+        "\\(\\dfrac{e^{2x+1}}{2x+1}\\)",
+        "Ce n'est pas comme pour les puissances."
+      ]
+    ],
+    "explication": "\\(\\left(\\frac{1}{2}e^{2x}\\right)' = \\frac{1}{2} \\times 2e^{2x} = e^{2x}\\)."
+  },
+  {
+    "q": "Si \\(f\\) est continue et positive sur \\([a\\,;\\,b]\\), \\(\\displaystyle\\int_a^b f(x)\\,dx\\) représente :",
+    "bonne": "l'aire sous la courbe de \\(f\\) entre \\(a\\) et \\(b\\), en unités d'aire",
+    "pieges": [
+      [
+        "la longueur de la courbe",
+        "L'intégrale mesure une aire, pas une longueur."
+      ],
+      [
+        "la pente moyenne de \\(f\\)",
+        "La pente moyenne est \\(\\frac{f(b) - f(a)}{b - a}\\)."
+      ],
+      [
+        "la valeur maximale de \\(f\\)",
+        "Ce n'est pas un maximum."
+      ]
+    ],
+    "explication": "Pour \\(f \\geqslant 0\\), l'intégrale est l'aire du domaine entre la courbe, l'axe des abscisses et les droites \\(x = a\\), \\(x = b\\)."
+  }
+]

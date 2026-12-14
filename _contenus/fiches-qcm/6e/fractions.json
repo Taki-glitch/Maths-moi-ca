@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Dans la fraction \\(\\dfrac{3}{5}\\), que représente 5 ?",
+    "bonne": "Le nombre de parts égales dans l'unité",
+    "pieges": [
+      [
+        "Le nombre de parts prises",
+        "C'est le rôle du numérateur, 3."
+      ],
+      [
+        "Le résultat de la division",
+        "Le résultat est \\(3 \\div 5 = 0{,}6\\)."
+      ],
+      [
+        "Un nombre plus petit que 3",
+        "5 est le dénominateur, ici plus grand que 3."
+      ]
+    ],
+    "explication": "Le dénominateur 5 indique en combien de parts égales on partage l'unité ; le numérateur 3 indique combien de parts on prend."
+  },
+  {
+    "q": "Quelle fraction est égale à \\(\\dfrac{2}{3}\\) ?",
+    "bonne": "\\(\\dfrac{8}{12}\\)",
+    "pieges": [
+      [
+        "\\(\\dfrac{4}{5}\\)",
+        "On a ajouté 2 en haut et en bas : il faut multiplier par un même nombre."
+      ],
+      [
+        "\\(\\dfrac{3}{2}\\)",
+        "C'est l'inverse."
+      ],
+      [
+        "\\(\\dfrac{2}{6}\\)",
+        "Seul le dénominateur a été multiplié."
+      ]
+    ],
+    "explication": "\\(\\dfrac{2}{3} = \\dfrac{2 \\times 4}{3 \\times 4} = \\dfrac{8}{12}\\)."
+  },
+  {
+    "q": "Combien valent les \\(\\dfrac{2}{5}\\) de 30 ?",
+    "bonne": "12",
+    "pieges": [
+      [
+        "6",
+        "C'est \\(\\dfrac{1}{5}\\) de 30. Il en faut 2."
+      ],
+      [
+        "75",
+        "On multiplie 30 par \\(\\dfrac{2}{5}\\), on ne divise pas."
+      ],
+      [
+        "15",
+        "C'est la moitié de 30."
+      ]
+    ],
+    "explication": "\\(30 \\div 5 = 6\\), puis \\(6 \\times 2 = 12\\)."
+  },
+  {
+    "q": "\\(\\dfrac{7}{4}\\) est-il plus grand que 1 ?",
+    "bonne": "Oui, car \\(7 > 4\\)",
+    "pieges": [
+      [
+        "Non, une fraction est toujours plus petite que 1",
+        "Si le numérateur est plus grand que le dénominateur, la fraction dépasse 1."
+      ],
+      [
+        "Non, car 4 est plus petit que 7",
+        "C'est justement pour cela qu'elle est plus grande que 1."
+      ],
+      [
+        "Elle est égale à 1",
+        "\\(\\dfrac{4}{4} = 1\\), et \\(\\dfrac{7}{4} = 1{,}75\\)."
+      ]
+    ],
+    "explication": "\\(\\dfrac{7}{4} = 1{,}75 > 1\\) : on prend plus de parts qu'il n'y en a dans l'unité."
+  }
+]

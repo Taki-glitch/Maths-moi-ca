@@ -1,0 +1,78 @@
+[
+  {
+    "q": "On lance un dé équilibré à 6 faces. Quelle est la probabilité d'obtenir un nombre pair ?",
+    "bonne": "\\(\\dfrac{1}{2}\\)",
+    "pieges": [
+      [
+        "\\(\\dfrac{1}{6}\\)",
+        "Il y a 3 issues favorables (2, 4, 6), pas une seule."
+      ],
+      [
+        "\\(\\dfrac{2}{6}\\)",
+        "Les nombres pairs sont 2, 4 et 6 : 3 issues."
+      ],
+      [
+        "\\(3\\)",
+        "Une probabilité est toujours comprise entre 0 et 1."
+      ]
+    ],
+    "explication": "3 issues favorables sur 6 issues équiprobables : \\(\\dfrac{3}{6} = \\dfrac{1}{2}\\)."
+  },
+  {
+    "q": "La probabilité qu'il pleuve demain est 0,3. Quelle est la probabilité qu'il ne pleuve pas ?",
+    "bonne": "0,7",
+    "pieges": [
+      [
+        "0,3",
+        "C'est la probabilité qu'il pleuve. L'événement contraire a pour probabilité \\(1 - 0{,}3\\)."
+      ],
+      [
+        "\\(-0{,}3\\)",
+        "Une probabilité n'est jamais négative."
+      ],
+      [
+        "1,3",
+        "On soustrait de 1, on n'ajoute pas."
+      ]
+    ],
+    "explication": "\\(P(\\text{non }A) = 1 - P(A) = 1 - 0{,}3 = 0{,}7\\)."
+  },
+  {
+    "q": "Un sac contient 3 boules rouges et 5 boules vertes. On tire une boule au hasard. Quelle est la probabilité qu'elle soit rouge ?",
+    "bonne": "\\(\\dfrac{3}{8}\\)",
+    "pieges": [
+      [
+        "\\(\\dfrac{3}{5}\\)",
+        "On divise par le nombre total de boules, 8, pas par le nombre de vertes."
+      ],
+      [
+        "\\(\\dfrac{1}{2}\\)",
+        "Les deux couleurs n'ont pas la même chance de sortir : il y a plus de vertes."
+      ],
+      [
+        "\\(\\dfrac{5}{8}\\)",
+        "C'est la probabilité de tirer une boule verte."
+      ]
+    ],
+    "explication": "3 issues favorables sur 8 boules : \\(\\dfrac{3}{8}\\)."
+  },
+  {
+    "q": "On lance une pièce équilibrée 5 fois : elle tombe 5 fois sur Pile. Au 6e lancer, la probabilité d'obtenir Face est :",
+    "bonne": "\\(\\dfrac{1}{2}\\)",
+    "pieges": [
+      [
+        "plus grande que \\(\\dfrac{1}{2}\\), Face « doit » sortir",
+        "La pièce n'a pas de mémoire : chaque lancer est indépendant des précédents."
+      ],
+      [
+        "plus petite que \\(\\dfrac{1}{2}\\), Pile est « en série »",
+        "Les lancers précédents ne changent pas la probabilité du lancer suivant."
+      ],
+      [
+        "0",
+        "Face reste tout à fait possible."
+      ]
+    ],
+    "explication": "Les lancers sont indépendants : la probabilité d'obtenir Face reste \\(\\dfrac{1}{2}\\) à chaque lancer."
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Que vaut \\(\\vec{u} \\cdot \\vec{v}\\) pour \\(\\vec{u}(2\\,;\\,-1)\\) et \\(\\vec{v}(3\\,;\\,4)\\) ?",
+    "bonne": "2",
+    "pieges": [
+      [
+        "10",
+        "\\((-1) \\times 4 = -4\\) : attention au signe."
+      ],
+      [
+        "\\((6\\,;\\,-4)\\)",
+        "Le produit scalaire est un nombre, pas un vecteur."
+      ],
+      [
+        "5",
+        "On calcule \\(xx' + yy' = 6 - 4\\)."
+      ]
+    ],
+    "explication": "\\(\\vec{u} \\cdot \\vec{v} = 2 \\times 3 + (-1) \\times 4 = 6 - 4 = 2\\)."
+  },
+  {
+    "q": "Deux vecteurs non nuls sont orthogonaux si et seulement si :",
+    "bonne": "\\(\\vec{u} \\cdot \\vec{v} = 0\\)",
+    "pieges": [
+      [
+        "\\(\\vec{u} \\cdot \\vec{v} = 1\\)",
+        "C'est un produit scalaire nul qui traduit l'orthogonalité."
+      ],
+      [
+        "\\(\\det(\\vec{u}, \\vec{v}) = 0\\)",
+        "Un déterminant nul traduit la colinéarité."
+      ],
+      [
+        "\\(\\|\\vec{u}\\| = \\|\\vec{v}\\|\\)",
+        "Des normes égales ne disent rien de l'angle."
+      ]
+    ],
+    "explication": "\\(\\vec{u} \\cdot \\vec{v} = \\|\\vec{u}\\|\\,\\|\\vec{v}\\|\\cos\\theta = 0 \\iff \\theta = 90^\\circ\\)."
+  },
+  {
+    "q": "Avec \\(\\|\\vec{u}\\| = 3\\), \\(\\|\\vec{v}\\| = 4\\) et un angle de \\(60^\\circ\\), \\(\\vec{u} \\cdot \\vec{v} =\\)",
+    "bonne": "6",
+    "pieges": [
+      [
+        "12",
+        "Il faut multiplier par \\(\\cos 60^\\circ = 0{,}5\\)."
+      ],
+      [
+        "\\(6\\sqrt{3}\\)",
+        "C'est avec \\(\\sin 60^\\circ\\) ; la formule utilise le cosinus."
+      ],
+      [
+        "7",
+        "On multiplie les normes, on ne les additionne pas."
+      ]
+    ],
+    "explication": "\\(3 \\times 4 \\times \\cos 60^\\circ = 12 \\times 0{,}5 = 6\\)."
+  },
+  {
+    "q": "Dans un triangle \\(ABC\\), le théorème d'Al-Kashi donne \\(BC^2 =\\)",
+    "bonne": "\\(AB^2 + AC^2 - 2\\,AB \\times AC \\cos\\widehat{A}\\)",
+    "pieges": [
+      [
+        "\\(AB^2 + AC^2\\)",
+        "Ce n'est vrai que si l'angle \\(\\widehat{A}\\) est droit."
+      ],
+      [
+        "\\(AB^2 + AC^2 + 2\\,AB \\times AC \\cos\\widehat{A}\\)",
+        "Le terme est soustrait."
+      ],
+      [
+        "\\(AB^2 - AC^2 - 2\\,AB \\times AC \\cos\\widehat{A}\\)",
+        "Les deux carrés s'additionnent."
+      ]
+    ],
+    "explication": "Al-Kashi généralise Pythagore : \\(BC^2 = AB^2 + AC^2 - 2\\,AB \\times AC\\cos\\widehat{A}\\)."
+  }
+]

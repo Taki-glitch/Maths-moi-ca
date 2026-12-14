@@ -1,0 +1,78 @@
+[
+  {
+    "q": "\\((u_n)\\) est arithmétique de premier terme \\(u_0 = 5\\) et de raison 3. Que vaut \\(u_{10}\\) ?",
+    "bonne": "35",
+    "pieges": [
+      [
+        "38",
+        "\\(u_{10} = u_0 + 10r\\), et non \\(11r\\)."
+      ],
+      [
+        "30",
+        "N'oublie pas le premier terme 5."
+      ],
+      [
+        "\\(5 \\times 3^{10}\\)",
+        "C'est la formule d'une suite géométrique."
+      ]
+    ],
+    "explication": "\\(u_n = u_0 + nr\\), donc \\(u_{10} = 5 + 10 \\times 3 = 35\\)."
+  },
+  {
+    "q": "\\((v_n)\\) est géométrique avec \\(v_0 = 2\\) et \\(q = 3\\). Que vaut \\(v_4\\) ?",
+    "bonne": "162",
+    "pieges": [
+      [
+        "14",
+        "C'est arithmétique, ça : ici on multiplie par 3 à chaque étape."
+      ],
+      [
+        "54",
+        "C'est \\(v_3\\). \\(v_4 = 2 \\times 3^4\\)."
+      ],
+      [
+        "1296",
+        "On calcule \\(2 \\times 3^4\\), pas \\((2 \\times 3)^4\\)."
+      ]
+    ],
+    "explication": "\\(v_n = v_0 \\times q^n = 2 \\times 81 = 162\\)."
+  },
+  {
+    "q": "Que vaut \\(1 + 2 + 3 + \\cdots + 100\\) ?",
+    "bonne": "5 050",
+    "pieges": [
+      [
+        "10 000",
+        "C'est \\(100^2\\). La formule est \\(\\frac{n(n+1)}{2}\\)."
+      ],
+      [
+        "5 000",
+        "\\(\\frac{100 \\times 101}{2} = 5\\,050\\)."
+      ],
+      [
+        "10 100",
+        "Il faut diviser par 2."
+      ]
+    ],
+    "explication": "\\(1 + 2 + \\cdots + n = \\frac{n(n+1)}{2} = \\frac{100 \\times 101}{2} = 5\\,050\\)."
+  },
+  {
+    "q": "Une suite géométrique de premier terme positif et de raison \\(q = 0{,}8\\) est :",
+    "bonne": "décroissante",
+    "pieges": [
+      [
+        "croissante",
+        "On multiplie par un nombre inférieur à 1 : les termes diminuent."
+      ],
+      [
+        "constante",
+        "Elle serait constante seulement pour \\(q = 1\\)."
+      ],
+      [
+        "alternée (signes qui changent)",
+        "Les signes alternent si \\(q < 0\\)."
+      ]
+    ],
+    "explication": "\\(0 < q < 1\\) et \\(u_0 > 0\\) : chaque terme est plus petit que le précédent."
+  }
+]

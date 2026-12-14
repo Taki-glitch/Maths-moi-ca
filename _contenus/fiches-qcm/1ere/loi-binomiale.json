@@ -1,0 +1,78 @@
+[
+  {
+    "q": "On lance 10 fois une pièce équilibrée et on compte les « pile ». Quelle loi suit ce nombre \\(X\\) ?",
+    "bonne": "\\(\\mathcal{B}(10\\,;\\,0{,}5)\\)",
+    "pieges": [
+      [
+        "\\(\\mathcal{B}(0{,}5\\,;\\,10)\\)",
+        "On écrit d'abord le nombre d'épreuves \\(n\\), puis \\(p\\)."
+      ],
+      [
+        "\\(\\mathcal{B}(2\\,;\\,0{,}5)\\)",
+        "\\(n\\) est le nombre de répétitions : 10."
+      ],
+      [
+        "une loi uniforme sur 0 à 10",
+        "Les valeurs de 0 à 10 ne sont pas équiprobables."
+      ]
+    ],
+    "explication": "10 épreuves de Bernoulli identiques et indépendantes, succès « pile » de probabilité 0,5."
+  },
+  {
+    "q": "Si \\(X \\sim \\mathcal{B}(20\\,;\\,0{,}3)\\), que vaut \\(E(X)\\) ?",
+    "bonne": "6",
+    "pieges": [
+      [
+        "0,3",
+        "C'est \\(p\\), pas l'espérance."
+      ],
+      [
+        "4,2",
+        "C'est la variance \\(np(1-p)\\)."
+      ],
+      [
+        "14",
+        "C'est \\(n(1-p)\\), le nombre moyen d'échecs."
+      ]
+    ],
+    "explication": "\\(E(X) = np = 20 \\times 0{,}3 = 6\\)."
+  },
+  {
+    "q": "Pour \\(X \\sim \\mathcal{B}(n\\,;\\,p)\\), \\(P(X = k) =\\)",
+    "bonne": "\\(\\dbinom{n}{k} p^k (1-p)^{n-k}\\)",
+    "pieges": [
+      [
+        "\\(p^k (1-p)^{n-k}\\)",
+        "Il manque le nombre de chemins \\(\\binom{n}{k}\\)."
+      ],
+      [
+        "\\(\\dbinom{n}{k} p^{n-k} (1-p)^k\\)",
+        "Les exposants sont inversés : \\(k\\) succès de probabilité \\(p\\)."
+      ],
+      [
+        "\\(\\dfrac{k}{n}\\)",
+        "Ce n'est pas une loi uniforme."
+      ]
+    ],
+    "explication": "\\(\\binom{n}{k}\\) chemins, chacun de probabilité \\(p^k(1-p)^{n-k}\\)."
+  },
+  {
+    "q": "Pour \\(X \\sim \\mathcal{B}(5\\,;\\,0{,}2)\\), que vaut \\(P(X = 0)\\) ?",
+    "bonne": "\\(0{,}8^5\\)",
+    "pieges": [
+      [
+        "\\(0\\)",
+        "Il est possible de n'avoir aucun succès."
+      ],
+      [
+        "\\(0{,}2^5\\)",
+        "C'est \\(P(X = 5)\\)."
+      ],
+      [
+        "\\(1 - 0{,}2^5\\)",
+        "On veut 5 échecs : \\(0{,}8^5\\)."
+      ]
+    ],
+    "explication": "Aucun succès : 5 échecs de probabilité 0,8, donc \\(0{,}8^5 \\approx 0{,}328\\)."
+  }
+]

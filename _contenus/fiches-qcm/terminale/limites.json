@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Que vaut \\(\\displaystyle\\lim_{x \\to +\\infty} \\frac{1}{x}\\) ?",
+    "bonne": "0",
+    "pieges": [
+      [
+        "\\(+\\infty\\)",
+        "Plus \\(x\\) est grand, plus \\(\\frac{1}{x}\\) est petit."
+      ],
+      [
+        "1",
+        "\\(\\frac{1}{1000} = 0{,}001\\) : on se rapproche de 0."
+      ],
+      [
+        "elle n'existe pas",
+        "\\(\\frac{1}{x}\\) se rapproche de 0."
+      ]
+    ],
+    "explication": "\\(\\lim_{x \\to +\\infty}\\frac{1}{x} = 0\\) : l'axe des abscisses est asymptote horizontale."
+  },
+  {
+    "q": "Que vaut \\(\\displaystyle\\lim_{x \\to +\\infty} \\frac{3x^2 + 1}{x^2 - 5}\\) ?",
+    "bonne": "3",
+    "pieges": [
+      [
+        "\\(+\\infty\\)",
+        "Le numérateur et le dénominateur ont le même degré : on compare les termes dominants."
+      ],
+      [
+        "1",
+        "Le rapport des termes de plus haut degré est \\(\\frac{3x^2}{x^2}\\)."
+      ],
+      [
+        "\\(-\\dfrac{1}{5}\\)",
+        "C'est la valeur en 0, pas la limite en \\(+\\infty\\)."
+      ]
+    ],
+    "explication": "On factorise par \\(x^2\\) : \\(\\frac{3 + 1/x^2}{1 - 5/x^2} \\to 3\\)."
+  },
+  {
+    "q": "Que vaut \\(\\displaystyle\\lim_{x \\to +\\infty} \\frac{e^x}{x}\\) ?",
+    "bonne": "\\(+\\infty\\)",
+    "pieges": [
+      [
+        "0",
+        "L'exponentielle l'emporte sur \\(x\\) (croissances comparées)."
+      ],
+      [
+        "1",
+        "\\(e^x\\) grandit beaucoup plus vite que \\(x\\)."
+      ],
+      [
+        "forme indéterminée sans réponse",
+        "C'est une forme indéterminée, mais levée par les croissances comparées."
+      ]
+    ],
+    "explication": "Croissances comparées : \\(\\lim_{x \\to +\\infty}\\frac{e^x}{x} = +\\infty\\)."
+  },
+  {
+    "q": "Si \\(\\displaystyle\\lim_{x \\to 2^+} f(x) = +\\infty\\), la courbe de \\(f\\) admet :",
+    "bonne": "une asymptote verticale d'équation \\(x = 2\\)",
+    "pieges": [
+      [
+        "une asymptote horizontale d'équation \\(y = 2\\)",
+        "Une limite infinie en un réel donne une asymptote verticale."
+      ],
+      [
+        "un maximum en 2",
+        "\\(f\\) n'est pas bornée près de 2."
+      ],
+      [
+        "une tangente horizontale en 2",
+        "Il n'y a même pas de point en 2."
+      ]
+    ],
+    "explication": "Limite infinie quand \\(x\\) tend vers 2 : la droite \\(x = 2\\) est asymptote verticale."
+  }
+]

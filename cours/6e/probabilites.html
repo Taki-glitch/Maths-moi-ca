@@ -78,24 +78,13 @@
 
 </section>
 
-<section class="bloc qcm">
-  <h2><span class="emoji" aria-hidden="true">📝</span> QCM – Probabilités</h2>
-
-  <fieldset class="question">
-    <legend>1. La probabilité d’un événement impossible est :</legend>
-    <label><input type="radio" name="q1" data-correct="true"> 0</label><br>
-    <label><input type="radio" name="q1"> 1</label>
-  </fieldset>
-
-  <fieldset class="question">
-    <legend>2. Avec un dé, la probabilité d’obtenir un nombre pair est :</legend>
-    <label><input type="radio" name="q2" data-correct="true"> $\dfrac{1}{2}$</label><br>
-    <label><input type="radio" name="q2"> $\dfrac{1}{3}$</label>
-  </fieldset>
-
-  <button class="btn" onclick="verifierQCM('6e-probabilites')">Vérifier mes réponses</button>
-  <p id="qcm-result" aria-live="polite"></p>
+<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="fiche-6e-probabilites"><script type="application/json" class="quiz-data">[{"q":"La probabilité d'un événement impossible est :","bonne":"0","pieges":[["1","1 correspond à un événement certain."],["0,5","0,5 correspond à une chance sur deux."],["\\(-1\\)","Une probabilité n'est jamais négative."]],"explication":"Une probabilité est comprise entre 0 (impossible) et 1 (certain)."},{"q":"On lance un dé à 6 faces. Quelle est la probabilité d'obtenir 5 ?","bonne":"\\(\\dfrac{1}{6}\\)","pieges":[["\\(\\dfrac{5}{6}\\)","C'est la probabilité de ne pas obtenir 5."],["\\(\\dfrac{1}{5}\\)","Le dé a 6 faces."],["5","Une probabilité est inférieure ou égale à 1."]],"explication":"1 issue favorable sur 6 issues équiprobables."},{"q":"Une roue a 4 secteurs égaux : 3 bleus et 1 rouge. Quelle couleur a le plus de chances de sortir ?","bonne":"Bleu","pieges":[["Rouge","Le rouge n'occupe qu'un secteur sur 4."],["Les deux ont autant de chances","Il y a 3 secteurs bleus contre 1 rouge."],["On ne peut pas savoir","On compare le nombre de secteurs de chaque couleur."]],"explication":"Bleu : 3 chances sur 4 ; rouge : 1 chance sur 4."},{"q":"« Il y a une chance sur deux » correspond à la probabilité :","bonne":"0,5","pieges":[["2","Une probabilité ne dépasse jamais 1."],["0,2","Une chance sur deux, c'est \\(\\dfrac{1}{2} = 0{,}5\\)."],["1","1 correspond à un événement certain."]],"explication":"\\(\\dfrac{1}{2} = 0{,}5 = 50\\ \\%\\)."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
+<!-- qcm-fiche:fin -->
 
 <section class="bloc flashcards">
   <h2><span class="emoji" aria-hidden="true">🗂</span> Flashcards – Probabilités</h2>
@@ -124,6 +113,7 @@ function toggleCorrection() {
   document.getElementById("correction").classList.toggle("hidden");
 }
 </script>
+<script src="../../js/qcm.js"></script>
 <script src="../../js/site-menu.js"></script>
 </body>
 </html>

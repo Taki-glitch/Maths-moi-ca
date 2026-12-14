@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Un quadrilatère a quatre angles droits et quatre côtés de même longueur. C'est :",
+    "bonne": "un carré",
+    "pieges": [
+      [
+        "un rectangle seulement",
+        "Un rectangle n'a pas forcément quatre côtés égaux."
+      ],
+      [
+        "un losange seulement",
+        "Un losange n'a pas forcément d'angle droit."
+      ],
+      [
+        "un triangle",
+        "Un triangle a trois côtés."
+      ]
+    ],
+    "explication": "Le carré est à la fois un rectangle (4 angles droits) et un losange (4 côtés égaux)."
+  },
+  {
+    "q": "Que signifie la notation (AB) ?",
+    "bonne": "La droite qui passe par A et B",
+    "pieges": [
+      [
+        "Le segment d'extrémités A et B",
+        "Le segment se note [AB]."
+      ],
+      [
+        "La longueur du segment",
+        "La longueur se note AB, sans crochets."
+      ],
+      [
+        "La demi-droite d'origine A",
+        "La demi-droite se note [AB)."
+      ]
+    ],
+    "explication": "(AB) : droite ; [AB] : segment ; [AB) : demi-droite ; AB : longueur."
+  },
+  {
+    "q": "Un triangle a trois côtés de même longueur. Il est :",
+    "bonne": "équilatéral",
+    "pieges": [
+      [
+        "isocèle seulement",
+        "Il est aussi isocèle, mais on dit équilatéral quand les trois côtés sont égaux."
+      ],
+      [
+        "rectangle",
+        "Un triangle équilatéral a trois angles de 60°."
+      ],
+      [
+        "quelconque",
+        "Il a une propriété particulière : trois côtés égaux."
+      ]
+    ],
+    "explication": "Trois côtés égaux : triangle équilatéral."
+  },
+  {
+    "q": "Quel instrument utilise-t-on pour tracer une droite perpendiculaire ?",
+    "bonne": "L'équerre",
+    "pieges": [
+      [
+        "Le rapporteur seulement",
+        "On pourrait, mais l'équerre donne directement l'angle droit."
+      ],
+      [
+        "Le compas seulement",
+        "Le compas sert à reporter des longueurs ou tracer des cercles."
+      ],
+      [
+        "La règle seule",
+        "La règle seule ne donne pas d'angle droit."
+      ]
+    ],
+    "explication": "On trace une perpendiculaire à l'équerre."
+  }
+]

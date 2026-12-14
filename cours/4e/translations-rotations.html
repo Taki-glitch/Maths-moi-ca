@@ -48,17 +48,13 @@
   </div>
 </section>
 
-<section class="bloc qcm">
-  <h2><span class="emoji" aria-hidden="true">📝</span> QCM – Translations et rotations</h2>
-  <fieldset class="question">
-    <legend>1. Quelle affirmation est correcte ?</legend>
-    <label><input type="radio" name="q1" data-correct="true"> Une rotation transforme une figure autour d’un centre selon un angle et un sens.</label><br>
-    <label><input type="radio" name="q1"> Toutes les réponses sont fausses.</label>
-  </fieldset>
-  
-  <button class="btn" onclick="verifierQCM('4e-translations-rotations')">Vérifier mes réponses</button>
-  <p id="qcm-result" aria-live="polite"></p>
+<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="fiche-4e-translations-rotations"><script type="application/json" class="quiz-data">[{"q":"Une translation transforme une figure en une figure :","bonne":"de même forme, de mêmes dimensions et de même orientation","pieges":[["agrandie","Une translation conserve les longueurs : pas d'agrandissement."],["retournée comme dans un miroir","C'est l'effet d'une symétrie axiale."],["tournée d'un certain angle","C'est l'effet d'une rotation."]],"explication":"Une translation fait glisser la figure : elle conserve les longueurs, les angles, les aires et l'orientation."},{"q":"Une rotation de centre O et d'angle 90° transforme A en A′. Que peut-on dire ?","bonne":"\\(OA = OA'\\) et \\(\\widehat{AOA'} = 90°\\)","pieges":[["O est le milieu de [AA′]","C'est vrai pour une rotation de 180° (symétrie centrale)."],["\\(OA' = 2 \\times OA\\)","Une rotation conserve les distances au centre."],["A, O et A′ sont alignés","Seulement pour un angle de 180°."]],"explication":"Dans une rotation de centre O, chaque point reste à la même distance de O et tourne de l'angle donné."},{"q":"Une symétrie centrale est une rotation d'angle :","bonne":"180°","pieges":[["90°","Un quart de tour ne place pas A′ sur la droite (AO)."],["360°","Un tour complet ramène chaque point à sa place."],["45°","La symétrie centrale correspond à un demi-tour."]],"explication":"Un demi-tour autour de O : c'est la symétrie de centre O."},{"q":"Une figure a une aire de 20 cm². Quelle est l'aire de son image par une translation ?","bonne":"20 cm²","pieges":[["40 cm²","La translation ne double pas la figure."],["10 cm²","La translation conserve les aires."],["Cela dépend de la longueur de la translation","Quelle que soit la translation, la figure glisse sans changer de taille."]],"explication":"Translations, rotations et symétries conservent les longueurs, les angles et les aires."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
+<!-- qcm-fiche:fin -->
 
 <section class="bloc flashcards">
   <h2><span class="emoji" aria-hidden="true">🗂</span> Flashcards – Translations et rotations</h2>
@@ -78,6 +74,7 @@
 function toggleCorrection(){document.getElementById("correction").classList.toggle("hidden");}
 </script>
 
+<script src="../../js/qcm.js"></script>
 <script src="../../js/site-menu.js"></script>
 </body>
 </html>

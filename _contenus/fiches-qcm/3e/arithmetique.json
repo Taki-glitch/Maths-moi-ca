@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Quelle est la décomposition de 84 en produit de facteurs premiers ?",
+    "bonne": "\\(2^2 \\times 3 \\times 7\\)",
+    "pieges": [
+      [
+        "\\(4 \\times 21\\)",
+        "4 et 21 ne sont pas premiers : on continue à décomposer."
+      ],
+      [
+        "\\(2 \\times 3 \\times 7\\)",
+        "Ce produit vaut 42 : il manque un facteur 2."
+      ],
+      [
+        "\\(2 \\times 42\\)",
+        "42 n'est pas premier."
+      ]
+    ],
+    "explication": "\\(84 = 2 \\times 42 = 2 \\times 2 \\times 21 = 2^2 \\times 3 \\times 7\\)."
+  },
+  {
+    "q": "Comment simplifier \\(\\dfrac{84}{60}\\) pour obtenir une fraction irréductible ?",
+    "bonne": "\\(\\dfrac{7}{5}\\)",
+    "pieges": [
+      [
+        "\\(\\dfrac{42}{30}\\)",
+        "On peut encore simplifier : 42 et 30 sont tous deux divisibles par 6."
+      ],
+      [
+        "\\(\\dfrac{14}{10}\\)",
+        "14 et 10 ont encore 2 comme diviseur commun."
+      ],
+      [
+        "\\(\\dfrac{24}{0}\\)",
+        "On divise le numérateur et le dénominateur, on ne les soustrait pas."
+      ]
+    ],
+    "explication": "\\(84 = 2^2 \\times 3 \\times 7\\) et \\(60 = 2^2 \\times 3 \\times 5\\). On simplifie par \\(2^2 \\times 3 = 12\\) : \\(\\dfrac{84}{60} = \\dfrac{7}{5}\\)."
+  },
+  {
+    "q": "Deux nombres sont premiers entre eux quand :",
+    "bonne": "leur seul diviseur commun positif est 1",
+    "pieges": [
+      [
+        "ils sont tous les deux premiers",
+        "8 et 9 ne sont pas premiers, et pourtant leur seul diviseur commun est 1."
+      ],
+      [
+        "l'un divise l'autre",
+        "Si 3 divise 12, alors 3 est un diviseur commun : ils ne sont pas premiers entre eux."
+      ],
+      [
+        "ils sont consécutifs seulement",
+        "Deux nombres consécutifs sont premiers entre eux, mais ce n'est pas le seul cas (8 et 15 par exemple)."
+      ]
+    ],
+    "explication": "Par exemple 8 et 15 sont premiers entre eux : leur seul diviseur commun positif est 1."
+  },
+  {
+    "q": "On veut faire des sachets identiques avec 84 billes rouges et 60 billes bleues, en utilisant toutes les billes. Combien de sachets au maximum ?",
+    "bonne": "12",
+    "pieges": [
+      [
+        "6",
+        "6 divise bien 84 et 60, mais on peut faire plus de sachets : cherche le plus grand diviseur commun."
+      ],
+      [
+        "144",
+        "C'est le nombre total de billes, pas le nombre de sachets."
+      ],
+      [
+        "420",
+        "420 est le plus petit multiple commun. Ici on cherche un diviseur commun."
+      ]
+    ],
+    "explication": "Le nombre de sachets doit diviser 84 et 60. Le plus grand diviseur commun est 12 : 12 sachets de 7 rouges et 5 bleues."
+  }
+]

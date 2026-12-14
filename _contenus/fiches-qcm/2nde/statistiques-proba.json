@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Quelle est la moyenne de la série 4 ; 8 ; 9 ; 11 ; 13 ?",
+    "bonne": "9",
+    "pieges": [
+      [
+        "8",
+        "Somme : 45, divisée par 5."
+      ],
+      [
+        "11",
+        "Tu as peut-être pris une valeur au hasard ; on calcule \\(\\frac{45}{5}\\)."
+      ],
+      [
+        "45",
+        "C'est la somme ; il faut diviser par l'effectif."
+      ]
+    ],
+    "explication": "\\(\\frac{4 + 8 + 9 + 11 + 13}{5} = \\frac{45}{5} = 9\\)."
+  },
+  {
+    "q": "Quelle est la médiane de la série 2 ; 3 ; 7 ; 10 ; 15 ; 20 ?",
+    "bonne": "8,5",
+    "pieges": [
+      [
+        "7",
+        "Avec 6 valeurs, la médiane est entre la 3e et la 4e."
+      ],
+      [
+        "9,5",
+        "C'est la moyenne, pas la médiane."
+      ],
+      [
+        "10",
+        "On prend la moyenne de 7 et 10."
+      ]
+    ],
+    "explication": "Effectif pair : médiane \\(= \\frac{7 + 10}{2} = 8{,}5\\)."
+  },
+  {
+    "q": "Pour deux événements \\(A\\) et \\(B\\), on a \\(P(A \\cup B) =\\)",
+    "bonne": "\\(P(A) + P(B) - P(A \\cap B)\\)",
+    "pieges": [
+      [
+        "\\(P(A) + P(B)\\)",
+        "Seulement si \\(A\\) et \\(B\\) sont incompatibles ; sinon l'intersection est comptée deux fois."
+      ],
+      [
+        "\\(P(A) \\times P(B)\\)",
+        "Ce n'est pas une formule de réunion."
+      ],
+      [
+        "\\(P(A) - P(B)\\)",
+        "La réunion contient \\(A\\) et \\(B\\), on n'enlève pas \\(B\\)."
+      ]
+    ],
+    "explication": "On retire \\(P(A \\cap B)\\) pour ne pas compter deux fois les issues communes."
+  },
+  {
+    "q": "Si \\(P(A) = 0{,}3\\), que vaut \\(P(\\overline{A})\\) ?",
+    "bonne": "0,7",
+    "pieges": [
+      [
+        "0,3",
+        "\\(\\overline{A}\\) est l'événement contraire."
+      ],
+      [
+        "\\(-0{,}3\\)",
+        "Une probabilité est toujours entre 0 et 1."
+      ],
+      [
+        "1,3",
+        "On calcule \\(1 - 0{,}3\\)."
+      ]
+    ],
+    "explication": "\\(P(\\overline{A}) = 1 - P(A) = 0{,}7\\)."
+  }
+]

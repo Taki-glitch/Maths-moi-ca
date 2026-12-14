@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Quelle est la solution de \\(3x - 7 = 2x + 1\\) ?",
+    "bonne": "\\(x = 8\\)",
+    "pieges": [
+      [
+        "\\(x = -6\\)",
+        "En passant \\(-7\\) de l'autre côté, il devient \\(+7\\) : \\(x = 1 + 7\\)."
+      ],
+      [
+        "\\(x = \\dfrac{8}{5}\\)",
+        "On soustrait \\(2x\\) des deux côtés, on ne les ajoute pas."
+      ],
+      [
+        "\\(x = 6\\)",
+        "\\(1 + 7 = 8\\)."
+      ]
+    ],
+    "explication": "\\(3x - 2x = 1 + 7\\), donc \\(x = 8\\)."
+  },
+  {
+    "q": "Quel est l'ensemble des solutions de \\(-2x > 6\\) ?",
+    "bonne": "\\(]-\\infty\\,;\\,-3[\\)",
+    "pieges": [
+      [
+        "\\(]-3\\,;\\,+\\infty[\\)",
+        "En divisant par un nombre négatif, on change le sens de l'inégalité."
+      ],
+      [
+        "\\(]3\\,;\\,+\\infty[\\)",
+        "\\(6 \\div (-2) = -3\\), et le sens change."
+      ],
+      [
+        "\\(]-\\infty\\,;\\,-3]\\)",
+        "L'inégalité est stricte : \\(-3\\) n'est pas solution."
+      ]
+    ],
+    "explication": "On divise par \\(-2 < 0\\) donc on change le sens : \\(x < -3\\)."
+  },
+  {
+    "q": "Quelles sont les solutions de \\((x - 2)(x + 5) = 0\\) ?",
+    "bonne": "\\(2\\) et \\(-5\\)",
+    "pieges": [
+      [
+        "\\(-2\\) et \\(5\\)",
+        "\\(x - 2 = 0\\) donne \\(x = 2\\), et \\(x + 5 = 0\\) donne \\(x = -5\\)."
+      ],
+      [
+        "\\(10\\)",
+        "On ne développe pas : un produit est nul si l'un des facteurs est nul."
+      ],
+      [
+        "\\(2\\) seulement",
+        "L'autre facteur peut aussi être nul."
+      ]
+    ],
+    "explication": "Produit nul : \\(x - 2 = 0\\) ou \\(x + 5 = 0\\), donc \\(x = 2\\) ou \\(x = -5\\)."
+  },
+  {
+    "q": "Quelles sont les solutions de \\(x^2 = 9\\) ?",
+    "bonne": "\\(3\\) et \\(-3\\)",
+    "pieges": [
+      [
+        "\\(3\\) seulement",
+        "\\((-3)^2 = 9\\) aussi."
+      ],
+      [
+        "\\(4{,}5\\)",
+        "\\(x^2\\) n'est pas \\(2x\\)."
+      ],
+      [
+        "aucune",
+        "9 est positif, l'équation a deux solutions."
+      ]
+    ],
+    "explication": "\\(x^2 = 9\\) équivaut à \\(x = 3\\) ou \\(x = -3\\)."
+  }
+]

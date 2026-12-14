@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Dans un triangle ABC rectangle en A, que vaut \\(\\cos \\widehat{ABC}\\) ?",
+    "bonne": "\\(\\dfrac{AB}{BC}\\)",
+    "pieges": [
+      [
+        "\\(\\dfrac{AC}{BC}\\)",
+        "C'est le sinus de l'angle \\(\\widehat{ABC}\\) : AC est le côté opposé à B."
+      ],
+      [
+        "\\(\\dfrac{AC}{AB}\\)",
+        "C'est la tangente de l'angle \\(\\widehat{ABC}\\)."
+      ],
+      [
+        "\\(\\dfrac{BC}{AB}\\)",
+        "Le cosinus est inférieur à 1 : l'hypoténuse est au dénominateur."
+      ]
+    ],
+    "explication": "Cosinus = côté adjacent / hypoténuse. Pour l'angle en B, le côté adjacent est [AB] et l'hypoténuse [BC]."
+  },
+  {
+    "q": "Dans un triangle rectangle, l'hypoténuse mesure 10 cm et un angle aigu mesure 30°. Combien mesure le côté opposé à cet angle ?",
+    "bonne": "5 cm",
+    "pieges": [
+      [
+        "\\(10 \\times \\cos 30° \\approx 8{,}7\\) cm",
+        "Le cosinus donne le côté adjacent. Pour le côté opposé, on utilise le sinus."
+      ],
+      [
+        "\\(\\dfrac{10}{\\sin 30°} = 20\\) cm",
+        "Le côté opposé est plus court que l'hypoténuse : on multiplie par \\(\\sin 30°\\)."
+      ],
+      [
+        "30 cm",
+        "On ne multiplie pas par la mesure de l'angle."
+      ]
+    ],
+    "explication": "\\(\\sin 30° = \\dfrac{\\text{opposé}}{10}\\), donc opposé \\(= 10 \\times \\sin 30° = 10 \\times 0{,}5 = 5\\) cm."
+  },
+  {
+    "q": "Quelle valeur peut prendre le cosinus d'un angle aigu ?",
+    "bonne": "0,6",
+    "pieges": [
+      [
+        "1,2",
+        "Dans un triangle rectangle, le côté adjacent est plus court que l'hypoténuse : le cosinus est inférieur à 1."
+      ],
+      [
+        "\\(-0{,}5\\)",
+        "Pour un angle aigu, le cosinus est un quotient de deux longueurs : il est positif."
+      ],
+      [
+        "30",
+        "30 pourrait être un angle en degrés, pas un cosinus."
+      ]
+    ],
+    "explication": "Pour un angle aigu, \\(0 < \\cos \\alpha < 1\\)."
+  },
+  {
+    "q": "Dans un triangle rectangle, le côté opposé à l'angle \\(\\alpha\\) mesure 3 et le côté adjacent mesure 4. Que vaut \\(\\tan \\alpha\\) ?",
+    "bonne": "0,75",
+    "pieges": [
+      [
+        "1,33",
+        "Tu as fait adjacent / opposé. La tangente est opposé / adjacent."
+      ],
+      [
+        "0,6",
+        "C'est le sinus (opposé / hypoténuse, avec une hypoténuse de 5)."
+      ],
+      [
+        "0,8",
+        "C'est le cosinus (adjacent / hypoténuse)."
+      ]
+    ],
+    "explication": "\\(\\tan \\alpha = \\dfrac{\\text{opposé}}{\\text{adjacent}} = \\dfrac{3}{4} = 0{,}75\\)."
+  }
+]

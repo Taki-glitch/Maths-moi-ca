@@ -1,0 +1,78 @@
+[
+  {
+    "q": "Quelle est la moyenne de 8 ; 12 ; 10 ?",
+    "bonne": "10",
+    "pieges": [
+      [
+        "30",
+        "C'est la somme. On divise par 3."
+      ],
+      [
+        "12",
+        "C'est la plus grande valeur."
+      ],
+      [
+        "4",
+        "C'est l'étendue."
+      ]
+    ],
+    "explication": "\\(\\dfrac{8 + 12 + 10}{3} = \\dfrac{30}{3} = 10\\)."
+  },
+  {
+    "q": "On tire une carte au hasard dans un jeu de 32 cartes. Quelle est la probabilité de tirer un as ?",
+    "bonne": "\\(\\dfrac{1}{8}\\)",
+    "pieges": [
+      [
+        "\\(\\dfrac{1}{32}\\)",
+        "Il y a 4 as, pas un seul."
+      ],
+      [
+        "\\(\\dfrac{1}{4}\\)",
+        "Il y a 4 as sur 32 cartes, pas 4 cartes en tout."
+      ],
+      [
+        "4",
+        "Une probabilité est comprise entre 0 et 1."
+      ]
+    ],
+    "explication": "\\(\\dfrac{4}{32} = \\dfrac{1}{8}\\)."
+  },
+  {
+    "q": "Un événement certain a une probabilité de :",
+    "bonne": "1",
+    "pieges": [
+      [
+        "0",
+        "0 correspond à un événement impossible."
+      ],
+      [
+        "100",
+        "On peut dire 100 %, mais la probabilité s'écrit 1."
+      ],
+      [
+        "0,5",
+        "0,5 correspond à « une chance sur deux »."
+      ]
+    ],
+    "explication": "Un événement certain a une probabilité égale à 1, un événement impossible à 0."
+  },
+  {
+    "q": "Sur 25 élèves, 10 ont un chat. Quelle est la fréquence des élèves qui ont un chat ?",
+    "bonne": "0,4",
+    "pieges": [
+      [
+        "10",
+        "10 est l'effectif."
+      ],
+      [
+        "2,5",
+        "C'est \\(25 \\div 10\\), l'inverse du bon quotient."
+      ],
+      [
+        "0,1",
+        "On divise par 25, pas par 100."
+      ]
+    ],
+    "explication": "\\(\\dfrac{10}{25} = 0{,}4 = 40\\ \\%\\)."
+  }
+]

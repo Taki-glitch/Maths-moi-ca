@@ -61,7 +61,10 @@ const dateFr = (iso) => {
 // Le panneau qui les modifie est dans js/site-menu.js.
 const SCRIPT_AFFICHAGE = `try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}`;
 
-function page({ titre, sousTitre, racine, contenu, scripts = [], description = "" }) {
+// Couleur de la page : celle du niveau pour mes classes, neutre pour les autres niveaux.
+const teinte = (slug) => (slug ? (niveaux.find((n) => n.slug === slug)?.groupe === "mes-classes" ? slug : "autre") : "accueil");
+
+function page({ titre, sousTitre, racine, contenu, scripts = [], description = "", niveau = "" }) {
   return `<!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -72,7 +75,7 @@ function page({ titre, sousTitre, racine, contenu, scripts = [], description = "
   <link rel="stylesheet" href="${racine}css/style.css">
   <script>${SCRIPT_AFFICHAGE}</script>
 </head>
-<body>
+<body data-niveau="${teinte(niveau)}">
 <a class="skip-link" href="#contenu">Aller au contenu</a>
 <header>
   <p class="site-name"><a href="${racine}index.html">${NOM_SITE}</a></p>
@@ -152,7 +155,7 @@ ${fiches.length ? `
 </section>` : ""}`;
   ecrire(
     join(ROOT, "niveaux", `${n.slug}.html`),
-    page({ titre: `Mathématiques – ${n.label}`, sousTitre: "Choisis un chapitre", racine: "../", contenu })
+    page({ titre: `Mathématiques – ${n.label}`, sousTitre: "Choisis un chapitre", racine: "../", contenu, niveau: n.slug })
   );
 }
 
@@ -164,23 +167,22 @@ function genererAccueil(publies) {
   const derniers = publies
     .sort((a, b) => (a.date < b.date ? 1 : -1))
     .slice(0, 6)
-    .map((p) => `<li><a href="${p.href}">${esc(p.titre)} – ${esc(p.niveau)}</a> <span class="muted">(séance du ${dateFr(p.date)})</span></li>`)
+    .map((p) => `<li data-niveau="${teinte(p.slug)}"><a href="${p.href}"><span class="pastille" aria-hidden="true"></span>${esc(p.titre)} – ${esc(p.niveau)}<span class="muted"> · séance du ${dateFr(p.date)}</span></a></li>`)
     .join("\n      ");
   const contenu = `
-<section class="hero">
-  <h2>Les cours de l'année, séance après séance</h2>
+<section class="intro-accueil">
   <p>Retrouve le cours, les exercices par parcours (vert, bleu, rouge), les coups de pouce et les corrigés de chaque séance.</p>
-  <div class="quick-actions">
-    ${mesClasses.map((n) => `<a class="button-link" href="niveaux/${n.slug}.html">${esc(n.label)}</a>`).join("\n    ")}
-  </div>
 </section>
-${mesClasses.some((n) => n.aFlash) ? `<section class="bloc">
-  <h2>Questions flash</h2>
-  <p>Des séries de questions courtes, corrigées tout de suite, pour garder les automatismes.</p>
-  <ul class="link-list">
-    ${mesClasses.filter((n) => n.aFlash).map((n) => `<li><a href="automatismes/${n.slug}.html">${esc(n.label)}${n.slug === "1ere-tc" ? " : préparer l'épreuve anticipée" : n.slug === "3e" ? " : préparer le brevet" : ""}</a></li>`).join("\n    ")}
-  </ul>
-</section>` : ""}
+<ul class="cartes-niveaux" aria-label="Mes classes">
+  ${mesClasses.map((n) => {
+    const enCours = n.chapitres.find((c) => c.enCours && c.page);
+    return `<li class="carte-niveau" data-niveau="${n.slug}">
+    <a class="carte-niveau-lien" href="niveaux/${n.slug}.html"><span class="carte-niveau-nom">${esc(n.label)}</span><span class="carte-niveau-sous">Tous les chapitres</span></a>
+    ${enCours ? `<a class="carte-niveau-extra" href="cours/${n.slug}/${enCours.page}">En ce moment : ${esc(enCours.titre)}</a>` : ""}
+    ${n.aFlash ? `<a class="carte-niveau-extra" href="automatismes/${n.slug}.html">${n.slug === "1ere-tc" ? "Automatismes" : "Questions flash"}</a>` : ""}
+  </li>`;
+  }).join("\n  ")}
+</ul>
 <section class="bloc">
   <h2>Dernières séances en ligne</h2>
   <ul class="link-list">
@@ -335,20 +337,7 @@ function genererChapitre(niveau, infoNiveau, cheminJson, publies) {
     ? lireJson(cheminQcm).filter((q) => !q.seance || numerosPublies.has(q.seance))
     : [];
   const aQcm = questionsQcm.length >= 3;
-  const qcm = aQcm
-    ? `<section class="bloc quiz-bloc" id="qcm">
-  <h2>Tester ma compréhension : QCM</h2>
-  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
-  <div class="quiz" data-qcm="${esc(niveau)}-${esc(slug)}"><script type="application/json" class="quiz-data">${JSON.stringify(
-    questionsQcm.map(({ q, bonne, pieges, explication }) => ({
-      q: couperFormules(q),
-      bonne: couperFormules(bonne),
-      pieges: pieges.map(([t, pourquoi]) => [couperFormules(t), couperFormules(pourquoi)]),
-      explication: couperFormules(explication),
-    }))
-  ).replace(/</g, "\\u003c")}</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
-</section>`
-    : "";
+  const qcm = aQcm ? sectionQcm(`${niveau}-${slug}`, questionsQcm) : "";
   const liens = [
     lienEntrainement,
     aQcm ? `<a class="button-link" href="#qcm">Faire le QCM</a>` : "",
@@ -370,6 +359,7 @@ ${aVenir}`;
       sousTitre: `${esc(infoNiveau.label)}${ch.code ? ` · Chapitre ${esc(ch.code)}` : ""}`,
       racine: "../../",
       contenu,
+      niveau,
       scripts: ["js/mathjax.js", "js/chapitre.js", ...(gens.length ? ["js/exercices.js"] : []), ...(aQcm ? ["js/qcm.js"] : [])],
       description: `${ch.titre} – cours, exercices et corrigés (${infoNiveau.label})`,
     })
@@ -381,7 +371,50 @@ ${aVenir}`;
       niveau: infoNiveau.label,
       date: seances[seances.length - 1].date,
       href: `cours/${niveau}/${slug}.html`,
+      slug: niveau,
     });
+  }
+}
+
+// Bloc QCM (moteur js/qcm.js), commun aux chapitres générés et aux anciennes fiches.
+function sectionQcm(id, questions) {
+  return `<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="${esc(id)}"><script type="application/json" class="quiz-data">${JSON.stringify(
+    questions.map(({ q, bonne, pieges, explication }) => ({
+      q: couperFormules(q),
+      bonne: couperFormules(bonne),
+      pieges: pieges.map(([t, pourquoi]) => [couperFormules(t), couperFormules(pourquoi)]),
+      explication: couperFormules(explication),
+    }))
+  ).replace(/</g, "\\u003c")}</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
+</section>`;
+}
+
+// ---------- QCM des anciennes fiches ----------
+// _contenus/fiches-qcm/<niveau>/<page>.json remplace le QCM de cours/<niveau>/<page>.html
+// (pages écrites à la main). Le bloc est encadré de commentaires pour être remplacé
+// à chaque génération sans toucher au reste de la page.
+function injecterQcmFiches() {
+  const base = join(CONTENUS, "fiches-qcm");
+  if (!existsSync(base)) return;
+  for (const niv of readdirSync(base)) {
+    for (const f of readdirSync(join(base, niv))) {
+      if (!f.endsWith(".json")) continue;
+      const page = f.slice(0, -5);
+      const chemin = join(ROOT, "cours", niv, `${page}.html`);
+      if (!existsSync(chemin)) { console.warn(`  ! fiches-qcm/${niv}/${f} : la page cours/${niv}/${page}.html n'existe pas`); continue; }
+      let html = readFileSync(chemin, "utf8");
+      const bloc = `<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->\n${sectionQcm(`fiche-${niv}-${page}`, lireJson(join(base, niv, f)))}\n<!-- qcm-fiche:fin -->`;
+      const marque = /<!-- qcm-fiche:debut[\s\S]*?<!-- qcm-fiche:fin -->/;
+      const ancien = /<section class="bloc qcm">[\s\S]*?<\/section>/;
+      if (marque.test(html)) html = html.replace(marque, () => bloc);
+      else if (ancien.test(html)) html = html.replace(ancien, () => bloc);
+      else { console.warn(`  ! cours/${niv}/${page}.html : aucun bloc QCM à remplacer`); continue; }
+      if (!html.includes("js/qcm.js")) html = html.replace(/(<script src="\.\.\/\.\.\/js\/site-menu\.js"><\/script>)/, `<script src="../../js/qcm.js"></script>\n$1`);
+      ecrire(chemin, html);
+    }
   }
 }
 
@@ -407,7 +440,7 @@ function pageFlash(n) {
   <div class="auto" data-generateurs="${esc(gens.join(","))}"></div>
 </section>`;
   ecrire(join(ROOT, "automatismes", `${n.slug}.html`), page({
-    titre, sousTitre: esc(n.label), racine: "../", contenu,
+    titre, sousTitre: esc(n.label), racine: "../", contenu, niveau: n.slug,
     scripts: ["js/mathjax.js", "js/exercices.js"],
     description: `${titre} (${n.label}) : questions corrigées automatiquement`,
   }));
@@ -438,4 +471,5 @@ for (const n of niveaux) {
   }
 }
 genererAccueil(publies);
+injecterQcmFiches();
 console.log("Terminé.");
