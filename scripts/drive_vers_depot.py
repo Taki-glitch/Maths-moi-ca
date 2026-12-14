@@ -92,6 +92,8 @@ def main():
         num, j, mo, a = int(seance[1]), int(seance[2]), int(seance[3]), int(seance[4])
         a += 2000 if a < 100 else 0
         date = datetime.date(a, mo, j).isoformat()
+        # Heure de fin écrite dans le dossier (« 10h30-11h25 ») : le corrigé paraît à cette heure-là.
+        fin = f" {int(seance[7])}h{seance[8] or '00'}" if seance[7] else ""
         typ = type_du_titre(f["titre"], ext)
         if not typ:
             deja[f["id"]] = {"titre": f["titre"], "modifie": f["modifie"], "ignore": "type non reconnu"}
@@ -99,10 +101,12 @@ def main():
                 journal.append(f"- ⏭️ {' / '.join(f['dossiers'])} / {f['titre']} : non publié, type non reconnu "
                                "(mets Cours, Activité, Exercices, Flash, Coups de pouce ou Corrigé dans le nom).")
             continue
-        if ancien and ancien.get("nom"):
+        base_type = re.sub(r"-\d+$", "", typ)
+        # Ce qui décide du classement : si le fichier a changé de type ou de séance, il faut un nouveau nom.
+        signature = f"{f['niveau']}|{chapitre}|{num}|{base_type}|{date}|{fin}"
+        if ancien and ancien.get("nom") and ancien.get("signature") == signature:
             nom = ancien["nom"]  # nouvelle version : même nom, donc remplace l'ancienne
         else:
-            base_type = re.sub(r"-\d+$", "", typ)
             cle = (f["niveau"], chapitre, num, base_type)
             pris = {v["nom"] for v in deja.values() if v.get("nom")}
             libelle = MOT_TYPE.get(base_type, "Document")
@@ -112,14 +116,14 @@ def main():
             while True:
                 k += 1
                 partie = f" partie {k}" if k > 1 and base_type != "document" else ""
-                nom = f"{NIVEAU_DEPOT[f['niveau']]} {chapitre} S{num} {libelle}{partie} {date}{ext}"
+                nom = f"{NIVEAU_DEPOT[f['niveau']]} {chapitre} S{num} {libelle}{partie} {date}{fin}{ext}"
                 nom = re.sub(r"[\\/:*?\"<>|]+", " ", nom)
                 nom = re.sub(r"\s+", " ", nom)
-                if nom not in pris:
+                if nom not in pris or (ancien and ancien.get("nom") == nom):
                     break
             utilises[cle] = k
         shutil.copy(f["fichier"], os.path.join(DEPOT, nom))
-        deja[f["id"]] = {"titre": f["titre"], "modifie": f["modifie"], "nom": nom}
+        deja[f["id"]] = {"titre": f["titre"], "modifie": f["modifie"], "nom": nom, "signature": signature}
         journal.append(f"- 📥 {' / '.join(f['dossiers'])} / {f['titre']} → {nom}")
     etat["_aide"] = ("Fichiers du Drive déjà vus par scripts/drive_vers_depot.py (identifiant Drive → nom donné "
                      "dans _depot/, ou raison pour laquelle il n'est pas publié).")
