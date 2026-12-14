@@ -823,6 +823,49 @@ function ajouterTeteAppliAuxFiches() {
     ecrire(f, html.replace("</head>", `  ${teteAppli(racine)}\n</head>`));
   }
 }
+// ---------- Feuilles d'exercices imprimables (pour le professeur) ----------
+// prof/feuilles.html : choisir des générateurs de js/exercices.js, tirer une ou plusieurs
+// versions (A, B…), imprimer la feuille élève puis le corrigé. Page hors menu et hors recherche.
+const NOMS_GENERATEURS = {
+  "6e/decimaux": "Nombres décimaux", "6e/division": "Division", "6e/cercle": "Cercle (rayon, diamètre)", "6e/triangle-constructible": "Triangle constructible ?",
+  "5e/relatifs": "Nombres relatifs", "5e/fractions": "Fractions", "5e/priorites": "Priorités opératoires", "5e/distributivite": "Distributivité",
+  "5e/proportionnalite": "Proportionnalité", "5e/aires": "Aires", "5e/arithmetique": "Multiples, diviseurs, nombres premiers",
+  "3e/puissances": "Puissances", "3e/notation-scientifique": "Notation scientifique", "3e/racine": "Racines carrées", "3e/developper": "Développer",
+  "3e/identite": "Identité remarquable", "3e/equation": "Équations", "3e/produit-nul": "Équation produit nul", "3e/pythagore": "Pythagore",
+  "3e/statistiques": "Statistiques", "3e/fractions": "Fractions", "3e/ratio": "Ratios",
+  "1re/proportion": "Proportions", "1re/coefficient": "Coefficient multiplicateur", "1re/taux": "Taux d'évolution",
+  "1re/suite-arithmetique": "Suites arithmétiques", "1re/suite": "Suites : calcul de termes", "1re/affine": "Fonctions affines",
+};
+function genererFeuilles() {
+  const donnees = niveaux.map((n) => ({
+    slug: n.slug, label: n.label,
+    chapitres: n.chapitres.map((c) => {
+      const chemin = c.page ? join(CONTENUS, n.slug, c.page.replace(/\.html$/, ""), "chapitre.json") : null;
+      const gens = chemin && existsSync(chemin) ? lireJson(chemin).entrainement || [] : [];
+      return { titre: c.titre, gens: gens.map((g) => [g, NOMS_GENERATEURS[g] || g]) };
+    }).filter((c) => c.gens.length),
+  })).filter((n) => n.chapitres.length);
+  const contenu = `<section class="bloc feuilles-reglages">
+  <h2>Composer une feuille</h2>
+  <p class="consigne">Choisis les exercices et leur nombre, puis « Tirer la feuille ». Chaque tirage donne de nouveaux nombres. Avec plusieurs versions (sujets A, B…), deux voisins n'ont pas les mêmes calculs. Le corrigé est imprimé à part, à la suite.</p>
+  <div class="feuilles-ligne">
+    <label>Niveau <select id="f-niveau">${donnees.map((n) => `<option value="${n.slug}">${esc(n.label)}</option>`).join("")}</select></label>
+    <label>Parcours <select id="f-parcours"><option value="vert">Vert</option><option value="bleu" selected>Bleu</option><option value="rouge">Rouge</option><option value="melange">Vert, bleu et rouge</option></select></label>
+    <label>Versions <select id="f-versions"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+  </div>
+  <label class="feuilles-titre">Titre de la feuille <input id="f-titre" type="text" value="Exercices"></label>
+  <div id="f-choix"></div>
+  <p><button type="button" class="btn" id="f-tirer">Tirer la feuille</button> <button type="button" class="btn-secondaire" id="f-imprimer" disabled>Imprimer</button></p>
+  <p class="feuilles-etat" aria-live="polite"></p>
+</section>
+<div id="feuille"></div>
+<script type="application/json" id="feuilles-data">${JSON.stringify(donnees).replace(/</g, "\\u003c")}</script>`;
+  ecrire(join(ROOT, "prof", "feuilles.html"), page({
+    titre: "Feuilles d'exercices", sousTitre: "Pour le professeur : feuilles à imprimer, avec corrigé", racine: "../", contenu,
+    scripts: ["js/mathjax.js", "js/exercices.js", "js/feuilles.js"], description: "Générateur de feuilles d'exercices",
+  }).replace("<head>", '<head>\n  <meta name="robots" content="noindex">'));
+}
+
 // ---------- Recherche dans le site ----------
 // Index de toutes les pages en ligne (texte sans balises), lu par js/recherche.js.
 // C'est un fichier .js (et pas .json) pour marcher aussi hors ligne et en ouvrant le site en local.
@@ -922,6 +965,7 @@ injecterFiguresFiches();
 genererBilan();
 genererExamens();
 ajouterTeteAppliAuxFiches();
+genererFeuilles();
 genererRecherche();
 genererServiceWorker();
 console.log("Terminé.");
