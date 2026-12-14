@@ -1299,3 +1299,69 @@ button, input, select, textarea { font-family: inherit; }
 .bilan-boutons .btn { margin: 0 .4rem .4rem 0; }
 @media print { .bilan-outils { display: none !important; } .bilan-ch { break-inside: avoid; } }
 .menu-bilan > a::before { background: #c99700 !important; }
+
+/* ===== Cartes coup de pouce des exercices en ligne (js/exercices.js) ===== */
+.auto-cartes { display: grid; gap: .7rem; margin-top: .7rem; }
+.carte-pouce { overflow-x: auto; background: #fffbea; border: 1px solid #f0dc96; border-top: 5px solid #c99700; border-radius: 10px; padding: .6rem .9rem; }
+.carte-pouce h4 { margin: 0 0 .3rem; font-size: 1rem; color: #6b5200; }
+.carte-pouce p { margin: .3rem 0; }
+.carte-pouce ol { margin: .2rem 0; padding-left: 1.3rem; }
+.carte-pouce li + li { margin-top: .25rem; }
+.carte-pouce-2 { border-top-color: #e08a00; }
+.carte-pouce-3 { border-top-color: #b8501a; background: #fff6ef; border-color: #f2d1bd; }
+.carte-ex-enonce { padding-bottom: .3rem; border-bottom: 1px dashed #e0c97a; }
+.carte-pouce .petit-tableau { margin: .3rem 0; }
+@media print { .auto-cartes { display: none !important; } }
+
+/* ===== Figures à manipuler (js/figures.js) ===== */
+.figure-interactive { margin: 1rem 0 1.5rem; }
+.figure-interactive + .figure-interactive { border-top: 1px solid #e2e5eb; padding-top: 1rem; }
+.fig-titre { margin: 0 0 .3rem; }
+.fig-cadre { background: #fff; border: 1px solid #dde1e8; border-radius: 12px; max-width: 560px; touch-action: none; }
+.fig-cadre svg { display: block; width: 100%; height: auto; user-select: none; -webkit-user-select: none; }
+.fig-forme { fill: color-mix(in srgb, var(--niv) 12%, transparent); stroke: var(--niv); stroke-width: 2.5; stroke-linejoin: round; }
+.fig-image { fill: rgba(201, 151, 0, .14); stroke: #b08400; stroke-width: 2.5; stroke-dasharray: 7 4; stroke-linejoin: round; }
+.fig-trait { stroke: #3d4a5c; stroke-width: 1.6; }
+.fig-epais { stroke-width: 3; }
+.fig-pointille { stroke-dasharray: 5 4; }
+.fig-leger { stroke: #a3abb8; }
+.fig-axe { stroke: #b8501a; stroke-width: 2; }
+.fig-droite { stroke: #2457a6; stroke-width: 1.4; stroke-dasharray: 8 4; }
+.fig-support { stroke: #c9ced8; stroke-width: 1; }
+.fig-cercle { fill: none; stroke: #2f7d4f; stroke-width: 2; }
+.fig-parallele { stroke: #b8501a; }
+.fig-arc { fill: none; stroke: #b8501a; stroke-width: 1.8; }
+.fig-centre { fill: #3d4a5c; }
+.fig-fleche { fill: #3d4a5c; }
+.fig-carre1 { fill: rgba(47, 125, 79, .18); stroke: #2f7d4f; stroke-width: 1.5; }
+.fig-carre2 { fill: rgba(36, 87, 166, .18); stroke: #2457a6; stroke-width: 1.5; }
+.fig-carre3 { fill: rgba(184, 80, 26, .14); stroke: #b8501a; stroke-width: 1.5; }
+.fig-nom { font-weight: 700; font-size: 16px; fill: #1b2330; }
+.fig-mesure { font-size: 13px; font-weight: 700; fill: #8a3a10; }
+.fig-longueur { font-size: 12px; fill: #4b5566; }
+.fig-poignee { fill: var(--niv); fill-opacity: .25; stroke: var(--niv); stroke-width: 2; cursor: grab; }
+.fig-poignee:hover, .fig-poignee.is-actif { fill-opacity: .55; cursor: grabbing; }
+.fig-poignee:focus-visible { outline: none; stroke: #1b2330; stroke-width: 3.5; }
+.fig-infos { margin-top: .6rem; }
+.fig-infos p { margin: .3rem 0; }
+@media (pointer: coarse) { .fig-poignee { r: 14px; } }
+@media print { .fig-boutons { display: none; } .fig-poignee { display: none; } }
+
+/* ===== Préparation aux examens (js/examen.js) ===== */
+.examen-parties li + li { margin-top: .4rem; }
+.examen-exo { border: 1px solid #dde1e8; border-radius: 12px; padding: .8rem 1rem; margin: 0 0 1rem; overflow-x: auto; }
+.examen-exo h3 { margin-top: 0; }
+.examen-questions > li + li { margin-top: .7rem; }
+.examen-questions details { margin-top: .3rem; }
+.examen-barre { position: sticky; top: 0; z-index: 5; display: flex; justify-content: space-between; align-items: center; gap: 1rem; background: var(--niv); color: #fff; padding: .6rem 1rem; border-radius: 10px; margin-bottom: .8rem; }
+.examen-temps { white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 700; background: rgba(255, 255, 255, .18); padding: .15rem .6rem; border-radius: 999px; }
+.examen-temps.bientot { background: #fff4d6; color: #8a3a10; }
+.examen-p1 ol { padding-left: 1.4rem; }
+.examen-q { margin-bottom: 1rem; padding: .4rem .6rem; border-radius: 10px; }
+.examen-q.is-good { background: #eef7f1; }
+.examen-q.is-bad { background: #fdeeee; }
+.examen-auto { display: block; margin-top: .4rem; font-weight: 700; }
+.examen-note { font-size: 1.1rem; background: var(--niv-clair); padding: .6rem .9rem; border-radius: 10px; }
+.examen-histo { margin: .3rem 0; }
+@media print { #sujet-blanc, #automatismes { display: none !important; } .examen-exo details { display: block; } }
+.examen-en-cours #exercices-themes, .examen-en-cours #automatismes { display: none; }

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Préparer le brevet – Maths-moi-ça</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Préparer le brevet : automatismes, exercices corrigés et sujet blanc">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../icones/icone-192.png">
+  <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
+</head>
+<body data-niveau="3e">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header>
+  <p class="site-name"><a href="../index.html">Maths-moi-ça</a></p>
+  <h1>Préparer le brevet</h1>
+  <p>Mathématiques – 3ème</p>
+</header>
+<div id="site-menu" data-root="../"></div>
+<main id="contenu">
+
+<section class="bloc">
+  <h2>L'épreuve en bref</h2>
+  <p>L'épreuve de mathématiques du brevet dure 2 heures et compte pour 20 points. La partie 1 (6 points, 20 minutes, sans calculatrice) est une série de questions d'automatismes : on répond sans justifier. La partie 2 (14 points, 1 h 40, avec calculatrice) est formée d'exercices de raisonnement et de résolution de problèmes, où la rédaction compte.</p>
+  <p class="programme-ref">Source : Sujets de référence du brevet 2027 publiés sur Éduscol.</p>
+  <p class="liens-chapitre"><a class="button-link" href="#automatismes">Automatismes</a> <a class="button-link" href="#exercices-themes">Exercices par thème</a> <a class="button-link" href="#sujet-blanc">Sujet blanc</a></p>
+</section>
+<section class="bloc" id="automatismes">
+  <h2>S'entraîner aux automatismes (partie 1)</h2>
+  <div class="serie-flash" data-generateurs="3e/fractions,3e/puissances,3e/identite,3e/equation,3e/racine,3e/notation-scientifique,3e/ratio,5e/priorites,5e/proportionnalite,1re/coefficient,6e/decimaux,3e/developper" data-nombre="9"></div>
+</section>
+<section class="bloc" id="exercices-themes">
+  <h2>Exercices de type examen (partie 2)</h2>
+  <p class="consigne">Cherche chaque exercice sur une feuille, avec ta calculatrice, en justifiant. Ouvre le corrigé seulement après.</p>
+  <article class="examen-exo">
+    <h3>Le toboggan <span class="muted">(5 points)</span></h3>
+    <p>Le profil d'un toboggan est un triangle \(ABC\) rectangle en \(B\), avec \(AB = 2{,}4\) m (la hauteur) et \(BC = 3{,}2\) m (au sol). Une barre de renfort \([DE]\) est fixée parallèlement à \([AB]\), avec \(D\) sur \([BC]\), \(E\) sur \([AC]\) et \(CD = 2\) m.</p>
+    <ol class="examen-questions">
+      <li>Calculer la longueur \(AC\) de la glissière.<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">Le triangle \(ABC\) est rectangle en \(B\). D'après le théorème de Pythagore : \(AC^2\) \(= AB^2 + BC^2\) \(= 2{,}4^2 + 3{,}2^2\) \(= 5{,}76 + 10{,}24\) \(= 16\). Donc \(AC = \sqrt{16} = 4\) m.</div></details></li>
+      <li>Calculer la longueur \(DE\) de la barre.<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">Les droites \((DE)\) et \((AB)\) sont parallèles, \(D \in [CB]\) et \(E \in [CA]\). D'après le théorème de Thalès : \(\dfrac{CD}{CB}\) \(= \dfrac{DE}{BA}\), soit \(\dfrac{2}{3{,}2}\) \(= \dfrac{DE}{2{,}4}\). Donc \(DE\) \(= \dfrac{2 \times 2{,}4}{3{,}2}\) \(= 1{,}5\) m.</div></details></li>
+      <li>Calculer la mesure de l'angle \(\widehat{ACB}\), arrondie au degré.<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">Dans le triangle \(ABC\) rectangle en \(B\) : \(\tan \widehat{ACB}\) \(= \dfrac{AB}{BC}\) \(= \dfrac{2{,}4}{3{,}2}\) \(= 0{,}75\). À la calculatrice, \(\widehat{ACB}\) \(\approx 37^\circ\).</div></details></li>
+    </ol>
+  </article>
+  <article class="examen-exo">
+    <h3>Deux tarifs à la piscine <span class="muted">(5 points)</span></h3>
+    <p>Une piscine propose deux tarifs. Tarif A : 4 € l'entrée. Tarif B : un abonnement annuel de 30 €, puis 2,50 € l'entrée. On note \(x\) le nombre d'entrées dans l'année.</p>
+    <ol class="examen-questions">
+      <li>Calculer le prix payé pour 10 entrées avec chacun des tarifs.<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">Tarif A : \(10 \times 4 = 40\) €. Tarif B : \(30 + 10 \times 2{,}5 = 55\) €.</div></details></li>
+      <li>On note \(f(x)\) le prix avec le tarif A et \(g(x)\) le prix avec le tarif B. Exprimer \(f(x)\) et \(g(x)\) en fonction de \(x\).<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">\(f(x) = 4x\) et \(g(x) = 2{,}5x + 30\).</div></details></li>
+      <li>Résoudre l'équation \(4x = 2{,}5x + 30\). Que représente la solution ?<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">\(4x - 2{,}5x = 30\), donc \(1{,}5x = 30\), donc \(x = 20\). Pour 20 entrées, les deux tarifs coûtent le même prix (80 €).</div></details></li>
+      <li>Lucas prévoit d'aller 25 fois à la piscine. Quel tarif doit-il choisir ?<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">\(f(25) = 100\) € et \(g(25)\) \(= 2{,}5 \times 25 + 30\) \(= 92{,}50\) €. Le tarif B est le plus avantageux.</div></details></li>
+    </ol>
+  </article>
+  <article class="examen-exo">
+    <h3>Le jeu de l'urne <span class="muted">(4 points)</span></h3>
+    <p>Une urne contient 5 boules rouges, 3 boules vertes et 2 boules bleues, indiscernables au toucher. On tire une boule au hasard.</p>
+    <ol class="examen-questions">
+      <li>Quelle est la probabilité de tirer une boule rouge ?<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">Il y a 10 boules dont 5 rouges : \(P(R)\) \(= \dfrac{5}{10}\) \(= \dfrac{1}{2}\).</div></details></li>
+      <li>Quelle est la probabilité de ne pas tirer une boule verte ?<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">\(P(V) = \dfrac{3}{10}\), donc la probabilité de ne pas tirer une verte est \(1 - \dfrac{3}{10}\) \(= \dfrac{7}{10}\).</div></details></li>
+      <li>Combien de boules vertes faut-il ajouter pour que la probabilité de tirer une boule verte soit égale à \(\dfrac{1}{2}\) ?<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">Avec \(n\) boules vertes ajoutées : \(\dfrac{3 + n}{10 + n}\) \(= \dfrac{1}{2}\), donc \(2(3 + n) = 10 + n\), \(6 + 2n = 10 + n\), \(n = 4\). On vérifie : \(\dfrac{7}{14} = \dfrac{1}{2}\).</div></details></li>
+    </ol>
+  </article>
+  <article class="examen-exo">
+    <h3>Le 100 mètres <span class="muted">(4 points)</span></h3>
+    <p>Voici les temps (en secondes) de sept élèves au 100 mètres : 13,2 ; 14,1 ; 12,8 ; 15,0 ; 13,6 ; 14,5 ; 13,0.</p>
+    <ol class="examen-questions">
+      <li>Calculer le temps moyen, arrondi au centième.<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">Somme : \(13{,}2 + 14{,}1 + 12{,}8 + 15{,}0 + 13{,}6 + 14{,}5 + 13{,}0\) \(= 96{,}2\). Moyenne : \(\dfrac{96{,}2}{7}\) \(\approx 13{,}74\) s.</div></details></li>
+      <li>Déterminer la médiane de cette série.<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">Dans l'ordre croissant : 12,8 ; 13,0 ; 13,2 ; <strong>13,6</strong> ; 14,1 ; 14,5 ; 15,0. Il y a 7 valeurs : la médiane est la 4e, soit 13,6 s.</div></details></li>
+      <li>Calculer l'étendue de la série.<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">\(15{,}0 - 12{,}8 = 2{,}2\) s.</div></details></li>
+    </ol>
+  </article>
+  <article class="examen-exo">
+    <h3>Des lots identiques <span class="muted">(4 points)</span></h3>
+    <p>Une association a reçu 252 cahiers et 180 stylos. Elle veut faire des lots identiques en utilisant tous les cahiers et tous les stylos.</p>
+    <ol class="examen-questions">
+      <li>Décomposer 252 et 180 en produits de facteurs premiers.<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">\(252 = 2^2 \times 3^2 \times 7\) et \(180 = 2^2 \times 3^2 \times 5\).</div></details></li>
+      <li>Quel est le nombre maximal de lots ?<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">Le nombre de lots divise 252 et 180. Le plus grand diviseur commun est \(2^2 \times 3^2 = 36\) : 36 lots au maximum.</div></details></li>
+      <li>Que contient alors chaque lot ?<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">\(252 \div 36 = 7\) cahiers et \(180 \div 36 = 5\) stylos par lot.</div></details></li>
+    </ol>
+  </article>
+  <article class="examen-exo">
+    <h3>Un programme de calcul <span class="muted">(5 points)</span></h3>
+    <p>Programme : choisir un nombre ; lui ajouter 3 ; élever le résultat au carré ; soustraire le carré du nombre de départ.</p>
+    <ol class="examen-questions">
+      <li>Quel résultat obtient-on en choisissant 2 ?<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">\(2 + 3 = 5\) ; \(5^2 = 25\) ; \(25 - 2^2 = 21\).</div></details></li>
+      <li>Quel résultat obtient-on en choisissant \(-5\) ?<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">\(-5 + 3 = -2\) ; \((-2)^2 = 4\) ; \(4 - (-5)^2 = 4 - 25 = -21\).</div></details></li>
+      <li>On choisit un nombre \(x\). Montrer que le résultat est \(6x + 9\).<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">Le résultat est \((x + 3)^2 - x^2\) \(= x^2 + 6x + 9 - x^2\) \(= 6x + 9\).</div></details></li>
+      <li>Quel nombre faut-il choisir pour obtenir 0 ?<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">\(6x + 9 = 0\) donne \(6x = -9\), soit \(x = -1{,}5\).</div></details></li>
+    </ol>
+  </article>
+  <article class="examen-exo">
+    <h3>L'aquarium <span class="muted">(5 points)</span></h3>
+    <p>Un aquarium a la forme d'un pavé droit de 60 cm de longueur, 30 cm de largeur et 40 cm de hauteur. Rappel : \(1\ \text{L}\) \(= 1\ \text{dm}^3\) \(= 1\,000\ \text{cm}^3\).</p>
+    <ol class="examen-questions">
+      <li>Calculer le volume de l'aquarium en \(\text{cm}^3\), puis en litres.<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">\(V\) \(= 60 \times 30 \times 40\) \(= 72\,000\ \text{cm}^3\), soit 72 L.</div></details></li>
+      <li>On le remplit aux trois quarts. Quel volume d'eau contient-il ?<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">\(\dfrac{3}{4} \times 72 = 54\) L.</div></details></li>
+      <li>Un robinet débite 6 litres par minute. Combien de temps faut-il pour verser ces 54 litres ?<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">\(54 \div 6 = 9\) minutes.</div></details></li>
+      <li>L'aquarium coûtait 120 €. Il est soldé à \(-15\,\%\). Quel est son nouveau prix ?<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">\(120 \times (1 - 0{,}15)\) \(= 120 \times 0{,}85\) \(= 102\) €.</div></details></li>
+    </ol>
+  </article>
+  <article class="examen-exo">
+    <h3>L'échelle contre le mur <span class="muted">(4 points)</span></h3>
+    <p>Une échelle de 5 m est posée contre un mur vertical. Elle forme avec le sol horizontal un angle de \(70^\circ\).</p>
+    <ol class="examen-questions">
+      <li>À quelle hauteur le haut de l'échelle touche-t-il le mur ? Arrondir au centième.<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">Le mur, le sol et l'échelle forment un triangle rectangle ; l'échelle est l'hypoténuse. \(\sin 70^\circ = \dfrac{h}{5}\), donc \(h\) \(= 5 \sin 70^\circ\) \(\approx 4{,}70\) m.</div></details></li>
+      <li>À quelle distance du mur se trouve le pied de l'échelle ? Arrondir au centième.<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">\(\cos 70^\circ = \dfrac{d}{5}\), donc \(d\) \(= 5 \cos 70^\circ\) \(\approx 1{,}71\) m.</div></details></li>
+      <li>Pour être en sécurité, l'angle avec le sol doit être compris entre \(65^\circ\) et \(75^\circ\). Si on place le pied à 1,5 m du mur, est-ce sûr ?<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">\(\cos \alpha\) \(= \dfrac{1{,}5}{5}\) \(= 0{,}3\), donc \(\alpha \approx 72{,}5^\circ\). C'est entre \(65^\circ\) et \(75^\circ\) : l'échelle est sûre.</div></details></li>
+    </ol>
+  </article>
+</section>
+<section class="bloc" id="sujet-blanc">
+  <h2>Sujet blanc chronométré</h2>
+  <div id="examen" aria-live="polite"><p>Le sujet blanc a besoin de JavaScript.</p></div>
+  <script type="application/json" id="examen-data">{"cle":"brevet","intro":"Un sujet blanc complet, dans les conditions du brevet. Les questions et les exercices changent à chaque fois.","partie1":{"gens":["3e/fractions","3e/puissances","3e/identite","3e/equation","3e/racine","3e/notation-scientifique","3e/ratio","5e/priorites","5e/proportionnalite","1re/coefficient","6e/decimaux","3e/developper"],"n":9,"minutes":20,"points":6,"calculatrice":false,"niveau":"vert"},"partie2":{"minutes":100,"points":14,"calculatrice":true,"exercices":[{"id":"toboggan","theme":"geometrie","titre":"Le toboggan","points":5,"contexte":"\u003cp>Le profil d'un toboggan est un triangle \\(ABC\\) rectangle en \\(B\\), avec \\(AB = 2{,}4\\) m (la hauteur) et \\(BC = 3{,}2\\) m (au sol). Une barre de renfort \\([DE]\\) est fixée parallèlement à \\([AB]\\), avec \\(D\\) sur \\([BC]\\), \\(E\\) sur \\([AC]\\) et \\(CD = 2\\) m.\u003c/p>","questions":[{"q":"Calculer la longueur \\(AC\\) de la glissière.","points":2,"corrige":"Le triangle \\(ABC\\) est rectangle en \\(B\\). D'après le théorème de Pythagore : \\(AC^2\\) \\(= AB^2 + BC^2\\) \\(= 2{,}4^2 + 3{,}2^2\\) \\(= 5{,}76 + 10{,}24\\) \\(= 16\\). Donc \\(AC = \\sqrt{16} = 4\\) m."},{"q":"Calculer la longueur \\(DE\\) de la barre.","points":2,"corrige":"Les droites \\((DE)\\) et \\((AB)\\) sont parallèles, \\(D \\in [CB]\\) et \\(E \\in [CA]\\). D'après le théorème de Thalès : \\(\\dfrac{CD}{CB}\\) \\(= \\dfrac{DE}{BA}\\), soit \\(\\dfrac{2}{3{,}2}\\) \\(= \\dfrac{DE}{2{,}4}\\). Donc \\(DE\\) \\(= \\dfrac{2 \\times 2{,}4}{3{,}2}\\) \\(= 1{,}5\\) m."},{"q":"Calculer la mesure de l'angle \\(\\widehat{ACB}\\), arrondie au degré.","points":1,"corrige":"Dans le triangle \\(ABC\\) rectangle en \\(B\\) : \\(\\tan \\widehat{ACB}\\) \\(= \\dfrac{AB}{BC}\\) \\(= \\dfrac{2{,}4}{3{,}2}\\) \\(= 0{,}75\\). À la calculatrice, \\(\\widehat{ACB}\\) \\(\\approx 37^\\circ\\)."}]},{"id":"piscine","theme":"fonctions","titre":"Deux tarifs à la piscine","points":5,"contexte":"\u003cp>Une piscine propose deux tarifs. Tarif A : 4 € l'entrée. Tarif B : un abonnement annuel de 30 €, puis 2,50 € l'entrée. On note \\(x\\) le nombre d'entrées dans l'année.\u003c/p>","questions":[{"q":"Calculer le prix payé pour 10 entrées avec chacun des tarifs.","points":1,"corrige":"Tarif A : \\(10 \\times 4 = 40\\) €. Tarif B : \\(30 + 10 \\times 2{,}5 = 55\\) €."},{"q":"On note \\(f(x)\\) le prix avec le tarif A et \\(g(x)\\) le prix avec le tarif B. Exprimer \\(f(x)\\) et \\(g(x)\\) en fonction de \\(x\\).","points":1,"corrige":"\\(f(x) = 4x\\) et \\(g(x) = 2{,}5x + 30\\)."},{"q":"Résoudre l'équation \\(4x = 2{,}5x + 30\\). Que représente la solution ?","points":2,"corrige":"\\(4x - 2{,}5x = 30\\), donc \\(1{,}5x = 30\\), donc \\(x = 20\\). Pour 20 entrées, les deux tarifs coûtent le même prix (80 €)."},{"q":"Lucas prévoit d'aller 25 fois à la piscine. Quel tarif doit-il choisir ?","points":1,"corrige":"\\(f(25) = 100\\) € et \\(g(25)\\) \\(= 2{,}5 \\times 25 + 30\\) \\(= 92{,}50\\) €. Le tarif B est le plus avantageux."}]},{"id":"urne","theme":"probabilites","titre":"Le jeu de l'urne","points":4,"contexte":"\u003cp>Une urne contient 5 boules rouges, 3 boules vertes et 2 boules bleues, indiscernables au toucher. On tire une boule au hasard.\u003c/p>","questions":[{"q":"Quelle est la probabilité de tirer une boule rouge ?","points":1,"corrige":"Il y a 10 boules dont 5 rouges : \\(P(R)\\) \\(= \\dfrac{5}{10}\\) \\(= \\dfrac{1}{2}\\)."},{"q":"Quelle est la probabilité de ne pas tirer une boule verte ?","points":1,"corrige":"\\(P(V) = \\dfrac{3}{10}\\), donc la probabilité de ne pas tirer une verte est \\(1 - \\dfrac{3}{10}\\) \\(= \\dfrac{7}{10}\\)."},{"q":"Combien de boules vertes faut-il ajouter pour que la probabilité de tirer une boule verte soit égale à \\(\\dfrac{1}{2}\\) ?","points":2,"corrige":"Avec \\(n\\) boules vertes ajoutées : \\(\\dfrac{3 + n}{10 + n}\\) \\(= \\dfrac{1}{2}\\), donc \\(2(3 + n) = 10 + n\\), \\(6 + 2n = 10 + n\\), \\(n = 4\\). On vérifie : \\(\\dfrac{7}{14} = \\dfrac{1}{2}\\)."}]},{"id":"course","theme":"statistiques","titre":"Le 100 mètres","points":4,"contexte":"\u003cp>Voici les temps (en secondes) de sept élèves au 100 mètres : 13,2 ; 14,1 ; 12,8 ; 15,0 ; 13,6 ; 14,5 ; 13,0.\u003c/p>","questions":[{"q":"Calculer le temps moyen, arrondi au centième.","points":2,"corrige":"Somme : \\(13{,}2 + 14{,}1 + 12{,}8 + 15{,}0 + 13{,}6 + 14{,}5 + 13{,}0\\) \\(= 96{,}2\\). Moyenne : \\(\\dfrac{96{,}2}{7}\\) \\(\\approx 13{,}74\\) s."},{"q":"Déterminer la médiane de cette série.","points":1,"corrige":"Dans l'ordre croissant : 12,8 ; 13,0 ; 13,2 ; \u003cstrong>13,6\u003c/strong> ; 14,1 ; 14,5 ; 15,0. Il y a 7 valeurs : la médiane est la 4e, soit 13,6 s."},{"q":"Calculer l'étendue de la série.","points":1,"corrige":"\\(15{,}0 - 12{,}8 = 2{,}2\\) s."}]},{"id":"lots","theme":"arithmetique","titre":"Des lots identiques","points":4,"contexte":"\u003cp>Une association a reçu 252 cahiers et 180 stylos. Elle veut faire des lots identiques en utilisant tous les cahiers et tous les stylos.\u003c/p>","questions":[{"q":"Décomposer 252 et 180 en produits de facteurs premiers.","points":2,"corrige":"\\(252 = 2^2 \\times 3^2 \\times 7\\) et \\(180 = 2^2 \\times 3^2 \\times 5\\)."},{"q":"Quel est le nombre maximal de lots ?","points":1,"corrige":"Le nombre de lots divise 252 et 180. Le plus grand diviseur commun est \\(2^2 \\times 3^2 = 36\\) : 36 lots au maximum."},{"q":"Que contient alors chaque lot ?","points":1,"corrige":"\\(252 \\div 36 = 7\\) cahiers et \\(180 \\div 36 = 5\\) stylos par lot."}]},{"id":"programme","theme":"calcul","titre":"Un programme de calcul","points":5,"contexte":"\u003cp>Programme : choisir un nombre ; lui ajouter 3 ; élever le résultat au carré ; soustraire le carré du nombre de départ.\u003c/p>","questions":[{"q":"Quel résultat obtient-on en choisissant 2 ?","points":1,"corrige":"\\(2 + 3 = 5\\) ; \\(5^2 = 25\\) ; \\(25 - 2^2 = 21\\)."},{"q":"Quel résultat obtient-on en choisissant \\(-5\\) ?","points":1,"corrige":"\\(-5 + 3 = -2\\) ; \\((-2)^2 = 4\\) ; \\(4 - (-5)^2 = 4 - 25 = -21\\)."},{"q":"On choisit un nombre \\(x\\). Montrer que le résultat est \\(6x + 9\\).","points":2,"corrige":"Le résultat est \\((x + 3)^2 - x^2\\) \\(= x^2 + 6x + 9 - x^2\\) \\(= 6x + 9\\)."},{"q":"Quel nombre faut-il choisir pour obtenir 0 ?","points":1,"corrige":"\\(6x + 9 = 0\\) donne \\(6x = -9\\), soit \\(x = -1{,}5\\)."}]},{"id":"aquarium","theme":"grandeurs","titre":"L'aquarium","points":5,"contexte":"\u003cp>Un aquarium a la forme d'un pavé droit de 60 cm de longueur, 30 cm de largeur et 40 cm de hauteur. Rappel : \\(1\\ \\text{L}\\) \\(= 1\\ \\text{dm}^3\\) \\(= 1\\,000\\ \\text{cm}^3\\).\u003c/p>","questions":[{"q":"Calculer le volume de l'aquarium en \\(\\text{cm}^3\\), puis en litres.","points":2,"corrige":"\\(V\\) \\(= 60 \\times 30 \\times 40\\) \\(= 72\\,000\\ \\text{cm}^3\\), soit 72 L."},{"q":"On le remplit aux trois quarts. Quel volume d'eau contient-il ?","points":1,"corrige":"\\(\\dfrac{3}{4} \\times 72 = 54\\) L."},{"q":"Un robinet débite 6 litres par minute. Combien de temps faut-il pour verser ces 54 litres ?","points":1,"corrige":"\\(54 \\div 6 = 9\\) minutes."},{"q":"L'aquarium coûtait 120 €. Il est soldé à \\(-15\\,\\%\\). Quel est son nouveau prix ?","points":1,"corrige":"\\(120 \\times (1 - 0{,}15)\\) \\(= 120 \\times 0{,}85\\) \\(= 102\\) €."}]},{"id":"echelle","theme":"trigonometrie","titre":"L'échelle contre le mur","points":4,"contexte":"\u003cp>Une échelle de 5 m est posée contre un mur vertical. Elle forme avec le sol horizontal un angle de \\(70^\\circ\\).\u003c/p>","questions":[{"q":"À quelle hauteur le haut de l'échelle touche-t-il le mur ? Arrondir au centième.","points":2,"corrige":"Le mur, le sol et l'échelle forment un triangle rectangle ; l'échelle est l'hypoténuse. \\(\\sin 70^\\circ = \\dfrac{h}{5}\\), donc \\(h\\) \\(= 5 \\sin 70^\\circ\\) \\(\\approx 4{,}70\\) m."},{"q":"À quelle distance du mur se trouve le pied de l'échelle ? Arrondir au centième.","points":1,"corrige":"\\(\\cos 70^\\circ = \\dfrac{d}{5}\\), donc \\(d\\) \\(= 5 \\cos 70^\\circ\\) \\(\\approx 1{,}71\\) m."},{"q":"Pour être en sécurité, l'angle avec le sol doit être compris entre \\(65^\\circ\\) et \\(75^\\circ\\). Si on place le pied à 1,5 m du mur, est-ce sûr ?","points":1,"corrige":"\\(\\cos \\alpha\\) \\(= \\dfrac{1{,}5}{5}\\) \\(= 0{,}3\\), donc \\(\\alpha \\approx 72{,}5^\\circ\\). C'est entre \\(65^\\circ\\) et \\(75^\\circ\\) : l'échelle est sûre."}]}]}}</script>
+</section>
+</main>
+<footer>
+  <p>© 2026 – Maths-moi-ça</p>
+</footer>
+<script src="../js/menu-data.js"></script>
+<script src="../js/site-menu.js"></script>
+<script src="../js/mathjax.js"></script>
+<script src="../js/exercices.js"></script>
+<script src="../js/examen.js"></script>
+</body>
+</html>

@@ -823,6 +823,102 @@
     else document.addEventListener("mmc:mathjax-pret", () => typeset(el), { once: true });
   }
 
+  // ---------- Cartes coup de pouce ----------
+  // Trois cartes qui s'ouvrent l'une après l'autre : l'indice propre à la question
+  // (q.aide), la méthode du type d'exercice (ci-dessous), puis un exemple semblable corrigé.
+  // Une entrée peut être un texte, ou un objet { vert, bleu, rouge } si la méthode change.
+  const etapes = (...t) => `<ol>${t.map((x) => `<li>${x}</li>`).join("")}</ol>`;
+  const METHODES = {
+    "3e/puissances": {
+      vert: etapes(`Écris le produit en entier : ${m("a^n = a \\times a \\times \\cdots \\times a")} (${m("n")} facteurs).`, "Calcule de proche en proche.", "Signe : base négative et nombre de facteurs pair, résultat positif ; impair, résultat négatif."),
+      bleu: etapes(`Produit : ${m("10^a \\times 10^b = 10^{a+b}")}.`, `Quotient : ${m("\\dfrac{10^a}{10^b} = 10^{a-b}")}.`, "Attention aux exposants négatifs : soustraire un négatif revient à ajouter."),
+      rouge: etapes("Calcule d'abord l'exposant du numérateur (on additionne).", "Soustrais l'exposant du dénominateur.", "La base ne change pas."),
+    },
+    "3e/notation-scientifique": etapes(`Écris un nombre ${m("a")} avec un seul chiffre non nul avant la virgule.`, `Compte de combien de rangs la virgule s'est déplacée : c'est ${m("n")}.`, `Vers la gauche (grand nombre) : ${m("n")} positif. Vers la droite (petit nombre) : ${m("n")} négatif.`, `Pour un produit : multiplie les ${m("a")}, additionne les exposants, puis réajuste ${m("a")} entre 1 et 10.`),
+    "3e/racine": etapes(`${m("\\sqrt{x}")} est le nombre positif dont le carré vaut ${m("x")}.`, "Récite les carrés parfaits : 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144…", `Pour encadrer ${m("\\sqrt{k}")}, cherche les deux carrés parfaits qui entourent ${m("k")}.`, `${m("(\\sqrt{x})^2 = x")}.`),
+    "3e/developper": {
+      vert: etapes("Multiplie le nombre devant la parenthèse par chaque terme de la parenthèse.", "Attention aux signes : un moins devant change tous les signes.", "Regroupe les termes en x, puis les nombres."),
+      bleu: etapes("Double distributivité : chaque terme de la 1re parenthèse multiplie chaque terme de la 2e (4 produits).", "Écris les 4 produits avec leur signe.", `Réduis : regroupe les ${m("x^2")}, les ${m("x")}, puis les nombres.`),
+      rouge: etapes(`Repère l'identité : ${m("(a+b)^2 = a^2 + 2ab + b^2")}, ${m("(a-b)^2 = a^2 - 2ab + b^2")}, ${m("(a+b)(a-b) = a^2 - b^2")}.`, `Identifie ${m("a")} et ${m("b")}.`, `N'oublie pas le double produit ${m("2ab")} pour un carré.`),
+    },
+    "3e/identite": etapes(`Reconnais la forme ${m("a^2 - b^2")} : deux carrés séparés par un moins.`, `Trouve ${m("a")} et ${m("b")} (les racines des deux carrés).`, `Écris ${m("(a - b)(a + b)")}.`, `Pour un calcul mental comme ${m("51 \\times 49")}, écris-le ${m("(50+1)(50-1) = 50^2 - 1^2")}.`),
+    "3e/equation": etapes(`Rassemble les termes en ${m("x")} d'un côté (en ajoutant ou soustrayant le même terme des deux côtés).`, "Rassemble les nombres de l'autre côté.", `Divise par le coefficient de ${m("x")}.`, `Vérifie en remplaçant ${m("x")} dans l'équation de départ.`),
+    "3e/produit-nul": etapes("Un produit est nul si et seulement si l'un de ses facteurs est nul.", "Écris : premier facteur = 0 ou second facteur = 0.", "Résous chacune des deux petites équations.", `Pour ${m("x^2 - k^2 = 0")}, factorise d'abord : ${m("(x - k)(x + k) = 0")}.`),
+    "3e/pythagore": etapes("Repère l'hypoténuse : le côté opposé à l'angle droit, le plus long.", `Écris l'égalité : ${m("BC^2 = AB^2 + AC^2")}.`, "Remplace les longueurs connues et calcule.", "Pour un côté de l'angle droit, fais une soustraction. Termine par la racine carrée."),
+    "3e/statistiques": {
+      vert: etapes("Additionne toutes les valeurs.", "Divise par le nombre de valeurs."),
+      bleu: etapes("Range les valeurs dans l'ordre croissant.", "Effectif impair : la médiane est la valeur du milieu.", "Effectif pair : c'est la moyenne des deux valeurs du milieu."),
+      rouge: etapes("Moyenne pondérée : multiplie chaque note par son effectif, puis additionne.", "Divise par l'effectif total (la somme des effectifs).", "Étendue = plus grande valeur − plus petite valeur."),
+    },
+    "3e/fractions": {
+      vert: etapes("Même dénominateur : on garde le dénominateur.", "On additionne (ou soustrait) les numérateurs.", "Simplifie si possible."),
+      bleu: etapes("Cherche un dénominateur commun (un multiple des deux).", "Transforme chaque fraction pour avoir ce dénominateur.", "Additionne les numérateurs, puis simplifie."),
+      rouge: etapes("Diviser par une fraction, c'est multiplier par son inverse.", "Multiplie numérateurs entre eux et dénominateurs entre eux.", "Simplifie le résultat."),
+    },
+    "3e/ratio": etapes("Additionne les nombres du ratio : c'est le nombre de parts.", "Divise le total par le nombre de parts : c'est la valeur d'une part.", "Multiplie la valeur d'une part par le nombre de parts de chacun.", "Vérifie que la somme redonne le total."),
+    "1re/proportion": etapes(`Proportion = ${m("\\dfrac{\\text{partie}}{\\text{total}}")}, à multiplier par 100 pour un pourcentage.`, `Prendre ${m("p\\,\\%")} d'une quantité : multiplier par ${m("\\dfrac{p}{100}")}.`, "Proportion d'une proportion : on multiplie les deux proportions."),
+    "1re/coefficient": etapes(`Hausse de ${m("t\\,\\%")} : coefficient ${m("1 + \\dfrac{t}{100}")}. Baisse : ${m("1 - \\dfrac{t}{100}")}.`, "Nouvelle valeur = ancienne valeur × coefficient.", "Pour retrouver la valeur de départ, divise par le coefficient (on ne soustrait pas le pourcentage)."),
+    "1re/taux": etapes(`Taux d'évolution = ${m("\\dfrac{V_A - V_D}{V_D}")}, puis × 100.`, "Évolutions successives : on multiplie les coefficients, on n'additionne pas les pourcentages.", `Évolution réciproque : coefficient ${m("\\dfrac{1}{CM}")}, puis on retire 1.`),
+    "1re/suite-arithmetique": etapes(`Une suite arithmétique ajoute toujours la même raison ${m("r")}.`, `Formule : ${m("u_n = u_0 + n \\times r")}.`, `Avec deux termes : ${m("r = \\dfrac{u_q - u_p}{q - p}")}, puis retrouve ${m("u_0")}.`, `Pour un seuil : écris l'inéquation ${m("u_n > S")} et résous-la (${m("n")} entier).`),
+    "1re/suite": etapes(`Forme explicite : remplace ${m("n")} par sa valeur et calcule.`, `Forme récurrente : calcule ${m("u_1")} à partir de ${m("u_0")}, puis ${m("u_2")}, puis ${m("u_3")}, l'un après l'autre.`, "Écris chaque étape pour ne pas te perdre dans les signes."),
+    "1re/affine": etapes(`Image : remplace ${m("x")} par la valeur et calcule ${m("ax + b")}.`, `Coefficient directeur : ${m("a = \\dfrac{f(v) - f(u)}{v - u}")}.`, `Ordonnée à l'origine : ${m("b = f(u) - a \\times u")}.`),
+    "6e/triangle-constructible": etapes("Repère la plus grande longueur.", "Additionne les deux autres.", "Si cette somme est plus grande que la plus grande longueur, le triangle est constructible. Égale : triangle « plat ». Plus petite : impossible."),
+    "6e/decimaux": etapes("Multiplier par 10, 100, 1 000 : la virgule se décale de 1, 2, 3 rangs vers la droite.", "Diviser : la virgule se décale vers la gauche. Ajoute des zéros si besoin.", "Pour comparer : compare d'abord les parties entières, puis les dixièmes, puis les centièmes…"),
+    "6e/division": etapes("Division euclidienne : cherche combien de fois le diviseur « rentre » dans le dividende (quotient).", "Le reste est ce qui manque, il doit être plus petit que le diviseur.", "Vérifie : dividende = diviseur × quotient + reste.", "Critères : par 2 (chiffre des unités pair), 3 et 9 (somme des chiffres), 5 (0 ou 5), 10 (0)."),
+    "6e/cercle": etapes("Le diamètre est le double du rayon ; le rayon, la moitié du diamètre.", `Longueur du cercle : ${m("2 \\times \\pi \\times r")} (ou ${m("\\pi \\times d")}).`, `Prends ${m("\\pi \\approx 3{,}14")} ou la touche π, puis arrondis.`),
+    "5e/relatifs": etapes("Place les deux nombres sur une droite graduée : le plus grand est le plus à droite.", "Un positif est toujours plus grand qu'un négatif.", "Entre deux négatifs, le plus grand est le plus proche de zéro."),
+    "5e/fractions": {
+      vert: etapes("Cherche un nombre qui divise le numérateur et le dénominateur.", "Divise les deux par ce nombre.", "Recommence jusqu'à ne plus pouvoir simplifier."),
+      bleu: etapes("Mets les deux fractions au même dénominateur (un multiple des deux).", "Additionne les numérateurs, garde le dénominateur.", "Simplifie si possible."),
+      rouge: etapes(`Prendre ${m("\\dfrac{n}{d}")} d'une quantité : divise la quantité par ${m("d")}…`, `… puis multiplie par ${m("n")}.`),
+    },
+    "5e/priorites": etapes("D'abord les calculs entre parenthèses ou crochets (les plus intérieurs d'abord).", "Ensuite les multiplications et les divisions.", "Enfin les additions et les soustractions, de gauche à droite."),
+    "5e/distributivite": etapes(`Développer : ${m("k(a + b) = k \\times a + k \\times b")}.`, `Calcul astucieux : décompose un nombre, par exemple ${m("7 \\times 102 = 7 \\times 100 + 7 \\times 2")}.`, `Factoriser : trouve le plus grand facteur commun ${m("k")}, puis écris ${m("k(\\ldots + \\ldots)")}.`),
+    "5e/proportionnalite": etapes("Passe par l'unité : divise pour trouver le prix d'un objet.", "Multiplie ensuite par le nombre voulu.", "Dans un tableau : trouve le coefficient qui fait passer d'une ligne à l'autre, ou utilise le produit en croix."),
+    "5e/aires": etapes("Rectangle : longueur × largeur.", "Triangle : base × hauteur ÷ 2.", "Parallélogramme : base × hauteur (pas le côté oblique !).", `Disque : ${m("\\pi \\times r \\times r")}.`),
+    "5e/arithmetique": etapes("Divisible signifie que la division tombe juste (reste 0).", "Un nombre premier a exactement deux diviseurs : 1 et lui-même.", "Pour décomposer : divise par 2 tant que tu peux, puis par 3, puis par 5…"),
+  };
+  // Sur téléphone, une longue chaîne d'égalités déborde : on la coupe aux signes =
+  // (même règle que couperFormules dans scripts/build.mjs).
+  function couper(texte) {
+    return String(texte).replace(/\\\(([\s\S]*?)\\\)/g, (tout, f) => {
+      if (f.length < 30) return tout;
+      const morceaux = [];
+      let prof = 0, debut = 0;
+      for (let i = 0; i < f.length; i++) {
+        const c = f[i];
+        if (c === "{") prof++;
+        else if (c === "}") prof--;
+        else if (f.startsWith("\\left", i)) prof++;
+        else if (f.startsWith("\\right", i)) prof--;
+        const eg = c === "=" ? 1 : f.startsWith("\\approx", i) ? 7 : 0;
+        if (eg && prof === 0 && i > debut) { morceaux.push(f.slice(debut, i).trim()); debut = i; i += eg - 1; }
+      }
+      morceaux.push(f.slice(debut).trim());
+      return morceaux.filter(Boolean).map((x) => `\\(${x}\\)`).join(" ");
+    });
+  }
+
+  function cartesPouce(q, niv) {
+    const cartes = [["Indice", `<p>${q.aide}</p>`]];
+    const methode = methodeDe(q.id, niv);
+    if (methode) cartes.push(["Méthode", methode]);
+    // Exemple : une autre question du même type, avec sa correction.
+    let ex;
+    for (let i = 0; i < 6; i++) {
+      ex = G[q.id](niv);
+      if (ex.enonce !== q.enonce) break;
+    }
+    if (ex && ex.enonce !== q.enonce)
+      cartes.push(["Exemple corrigé", `<p class="carte-ex-enonce"><em>Exercice semblable :</em> ${ex.enonce}</p><p><strong>Correction :</strong> ${couper(ex.correction)}</p>`]);
+    return cartes;
+  }
+
+  function methodeDe(id, niv) {
+    const x = METHODES[id];
+    return !x ? "" : typeof x === "string" ? x : x[niv] || x.vert;
+  }
+
   // Résultats gardés dans le navigateur pour la page « Mon bilan » :
   // mmc-exos = { "<générateur>": { n: essais, ok: réussis, h: "1101…" (10 derniers), d: date } }.
   // Seul le premier essai de chaque question compte.
@@ -904,8 +1000,9 @@
           </div>
         </form>
         <p class="auto-retour" role="status" aria-live="polite"></p>
-        <div class="auto-aide" hidden><strong>Coup de pouce.</strong> ${q.aide}</div>
-        <div class="auto-correction" hidden><strong>Correction.</strong> ${q.correction}</div>`;
+        <div class="auto-cartes">${cartesPouce(q, niv).map((c, k) =>
+          `<section class="carte-pouce carte-pouce-${k + 1}" hidden><h4>Carte ${k + 1} · ${c[0]}</h4>${c[1]}</section>`).join("")}</div>
+        <div class="auto-correction" hidden><strong>Correction.</strong> ${couper(q.correction)}</div>`;
       const form = carte.querySelector("form"), retour = carte.querySelector(".auto-retour");
       const bAide = carte.querySelector('[data-act="aide"]'), bCorr = carte.querySelector('[data-act="corr"]');
       let compte = false;
@@ -932,7 +1029,16 @@
         }
         score.textContent = `Réussies du premier coup : ${reussies} sur ${faites}.`;
       });
-      bAide.addEventListener("click", () => { carte.querySelector(".auto-aide").hidden = false; });
+      // Les cartes s'ouvrent une par une : indice, méthode, exemple corrigé.
+      const cartes = [...carte.querySelectorAll(".carte-pouce")];
+      bAide.textContent = `Coup de pouce (carte 1 sur ${cartes.length})`;
+      bAide.addEventListener("click", () => {
+        const k = cartes.findIndex((c) => c.hidden);
+        if (k < 0) return;
+        cartes[k].hidden = false;
+        if (k + 1 < cartes.length) bAide.textContent = `Coup de pouce (carte ${k + 2} sur ${cartes.length})`;
+        else { bAide.textContent = "Plus de carte"; bAide.disabled = true; }
+      });
       bCorr.addEventListener("click", () => { carte.querySelector(".auto-correction").hidden = false; });
       carte.querySelector('[data-act="suiv"]').addEventListener("click", nouvelle);
       typeset(carte);
@@ -995,7 +1101,7 @@
         const ok = resultats.filter((r) => r.ok).length;
         jeu.innerHTML = `<h3 tabindex="-1">Résultat : ${ok} / ${N}</h3>
           <p>${ok === N ? "Parfait !" : ok >= N * 0.7 ? "Très bien, continue comme ça." : ok >= N / 2 ? "C'est un bon début : relis les corrections ci-dessous." : "Relis les corrections, puis refais une série."}</p>
-          <ol class="serie-bilan">${resultats.map((r) => `<li class="${r.ok ? "ok" : "ko"}"><span class="sr-only">${r.ok ? "Juste" : "Faux"} : </span>${r.q.enonce}<div class="auto-correction">${r.q.correction}</div></li>`).join("")}</ol>
+          <ol class="serie-bilan">${resultats.map((r) => `<li class="${r.ok ? "ok" : "ko"}"><span class="sr-only">${r.ok ? "Juste" : "Faux"} : </span>${r.q.enonce}<div class="auto-correction">${couper(r.q.correction)}</div></li>`).join("")}</ol>
           <p><button type="button" class="btn serie-rejouer">Nouvelle série</button></p>`;
         jeu.querySelector(".serie-rejouer").addEventListener("click", () => { jeu.hidden = true; el.querySelector(".serie-depart").hidden = false; });
         jeu.querySelector("h3").focus();
@@ -1013,5 +1119,5 @@
   else init();
 
   // Pour les tests automatiques.
-  window.MMC_EXERCICES = { lireNombre, verifier, G };
+  window.MMC_EXERCICES = { lireNombre, verifier, G, cartesPouce, couper, creerQuestion, champsHTML, typeset };
 })();

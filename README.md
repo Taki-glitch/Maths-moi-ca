@@ -16,6 +16,10 @@ Classes suivies en 2026-2027 : 6e, 5e, 3e et 1re (tronc commun, mathématiques d
 
 ## Ajouter une séance
 
+**Le plus simple : déposer ses Word dans `_depot/`** (voir [_depot/LISEZMOI.md](_depot/LISEZMOI.md)). Le nom du fichier indique niveau, chapitre, séance, type et date ; l'action « Publier les séances » lance `scripts/depot.py` (conversion avec pandoc, mise à jour de `chapitre.json` et de `niveaux.json`), régénère le site et écrit le résultat dans `_depot/JOURNAL.md`.
+
+À la main :
+
 1. Convertir chaque document Word de la séance (nécessite [pandoc](https://pandoc.org)) :
 
    ```bash
@@ -54,7 +58,7 @@ Classes suivies en 2026-2027 : 6e, 5e, 3e et 1re (tronc commun, mathématiques d
 
 ## Exercices autocorrigés et questions flash
 
-Les exercices sont créés au hasard par `js/exercices.js`, qui contient un générateur par type d'exercice, chacun avec trois niveaux : vert, bleu et rouge. Chaque générateur fournit l'énoncé, la réponse attendue, un coup de pouce et une correction.
+Les exercices sont créés au hasard par `js/exercices.js`, qui contient un générateur par type d'exercice, chacun avec trois niveaux : vert, bleu et rouge. Chaque générateur fournit l'énoncé, la réponse attendue, un indice et une correction. Après un premier essai, l'élève peut ouvrir trois cartes coup de pouce l'une après l'autre : l'indice de la question, la méthode du type d'exercice (objet `METHODES` de `js/exercices.js`, à compléter pour tout nouveau générateur) et un exercice semblable corrigé, tiré au hasard.
 
 - Pour ajouter des exercices à un chapitre, liste les générateurs dans son `chapitre.json` : `"entrainement": ["3e/equation", "3e/produit-nul"]`. La section « S'entraîner » apparaît dès que la première séance du chapitre est en ligne.
 - La page `automatismes/<niveau>.html` propose des séries de 10 questions tirées des chapitres déjà commencés, avec un chronomètre facultatif. Le champ `automatismes` d'un niveau dans `niveaux.json` ajoute des générateurs à cette page, même s'ils ne sont rattachés à aucun chapitre.
@@ -82,6 +86,14 @@ Chaque chapitre peut avoir un fichier `qcm.json` dans son dossier (`_contenus/<n
 - La section « Tester ma compréhension : QCM » apparaît dès que le chapitre a au moins 3 questions en ligne. Questions et réponses sont mélangées à chaque essai. L'élève a droit à un second essai ; le score compte les réponses justes du premier coup, et le meilleur score reste dans son navigateur.
 - Dans un fichier JSON, chaque antislash de LaTeX s'écrit en double : `\\dfrac`, `\\times`.
 - **Anciennes fiches** (pages `cours/<niveau>/<page>.html` écrites à la main) : leur QCM vient de `_contenus/fiches-qcm/<niveau>/<page>.json`, au même format (sans `seance`). `node scripts/build.mjs` le place dans la page entre les commentaires `<!-- qcm-fiche:debut -->` et `<!-- qcm-fiche:fin -->` : ne pas modifier ce bloc dans la page, mais le fichier JSON.
+
+## Figures à manipuler
+
+`js/figures.js` contient des figures de géométrie dont on déplace les points à la souris, au doigt ou au clavier (flèches) : triangle-angles, angle-mesure, cercle, symetrie-axiale, symetrie-centrale, translation, mediatrices, hauteurs, pythagore, thales, trigonometrie. `_contenus/figures.json` dit quelles figures afficher dans quel chapitre (`"5e/symetrie-axiale": ["symetrie-axiale"]`) : section « Manipuler la figure » dans les chapitres de l'année (dès la première séance en ligne), bloc injecté entre `<!-- figures:debut -->` et `<!-- figures:fin -->` dans les anciennes fiches.
+
+## Préparer le brevet et l'épreuve anticipée
+
+`_contenus/examens.json` décrit les deux examens (brevet pour la 3e, épreuve anticipée pour la 1re tronc commun) : format de l'épreuve, générateurs de la partie 1 (automatismes), exercices de la partie 2 (`contexte`, `questions` avec `points` et `corrige`, `theme`). `scripts/build.mjs` génère `preparation/brevet.html` et `preparation/epreuve-anticipee.html` : l'épreuve en bref, une série d'automatismes, les exercices par thème avec corrigé, et un sujet blanc chronométré (`js/examen.js`) : partie 1 corrigée automatiquement, partie 2 sur copie puis auto-évaluée question par question, note sur 20 gardée dans le navigateur. Pour ajouter un exercice, il suffit de l'ajouter à la liste : le sujet blanc choisit des exercices de thèmes différents dont le total fait 14 points.
 
 ## Mon bilan
 
