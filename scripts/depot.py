@@ -44,7 +44,7 @@ NIVEAUX = {"6e": "6e", "6eme": "6e", "5e": "5e", "5eme": "5e", "3e": "3e", "3eme
 TYPES = [
     (("coup de pouce", "coups de pouce", "cartes", "pouce"), "coups-de-pouce", None, "coups-de-pouce"),
     (("corrige", "correction", "corrections"), "corrige", None, "corrige"),
-    (("exercice", "exercices", "exos", "fiche"), "exercices", None, "exercices"),
+    (("exercice", "exercices", "exos", "fiche", "tache complexe", "entrainement", "plus rapides", "defi"), "exercices", None, "exercices"),
     (("flash", "questions flash", "automatismes"), "cours", "Questions flash", "flash"),
     (("activite", "decouverte"), "cours", "Activité", "activite"),
     (("cours", "lecon", "trace ecrite", "trace"), "cours", None, "cours"),
@@ -102,6 +102,10 @@ def analyser(nom, aujourdhui):
     if m:
         info["fin"] = f"{int(m[1]):02d}:{m[2] or '00'}"
         t = t[:m.start()] + " " + t[m.end():]
+    m = re.search(r"\bpartie\s*(\d{1,2})\b", t)
+    if m:
+        info["partie"] = int(m[1])
+        t = t[:m.start()] + " " + t[m.end():]
     m = re.search(r"\b(?:s|seance)\s*(\d{1,2})\b", t)
     if m:
         info["seance"] = int(m[1])
@@ -121,6 +125,9 @@ def analyser(nom, aujourdhui):
             break
     if info["ext"] == ".pdf":
         info.update(type="document", suffixe="document", titre=None)
+    elif info.get("partie", 1) > 1 and "suffixe" in info:
+        # Deuxième document du même type dans une séance (« Cours partie 2 »).
+        info["suffixe"] += f"-{info['partie']}"
     info["reste"] = t
     return info
 
@@ -220,7 +227,7 @@ def traiter(fichier, info, niveaux_json, nouveaux_chapitres):
     seance["blocs"] = [b for b in seance["blocs"] if (b["type"], b.get("fichier") or b.get("lien")) != cle]
     seance["blocs"].append(bloc)
     def rang(b):
-        nom = os.path.splitext(b.get("fichier") or "x-document")[0].split("-", 1)[-1]
+        nom = re.sub(r"-\d+$", "", os.path.splitext(b.get("fichier") or "x-document")[0].split("-", 1)[-1])
         return ORDRE_BLOCS.index(nom) if nom in ORDRE_BLOCS else ORDRE_BLOCS.index("document")
     seance["blocs"].sort(key=rang)
     os.makedirs(dossier, exist_ok=True)
