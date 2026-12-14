@@ -991,7 +991,7 @@
       };
     }
     if (niv === "bleu") {
-      const pa = ri(2, 6) / 10, pb = ri(2, 6) / 10, pab = ri(1, Math.round(Math.min(pa, pb) * 10)) / 10;
+      const pa = ri(2, 6) / 10, pb = ri(2, 6) / 10, pab = ri(Math.max(1, Math.round((pa + pb) * 10) - 10), Math.round(Math.min(pa, pb) * 10)) / 10; // P(A ∩ B) ≥ P(A) + P(B) − 1
       const v = arrondi(pa + pb - pab, 4);
       return {
         enonce: `${m(`P(A) = ${tx(pa)}`)}, ${m(`P(B) = ${tx(pb)}`)} et ${m(`P(A \\cap B) = ${tx(pab)}`)}. Calcule ${m("P(A \\cup B)")}.`,
