@@ -1299,3 +1299,16 @@ button, input, select, textarea { font-family: inherit; }
 .bilan-boutons .btn { margin: 0 .4rem .4rem 0; }
 @media print { .bilan-outils { display: none !important; } .bilan-ch { break-inside: avoid; } }
 .menu-bilan > a::before { background: #c99700 !important; }
+
+/* ===== Cartes coup de pouce des exercices en ligne (js/exercices.js) ===== */
+.auto-cartes { display: grid; gap: .7rem; margin-top: .7rem; }
+.carte-pouce { overflow-x: auto; background: #fffbea; border: 1px solid #f0dc96; border-top: 5px solid #c99700; border-radius: 10px; padding: .6rem .9rem; }
+.carte-pouce h4 { margin: 0 0 .3rem; font-size: 1rem; color: #6b5200; }
+.carte-pouce p { margin: .3rem 0; }
+.carte-pouce ol { margin: .2rem 0; padding-left: 1.3rem; }
+.carte-pouce li + li { margin-top: .25rem; }
+.carte-pouce-2 { border-top-color: #e08a00; }
+.carte-pouce-3 { border-top-color: #b8501a; background: #fff6ef; border-color: #f2d1bd; }
+.carte-ex-enonce { padding-bottom: .3rem; border-bottom: 1px dashed #e0c97a; }
+.carte-pouce .petit-tableau { margin: .3rem 0; }
+@media print { .auto-cartes { display: none !important; } }

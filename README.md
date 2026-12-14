@@ -54,7 +54,7 @@ Classes suivies en 2026-2027 : 6e, 5e, 3e et 1re (tronc commun, mathématiques d
 
 ## Exercices autocorrigés et questions flash
 
-Les exercices sont créés au hasard par `js/exercices.js`, qui contient un générateur par type d'exercice, chacun avec trois niveaux : vert, bleu et rouge. Chaque générateur fournit l'énoncé, la réponse attendue, un coup de pouce et une correction.
+Les exercices sont créés au hasard par `js/exercices.js`, qui contient un générateur par type d'exercice, chacun avec trois niveaux : vert, bleu et rouge. Chaque générateur fournit l'énoncé, la réponse attendue, un indice et une correction. Après un premier essai, l'élève peut ouvrir trois cartes coup de pouce l'une après l'autre : l'indice de la question, la méthode du type d'exercice (objet `METHODES` de `js/exercices.js`, à compléter pour tout nouveau générateur) et un exercice semblable corrigé, tiré au hasard.
 
 - Pour ajouter des exercices à un chapitre, liste les générateurs dans son `chapitre.json` : `"entrainement": ["3e/equation", "3e/produit-nul"]`. La section « S'entraîner » apparaît dès que la première séance du chapitre est en ligne.
 - La page `automatismes/<niveau>.html` propose des séries de 10 questions tirées des chapitres déjà commencés, avec un chronomètre facultatif. Le champ `automatismes` d'un niveau dans `niveaux.json` ajoute des générateurs à cette page, même s'ils ne sont rattachés à aucun chapitre.
