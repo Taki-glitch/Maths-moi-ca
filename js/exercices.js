@@ -296,7 +296,8 @@
 
   const TRIPLETS = [[3, 4, 5], [5, 12, 13], [8, 15, 17], [7, 24, 25], [6, 8, 10], [9, 12, 15], [20, 21, 29]];
   G["3e/pythagore"] = (niv) => {
-    const [a, b, c] = pick(TRIPLETS).map((v) => v * pick([1, 1, 2, 0.5]));
+    const k = pick([1, 1, 2, 0.5]);
+    const [a, b, c] = pick(TRIPLETS).map((v) => v * k);
     if (niv === "vert") {
       return {
         enonce: `ABC est rectangle en A, avec AB = ${fr(a)} cm et AC = ${fr(b)} cm. Calcule BC.`,
