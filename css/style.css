@@ -1426,3 +1426,10 @@ button, input, select, textarea { font-family: inherit; }
 .recherche-resultats li[data-niveau] a::after { display: none; }
 .niveaux-menu .menu-recherche > a::before { display: none; }
 .niveaux-menu .menu-recherche svg { flex: none; }
+
+/* « À revoir aujourd'hui » (js/revoir.js) */
+.revoir .quiz fieldset { border: none; padding: 0; margin: 0 0 10px; }
+.revoir .quiz legend { font-weight: 700; margin-bottom: 8px; }
+.revoir-source { margin: 0 0 8px; font-size: .95rem; }
+.revoir-lien { background: #c0392b; }
+@media print { .revoir { display: none !important; } }

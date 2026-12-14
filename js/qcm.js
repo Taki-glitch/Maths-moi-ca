@@ -33,6 +33,36 @@
     try { localStorage.setItem(cle, JSON.stringify(v)); } catch (e) { /* navigation privée */ }
   }
 
+  // Révision espacée (« À revoir aujourd'hui » dans Mon bilan) : une question ratée revient
+  // le lendemain ; réussie du premier coup, elle revient après 3, 7 puis 15 jours, puis sort de la liste.
+  const DELAIS = [1, 3, 7, 15];
+  function jourPlus(n) {
+    const d = new Date();
+    d.setDate(d.getDate() + n);
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  }
+  function cleQuestion(q) {
+    let h = 0;
+    for (const c of q.q + q.bonne) h = (h * 31 + c.charCodeAt(0)) | 0;
+    return (h >>> 0).toString(36);
+  }
+  function noterRevision(qcm, q, juste) {
+    let r;
+    try { r = JSON.parse(localStorage.getItem("mmc-revoir") || "{}"); } catch (e) { r = {}; }
+    const id = `${qcm}:${cleQuestion(q)}`;
+    const it = r[id];
+    if (!juste) {
+      const titre = (document.querySelector("header h1") || {}).textContent || document.title;
+      r[id] = { qcm, page: location.pathname.split("/").slice(-3).join("/"), titre: titre.trim(), q: q.q, bonne: q.bonne, pieges: q.pieges, explication: q.explication, boite: 0, due: jourPlus(1) };
+    } else if (it) {
+      it.boite++;
+      if (it.boite >= DELAIS.length) delete r[id];
+      else it.due = jourPlus(DELAIS[it.boite]);
+    } else return;
+    try { localStorage.setItem("mmc-revoir", JSON.stringify(r)); } catch (e) { /* navigation privée */ }
+  }
+  window.MMC_REVISION = { noter: noterRevision, jourPlus: jourPlus, DELAIS: DELAIS };
+
   function monter(el) {
     let questions;
     try {
@@ -113,6 +143,7 @@
           choixMelanges.forEach((inp) => { inp.disabled = true; });
           bouton.hidden = true;
           if (juste && essais === 1) etat.score++;
+          noterRevision(el.dataset.qcm, q, juste && essais === 1);
           etat.finies++;
           afficherBilan();
         }

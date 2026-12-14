@@ -1,6 +1,6 @@
 // Service worker de Maths-moi-ça : le site reste consultable sans réseau.
 // Fichier généré par scripts/build.mjs à partir de scripts/sw-modele.js : ne pas modifier sw.js.
-const VERSION = "8808370b13f9";
+const VERSION = "5dd5b971f101";
 const CACHE = "mmc-" + VERSION;
 const FICHIERS = [
  "automatismes/1ere-tc.html",
@@ -164,6 +164,7 @@ const FICHIERS = [
  "js/qcm.js",
  "js/recherche-index.js",
  "js/recherche.js",
+ "js/revoir.js",
  "js/site-menu.js",
  "lib/mathjax/output/chtml/fonts/woff-v2/MathJax_AMS-Regular.woff",
  "lib/mathjax/output/chtml/fonts/woff-v2/MathJax_Calligraphic-Bold.woff",

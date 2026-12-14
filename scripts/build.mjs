@@ -195,6 +195,7 @@ function genererAccueil(publies) {
     <button type="submit" class="btn">Rechercher</button>
   </form>
   <p><a class="button-link" href="bilan.html">Mon bilan : où j'en suis</a></p>
+  <p id="revoir-bandeau" hidden></p>
 </section>
 <ul class="cartes-niveaux" aria-label="Niveaux">
   ${niveaux.map((n) => {
@@ -214,7 +215,7 @@ function genererAccueil(publies) {
       ${derniers || "<li>Aucune séance publiée pour l'instant.</li>"}
   </ul>
 </section>`;
-  ecrire(join(ROOT, "index.html"), page({ titre: "Les maths, séance après séance", racine: "", contenu }));
+  ecrire(join(ROOT, "index.html"), page({ titre: "Les maths, séance après séance", racine: "", contenu, scripts: ["js/revoir.js"] }));
 }
 
 // ---------- Page « 1ère » : choix de la filière ----------
@@ -690,9 +691,10 @@ function genererBilan() {
   <h2>Où j'en suis</h2>
   <p>Cette page rassemble tes résultats aux QCM, aux exercices en ligne et aux questions flash, chapitre par chapitre. Ils sont gardés uniquement dans ce navigateur : rien n'est envoyé sur internet. Sur un autre appareil, tu repars de zéro.</p>
 </section>
+<section class="bloc revoir" id="revoir" data-racine="" aria-live="polite"><h2>À revoir aujourd'hui</h2><p>Chargement…</p></section>
 <div id="bilan" aria-live="polite"><p>Chargement de ton bilan…</p></div>
 <script type="application/json" id="bilan-data">${JSON.stringify(donnees).replace(/</g, "\\u003c")}</script>`;
-  ecrire(join(ROOT, "bilan.html"), page({ titre: "Mon bilan", sousTitre: "Mes résultats, chapitre par chapitre", racine: "", contenu, scripts: ["js/bilan.js"], description: "Bilan personnel des QCM et exercices" }));
+  ecrire(join(ROOT, "bilan.html"), page({ titre: "Mon bilan", sousTitre: "Mes résultats, chapitre par chapitre", racine: "", contenu, scripts: ["js/mathjax.js", "js/bilan.js", "js/revoir.js"], description: "Bilan personnel des QCM et exercices" }));
 }
 
 // ---------- Questions flash (automatismes) ----------
