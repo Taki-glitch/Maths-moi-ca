@@ -165,3 +165,12 @@ Avec `"evaluation": "AAAA-MM-JJ"` dans `chapitre.json`, `build.mjs` crée `cours
 ## Feuilles d'exercices pour le professeur
 
 `prof/feuilles.html` (hors menu, `noindex`) : choisir un niveau, le nombre d'exercices de chaque générateur de `js/exercices.js`, le parcours (vert, bleu, rouge ou les trois) et le nombre de versions (sujets A à D). « Tirer la feuille » crée de nouveaux nombres à chaque fois. L'impression met une version par page, puis le corrigé de chaque version. Les noms affichés des générateurs sont dans `NOMS_GENERATEURS` (`scripts/build.mjs`) ; les générateurs proposés pour un chapitre sont ceux de son champ `entrainement`.
+
+## Espace parents
+
+`parents.html` (lien en bas de chaque page) est généré par `genererParents()`. Pour chaque classe suivie, on y trouve :
+- le chapitre en cours (`enCours` dans `niveaux.json`, sinon le dernier chapitre publié) et ses trois dernières séances ;
+- les capacités du chapitre et la prochaine évaluation ;
+- des conseils pour aider à la maison, à modifier dans `CONSEILS_PARENTS`.
+
+Une présentation générale du site ouvre la page.

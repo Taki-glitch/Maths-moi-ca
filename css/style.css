@@ -1472,3 +1472,8 @@ button, input, select, textarea { font-family: inherit; }
   .feuille-page:last-child { break-after: auto; }
   .feuille-parcours { color: #000; background: none; border: 1px solid #000; }
 }
+
+/* Espace parents */
+.parents-classe h3 a { color: var(--niv); }
+.parents-eval { background: #fff4f2; border-left: 5px solid #c0392b; border-radius: 8px; padding: 8px 12px; }
+footer a { color: inherit; }

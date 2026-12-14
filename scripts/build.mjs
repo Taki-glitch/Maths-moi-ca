@@ -95,7 +95,7 @@ function page({ titre, sousTitre, racine, contenu, scripts = [], description = "
 ${contenu}
 </main>
 <footer>
-  <p>© ${NOW.slice(0, 4)} – ${NOM_SITE}</p>
+  <p>© ${NOW.slice(0, 4)} – ${NOM_SITE} · <a href="${racine}parents.html">Espace parents</a></p>
 </footer>
 <script src="${racine}js/menu-data.js"></script>
 <script src="${racine}js/site-menu.js"></script>
@@ -350,6 +350,49 @@ function genererEssentiel({ niveau, slug, titre, label, capacites, items, pieges
   return true;
 }
 
+// ---------- Page parents ----------
+// Pour chaque classe suivie : le chapitre en cours, les dernières séances, ce qu'il faut savoir
+// faire, la prochaine évaluation, et des conseils pour aider à la maison.
+const infosChapitres = [];
+const CONSEILS_PARENTS = {
+  "6e": ["Demandez-lui d'expliquer avec ses mots la dernière leçon : expliquer, c'est déjà réviser.", "Faites ensemble une série de questions flash (5 minutes) : le calcul mental se travaille un peu chaque jour.", "Vérifiez que le matériel de géométrie est complet : règle, équerre, compas, rapporteur, crayon bien taillé."],
+  "5e": ["Demandez-lui d'expliquer la dernière leçon, puis de refaire un exercice du cahier sans regarder la correction.", "Les questions flash (5 minutes) entretiennent le calcul mental et les automatismes.", "Avant une évaluation, la page « Prépare ton évaluation » propose un plan jour par jour."],
+  "3e": ["Le brevet comporte une partie d'automatismes sans calculatrice : les questions flash et la page « Préparer le brevet » sont faites pour ça.", "Aidez-le à planifier : un peu de maths plusieurs fois par semaine vaut mieux qu'une longue séance la veille.", "Encouragez-le à rédiger : au brevet, la démarche compte autant que le résultat."],
+  "1ere-tc": ["L'épreuve anticipée de mathématiques a lieu en juin de la 1re, en 2 heures, sans calculatrice.", "Les automatismes (pourcentages, proportions, calcul) se travaillent un peu chaque semaine sur la page « Automatismes ».", "La page « Préparer l'épreuve anticipée » propose un sujet blanc chronométré."],
+};
+function genererParents() {
+  const auj = NOW.slice(0, 10);
+  const classes = niveaux.filter((n) => n.groupe === "mes-classes").map((n) => {
+    const chs = infosChapitres.filter((c) => c.niveau === n.slug);
+    const enCours = n.chapitres.find((c) => c.enCours && c.page);
+    const ch = (enCours && chs.find((c) => c.href.endsWith(`/${enCours.page}`))) ||
+      chs.slice().sort((a, b) => (a.seances.at(-1).date < b.seances.at(-1).date ? 1 : -1))[0];
+    const evals = evaluations.filter((e) => e.niveau === n.slug && e.date >= auj).sort((a, b) => (a.date < b.date ? -1 : 1));
+    return `<section class="bloc parents-classe" data-niveau="${n.slug}" id="parents-${n.slug}">
+  <h2>${esc(n.label)}</h2>
+  ${ch ? `<h3>En ce moment : <a href="${ch.href}">${esc(ch.titre)}</a></h3>
+  <ul>${ch.seances.slice(-3).reverse().map((s) => `<li>Séance du ${dateFr(s.date)} : ${esc(s.titre)}</li>`).join("")}</ul>
+  ${ch.jeSais.length ? `<p><strong>Ce que votre enfant doit savoir faire à la fin du chapitre :</strong></p><ul>${ch.jeSais.map((j) => `<li>${couperFormules(esc(j))}</li>`).join("")}</ul>` : ""}` : "<p>Les séances seront en ligne au fil de l'année.</p>"}
+  ${evals.length ? `<p class="parents-eval"><strong>Prochaine évaluation :</strong> ${esc(evals[0].titre)}, le ${jourFr(evals[0].date)}. <a href="${evals[0].href}">Le plan de révision</a></p>` : ""}
+  ${CONSEILS_PARENTS[n.slug] ? `<p><strong>Pour l'aider à la maison :</strong></p><ul>${CONSEILS_PARENTS[n.slug].map((c) => `<li>${esc(c)}</li>`).join("")}</ul>` : ""}
+  <p><a class="button-link" href="niveaux/${n.slug}.html">Tous les chapitres de ${esc(n.label)}</a></p>
+</section>`;
+  });
+  const contenu = `<section class="bloc parents-intro">
+  <h2>Suivre ce qui se fait en classe</h2>
+  <p>Chaque séance est mise en ligne le jour même : le cours, les exercices, les coups de pouce, puis le corrigé une fois la séance terminée. Votre enfant peut ainsi rattraper une absence, relire une notion ou s'entraîner.</p>
+  <ul>
+    <li><strong>Vert, bleu, rouge</strong> : trois niveaux d'exercices. Vert pour s'entraîner, bleu pour approfondir, rouge pour relever un défi. Chacun avance à son rythme.</li>
+    <li><strong>Coups de pouce</strong> : des indices à ouvrir seulement en cas de blocage, pour chercher d'abord seul.</li>
+    <li><strong>Mon bilan</strong> : les résultats aux QCM et aux exercices restent sur l'appareil utilisé. Aucun compte, aucune donnée envoyée sur internet.</li>
+    <li><strong>L'essentiel</strong> : une page par chapitre, à relire ou à imprimer avant une évaluation.</li>
+  </ul>
+  <p>Aller directement à : ${niveaux.filter((n) => n.groupe === "mes-classes").map((n) => `<a href="#parents-${n.slug}">${esc(n.label)}</a>`).join(" · ")}</p>
+</section>
+${classes.join("\n")}`;
+  ecrire(join(ROOT, "parents.html"), page({ titre: "Espace parents", sousTitre: "Ce que fait la classe, et comment aider à la maison", racine: "", contenu, scripts: ["js/mathjax.js"], description: "Suivre les mathématiques de votre enfant : séances, évaluations, conseils" }));
+}
+
 // ---------- « Prépare ton évaluation » ----------
 // "evaluation": "AAAA-MM-JJ" dans chapitre.json (ou un dossier « Évaluation (jj/mm/aa) » sur le Drive).
 // La page existe jusqu'au jour de l'évaluation inclus ; l'accueil l'annonce 3 semaines avant.
@@ -540,6 +583,7 @@ ${aVenir}`;
   );
 
   if (seances.length) {
+    infosChapitres.push({ niveau, slug, titre: ch.titre, href: `cours/${niveau}/${slug}.html`, jeSais: ch.jeSais || [], seances: seances.map((s) => ({ numero: s.numero, titre: s.titre, date: s.date })) });
     publies.push({
       titre: ch.titre,
       niveau: infoNiveau.label,
@@ -959,6 +1003,7 @@ for (const n of niveaux) {
 }
 genererAccueil(publies);
 genererPremiere();
+genererParents();
 genererFiches();
 injecterQcmFiches();
 injecterFiguresFiches();
