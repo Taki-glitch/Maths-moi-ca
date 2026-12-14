@@ -823,6 +823,21 @@
     else document.addEventListener("mmc:mathjax-pret", () => typeset(el), { once: true });
   }
 
+  // Résultats gardés dans le navigateur pour la page « Mon bilan » :
+  // mmc-exos = { "<générateur>": { n: essais, ok: réussis, h: "1101…" (10 derniers), d: date } }.
+  // Seul le premier essai de chaque question compte.
+  function noter(id, ok) {
+    try {
+      const t = JSON.parse(localStorage.getItem("mmc-exos") || "{}");
+      const r = t[id] || { n: 0, ok: 0, h: "" };
+      r.n++; if (ok) r.ok++;
+      r.h = (r.h + (ok ? "1" : "0")).slice(-10);
+      r.d = new Date().toISOString().slice(0, 10);
+      t[id] = r;
+      localStorage.setItem("mmc-exos", JSON.stringify(t));
+    } catch (e) { /* navigation privée */ }
+  }
+
   function creerQuestion(ids, niv) {
     const id = pick(ids), g = G[id];
     if (!g) throw new Error("Générateur inconnu : " + id);
@@ -900,7 +915,7 @@
         if (res.some((r) => r === null)) { retour.textContent = "Complète toutes les réponses avant de vérifier."; retour.className = "auto-retour"; return; }
         essais++;
         const ok = res.every(Boolean);
-        if (!compte) { faites++; if (ok) reussies++; compte = true; }
+        if (!compte) { faites++; if (ok) reussies++; compte = true; noter(q.id, ok); }
         q.champs.forEach((c, i) => {
           const f = carte.querySelector(`#${p}-c${i}-w`);
           if (f) { f.classList.toggle("is-good", res[i]); f.classList.toggle("is-bad", !res[i]); }
@@ -963,6 +978,7 @@
         const finir = (abandon) => {
           const res = abandon ? q.champs.map(() => false) : verifier(q, jeu, p).map(Boolean);
           resultats.push({ q, ok: res.every(Boolean) });
+          noter(q.id, res.every(Boolean));
           i++; suivante();
         };
         form.addEventListener("submit", (e) => { e.preventDefault(); finir(false); });

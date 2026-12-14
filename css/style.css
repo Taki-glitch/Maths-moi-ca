@@ -1277,3 +1277,25 @@ button, input, select, textarea { font-family: inherit; }
 .bandeau-hors-ligne { margin: 0; padding: .6rem 1rem; background: #fff4d6; color: #5c4200; border-bottom: 2px solid #c99700; text-align: center; font-weight: 700; }
 .bandeau-hors-ligne[hidden] { display: none; }
 @media print { .bandeau-hors-ligne { display: none !important; } }
+
+/* ===== Mon bilan (js/bilan.js) ===== */
+.bilan-compteurs { list-style: none; padding: 0; margin: 0 0 1rem; display: flex; flex-wrap: wrap; gap: .6rem; }
+.bilan-compteurs li { padding: .5rem .9rem; border-radius: 10px; background: #f3f4f7; }
+.bilan-compteurs strong { font-size: 1.4rem; margin-right: .2rem; }
+.bilan-liste { list-style: none; padding: 0; margin: 0; }
+.bilan-ch { border: 1px solid #dde1e8; border-left: 6px solid #8a93a3; border-radius: 10px; padding: .7rem .9rem; margin: 0 0 .7rem; }
+.bilan-ch-titre { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem; align-items: baseline; font-weight: 700; }
+.bilan-etat { font-size: .85rem; padding: .1rem .6rem; border-radius: 999px; background: #eef0f4; white-space: nowrap; }
+.bilan-detail, .bilan-actions { margin: .35rem 0 0; }
+.bilan-actions a { margin-right: 1rem; font-weight: 700; }
+.etat-maitrise { border-left-color: #2f7d4f; }
+.etat-maitrise .bilan-etat, .bilan-compteurs .etat-maitrise { background: #e3f2e8; color: #1f5c38; }
+.etat-voie { border-left-color: #2457a6; }
+.etat-voie .bilan-etat, .bilan-compteurs .etat-voie { background: #e6eefa; color: #1d4685; }
+.etat-revoir { border-left-color: #b8501a; }
+.etat-revoir .bilan-etat, .bilan-compteurs .etat-revoir { background: #fbeadf; color: #8a3a10; }
+.bilan-restants { margin-top: .6rem; }
+.bilan-texte { width: 100%; box-sizing: border-box; margin-top: .6rem; font-family: inherit; }
+.bilan-boutons .btn { margin: 0 .4rem .4rem 0; }
+@media print { .bilan-outils { display: none !important; } .bilan-ch { break-inside: avoid; } }
+.menu-bilan > a::before { background: #c99700 !important; }

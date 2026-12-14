@@ -59,7 +59,14 @@
       }
       const ancien = lireMeilleur(cle);
       const record = !ancien || etat.score > ancien.score;
-      if (record) ecrireMeilleur(cle, { score: etat.score, total: n });
+      // Meilleur score, plus le dernier score et sa date pour la page « Mon bilan ».
+      ecrireMeilleur(cle, {
+        score: record ? etat.score : ancien.score,
+        total: record ? n : ancien.total,
+        dernier: etat.score,
+        dernierTotal: n,
+        d: new Date().toISOString().slice(0, 10),
+      });
       const message = etat.score === n
         ? "Bravo, tout est juste du premier coup !"
         : etat.score >= Math.ceil(n * 0.7)

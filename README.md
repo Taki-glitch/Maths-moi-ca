@@ -83,6 +83,10 @@ Chaque chapitre peut avoir un fichier `qcm.json` dans son dossier (`_contenus/<n
 - Dans un fichier JSON, chaque antislash de LaTeX s'écrit en double : `\\dfrac`, `\\times`.
 - **Anciennes fiches** (pages `cours/<niveau>/<page>.html` écrites à la main) : leur QCM vient de `_contenus/fiches-qcm/<niveau>/<page>.json`, au même format (sans `seance`). `node scripts/build.mjs` le place dans la page entre les commentaires `<!-- qcm-fiche:debut -->` et `<!-- qcm-fiche:fin -->` : ne pas modifier ce bloc dans la page, mais le fichier JSON.
 
+## Mon bilan
+
+`bilan.html` (générée par `scripts/build.mjs`, script `js/bilan.js`) montre à l'élève ses résultats chapitre par chapitre : meilleur et dernier score au QCM, exercices en ligne et questions flash réussis parmi les 10 derniers. Chaque chapitre est classé « Maîtrisé » (80 % et plus), « En bonne voie » (50 % et plus) ou « À retravailler », et la page propose les trois chapitres à revoir en priorité. Les résultats restent dans le navigateur (`mmc-qcm-<id>` et `mmc-exos` dans localStorage) ; l'élève peut copier un résumé pour te l'envoyer, l'imprimer ou tout effacer.
+
 ## Style
 
 - Chaque niveau a sa couleur : 6e vert `#2f7d4f`, 5e orange `#b8501a`, 3e bleu `#2457a6`, 1re tronc commun violet `#7a3fb0`, autres niveaux gris-bleu `#3d4a5c`. La page reçoit `data-niveau` sur `<body>` (posé par `scripts/build.mjs`, ou par `js/site-menu.js` d'après l'adresse pour les anciennes fiches), et `css/style.css` en déduit les variables `--niv` et `--niv-clair` (section « Thème une couleur par niveau »).
