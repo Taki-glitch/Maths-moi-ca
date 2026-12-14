@@ -1,0 +1,22 @@
+{
+  "slug": "calcul-litteral",
+  "code": "D",
+  "titre": "Calcul littéral",
+  "boRef": "Programme de mathématiques du cycle 4 (2020), thème « Nombres et calculs » : utiliser le calcul littéral (développer, factoriser, substituer).",
+  "jeSais": [
+    "D1 – Je sais exprimer une quantité « en fonction de » x.",
+    "D2 – Je calcule la valeur d’une expression littérale pour une valeur donnée.",
+    "D3 – Je développe et je réduis une expression (simple et double distributivité).",
+    "D4 – Je factorise une expression en repérant un facteur commun."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Le cours du chapitre",
+      "date": "2026-11-09",
+      "blocs": [
+        { "type": "cours", "titre": "Cours complété, avec les applications corrigées", "fichier": "cours.html" }
+      ]
+    }
+  ]
+}

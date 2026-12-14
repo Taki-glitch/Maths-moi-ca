@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Fonctions affines (variation linéaire) – Maths-moi-ça</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fonctions affines (variation linéaire) – cours, exercices et corrigés (1ère (tronc commun))">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>Fonctions affines (variation linéaire)</h1>
+  <p>1ère (tronc commun) · Chapitre C1</p>
+</header>
+<div id="site-menu" data-root="../../"></div>
+<main id="contenu">
+<section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je reconnais une fonction affine, linéaire ou constante.</li><li>Je détermine l’expression d’une fonction affine à partir de deux valeurs.</li><li>Je représente une fonction affine et je lis graphiquement son coefficient directeur et son ordonnée à l’origine.</li></ul>
+  <p class="programme-ref">Programme : Programme de mathématiques intégré à l’enseignement scientifique de 1re générale (BOEN n° 14 du 2 avril 2026), thème « Phénomènes d’évolution » : variation linéaire.</p></section>
+
+<section class="bloc seance" id="seance-1">
+  <h2>Séance 1 – Le cours du chapitre <span class="date">10/11/2026</span></h2>
+  <section class="sous-bloc cours"><h3>Cours</h3><div class="contenu-doc"><h4>I. Reconnaître une fonction affine</h4>
+<div class="definition">
+<p><strong>Définition.</strong> Une fonction affine \(f\) associe à tout nombre réel \(x\) le nombre \(ax + b\), où \(a\) et \(b\) sont deux réels donnés. On note \(f : x \mapsto ax + b\). Elle est définie sur \(\mathbb{R}\).</p>
+<p><strong>Cas particuliers.</strong> Si \(b = 0\), \(f(x) = ax\) : \(f\) est <strong>linéaire</strong> et traduit une situation de proportionnalité de coefficient \(a\). Si \(a = 0\), \(f(x) = b\) : \(f\) est <strong>constante</strong>.</p>
+</div>
+<div class="exemple">
+<p><strong>Fil rouge : l’allongement d’un ressort.</strong> On accroche des objets de masse \(m\) (en g) à un ressort. Tant que \(m\) reste entre 0 et 100 g, l’allongement \(A\) est proportionnel à la masse : \(A(m) = km\), c’est une fonction linéaire. La longueur du ressort vaut \(L(m) = L_0 + km\), où \(L_0\) est la longueur à vide : c’est une fonction affine, mais la longueur n’est pas proportionnelle à la masse.</p>
+</div>
+
+<h4>II. Déterminer l’expression d’une fonction affine par le calcul</h4>
+<div class="propriete">
+<p>Si \(f : x \mapsto ax + b\) est affine, alors pour tous réels \(u \neq v\) : \(a = \dfrac{f(u) - f(v)}{u - v}\).</p>
+</div>
+<div class="exemple">
+<p>Déterminer la fonction affine \(g\) telle que \(g(5) = 4\) et \(g(-2) = 25\).</p>
+<p><strong>Calcul de \(a\).</strong> \(a = \dfrac{g(5) - g(-2)}{5 - (-2)} = \dfrac{4 - 25}{7} = \dfrac{-21}{7} = -3\). Donc \(g(x) = -3x + b\).</p>
+<p><strong>Calcul de \(b\).</strong> \(g(5) = 4\), donc \(4 = -3 \times 5 + b\), soit \(b = 19\). Conclusion : \(g(x) = -3x + 19\).</p>
+</div>
+
+<h4>III. Représentation graphique</h4>
+<div class="propriete">
+<p>Dans un repère, la courbe représentative d’une fonction affine est une <strong>droite</strong> non parallèle à l’axe des ordonnées. Réciproquement, toute droite non parallèle à l’axe des ordonnées représente une fonction affine.</p>
+<p>Cette droite est formée des points \((x\,;\,ax + b)\). Le nombre \(a\) est le <strong>coefficient directeur</strong> ; \(b\) est l’<strong>ordonnée à l’origine</strong> (l’ordonnée du point où la droite coupe l’axe des ordonnées).</p>
+<p>Si la fonction est linéaire, la droite passe par l’origine. Si la fonction est constante, la droite est parallèle à l’axe des abscisses.</p>
+</div>
+
+<h4>IV. Lire graphiquement l’expression d’une fonction affine</h4>
+<div class="methode">
+<p><strong>Trouver \(a\).</strong> On choisit deux points A et B de la droite. On compte le déplacement vertical de A à B (négatif si on descend), puis le déplacement horizontal, et on divise le premier par le second.</p>
+<p><strong>Trouver \(b\).</strong> On lit l’ordonnée du point d’abscisse 0.</p>
+<p>Exemple : de A à B, on descend de 4 graduations quand on avance de 2. Donc \(a = \dfrac{-4}{2} = -2\). La droite coupe l’axe des ordonnées en 4, donc \(b = 4\) et \(f(x) = -2x + 4\).</p>
+</div>
+</div></section>
+</section>
+
+</main>
+<footer>
+  <p>© 2026 – Maths-moi-ça</p>
+</footer>
+<script src="../../js/menu-data.js"></script>
+<script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+<script src="../../js/chapitre.js"></script>
+</body>
+</html>

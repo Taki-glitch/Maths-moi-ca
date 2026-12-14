@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Information chiffrée et automatismes – Maths-moi-ça</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Information chiffrée et automatismes – cours, exercices et corrigés (1ère (tronc commun))">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>Information chiffrée et automatismes</h1>
+  <p>1ère (tronc commun) · Chapitre A</p>
+</header>
+<div id="site-menu" data-root="../../"></div>
+<main id="contenu">
+<section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je passe d’une écriture d’une proportion à une autre (fraction, décimal, pourcentage).</li><li>J’applique un pourcentage et je calcule une proportion de proportion.</li><li>J’utilise un coefficient multiplicateur, y compris pour des évolutions successives ou réciproques.</li><li>Je lis un tableau croisé et je distingue fréquence marginale et fréquence conditionnelle.</li><li>Je calcule et j’interprète moyenne, médiane, quartiles.</li></ul>
+  <p class="programme-ref">Programme : Programme de mathématiques intégré à l’enseignement scientifique de 1re générale (BOEN n° 14 du 2 avril 2026), thème « Information chiffrée » et automatismes.</p></section>
+<section class="bloc sommaire-seances" aria-label="Séances du chapitre"><h2>Séances</h2><ul><li><a href="#seance-1">Séance 1 – Rappels et automatismes sur les pourcentages</a></li><li><a href="#seance-2">Séance 2 – Le cours du chapitre</a></li></ul></section>
+<section class="bloc seance" id="seance-2">
+  <h2>Séance 2 – Le cours du chapitre <span class="date">29/09/2026</span></h2>
+  <section class="sous-bloc cours"><h3>Cours</h3><div class="contenu-doc"><h4>I. Proportions et évolutions</h4>
+<h5>1. Proportion</h5>
+<div class="definition">
+<p>Soit une population E de \(N\) individus et une sous-population A de \(n\) individus. La <strong>proportion</strong> (ou fréquence) de A dans E est \(p = \dfrac{n}{N}\).</p>
+<p>Elle s’écrit en fraction (\(\frac{1}{4}\)), en décimal (0,25) ou en pourcentage (25 %), et elle est toujours comprise entre 0 et 1 (entre 0 % et 100 %).</p>
+</div>
+<h5>2. Proportions d’ensembles emboîtés</h5>
+<div class="propriete">
+<p>Si C est incluse dans B avec la proportion \(p_1\), et B incluse dans E avec la proportion \(p_2\), alors la proportion de C dans E est \(p = p_1 \times p_2\).</p>
+<p>Exemple : dans une librairie, 84 % des livres sont des romans, et parmi eux 45 % sont des policiers. La proportion de romans policiers dans la librairie est \(0{,}84 \times 0{,}45 = 0{,}378\), soit 37,8 %.</p>
+</div>
+<h5>3. Variation et coefficient multiplicateur</h5>
+<div class="propriete">
+<p>Une grandeur passe d’une valeur de départ \(V_D\) à une valeur d’arrivée \(V_A\).</p>
+<ul>
+<li>Variation absolue : \(V_A - V_D\).</li>
+<li>Taux d’évolution (variation relative) : \(t = \dfrac{V_A - V_D}{V_D}\), en décimal ou en %.</li>
+<li>Coefficient multiplicateur : \(CM = 1 + t\). Une hausse de \(t\ \%\) donne \(CM = 1 + \frac{t}{100} > 1\) ; une baisse de \(t\ \%\) donne \(CM = 1 - \frac{t}{100}\), entre 0 et 1.</li>
+<li>Calcul direct : \(V_A = V_D \times CM\) et \(V_D = \dfrac{V_A}{CM}\).</li>
+</ul>
+</div>
+<h5>4. Évolutions successives et évolution réciproque</h5>
+<div class="propriete">
+<p><strong>Évolutions successives.</strong> Le coefficient global est le <strong>produit</strong> des coefficients : \(CM_{\text{global}} = CM_1 \times CM_2 \times \cdots \times CM_n\), et \(t_{\text{global}} = CM_{\text{global}} - 1\).</p>
+<p>Piège classique : on n’additionne jamais les pourcentages. Une hausse de 10 % suivie d’une baisse de 10 % donne \(1{,}10 \times 0{,}90 = 0{,}99\), soit une <strong>baisse</strong> globale de 1 %.</p>
+<p><strong>Évolution réciproque.</strong> Pour revenir de \(V_A\) à \(V_D\), le coefficient est l’inverse : \(CM' = \dfrac{1}{CM}\) et \(t' = \dfrac{1}{CM} - 1\).</p>
+<p>Exemple : après une hausse de 25 % (\(CM = 1{,}25\)), il faut appliquer \(CM' = \frac{1}{1{,}25} = 0{,}80\), soit une baisse de 20 % (et non de 25 %).</p>
+</div>
+
+<h4>II. Tableaux croisés d’effectifs</h4>
+<p>On étudie deux caractères en même temps chez les mêmes individus. Exemple : élèves répartis par niveau et par pratique sportive.</p>
+<table>
+<tr><th>Niveau / Pratique</th><th>Régulière</th><th>Occasionnelle</th><th>Total</th></tr>
+<tr><th>Seconde</th><td>80</td><td>40</td><td>120</td></tr>
+<tr><th>Première</th><td>60</td><td>20</td><td>80</td></tr>
+<tr><th>Total</th><td>140</td><td>60</td><td>200</td></tr>
+</table>
+<div class="definition">
+<p><strong>Fréquence marginale</strong> : proportion d’une sous-population par rapport à l’effectif total. Exemple : fréquence des élèves de Seconde : \(\frac{120}{200} = 0{,}60\), soit 60 %.</p>
+<p><strong>Fréquence conditionnelle</strong> : proportion calculée au sein d’une sous-population (une ligne ou une colonne). Exemple : parmi les élèves de Première, la fréquence des sportifs réguliers est \(\frac{60}{80} = 0{,}75\), soit 75 %.</p>
+<p>Toujours repérer le groupe de référence (« parmi qui ? ») pour choisir le bon dénominateur.</p>
+</div>
+
+<h4>III. Représentations graphiques</h4>
+<ul>
+<li><strong>Diagrammes en bâtons ou en barres</strong> : comparer les effectifs de différentes catégories. Les hauteurs sont proportionnelles aux effectifs. Des barres côte à côte permettent de comparer deux séries.</li>
+<li><strong>Diagrammes circulaires</strong> : répartition des parties d’un tout. Angle \(= f \times 360°\) (ou \(f \times 180°\) pour un semi-circulaire).</li>
+<li><strong>Nuages de points</strong> : relation entre deux caractères quantitatifs. Chaque point est un individu. On y repère une tendance (alignement, croissance).</li>
+</ul>
+
+<h4>IV. Indicateurs de position et de dispersion</h4>
+<div class="definition">
+<p><strong>Moyenne</strong> : somme des valeurs divisée par l’effectif total ; sensible aux valeurs extrêmes.</p>
+<p><strong>Médiane</strong> : valeur qui partage la série ordonnée en deux groupes de même effectif ; peu sensible aux valeurs extrêmes.</p>
+<p><strong>Premier quartile \(Q_1\)</strong> : plus petite valeur telle qu’au moins 25 % des données lui sont inférieures ou égales. <strong>Troisième quartile \(Q_3\)</strong> : même chose avec 75 %.</p>
+<p><strong>Écart interquartile</strong> : \(Q_3 - Q_1\). Il mesure la dispersion des 50 % centraux.</p>
+<p><strong>Diagramme en boîte</strong> : il résume Min, \(Q_1\), Me, \(Q_3\) et Max.</p>
+</div>
+
+<h4>V. Tableur et esprit critique</h4>
+<ul>
+<li>Une formule commence par « = » : <code>=SOMME(A1:A50)</code>, <code>=MOYENNE(B1:B50)</code>, <code>=SI(test;valeur_si_vrai;valeur_si_faux)</code>, <code>=ET(…)</code>, <code>=OU(…)</code>.</li>
+<li>Pour les gros fichiers : filtres, tris et tableaux croisés dynamiques.</li>
+<li><strong>Points de pourcentage</strong> : passer de 10 % à 15 %, c’est une hausse de 5 points, mais un taux d’évolution de +50 %.</li>
+<li><strong>Échelle tronquée</strong> : un axe qui ne commence pas à 0 peut exagérer une petite variation.</li>
+</ul>
+</div></section>
+</section>
+<section class="bloc seance" id="seance-1">
+  <h2>Séance 1 – Rappels et automatismes sur les pourcentages <span class="date">15/09/2026</span></h2>
+  <section class="sous-bloc cours"><h3>Rappels, méthodes et exercices corrigés</h3><div class="contenu-doc"><h4>1. Les trois écritures d’une proportion</h4>
+<div class="definition">
+<p>Une proportion peut s’écrire de trois façons qui veulent dire exactement la même chose :</p>
+<ul>
+<li>sous forme de <strong>fraction</strong> (le partage) : \(\dfrac{1}{4}\) ;</li>
+<li>sous forme <strong>décimale</strong> (le résultat de la division) : \(1 \div 4 = 0{,}25\) ;</li>
+<li>en <strong>pourcentage</strong> (sur 100) : \(0{,}25 \times 100 = 25\ \%\).</li>
+</ul>
+</div>
+<p><strong>Exercice 1.</strong> Compléter : 60 % ; \(\dfrac{1}{8}\) ; 0,15 ; \(\dfrac{3}{12}\) ; 85 % (donner les deux autres écritures, fraction simplifiée).</p>
+<details class="carte"><summary>Correction</summary>
+<table>
+<tr><th>Fraction</th><th>Décimal</th><th>Pourcentage</th></tr>
+<tr><td>\(\frac{3}{5}\)</td><td>0,6</td><td>60 %</td></tr>
+<tr><td>\(\frac{1}{8}\)</td><td>0,125</td><td>12,5 %</td></tr>
+<tr><td>\(\frac{3}{20}\)</td><td>0,15</td><td>15 %</td></tr>
+<tr><td>\(\frac{3}{12} = \frac{1}{4}\)</td><td>0,25</td><td>25 %</td></tr>
+<tr><td>\(\frac{17}{20}\)</td><td>0,85</td><td>85 %</td></tr>
+</table>
+</details>
+
+<h4>2. Appliquer un pourcentage</h4>
+<div class="methode">
+<p><strong>Méthode.</strong> Pour appliquer un pourcentage à un total, on multiplie le total par la proportion.</p>
+<p>Exemple : dans un groupe de 40 élèves, 30 % jouent d’un instrument. \(\dfrac{30}{100} = 0{,}3\) et \(40 \times 0{,}3 = 12\) élèves.</p>
+</div>
+<p><strong>Exercice 2.</strong> A) Dans une forêt de 150 arbres, 20 % souffrent du manque d’eau. Combien d’arbres cela représente-t-il ?<br>
+B) Un pull coûte 60 €. Pendant les soldes, il y a une réduction de 40 %. 1) Quel est le montant de la réduction ? 2) Quel est le prix final ?</p>
+<details class="carte"><summary>Correction</summary>
+<p>A) \(150 \times 0{,}2 = 30\) arbres. B) 1) \(60 \times 0{,}4 = 24\) € de réduction. 2) \(60 - 24 = 36\) €.</p>
+</details>
+
+<h4>3. Le coefficient multiplicateur (CM)</h4>
+<div class="propriete">
+<p>Le coefficient multiplicateur est le nombre par lequel on multiplie la valeur initiale pour obtenir directement la valeur finale : \(V_F = V_I \times CM\).</p>
+<ul>
+<li>Augmentation de \(t\ \%\) : \(CM = 1 + \dfrac{t}{100}\) (supérieur à 1).</li>
+<li>Diminution de \(t\ \%\) : \(CM = 1 - \dfrac{t}{100}\) (inférieur à 1).</li>
+</ul>
+</div>
+<p><strong>Exercice 3.</strong> 1) Donner le CM associé à : +20 % ; −30 % ; +50 % ; −5 %.<br>
+2) Un village compte 800 habitants. Sa population augmente de 15 % en un an. Calculer la nouvelle population avec le CM.</p>
+<details class="carte"><summary>Correction</summary>
+<p>1) +20 % : 1,20 ; −30 % : 0,70 ; +50 % : 1,50 ; −5 % : 0,95.</p>
+<p>2) \(CM = 1{,}15\) et \(800 \times 1{,}15 = 920\) habitants.</p>
+</details>
+
+<h4>4. Calculer un taux d’évolution</h4>
+<div class="propriete">
+<p>\(t = \dfrac{V_F - V_I}{V_I}\). La différence \(V_F - V_I\) est la <strong>variation absolue</strong> ; le taux \(t\) est la <strong>variation relative</strong>.</p>
+<p>Exemple : un prix passe de 20 € à 25 €. \(25 - 20 = 5\) € puis \(\dfrac{5}{20} = 0{,}25\), soit une augmentation de 25 %.</p>
+</div>
+<p><strong>Exercice 4.</strong> Le niveau moyen des océans en un point donné mesurait 100 mm en 2010 et 120 mm en 2020. Calculer le pourcentage d’augmentation.</p>
+<details class="carte"><summary>Correction</summary>
+<p>\(t = \dfrac{120 - 100}{100} = 0{,}2\), soit une augmentation de 20 %.</p>
+</details>
+</div></section>
+</section>
+
+</main>
+<footer>
+  <p>© 2026 – Maths-moi-ça</p>
+</footer>
+<script src="../../js/menu-data.js"></script>
+<script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+<script src="../../js/chapitre.js"></script>
+</body>
+</html>

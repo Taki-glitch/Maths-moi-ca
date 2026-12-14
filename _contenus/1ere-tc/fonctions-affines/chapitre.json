@@ -1,0 +1,21 @@
+{
+  "slug": "fonctions-affines",
+  "code": "C1",
+  "titre": "Fonctions affines (variation linéaire)",
+  "boRef": "Programme de mathématiques intégré à l’enseignement scientifique de 1re générale (BOEN n° 14 du 2 avril 2026), thème « Phénomènes d’évolution » : variation linéaire.",
+  "jeSais": [
+    "Je reconnais une fonction affine, linéaire ou constante.",
+    "Je détermine l’expression d’une fonction affine à partir de deux valeurs.",
+    "Je représente une fonction affine et je lis graphiquement son coefficient directeur et son ordonnée à l’origine."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Le cours du chapitre",
+      "date": "2026-11-10",
+      "blocs": [
+        { "type": "cours", "titre": "Cours", "fichier": "cours.html" }
+      ]
+    }
+  ]
+}
