@@ -1,0 +1,26 @@
+[
+  {
+    "q": "Comment s’appelle le segment qui joint le centre d’un cercle à un point du cercle ?",
+    "r": "Un rayon."
+  },
+  {
+    "q": "Un cercle a un rayon de 3 cm. Quel est son diamètre ?",
+    "r": "6 cm."
+  },
+  {
+    "q": "Convertis 45 mm en cm.",
+    "r": "4,5 cm."
+  },
+  {
+    "q": "Le point \\(M\\) est à 4 cm du point \\(A\\). Sur quelle figure se trouve \\(M\\) ?",
+    "r": "Sur le cercle de centre \\(A\\) et de rayon 4 cm."
+  },
+  {
+    "q": "Calcule \\(4{,}5 + 3{,}8\\).",
+    "r": "8,3."
+  },
+  {
+    "q": "Combien un triangle a-t-il de sommets, de côtés, d’angles ?",
+    "r": "3 sommets, 3 côtés, 3 angles."
+  }
+]

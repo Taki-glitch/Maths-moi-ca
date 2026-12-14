@@ -1,0 +1,41 @@
+{
+  "slug": "hauteurs-mediatrices",
+  "code": "EG4",
+  "titre": "Hauteurs et médiatrices d’un triangle",
+  "boRef": "Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), classe de 5e — géométrie du triangle.",
+  "jeSais": [
+    "Je sais construire un triangle à partir de trois longueurs.",
+    "Je connais et sais utiliser l’inégalité triangulaire.",
+    "Je sais construire le cercle circonscrit à un triangle.",
+    "Je sais définir et tracer les hauteurs d’un triangle.",
+    "Je sais que les hauteurs d’un triangle sont concourantes."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Définir et tracer les hauteurs d’un triangle",
+      "date": "2026-12-15",
+      "blocs": [
+        {
+          "type": "cours",
+          "fichier": "s1-cours.html"
+        },
+        {
+          "type": "cours",
+          "titre": "Cours (suite) : où sont les hauteurs ?",
+          "fichier": "s1-cours-suite.html"
+        },
+        {
+          "type": "exercices",
+          "titre": "Exercices (parcours vert et bleu)",
+          "fichier": "s1-exercices-vb.html"
+        },
+        {
+          "type": "exercices",
+          "titre": "Exercices (parcours rouge)",
+          "fichier": "s1-exercices-r.html"
+        }
+      ]
+    }
+  ]
+}

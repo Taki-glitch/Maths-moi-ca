@@ -1,0 +1,52 @@
+<h4>I. Définition par récurrence</h4>
+<div class="definition">
+<p><strong>Définition.</strong> On dit qu’une suite est <strong>arithmétique</strong> lorsque chaque terme est obtenu en ajoutant au précédent toujours le même nombre réel \(r\), appelé <strong>raison</strong> de la suite.</p>
+<p>Autrement dit, pour tout entier naturel \(n\) : \(u_{n+1} = u_n + r\).</p>
+<p>\[u_0 \xrightarrow{+r} u_1 \xrightarrow{+r} u_2 \xrightarrow{+r} u_3 \;\cdots\; u_n \qquad\text{soit}\qquad u_0,\ u_0 + r,\ u_0 + 2r,\ u_0 + 3r,\ \ldots,\ u_0 + nr\]</p>
+<p>Une suite arithmétique est définie par son premier terme \(u_0\) et par la relation de récurrence \(u_{n+1} = u_n + r\).</p>
+</div>
+<div class="exemple">
+<p><strong>Exemples.</strong></p>
+<ul>
+<li>En 2023, je dépose 1 000 € sur un compte bancaire non rémunéré et je décide de déposer 500 € supplémentaires tous les ans. On note \(u_n\) le montant sur le compte en \(2023 + n\). Ainsi \(u_0 = 1\,000\) et, chaque année, on ajoute 500 : \(u_{n+1} = u_n + 500\). La suite \((u_n)\) est arithmétique de raison \(r = 500\) et de premier terme \(u_0 = 1\,000\).</li>
+<li>La suite \((b_n)\) des entiers naturels pairs est arithmétique de raison 2 et de premier terme \(b_0 = 0\) : \(b_{n+1} = b_n + 2\).</li>
+</ul>
+</div>
+<p><strong>Exercice 1.</strong> Soient \(u\), \(v\) et \(w\) trois suites définies pour tout \(n \in \mathbb{N}\) par : \(u_{n+1} = u_n + 5\) et \(u_0 = 1\) ; \(v_{n+1} = v_n \times 2\) et \(v_0 = 5\) ; \(w_{n+1} = w_n - 2\) et \(w_0 = 1\). Chacune de ces suites est-elle arithmétique ? Si oui, préciser sa raison.</p>
+<details class="solution"><summary>Correction</summary>
+<p>\((u_n)\) : oui, arithmétique de raison \(r = 5\) (on ajoute toujours 5). \((v_n)\) : non, on multiplie par 2 au lieu d’ajouter une constante (c’est une suite géométrique). \((w_n)\) : oui, arithmétique de raison \(r = -2\), car \(w_{n+1} = w_n + (-2)\).</p>
+</details>
+<p><strong>Exercice 2.</strong> Soit \((w_n)\) la suite définie par \(w_{n+1} = w_n + 3\) et \(w_0 = -3\). a) Calculer \(w_1\) et \(w_2\). b) Calculer \(w_{10}\).</p>
+<details class="solution"><summary>Correction</summary>
+<p>a) \(w_1 = -3 + 3 = 0\) et \(w_2 = 0 + 3 = 3\). b) \((w_n)\) est arithmétique de raison 3 et de terme initial \(-3\), donc \(w_{10} = w_0 + 10 \times 3 = -3 + 30 = 27\).</p>
+</details>
+
+<h4>II. Formule explicite</h4>
+<p><strong>Remarque.</strong> Avec une suite définie par récurrence, pour calculer un terme, on doit calculer pas à pas tous ceux qui le précèdent.</p>
+<div class="propriete">
+<p><strong>Propriété.</strong> Soit \((u_n)\) une suite arithmétique de raison \(r\) et de terme initial \(u_0\). Pour tout entier naturel \(n\) : \[u_n = u_0 + n \times r\] C’est la <strong>forme explicite</strong> de \(u_n\).</p>
+<p>Si le terme initial est \(u_p\) (avec \(n \geq p\)), alors \(u_n = u_p + (n - p) \times r\).</p>
+</div>
+<p><strong>Remarque.</strong> Avec la forme explicite, on calcule directement un terme, quel que soit son rang.</p>
+<div class="exemple">
+<p><strong>Exemple.</strong> Soit \((w_n)\) la suite arithmétique de raison 2 et de terme initial \(w_0 = 3\). Pour tout \(n \in \mathbb{N}\), \(w_n = 3 + 2n\), donc \(w_{10} = 3 + 2 \times 10 = 23\).</p>
+</div>
+
+<h4>III. Représentation graphique et variations</h4>
+<div class="propriete">
+<p><strong>Propriété.</strong> Dans un repère, la représentation graphique d’une suite arithmétique est le nuage de points de coordonnées \((n\,;\,u_n)\), \(n\) entier naturel. Ces points sont <strong>alignés</strong> sur une droite de coefficient directeur \(r\) (et d’ordonnée à l’origine \(u_0\)).</p>
+</div>
+<div class="exemple">
+<p><strong>Exemple.</strong> Soit \((u_n)\) arithmétique de raison 3 avec \(u_0 = 8\) : \(u_1 = 11\), \(u_2 = 14\), \(u_3 = 17\). On place les points \((0\,;\,8)\), \((1\,;\,11)\), \((2\,;\,14)\), \((3\,;\,17)\) <strong>sans les relier</strong> : ils sont sur la droite d’équation \(y = 3x + 8\).</p>
+</div>
+<div class="propriete">
+<p><strong>Propriété (sens de variation).</strong> Pour une suite arithmétique \((u_n)\) de raison \(r\) :</p>
+<ul>
+<li>\((u_n)\) est croissante si \(r &gt; 0\) ;</li>
+<li>\((u_n)\) est décroissante si \(r &lt; 0\) ;</li>
+<li>\((u_n)\) est constante si \(r = 0\).</li>
+</ul>
+</div>
+<div class="exemple">
+<p><strong>Exemple.</strong> Soit \((v_n)\) arithmétique avec \(v_0 = 5\) et \(v_1 = 9\). La raison est \(r = v_1 - v_0 = 4\). Comme \(r = 4 &gt; 0\), la suite est croissante, et pour tout \(n\), \(v_n = 5 + 4n\).</p>
+</div>

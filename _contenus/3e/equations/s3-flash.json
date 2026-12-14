@@ -1,0 +1,26 @@
+[
+  {
+    "q": "Calculer \\(12^{2}\\).",
+    "r": "\\(144\\)"
+  },
+  {
+    "q": "Calculer \\((-7)^{2}\\), puis \\(-7^{2}\\).",
+    "r": "\\(49\\) puis \\(-49\\). Un carré est toujours positif : attention aux parenthèses."
+  },
+  {
+    "q": "Développer \\(3(x-4)\\).",
+    "r": "\\(3x-12\\) (on multiplie les deux termes par 3)."
+  },
+  {
+    "q": "Développer \\((x+2)(x+5)\\).",
+    "r": "\\(x^{2}+7x+10\\) (n’oublie pas les termes croisés)."
+  },
+  {
+    "q": "Résoudre \\(3x+5=20\\).",
+    "r": "\\(x=5\\)"
+  },
+  {
+    "q": "Résoudre \\((x-3)(x+1)=0\\).",
+    "r": "\\(x=3\\) ou \\(x=-1\\) (attention aux signes)."
+  }
+]

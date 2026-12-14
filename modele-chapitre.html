@@ -1,143 +1,68 @@
 <!DOCTYPE html>
+<!--
+  Modèle de fiche de révision écrite à la main (à copier dans cours/<niveau>/).
+  Pour les chapitres de l'année (cours, exercices, corrigés par séance), préférer
+  _contenus/<niveau>/<chapitre>/chapitre.json et scripts/build.mjs : voir README.md.
+  Pensez aussi à ajouter la page dans _contenus/niveaux.json pour qu'elle apparaisse dans le menu.
+-->
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
   <title>{{TITRE_CHAPITRE}} – {{NIVEAU}}</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="../../css/style.css">
-  <style>
-    /* ===== Styles spécifiques QCM & Flashcards ===== */
-    .qcm, .flashcards { margin-top: 20px; }
-    .qcm h2, .flashcards h2 { margin-bottom: 10px; }
-    .qcm button { margin-top: 10px; }
-    .flashcard { border: 1px solid #007c91; border-radius: 8px; padding: 15px; margin-bottom: 10px; cursor: pointer; background: #e0f7fa; }
-    .flashcard .reponse { display: none; color: #007c91; font-weight: bold; margin-top: 10px; }
-    .flashcard.show .reponse { display: block; }
-    .math-box { background: #e0f7fa; padding: 10px; margin: 10px 0; border-left: 4px solid #007c91; }
-    .hidden { display: none; }
-  </style>
 </head>
 <body>
-
 <header>
-  <h1>📐 {{TITRE_CHAPITRE}}</h1>
+  <h1>{{TITRE_CHAPITRE}}</h1>
   <p>Niveau : {{NIVEAU}}</p>
-  <nav>
-    <a href="../../index.html">🏠 Accueil</a> →
-    <a href="../../niveaux/{{NIVEAU_LIEN}}.html">{{NIVEAU}}</a> →
-    {{TITRE_CHAPITRE}}
-  </nav>
 </header>
-<nav class="niveaux-menu" aria-label="Menu des niveaux">
-  <ul>
-    <li class="has-submenu"><a href="../../niveaux/6e.html">6ème</a><ul class="submenu"><li><a href="../../cours/6e/nombres-entiers.html">Nombres entiers</a></li><li><a href="../../cours/6e/decimaux.html">Nombres décimaux</a></li><li><a href="../../cours/6e/fractions.html">Fractions</a></li><li><a href="../../cours/6e/geometrie.html">Géométrie</a></li><li><a href="../../cours/6e/perimetres-aires.html">Périmètres et aires</a></li><li><a href="../../cours/6e/proportionnalite.html">Proportionnalité</a></li><li><a href="../../cours/6e/statistiques.html">Statistiques</a></li><li><a href="../../cours/6e/probabilites.html">Probabilités</a></li></ul></li>
-    <li class="has-submenu"><a href="../../niveaux/5e.html">5ème</a><ul class="submenu"><li><a href="../../cours/5e/nombres-relatifs.html">Nombres relatifs</a></li><li><a href="../../cours/5e/fractions-calculs.html">Fractions et calculs</a></li><li><a href="../../cours/5e/proportionnalite.html">Proportionnalité</a></li><li><a href="../../cours/5e/angles-triangles.html">Angles et triangles</a></li><li><a href="../../cours/5e/symetrie-centrale.html">Symétrie centrale</a></li><li><a href="../../cours/5e/aires-volumes.html">Aires et volumes</a></li><li><a href="../../cours/5e/statistiques-probabilites.html">Statistiques et probabilités</a></li></ul></li>
-    <li class="has-submenu"><a href="../../niveaux/4e.html">4ème</a><ul class="submenu"><li><a href="../../cours/4e/calcul-litteral.html">Calcul littéral</a></li><li><a href="../../cours/4e/puissances.html">Puissances</a></li><li><a href="../../cours/4e/equations.html">Équations</a></li><li><a href="../../cours/4e/pythagore.html">Théorème de Pythagore</a></li><li><a href="../../cours/4e/translations-rotations.html">Translations et rotations</a></li><li><a href="../../cours/4e/fractions-relatifs.html">Fractions et nombres relatifs</a></li><li><a href="../../cours/4e/statistiques.html">Statistiques</a></li></ul></li>
-    <li class="has-submenu"><a href="../../niveaux/3e.html">3ème</a><ul class="submenu"><li><a href="../../cours/3e/fonctions-affines.html">Fonctions affines</a></li><li><a href="../../cours/3e/systemes-equations.html">Systèmes d’équations</a></li><li><a href="../../cours/3e/thales.html">Théorème de Thalès</a></li><li><a href="../../cours/3e/trigonometrie.html">Trigonométrie</a></li><li><a href="../../cours/3e/arithmetique.html">Arithmétique</a></li><li><a href="../../cours/3e/probabilites.html">Probabilités</a></li><li><a href="../../cours/3e/espace-volumes.html">Espace et volumes</a></li></ul></li>
-    <li class="has-submenu"><a href="../../niveaux/2nde.html">2nde</a><ul class="submenu"><li><a href="../../cours/2nde/ensembles-intervalles.html">Ensembles et intervalles</a></li><li><a href="../../cours/2nde/fonctions.html">Fonctions</a></li><li><a href="../../cours/2nde/vecteurs.html">Vecteurs</a></li><li><a href="../../cours/2nde/equations-inequations.html">Équations et inéquations</a></li><li><a href="../../cours/2nde/statistiques-proba.html">Statistiques et probabilités</a></li><li><a href="../../cours/2nde/geometrie-repere.html">Géométrie repérée</a></li><li><a href="../../cours/2nde/algorithmique.html">Algorithmique</a></li></ul></li>
-    <li class="has-submenu"><a href="../../niveaux/1ere.html">1ère</a><ul class="submenu"><li><a href="../../cours/1ere/derivee.html">Dérivation</a></li><li><a href="../../cours/1ere/suites.html">Suites numériques</a></li><li><a href="../../cours/1ere/second-degre.html">Second degré</a></li><li><a href="../../cours/1ere/trigonometrie.html">Trigonométrie</a></li><li><a href="../../cours/1ere/produit-scalaire.html">Produit scalaire</a></li><li><a href="../../cours/1ere/probabilites-conditionnelles.html">Probabilités conditionnelles</a></li><li><a href="../../cours/1ere/loi-binomiale.html">Loi binomiale</a></li></ul></li>
-    <li class="has-submenu"><a href="../../niveaux/terminale.html">Terminale</a><ul class="submenu"><li><a href="../../cours/terminale/limites.html">Limites de fonctions</a></li><li><a href="../../cours/terminale/continuite.html">Continuité</a></li><li><a href="../../cours/terminale/integrales.html">Intégrales</a></li><li><a href="../../cours/terminale/suites.html">Suites et récurrence</a></li><li><a href="../../cours/terminale/logarithme-exponentielle.html">Logarithme et exponentielle</a></li><li><a href="../../cours/terminale/probabilites-continues.html">Probabilités continues</a></li><li><a href="../../cours/terminale/loi-normale.html">Loi normale</a></li></ul></li>
-  </ul>
-</nav>
-
-
-
 <div id="site-menu" data-root="../../"></div>
 
-
-
 <main>
-
-<!-- ===== Cours ===== -->
-<section class="cours">
-  <h2>📘 Le cours</h2>
-  <p><em>Astuce rédaction :</em> vous pouvez écrire des formules en LaTeX avec <code>$...$</code> (inline) ou <code>$$...$$</code> (bloc), par exemple <code>$\\frac{a}{b}$</code>, <code>$\\int_a^b f(x)\\,dx$</code> ou <code>$P(A\\mid B)$</code>.</p>
-
-  <h3>Définition</h3>
-  <p>{{DEFINITION}}</p>
-
-  <h3>Propriété / Formule</h3>
-  <div class="math-box">
-    {{PROPRIETE}}
-  </div>
-
-  <h3>Exemple</h3>
-  <p>{{EXEMPLE}}</p>
+<section class="bloc cours">
+  <h2>Cours</h2>
+  <div class="definition">{{DEFINITION}}</div>
+  <div class="propriete">{{PROPRIETE}} — formules en LaTeX : $\dfrac{a}{b}$ ou $$x^2-9=(x-3)(x+3)$$</div>
+  <div class="exemple">{{EXEMPLE}}</div>
 </section>
 
-<!-- ===== Exercices ===== -->
-<section class="exercices">
-  <h2>✏️ Exercices</h2>
+<section class="bloc exercices">
+  <h2>Exercices d'entraînement</h2>
   <ol>
-    {{EXERCICES}}
+    <li>{{EXERCICE_1}}</li>
   </ol>
-
-  <button onclick="document.getElementById('correction').classList.toggle('hidden')">
-    Voir / cacher le corrigé
-  </button>
-
+  <button class="btn" type="button" onclick="toggleCorrection()">Voir / cacher le corrigé</button>
   <div id="correction" class="correction hidden">
-    <h3>✅ Corrigé</h3>
     <ol>
-      {{CORRIGE}}
+      <li>{{CORRIGE_1}}</li>
     </ol>
   </div>
 </section>
 
-<!-- ===== QCM ===== -->
-<section class="qcm">
-  <h2>📝 QCM</h2>
-  <div id="qcm-container">
-    {{QCM}}
-  </div>
-  <button onclick="verifierQCM()">Vérifier mes réponses</button>
-  <p id="qcm-result"></p>
+<section class="bloc qcm">
+  <h2>QCM</h2>
+  <fieldset class="question">
+    <legend>1. {{QUESTION}}</legend>
+    <label><input type="radio" name="q1" data-correct="true"> {{BONNE_REPONSE}}</label><br>
+    <label><input type="radio" name="q1" data-explication="{{POURQUOI_C_EST_FAUX}}"> {{ERREUR_FREQUENTE}}</label>
+  </fieldset>
+  <button class="btn" type="button" onclick="verifierQCM()">Vérifier mes réponses</button>
+  <p id="qcm-result" aria-live="polite"></p>
 </section>
 
-<!-- ===== Flashcards ===== -->
-<section class="flashcards">
-  <h2>🗂 Flashcards</h2>
-  {{FLASHCARDS}}
+<section class="bloc flashcards">
+  <h2>Flashcards</h2>
+  <div class="flashcard"><p>{{RECTO}}</p><div class="reponse">{{VERSO}}</div></div>
 </section>
-
 </main>
 
-<!-- Optionnel : personnaliser le cours sans modifier le JS global -->
-<script id="course-config" type="application/json">
-{
-  "definition": "",
-  "programme": "",
-  "pointsClefs": ["", "", ""],
-  "methods": ["", "", ""],
-  "traps": ["", ""],
-  "exercices": ["", "", ""],
-  "corrige": ["", "", ""],
-  "qcm": [],
-  "flashcards": []
-}
-</script>
-
 <footer>
-  <p>© 2026 – Maths moi ça</p>
+  <p>© 2026 – Maths-moi-ça</p>
 </footer>
 
-<script>
-  // ===== QCM dynamique =====
-  function verifierQCM() {
-    let score = 0;
-    let total = 0;
-
-    const questions = document.querySelectorAll('.question');
-    questions.forEach((q) => {
-      total++;
-      const checked = q.querySelector('input[type="radio"]:checked');
-      if(checked && checked.value === "1") score++;
-    });
-
-    document.getElementById('qcm-result').textContent = `Votre score : ${score} / ${total}`;
-  }
-</script>
-
+<script src="../../js/progression.js"></script>
+<script src="../../js/qcm-flashcards.js"></script>
 <script src="../../js/site-menu.js"></script>
 </body>
 </html>

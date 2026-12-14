@@ -1,0 +1,73 @@
+{
+  "slug": "equations",
+  "code": "G",
+  "titre": "Équations et identité remarquable",
+  "boRef": "Programme de mathématiques du cycle 4 (2020), thème « Nombres et calculs » : utiliser le calcul littéral, résoudre des équations du premier degré et des équations produit nul.",
+  "jeSais": [
+    "Je sais traduire un problème par une mise en équation.",
+    "Je sais résoudre une équation produit nul.",
+    "Je sais reconnaître et utiliser l’identité remarquable  a² − b² = (a + b)(a − b)."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Résoudre un problème par la mise en équation",
+      "date": "2026-12-08",
+      "blocs": [
+        {
+          "type": "exercices",
+          "fichier": "s1-exercices.html"
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titre": "Résoudre une équation de la forme A × B = 0",
+      "date": "2026-12-11",
+      "blocs": [
+        {
+          "type": "cours",
+          "fichier": "s2-cours.html"
+        },
+        {
+          "type": "exercices",
+          "titre": "Exercices (parcours vert, bleu, rouge)",
+          "fichier": "s2-exercices.html"
+        },
+        {
+          "type": "corrige",
+          "fichier": "s2-corrige.html"
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "titre": "L’identité remarquable (a + b)(a − b) = a² − b²",
+      "date": "2026-12-15",
+      "blocs": [
+        {
+          "type": "flash",
+          "fichier": "s3-flash.json"
+        },
+        {
+          "type": "cours",
+          "titre": "Cours complété et expliqué",
+          "fichier": "s3-cours.html"
+        },
+        {
+          "type": "exercices",
+          "titre": "Exercices (parcours vert, bleu, rouge)",
+          "fichier": "s3-exercices.html"
+        },
+        {
+          "type": "coups-de-pouce",
+          "fichier": "s3-coups-de-pouce.html"
+        },
+        {
+          "type": "corrige",
+          "fichier": "s3-corrige.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "suites-arithmetiques",
+  "code": "C3",
+  "titre": "Suites arithmétiques",
+  "boRef": "Programme de mathématiques intégré à l’enseignement scientifique de 1re générale (BOEN n° 14 du 2 avril 2026), thème « Phénomènes d’évolution » : variation linéaire.",
+  "jeSais": [
+    "Je sais reconnaître une suite arithmétique et donner sa raison.",
+    "Je sais calculer des termes avec la relation de récurrence.",
+    "Je sais utiliser la forme explicite  uₙ = u₀ + n × r.",
+    "Je sais représenter une suite arithmétique et en déduire son sens de variation."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Cours complet et exercices corrigés",
+      "date": "2026-11-23",
+      "blocs": [
+        {
+          "type": "cours",
+          "titre": "Cours complété",
+          "fichier": "cours.html"
+        },
+        {
+          "type": "document",
+          "titre": "Version à imprimer",
+          "lien": "docs/suites-arithmetiques-cours-complete.pdf",
+          "libelle": "Télécharger le cours complété (PDF)"
+        }
+      ]
+    }
+  ]
+}
