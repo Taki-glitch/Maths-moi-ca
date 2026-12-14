@@ -87,6 +87,10 @@ Chaque chapitre peut avoir un fichier `qcm.json` dans son dossier (`_contenus/<n
 - Dans un fichier JSON, chaque antislash de LaTeX s'écrit en double : `\\dfrac`, `\\times`.
 - **Anciennes fiches** (pages `cours/<niveau>/<page>.html` écrites à la main) : leur QCM vient de `_contenus/fiches-qcm/<niveau>/<page>.json`, au même format (sans `seance`). `node scripts/build.mjs` le place dans la page entre les commentaires `<!-- qcm-fiche:debut -->` et `<!-- qcm-fiche:fin -->` : ne pas modifier ce bloc dans la page, mais le fichier JSON.
 
+## Figures à manipuler
+
+`js/figures.js` contient des figures de géométrie dont on déplace les points à la souris, au doigt ou au clavier (flèches) : triangle-angles, angle-mesure, cercle, symetrie-axiale, symetrie-centrale, translation, mediatrices, hauteurs, pythagore, thales, trigonometrie. `_contenus/figures.json` dit quelles figures afficher dans quel chapitre (`"5e/symetrie-axiale": ["symetrie-axiale"]`) : section « Manipuler la figure » dans les chapitres de l'année (dès la première séance en ligne), bloc injecté entre `<!-- figures:debut -->` et `<!-- figures:fin -->` dans les anciennes fiches.
+
 ## Mon bilan
 
 `bilan.html` (générée par `scripts/build.mjs`, script `js/bilan.js`) montre à l'élève ses résultats chapitre par chapitre : meilleur et dernier score au QCM, exercices en ligne et questions flash réussis parmi les 10 derniers. Chaque chapitre est classé « Maîtrisé » (80 % et plus), « En bonne voie » (50 % et plus) ou « À retravailler », et la page propose les trois chapitres à revoir en priorité. Les résultats restent dans le navigateur (`mmc-qcm-<id>` et `mmc-exos` dans localStorage) ; l'élève peut copier un résumé pour te l'envoyer, l'imprimer ou tout effacer.

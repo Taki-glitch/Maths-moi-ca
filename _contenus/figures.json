@@ -1,0 +1,16 @@
+{
+  "_aide": "Figures à manipuler (js/figures.js) affichées dans un chapitre : \"<niveau>/<page sans .html>\": [figures]. Figures disponibles : triangle-angles, angle-mesure, cercle, symetrie-axiale, symetrie-centrale, translation, mediatrices, hauteurs, pythagore, thales, trigonometrie.",
+  "6e/angles": ["angle-mesure"],
+  "6e/cercle": ["cercle"],
+  "6e/triangles": ["triangle-angles"],
+  "6e/geometrie": ["angle-mesure", "triangle-angles"],
+  "5e/symetrie-axiale": ["symetrie-axiale"],
+  "5e/symetrie-centrale": ["symetrie-centrale"],
+  "5e/hauteurs-mediatrices": ["mediatrices", "hauteurs"],
+  "5e/angles-triangles": ["triangle-angles"],
+  "5e/aires-volumes": ["hauteurs"],
+  "4e/pythagore": ["pythagore"],
+  "4e/translations-rotations": ["translation"],
+  "3e/thales": ["thales"],
+  "3e/trigonometrie": ["trigonometrie"]
+}

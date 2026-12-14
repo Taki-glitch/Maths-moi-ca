@@ -347,9 +347,12 @@ function genererChapitre(niveau, infoNiveau, cheminJson, publies) {
     : [];
   const aQcm = questionsQcm.length >= 3;
   const qcm = aQcm ? sectionQcm(`${niveau}-${slug}`, questionsQcm) : "";
+  const listeFigures = seances.length ? FIGURES_CHAPITRES[`${niveau}/${slug}`] || [] : [];
+  const figures = listeFigures.length ? sectionFigures(listeFigures) : "";
   if (aQcm || gens.length)
     suivi.push({ niveau, titre: ch.titre, href: `cours/${niveau}/${slug}.html`, qcm: aQcm ? `${niveau}-${slug}` : null, gens });
   const liens = [
+    figures ? `<a class="button-link" href="#figures">Manipuler la figure</a>` : "",
     lienEntrainement,
     aQcm ? `<a class="button-link" href="#qcm">Faire le QCM</a>` : "",
     seances.length ? `<button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer le chapitre</button>` : "",
@@ -359,6 +362,7 @@ function genererChapitre(niveau, infoNiveau, cheminJson, publies) {
   const contenu = `${jeSais.replace("</section>", `${blocLiens}</section>`)}
 ${sommaire}
 ${sections || `<section class="bloc"><p>Le chapitre commence le ${dateFr(ch.seances[0].date)}. Les documents seront en ligne au fil des séances.</p></section>`}
+${figures}
 ${entrainement}
 ${qcm}
 ${aVenir}`;
@@ -371,7 +375,7 @@ ${aVenir}`;
       racine: "../../",
       contenu,
       niveau,
-      scripts: ["js/mathjax.js", "js/chapitre.js", ...(gens.length ? ["js/exercices.js"] : []), ...(aQcm ? ["js/qcm.js"] : [])],
+      scripts: ["js/mathjax.js", "js/chapitre.js", ...(gens.length ? ["js/exercices.js"] : []), ...(aQcm ? ["js/qcm.js"] : []), ...(figures ? ["js/figures.js"] : [])],
       description: `${ch.titre} – cours, exercices et corrigés (${infoNiveau.label})`,
     })
   );
@@ -401,6 +405,34 @@ function sectionQcm(id, questions) {
     }))
   ).replace(/</g, "\\u003c")}</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>`;
+}
+
+// ---------- Figures à manipuler ----------
+// _contenus/figures.json : "<niveau>/<page>": ["pythagore", …] (figures de js/figures.js).
+const CHEMIN_FIGURES = join(CONTENUS, "figures.json");
+const FIGURES_CHAPITRES = existsSync(CHEMIN_FIGURES) ? lireJson(CHEMIN_FIGURES) : {};
+function sectionFigures(liste) {
+  return `<section class="bloc figures" id="figures">
+  <h2>Manipuler la figure</h2>
+  ${liste.map((f) => `<div class="figure-interactive" data-figure="${esc(f)}"></div>`).join("\n  ")}
+  <noscript>Les figures à manipuler ont besoin de JavaScript.</noscript>
+</section>`;
+}
+function injecterFiguresFiches() {
+  for (const [cle, liste] of Object.entries(FIGURES_CHAPITRES)) {
+    if (cle.startsWith("_")) continue;
+    const chemin = join(ROOT, "cours", `${cle}.html`);
+    if (!existsSync(chemin)) { console.warn(`  ! figures.json : la page cours/${cle}.html n'existe pas`); continue; }
+    if (existsSync(join(CONTENUS, cle, "chapitre.json"))) continue; // page générée : figures déjà placées
+    let html = lire(chemin);
+    const bloc = `<!-- figures:debut (généré depuis _contenus/figures.json, ne pas modifier ici) -->\n${sectionFigures(liste)}\n<!-- figures:fin -->`;
+    const marque = /<!-- figures:debut[\s\S]*?<!-- figures:fin -->/;
+    if (marque.test(html)) html = html.replace(marque, () => bloc);
+    else if (html.includes("<!-- qcm-fiche:debut")) html = html.replace("<!-- qcm-fiche:debut", () => `${bloc}\n\n<!-- qcm-fiche:debut`);
+    else html = html.replace("</main>", () => `${bloc}\n</main>`);
+    if (!html.includes("js/figures.js")) html = html.replace(/(<script src="\.\.\/\.\.\/js\/site-menu\.js"><\/script>)/, `<script src="../../js/figures.js"></script>\n$1`);
+    ecrire(chemin, html);
+  }
 }
 
 // ---------- QCM des anciennes fiches ----------
@@ -546,6 +578,7 @@ for (const n of niveaux) {
 }
 genererAccueil(publies);
 injecterQcmFiches();
+injecterFiguresFiches();
 genererBilan();
 ajouterTeteAppliAuxFiches();
 genererServiceWorker();
