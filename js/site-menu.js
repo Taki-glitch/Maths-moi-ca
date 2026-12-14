@@ -69,6 +69,16 @@
       ul.appendChild(li);
     }
 
+    // Lien vers la page « Mon bilan » (résultats de l'élève).
+    var lb = document.createElement("li");
+    lb.className = "menu-bilan";
+    var ab = document.createElement("a");
+    ab.href = root + "bilan.html";
+    ab.textContent = "Mon bilan";
+    if (/\/bilan\.html$/.test(chemin)) { ab.setAttribute("aria-current", "page"); ab.classList.add("active"); }
+    lb.appendChild(ab);
+    ul.appendChild(lb);
+
     nav.appendChild(ul);
     holder.replaceWith(nav);
 

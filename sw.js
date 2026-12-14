@@ -1,12 +1,13 @@
 // Service worker de Maths-moi-ça : le site reste consultable sans réseau.
 // Fichier généré par scripts/build.mjs à partir de scripts/sw-modele.js : ne pas modifier sw.js.
-const VERSION = "f3935cddbf19";
+const VERSION = "8ead8ed2a237";
 const CACHE = "mmc-" + VERSION;
 const FICHIERS = [
  "automatismes/1ere-tc.html",
  "automatismes/3e.html",
  "automatismes/5e.html",
  "automatismes/6e.html",
+ "bilan.html",
  "cours/1ere-tc/docs/suites-arithmetiques-cours-complete.pdf",
  "cours/1ere-tc/fonctions-affines.html",
  "cours/1ere-tc/generalites-suites.html",
@@ -101,6 +102,7 @@ const FICHIERS = [
  "icones/icone-512-masquable.png",
  "icones/icone-512.png",
  "index.html",
+ "js/bilan.js",
  "js/chapitre.js",
  "js/exercices.js",
  "js/mathjax.js",

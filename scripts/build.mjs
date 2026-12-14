@@ -180,6 +180,7 @@ function genererAccueil(publies) {
   const contenu = `
 <section class="intro-accueil">
   <p>Retrouve le cours, les exercices par parcours (vert, bleu, rouge), les coups de pouce et les corrigés de chaque séance.</p>
+  <p><a class="button-link" href="bilan.html">Mon bilan : où j'en suis</a></p>
 </section>
 <ul class="cartes-niveaux" aria-label="Mes classes">
   ${mesClasses.map((n) => {
@@ -346,6 +347,8 @@ function genererChapitre(niveau, infoNiveau, cheminJson, publies) {
     : [];
   const aQcm = questionsQcm.length >= 3;
   const qcm = aQcm ? sectionQcm(`${niveau}-${slug}`, questionsQcm) : "";
+  if (aQcm || gens.length)
+    suivi.push({ niveau, titre: ch.titre, href: `cours/${niveau}/${slug}.html`, qcm: aQcm ? `${niveau}-${slug}` : null, gens });
   const liens = [
     lienEntrainement,
     aQcm ? `<a class="button-link" href="#qcm">Faire le QCM</a>` : "",
@@ -422,13 +425,40 @@ function injecterQcmFiches() {
       else { console.warn(`  ! cours/${niv}/${page}.html : aucun bloc QCM à remplacer`); continue; }
       if (!html.includes("js/qcm.js")) html = html.replace(/(<script src="\.\.\/\.\.\/js\/site-menu\.js"><\/script>)/, `<script src="../../js/qcm.js"></script>\n$1`);
       ecrire(chemin, html);
+      const titre = niveaux.find((n) => n.slug === niv)?.chapitres.find((c) => c.page === `${page}.html`)?.titre || page;
+      suivi.push({ niveau: niv, titre, href: `cours/${niv}/${page}.html`, qcm: `fiche-${niv}-${page}`, gens: [] });
     }
   }
+}
+
+// ---------- Mon bilan ----------
+// Page qui lit les résultats gardés dans le navigateur de l'élève (QCM, exercices,
+// questions flash) et les présente chapitre par chapitre. Rien n'est envoyé ailleurs.
+function genererBilan() {
+  const ordre = (x) => {
+    const i = niveaux.findIndex((n) => n.slug === x.niveau);
+    const j = niveaux[i]?.chapitres.findIndex((c) => `cours/${x.niveau}/${c.page}` === x.href) ?? 0;
+    return i * 1000 + j;
+  };
+  const donnees = {
+    niveaux: niveaux.map((n) => ({ slug: n.slug, label: n.label, teinte: teinte(n.slug) })),
+    chapitres: suivi.slice().sort((a, b) => ordre(a) - ordre(b)),
+  };
+  const contenu = `
+<section class="bloc" id="bilan-intro">
+  <h2>Où j'en suis</h2>
+  <p>Cette page rassemble tes résultats aux QCM, aux exercices en ligne et aux questions flash, chapitre par chapitre. Ils sont gardés uniquement dans ce navigateur : rien n'est envoyé sur internet. Sur un autre appareil, tu repars de zéro.</p>
+</section>
+<div id="bilan" aria-live="polite"><p>Chargement de ton bilan…</p></div>
+<script type="application/json" id="bilan-data">${JSON.stringify(donnees).replace(/</g, "\\u003c")}</script>`;
+  ecrire(join(ROOT, "bilan.html"), page({ titre: "Mon bilan", sousTitre: "Mes résultats, chapitre par chapitre", racine: "", contenu, scripts: ["js/bilan.js"], description: "Bilan personnel des QCM et exercices" }));
 }
 
 // ---------- Questions flash (automatismes) ----------
 
 const entrainements = [];
+// Chapitres avec QCM ou exercices autocorrigés, pour la page « Mon bilan ».
+const suivi = [];
 const TITRES_FLASH = {
   "3e": ["Questions flash – préparer le brevet", "Des séries de questions courtes sur les chapitres déjà vus, pour garder les automatismes du brevet."],
   "1ere-tc": ["Automatismes – préparer l'épreuve anticipée", "L'épreuve anticipée de juin dure 2 heures, sans calculatrice, et commence par 6 points de questions d'automatismes. Entraîne-toi ici sur les chapitres déjà vus."],
@@ -516,6 +546,7 @@ for (const n of niveaux) {
 }
 genererAccueil(publies);
 injecterQcmFiches();
+genererBilan();
 ajouterTeteAppliAuxFiches();
 genererServiceWorker();
 console.log("Terminé.");
