@@ -111,6 +111,41 @@ window.MMC_MENU = [
     ]
   },
   {
+    "slug": "4e",
+    "label": "4ème",
+    "groupe": "autres",
+    "chapitres": [
+      [
+        "calcul-litteral.html",
+        "Calcul littéral"
+      ],
+      [
+        "puissances.html",
+        "Puissances"
+      ],
+      [
+        "equations.html",
+        "Équations"
+      ],
+      [
+        "pythagore.html",
+        "Théorème de Pythagore"
+      ],
+      [
+        "translations-rotations.html",
+        "Translations et rotations"
+      ],
+      [
+        "fractions-relatifs.html",
+        "Fractions et nombres relatifs"
+      ],
+      [
+        "statistiques.html",
+        "Statistiques"
+      ]
+    ]
+  },
+  {
     "slug": "3e",
     "label": "3ème",
     "groupe": "mes-classes",
@@ -166,64 +201,6 @@ window.MMC_MENU = [
     ]
   },
   {
-    "slug": "1ere-tc",
-    "label": "1ère (tronc commun)",
-    "groupe": "mes-classes",
-    "chapitres": [
-      [
-        "information-chiffree.html",
-        "Information chiffrée et automatismes"
-      ],
-      [
-        "generalites-suites.html",
-        "Généralités sur les suites"
-      ],
-      [
-        "fonctions-affines.html",
-        "Fonctions affines (variation linéaire)"
-      ],
-      [
-        "suites-arithmetiques.html",
-        "Suites arithmétiques"
-      ]
-    ]
-  },
-  {
-    "slug": "4e",
-    "label": "4ème",
-    "groupe": "autres",
-    "chapitres": [
-      [
-        "calcul-litteral.html",
-        "Calcul littéral"
-      ],
-      [
-        "puissances.html",
-        "Puissances"
-      ],
-      [
-        "equations.html",
-        "Équations"
-      ],
-      [
-        "pythagore.html",
-        "Théorème de Pythagore"
-      ],
-      [
-        "translations-rotations.html",
-        "Translations et rotations"
-      ],
-      [
-        "fractions-relatifs.html",
-        "Fractions et nombres relatifs"
-      ],
-      [
-        "statistiques.html",
-        "Statistiques"
-      ]
-    ]
-  },
-  {
     "slug": "2nde",
     "label": "2nde",
     "groupe": "autres",
@@ -259,6 +236,29 @@ window.MMC_MENU = [
       [
         "programme-technologique-professionnel.html",
         "Repères Seconde pro"
+      ]
+    ]
+  },
+  {
+    "slug": "1ere-tc",
+    "label": "1ère (tronc commun)",
+    "groupe": "mes-classes",
+    "chapitres": [
+      [
+        "information-chiffree.html",
+        "Information chiffrée et automatismes"
+      ],
+      [
+        "generalites-suites.html",
+        "Généralités sur les suites"
+      ],
+      [
+        "fonctions-affines.html",
+        "Fonctions affines (variation linéaire)"
+      ],
+      [
+        "suites-arithmetiques.html",
+        "Suites arithmétiques"
       ]
     ]
   },

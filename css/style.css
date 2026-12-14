@@ -1100,7 +1100,8 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
 /* =====================================================================
    THÈME « UNE COULEUR PAR NIVEAU » (choisi par Tim le 14/12/2026)
    La couleur vient de <body data-niveau="…"> : 6e vert, 5e orange,
-   3e bleu, 1re violet, gris ardoise pour l'accueil et les autres niveaux.
+   4e sarcelle, 3e bleu, 2nde rouge, 1re TC violet, 1re spé prune,
+   Terminale olive ; gris ardoise pour l'accueil.
    Police : Atkinson Hyperlegible (fonts/, licence SIL OFL).
    ===================================================================== */
 @font-face {
@@ -1132,6 +1133,10 @@ body[data-niveau="6e"], [data-niveau="6e"] { --niv: #2f7d4f; --niv-clair: #e8f4e
 body[data-niveau="5e"], [data-niveau="5e"] { --niv: #b8501a; --niv-clair: #fbeee5; }
 body[data-niveau="3e"], [data-niveau="3e"] { --niv: #2457a6; --niv-clair: #eaf0fa; }
 body[data-niveau="1ere-tc"], [data-niveau="1ere-tc"] { --niv: #7a3fb0; --niv-clair: #f2eaf9; }
+body[data-niveau="4e"], [data-niveau="4e"] { --niv: #0e7268; --niv-clair: #e4f3f1; }
+body[data-niveau="2nde"], [data-niveau="2nde"] { --niv: #b3261e; --niv-clair: #fbe9e8; }
+body[data-niveau="1ere"], [data-niveau="1ere"] { --niv: #a3266b; --niv-clair: #f9e8f1; }
+body[data-niveau="terminale"], [data-niveau="terminale"] { --niv: #5b6b1e; --niv-clair: #f0f3e3; }
 body[data-niveau="autre"], [data-niveau="autre"] { --niv: #3d4a5c; --niv-clair: #eef0f4; }
 
 /* En-tête : aplat de la couleur du niveau, texte aligné à gauche */

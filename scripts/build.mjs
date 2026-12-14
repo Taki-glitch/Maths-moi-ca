@@ -62,8 +62,8 @@ const dateFr = (iso) => {
 // Le panneau qui les modifie est dans js/site-menu.js.
 const SCRIPT_AFFICHAGE = `try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}`;
 
-// Couleur de la page : celle du niveau pour mes classes, neutre pour les autres niveaux.
-const teinte = (slug) => (slug ? (niveaux.find((n) => n.slug === slug)?.groupe === "mes-classes" ? slug : "autre") : "accueil");
+// Couleur de la page : celle du niveau, neutre pour une page hors niveau.
+const teinte = (slug) => (slug ? (niveaux.some((n) => n.slug === slug) ? slug : "autre") : "accueil");
 
 // Liens de l'application installable (manifeste, icône, couleur de la barre du téléphone).
 const teteAppli = (racine) =>
@@ -108,6 +108,10 @@ ${scripts.map((s) => `<script src="${racine}${s}"></script>`).join("\n")}
 // ---------- Données ----------
 
 const { niveaux, anneeScolaire } = lireJson(join(CONTENUS, "niveaux.json"));
+// Tous les niveaux au même rang, dans l'ordre de la scolarité.
+const ORDRE_NIVEAUX = ["6e", "5e", "4e", "3e", "2nde", "1ere-tc", "1ere", "terminale"];
+const rangNiveau = (slug) => (ORDRE_NIVEAUX.includes(slug) ? ORDRE_NIVEAUX.indexOf(slug) : ORDRE_NIVEAUX.length);
+niveaux.sort((a, b) => rangNiveau(a.slug) - rangNiveau(b.slug));
 
 function chapitreGenere(niveau, slug) {
   const p = join(CONTENUS, niveau, slug.replace(/\.html$/, ""), "chapitre.json");
@@ -177,8 +181,6 @@ ${fiches.length ? `
 // ---------- Accueil ----------
 
 function genererAccueil(publies) {
-  const mesClasses = niveaux.filter((n) => n.groupe === "mes-classes");
-  const autres = niveaux.filter((n) => n.groupe !== "mes-classes");
   const derniers = publies
     .sort((a, b) => (a.date < b.date ? 1 : -1))
     .slice(0, 6)
@@ -189,14 +191,15 @@ function genererAccueil(publies) {
   <p>Retrouve le cours, les exercices par parcours (vert, bleu, rouge), les coups de pouce et les corrigés de chaque séance.</p>
   <p><a class="button-link" href="bilan.html">Mon bilan : où j'en suis</a></p>
 </section>
-<ul class="cartes-niveaux" aria-label="Mes classes">
-  ${mesClasses.map((n) => {
+<ul class="cartes-niveaux" aria-label="Niveaux">
+  ${niveaux.map((n) => {
     const enCours = n.chapitres.find((c) => c.enCours && c.page);
     return `<li class="carte-niveau" data-niveau="${n.slug}">
-    <a class="carte-niveau-lien" href="niveaux/${n.slug}.html"><span class="carte-niveau-nom">${esc(n.label)}</span><span class="carte-niveau-sous">Tous les chapitres</span></a>
+    <a class="carte-niveau-lien" href="niveaux/${n.slug}.html"><span class="carte-niveau-nom">${esc(n.label)}</span><span class="carte-niveau-sous">${n.groupe === "mes-classes" ? "Tous les chapitres" : "Fiches de révision"}</span></a>
     ${enCours ? `<a class="carte-niveau-extra" href="cours/${n.slug}/${enCours.page}">En ce moment : ${esc(enCours.titre)}</a>` : ""}
     ${n.aFlash ? `<a class="carte-niveau-extra" href="automatismes/${n.slug}.html">${n.slug === "1ere-tc" ? "Automatismes" : "Questions flash"}</a>` : ""}
     ${Object.entries(EXAMENS).filter(([, e]) => e.niveau === n.slug).map(([f, e]) => `<a class="carte-niveau-extra" href="preparation/${f}.html">${esc(e.titre)}</a>`).join("")}
+    ${n.groupe === "mes-classes" ? "" : n.chapitres.filter((c) => c.page && !c.page.startsWith("programme-")).slice(0, 3).map((c) => `<a class="carte-niveau-extra" href="cours/${n.slug}/${c.page}">${esc(c.titre)}</a>`).join("")}
   </li>`;
   }).join("\n  ")}
 </ul>
@@ -204,13 +207,6 @@ function genererAccueil(publies) {
   <h2>Dernières séances en ligne</h2>
   <ul class="link-list">
       ${derniers || "<li>Aucune séance publiée pour l'instant.</li>"}
-  </ul>
-</section>
-<section class="bloc" id="autres-niveaux">
-  <h2>Autres niveaux</h2>
-  <p>Fiches de révision conformes aux programmes en vigueur :</p>
-  <ul class="link-list">
-    ${autres.map((n) => `<li><a href="niveaux/${n.slug}.html">${esc(n.label)}</a></li>`).join("\n    ")}
   </ul>
 </section>`;
   ecrire(join(ROOT, "index.html"), page({ titre: "Les maths, séance après séance", racine: "", contenu }));
