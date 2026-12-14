@@ -859,7 +859,8 @@ fieldset.question {
   color: var(--primary-dark);
 }
 
-.contenu-doc mjx-container[display="true"] {
+.contenu-doc mjx-container[display="true"],
+.essentiel mjx-container[display="true"] {
   overflow-x: auto;
   overflow-y: hidden;
   max-width: 100%;
@@ -1391,3 +1392,22 @@ button, input, select, textarea { font-family: inherit; }
 .niveaux-menu .menu-premiere .submenu li[data-niveau] a.current-page { background: var(--niv-clair); }
 .carte-niveau-texte { margin: 0; padding: 14px 18px; color: #3b4555; }
 .cartes-filieres { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+
+/* « L'essentiel » : une page par chapitre, pensée pour tenir sur une feuille A4 */
+.essentiel-grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; margin: 16px 0; }
+.essentiel-grille > div { margin: 0; padding: 10px 14px; }
+.essentiel-grille > div > p:first-child { margin-top: 0; }
+.essentiel-grille > div > :last-child { margin-bottom: 0; }
+.essentiel-capacites ul, .essentiel-pieges ul { margin: 6px 0 0; }
+.essentiel-pieges { background: #fff4f2; border-left: 5px solid #c0392b; border-radius: 8px; padding: 10px 14px; }
+.essentiel-pieges h2, .essentiel-capacites h2 { font-size: 1.1rem; margin: 0; }
+@media print {
+  .essentiel .no-print { display: none !important; }
+  .essentiel { font-size: 9.5pt; line-height: 1.3; box-shadow: none; border: none; padding: 0; }
+  .essentiel-grille { display: block; column-count: 2; column-gap: 14px; margin: 8px 0; }
+  .essentiel-grille > div { break-inside: avoid; margin: 0 0 8px; padding: 6px 9px; }
+  .essentiel h2 { font-size: 11pt; }
+  .essentiel-pieges { padding: 6px 9px; }
+}
+.essentiel-grille > div { min-width: 0; overflow-x: auto; }
+.essentiel table { display: block; overflow-x: auto; max-width: 100%; }

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>L'essentiel : Vecteurs – Maths-moi-ça</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vecteurs : l'essentiel du cours en une page (2nde)">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../../icones/icone-192.png">
+  <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
+</head>
+<body data-niveau="2nde">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>L'essentiel : Vecteurs</h1>
+  <p>2nde · À coller dans le cahier ou à relire avant l'évaluation</p>
+</header>
+<div id="site-menu" data-root="../../"></div>
+<main id="contenu">
+<section class="bloc essentiel">
+  <p class="liens-chapitre no-print"><a class="button-link" href="vecteurs.html">Retour au chapitre</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer</button></p>
+  <div class="essentiel-capacites"><h2>Je dois savoir</h2><ul><li>Je sais lire et calculer les coordonnées d'un vecteur.</li><li>Je sais additionner des vecteurs (relation de Chasles) et multiplier un vecteur par un réel.</li><li>Je sais utiliser la colinéarité (déterminant) pour montrer un parallélisme ou un alignement.</li><li>J'utilise les vecteurs pour modéliser un déplacement ou une force.</li></ul></div>
+  <div class="essentiel-grille">
+    <div class="definition"><p>La translation qui transforme \(A\) en \(B\) est associée au <strong>vecteur</strong> \(\overrightarrow{AB}\) : une direction, un sens, une norme (longueur \(AB\)). Dans un repère, \(\overrightarrow{AB}\begin{pmatrix} x_B - x_A \\ y_B - y_A \end{pmatrix}\).</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Relation de Chasles</strong></p><p>\(\overrightarrow{AB} + \overrightarrow{BC}\) \(= \overrightarrow{AC}\). En coordonnées, on additionne les coordonnées. \(k\vec{u}\) a pour coordonnées \(\begin{pmatrix} kx \\ ky \end{pmatrix}\).</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Parallélogramme</strong></p><p>\(\overrightarrow{AB}\) \(= \overrightarrow{DC}\) si et seulement si \(ABCD\) est un parallélogramme (éventuellement aplati).</p></div>
+    <div class="definition"><p class="bloc-titre"><strong>Colinéarité</strong></p><p>\(\vec{u}\begin{pmatrix} x \\ y \end{pmatrix}\) et \(\vec{v}\begin{pmatrix} x' \\ y' \end{pmatrix}\) sont <strong>colinéaires</strong> si et seulement si \(\det(\vec{u}, \vec{v})\) \(= xy' - yx'\) \(= 0\).</p></div>
+    <div class="propriete"><p>\((AB) \parallel (CD)\) si et seulement si \(\overrightarrow{AB}\) et \(\overrightarrow{CD}\) sont colinéaires. \(A\), \(B\), \(C\) sont alignés si et seulement si \(\overrightarrow{AB}\) et \(\overrightarrow{AC}\) sont colinéaires.</p></div>
+  </div>
+  <div class="essentiel-pieges"><h2>Pièges à éviter</h2><ul><li>Calculer \(x_A - x_B\) au lieu de \(x_B - x_A\).</li><li>Écrire \(\overrightarrow{AB}\) \(= \overrightarrow{CD}\) pour \(ABCD\) parallélogramme : c'est \(\overrightarrow{AB}\) \(= \overrightarrow{DC}\).</li></ul></div>
+</section>
+</main>
+<footer>
+  <p>© 2026 – Maths-moi-ça</p>
+</footer>
+<script src="../../js/menu-data.js"></script>
+<script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+</body>
+</html>

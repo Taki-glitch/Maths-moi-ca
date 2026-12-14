@@ -284,6 +284,60 @@ function couperFormules(texte) {
   });
 }
 
+// ---------- « L'essentiel » : une page à imprimer par chapitre ----------
+// Reprend les définitions, propriétés et « À retenir » du cours déjà en ligne,
+// les capacités du chapitre et quelques pièges tirés du QCM.
+
+const MOTS_ESSENTIEL = /^(Définitions?|Propriétés?|Théorèmes?|Réciproque|À retenir|A retenir|Règles?|Formules?|Vocabulaire|Notation|Critères?|Préfixes)(?![A-Za-zÀ-ÿ])/i;
+
+function extraireEssentiel(html) {
+  const items = [];
+  let titre = "";
+  // Parcourt les titres h3/h4, les encadrés definition/propriete et les paragraphes « Définition. … ».
+  const motif = /<h[34][^>]*>([\s\S]*?)<\/h[34]>|<div class="(definition|propriete|retenir)">([\s\S]*?)<\/div>|<p>\s*<strong>([\s\S]*?)<\/strong>([\s\S]*?)<\/p>/g;
+  for (const m of html.matchAll(motif)) {
+    if (m[1] !== undefined) { titre = m[1].replace(/<[^>]+>/g, "").trim(); continue; }
+    if (m[2]) { items.push({ type: m[2] === "retenir" ? "propriete" : m[2], titre, html: m[3].trim() }); titre = ""; continue; }
+    const tete = m[4].replace(/<[^>]+>/g, "").trim();
+    if (!MOTS_ESSENTIEL.test(tete)) continue;
+    items.push({ type: /^d[ée]fini|^vocab|^notation/i.test(tete) ? "definition" : "propriete", titre, html: `<p><strong>${m[4]}</strong>${m[5]}</p>` });
+    titre = "";
+  }
+  return items;
+}
+
+function piegesQcm(questions, max = 4) {
+  const vus = new Set();
+  const out = [];
+  for (const q of questions) {
+    const p = q.pieges?.[0]?.[1];
+    // On garde les remarques générales, pas celles qui parlent des nombres ou des points de la question.
+    if (!p || vus.has(p) || /\d|\b[A-Z]\b|\[|\\\(/.test(p)) continue;
+    vus.add(p);
+    out.push(p);
+    if (out.length >= max) break;
+  }
+  return out;
+}
+
+function genererEssentiel({ niveau, slug, titre, label, capacites, items, pieges }) {
+  if (items.length < 2) return false;
+  const contenu = `<section class="bloc essentiel">
+  <p class="liens-chapitre no-print"><a class="button-link" href="${slug}.html">Retour au chapitre</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer</button></p>
+  ${capacites.length ? `<div class="essentiel-capacites"><h2>Je dois savoir</h2><ul>${capacites.map((c) => `<li>${couperFormules(c)}</li>`).join("")}</ul></div>` : ""}
+  <div class="essentiel-grille">
+    ${items.map((it) => `<div class="${esc(it.type)}">${it.titre ? `<p class="bloc-titre"><strong>${esc(it.titre)}</strong></p>` : ""}${couperFormules(it.html)}</div>`).join("\n    ")}
+  </div>
+  ${pieges.length ? `<div class="essentiel-pieges"><h2>Pièges à éviter</h2><ul>${pieges.map((p) => `<li>${couperFormules(p)}</li>`).join("")}</ul></div>` : ""}
+</section>`;
+  ecrire(join(ROOT, "cours", niveau, `${slug}-essentiel.html`), page({
+    titre: `L'essentiel : ${titre}`, sousTitre: `${esc(label)} · À coller dans le cahier ou à relire avant l'évaluation`,
+    racine: "../../", contenu, niveau, scripts: ["js/mathjax.js"],
+    description: `${titre} : l'essentiel du cours en une page (${label})`,
+  }));
+  return true;
+}
+
 function genererChapitre(niveau, infoNiveau, cheminJson, publies) {
   const dossier = dirname(cheminJson);
   const ch = lireJson(cheminJson);
@@ -373,7 +427,11 @@ function genererChapitre(niveau, infoNiveau, cheminJson, publies) {
   const figures = listeFigures.length ? sectionFigures(listeFigures) : "";
   if (aQcm || gens.length)
     suivi.push({ niveau, titre: ch.titre, href: `cours/${niveau}/${slug}.html`, qcm: aQcm ? `${niveau}-${slug}` : null, gens });
+  const itemsEssentiel = seances.flatMap((s) => s.blocs.filter((b) => b.type === "cours" && b.fichier?.endsWith(".html"))
+    .map((b) => lire(join(dossier, b.fichier)))).flatMap(extraireEssentiel);
+  const aEssentiel = genererEssentiel({ niveau, slug, titre: ch.titre, label: infoNiveau.label, capacites: ch.jeSais || [], items: itemsEssentiel, pieges: piegesQcm(questionsQcm) });
   const liens = [
+    aEssentiel ? `<a class="button-link" href="${slug}-essentiel.html">L'essentiel du chapitre</a>` : "",
     figures ? `<a class="button-link" href="#figures">Manipuler la figure</a>` : "",
     lienEntrainement,
     aQcm ? `<a class="button-link" href="#qcm">Faire le QCM</a>` : "",
@@ -489,7 +547,13 @@ function genererFiches() {
       ${couperFormules(e.enonce)}
       <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">${couperFormules(e.corrige)}</div></details>
     </li>`).join("\n    ");
+      const aEssentiel = genererEssentiel({
+        niveau: niv, slug: pg, titre, label: n?.label || niv, capacites: fi.objectifs,
+        items: fi.cours.filter((b) => ["definition", "propriete"].includes(b.type)).map((b) => ({ type: b.type, titre: b.titre || "", html: b.html })),
+        pieges: (fi.erreurs || []).slice(0, 4),
+      });
       const liens = [
+        aEssentiel ? `<a class="button-link" href="${pg}-essentiel.html">L'essentiel du chapitre</a>` : "",
         listeFig.length ? `<a class="button-link" href="#figures">Manipuler la figure</a>` : "",
         `<a class="button-link" href="#exercices">Exercices corrigés</a>`,
         gens.length ? `<a class="button-link" href="#entrainement">S'entraîner</a>` : "",

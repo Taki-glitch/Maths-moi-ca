@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>L'essentiel : Suites et récurrence – Maths-moi-ça</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Suites et récurrence : l'essentiel du cours en une page (Terminale)">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../../icones/icone-192.png">
+  <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
+</head>
+<body data-niveau="terminale">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>L'essentiel : Suites et récurrence</h1>
+  <p>Terminale · À coller dans le cahier ou à relire avant l'évaluation</p>
+</header>
+<div id="site-menu" data-root="../../"></div>
+<main id="contenu">
+<section class="bloc essentiel">
+  <p class="liens-chapitre no-print"><a class="button-link" href="suites.html">Retour au chapitre</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer</button></p>
+  <div class="essentiel-capacites"><h2>Je dois savoir</h2><ul><li>Je sais démontrer une propriété par récurrence.</li><li>Je connais les limites de référence et les théorèmes de comparaison et des gendarmes.</li><li>J'utilise le théorème de convergence monotone.</li><li>Je connais la limite de \(q^n\) selon \(q\).</li></ul></div>
+  <div class="essentiel-grille">
+    <div class="propriete"><p class="bloc-titre"><strong>Raisonnement par récurrence</strong></p><p>Si \(P(n_0)\) est vraie (<strong>initialisation</strong>) et si, pour tout \(n \geqslant n_0\), \(P(n)\) vraie entraîne \(P(n + 1)\) vraie (<strong>hérédité</strong>), alors \(P(n)\) est vraie pour tout \(n \geqslant n_0\).</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Suites géométriques</strong></p><p>Si \(q > 1\), \(q^n \to +\infty\) ; si \(-1 < q < 1\), \(q^n \to 0\) ; si \(q = 1\), \(q^n = 1\) ; si \(q \leqslant -1\), pas de limite.</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Comparaison et gendarmes</strong></p><p>Si \(u_n \leqslant v_n\) et \(u_n \to +\infty\), alors \(v_n \to +\infty\). Si \(v_n \leqslant u_n \leqslant w_n\) et \(v_n\), \(w_n\) tendent vers \(\ell\), alors \(u_n \to \ell\).</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Convergence monotone</strong></p><p>Toute suite croissante majorée converge ; toute suite décroissante minorée converge.</p></div>
+  </div>
+  <div class="essentiel-pieges"><h2>Pièges à éviter</h2><ul><li>Oublier l'initialisation.</li><li>Confondre majorée et convergente vers le majorant.</li></ul></div>
+</section>
+</main>
+<footer>
+  <p>© 2026 – Maths-moi-ça</p>
+</footer>
+<script src="../../js/menu-data.js"></script>
+<script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+</body>
+</html>

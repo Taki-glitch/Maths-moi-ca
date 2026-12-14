@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>L'essentiel : Suites numériques – Maths-moi-ça</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Suites numériques : l'essentiel du cours en une page (1ère spécialité)">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../../icones/icone-192.png">
+  <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
+</head>
+<body data-niveau="1ere">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>L'essentiel : Suites numériques</h1>
+  <p>1ère spécialité · À coller dans le cahier ou à relire avant l'évaluation</p>
+</header>
+<div id="site-menu" data-root="../../"></div>
+<main id="contenu">
+<section class="bloc essentiel">
+  <p class="liens-chapitre no-print"><a class="button-link" href="suites.html">Retour au chapitre</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer</button></p>
+  <div class="essentiel-capacites"><h2>Je dois savoir</h2><ul><li>Je sais calculer des termes d'une suite définie explicitement ou par récurrence.</li><li>Je reconnais une suite arithmétique ou géométrique et j'utilise leurs formules.</li><li>Je sais étudier le sens de variation d'une suite.</li><li>Je sais calculer la somme de termes consécutifs et écrire un algorithme de seuil.</li></ul></div>
+  <div class="essentiel-grille">
+    <div class="definition"><p>Une suite \((u_n)\) peut être définie <strong>explicitement</strong> (\(u_n = f(n)\)) ou <strong>par récurrence</strong> (\(u_0\) et \(u_{n+1} = f(u_n)\)).</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Suites de référence</strong></p><p><strong>Arithmétique</strong> de raison \(r\) : \(u_{n+1} = u_n + r\), \(u_n = u_0 + nr\). <strong>Géométrique</strong> de raison \(q\) : \(u_{n+1} = q\,u_n\), \(u_n = u_0\,q^n\).</p></div>
+    <div class="propriete"><p class="bloc-titre"><strong>Sommes</strong></p><p>\(1 + 2 + \cdots + n\) \(= \dfrac{n(n + 1)}{2}\) ; pour \(q \neq 1\) : \(1 + q + \cdots + q^n\) \(= \dfrac{1 - q^{n+1}}{1 - q}\).</p></div>
+  </div>
+  <div class="essentiel-pieges"><h2>Pièges à éviter</h2><ul><li>Écrire \(u_n = u_0 + (n + 1)r\) en partant de \(u_0\).</li><li>Confondre \(u_{n+1}\) et \(u_n + 1\).</li><li>Oublier un terme dans la somme (il y a \(n + 1\) termes de \(u_0\) à \(u_n\)).</li></ul></div>
+</section>
+</main>
+<footer>
+  <p>© 2026 – Maths-moi-ça</p>
+</footer>
+<script src="../../js/menu-data.js"></script>
+<script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+</body>
+</html>
