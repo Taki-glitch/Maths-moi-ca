@@ -41,3 +41,14 @@ Exemples :
 - Un nouveau chapitre de ta progression apparaît tout seul dans le menu.
 - Si un fichier n'est pas compris, il reste ici et `JOURNAL.md` explique pourquoi : supprime-le puis redépose-le avec un nom corrigé.
 - Dépose seulement des versions élèves : tout ce qui est dans le document sera en ligne.
+
+## Depuis le Drive (automatique)
+
+Du lundi au vendredi à 6 h 47, une tâche programmée regarde les dossiers 6e, 5e, 3e et 1re du Drive et dépose ici les documents nouveaux ou modifiés, avec un nom que le site comprend. Règles :
+
+- seuls les fichiers rangés dans un dossier `Séance N (jj/mm/aa, …)`, lui-même dans un dossier `Chapitre … : titre`, sont publiés, à la date du dossier Séance ;
+- un fichier dont le nom contient `professeur`, `prof`, `séquence`, `progression`, `évaluation`, `contrôle`, `interro`, `devoir`, `sujet`, `barème`, `grille` ou `brouillon` n'est jamais publié ;
+- le type vient du nom du fichier (Cours, Activité, Flash, Exercices, Tâche complexe, Coups de pouce, Corrigé) ; une présentation ou un PDF devient un document à télécharger ;
+- un corrigé n'apparaît qu'après la fin de la séance (18 h par défaut, ou l'horaire écrit dans le dossier, par exemple `Séance 3 (05/01/27, 10h30-11h25, …)`).
+
+Ce qui n'est pas publié est noté dans `JOURNAL.md` avec la raison. Le suivi des fichiers déjà vus est dans `_contenus/drive-import.json`.

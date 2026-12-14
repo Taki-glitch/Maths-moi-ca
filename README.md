@@ -141,3 +141,7 @@ Ces fiches sont générées depuis `_contenus/fiches/<niveau>/<page>.json` (elle
 - `entrainement` (facultatif) : noms de générateurs de `js/exercices.js`.
 
 Le QCM vient toujours de `_contenus/fiches-qcm/` et les figures de `_contenus/figures.json`. Les formules s'écrivent entre `\( … \)` ; les longues sont coupées automatiquement aux signes `=`, `\approx` et `\iff`.
+
+## Mise à jour automatique depuis le Drive
+
+Une tâche programmée (Claude, connecteur Google Drive, du lundi au vendredi à 6 h 47 heure de Paris) cherche les fichiers nouveaux ou modifiés dans les dossiers de niveau du Drive, les télécharge (Google Docs exportés en .docx, présentations en .pdf), écrit un manifeste et lance `python3 scripts/drive_vers_depot.py manifeste.json`. Le script filtre (versions élèves dans un dossier « Séance N (date, …) » seulement), nomme les fichiers pour `scripts/depot.py` et les copie dans `_depot/` ; la fusion dans `main` déclenche ensuite `publier.yml`. Règles détaillées : `_depot/LISEZMOI.md`.
