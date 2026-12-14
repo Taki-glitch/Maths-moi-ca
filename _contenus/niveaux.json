@@ -78,6 +78,7 @@
     },
     {
       "slug": "4e", "label": "4ème", "groupe": "autres",
+      "automatismes": ["5e/relatifs", "5e/priorites", "3e/fractions", "3e/puissances", "3e/equation", "3e/pythagore"],
       "programme": "Programme de mathématiques du cycle 4 (2020), en vigueur en 4e jusqu'en 2026-2027",
       "chapitres": [
         { "titre": "Calcul littéral", "page": "calcul-litteral.html" },
@@ -91,6 +92,7 @@
     },
     {
       "slug": "2nde", "label": "2nde", "groupe": "autres",
+      "automatismes": ["2nde/valeur-absolue", "2nde/image", "2nde/vecteurs", "2nde/inequation", "2nde/evolution", "2nde/repere", "2nde/probabilites"],
       "programme": "Programme de mathématiques de seconde générale et technologique (BOEN n° 14 du 2 avril 2026)",
       "chapitres": [
         { "titre": "Ensembles et intervalles", "page": "ensembles-intervalles.html" },
@@ -105,6 +107,7 @@
     },
     {
       "slug": "1ere", "label": "1ère spécialité", "groupe": "autres",
+      "automatismes": ["1s/second-degre", "1s/derivee", "1s/suites", "1s/produit-scalaire", "1s/proba-cond", "1s/binomiale", "1s/trigo"],
       "programme": "Programme de l'enseignement de spécialité de mathématiques de 1re générale (BOEN n° 14 du 2 avril 2026)",
       "chapitres": [
         { "titre": "Second degré", "page": "second-degre.html" },
@@ -119,6 +122,7 @@
     },
     {
       "slug": "terminale", "label": "Terminale", "groupe": "autres",
+      "automatismes": ["tle/limites", "tle/log-exp", "tle/integrales", "tle/suites"],
       "programme": "Programme de l'enseignement de spécialité de mathématiques de terminale générale (BOEN spécial n° 8 du 25 juillet 2019), en vigueur jusqu'en 2026-2027",
       "chapitres": [
         { "titre": "Suites et récurrence", "page": "suites.html" },

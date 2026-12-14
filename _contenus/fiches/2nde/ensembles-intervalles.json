@@ -70,5 +70,8 @@
    "enonce": "<p>Démontrer que le produit de deux entiers consécutifs est pair.</p>",
    "corrige": "<p>Parmi \\(n\\) et \\(n + 1\\), l'un est pair, donc s'écrit \\(2k\\). Le produit vaut \\(2k \\times m = 2(km)\\) : il est pair.</p>"
   }
+ ],
+ "entrainement": [
+  "2nde/valeur-absolue"
  ]
 }

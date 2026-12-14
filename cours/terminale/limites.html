@@ -22,7 +22,7 @@
 <main id="contenu">
 <section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je connais les limites des fonctions de référence.</li><li>Je sais utiliser les opérations sur les limites et lever certaines formes indéterminées.</li><li>J'utilise les croissances comparées.</li><li>J'interprète une limite par une asymptote.</li></ul>
   <p class="programme-ref">Programme : Programme de l'enseignement de spécialité de mathématiques de terminale générale (BOEN spécial n° 8 du 25 juillet 2019), en vigueur jusqu'en 2026-2027</p>
-  <p class="liens-chapitre"><a class="button-link" href="limites-essentiel.html">L'essentiel du chapitre</a> <a class="button-link" href="#exercices">Exercices corrigés</a> <a class="button-link" href="#qcm">Faire le QCM</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer la fiche</button></p></section>
+  <p class="liens-chapitre"><a class="button-link" href="limites-essentiel.html">L'essentiel du chapitre</a> <a class="button-link" href="#exercices">Exercices corrigés</a> <a class="button-link" href="#entrainement">S'entraîner</a> <a class="button-link" href="#qcm">Faire le QCM</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer la fiche</button></p></section>
 <section class="bloc cours" id="cours">
   <h2>Cours</h2>
   <div class="propriete"><p class="bloc-titre"><strong>Limites de référence</strong></p><p>En \(+\infty\) : \(x^n \to +\infty\), \(\frac{1}{x^n} \to 0\), \(\sqrt{x} \to +\infty\), \(e^x \to +\infty\), \(\ln x \to +\infty\). En \(-\infty\) : \(e^x \to 0\). En \(0^+\) : \(\frac{1}{x} \to +\infty\), \(\ln x \to -\infty\).</p></div>
@@ -59,7 +59,11 @@
     </li>
   </ol>
 </section>
-
+<section class="bloc entrainement" id="entrainement">
+  <h2>S'entraîner : exercices autocorrigés</h2>
+  <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois.</p>
+  <div class="auto" data-generateurs="tle/limites"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
+</section>
 <section class="bloc quiz-bloc" id="qcm">
   <h2>Tester ma compréhension : QCM</h2>
   <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
@@ -72,6 +76,7 @@
 <script src="../../js/menu-data.js"></script>
 <script src="../../js/site-menu.js"></script>
 <script src="../../js/mathjax.js"></script>
+<script src="../../js/exercices.js"></script>
 <script src="../../js/qcm.js"></script>
 </body>
 </html>

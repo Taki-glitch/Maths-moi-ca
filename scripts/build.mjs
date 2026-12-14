@@ -821,6 +821,10 @@ const entrainements = [];
 const suivi = [];
 const TITRES_FLASH = {
   "3e": ["Questions flash – préparer le brevet", "Des séries de questions courtes sur les chapitres déjà vus, pour garder les automatismes du brevet."],
+  "4e": ["Questions flash – 4ème", "Des séries de questions courtes sur tout le programme de 4e : relatifs, fractions, puissances, équations, Pythagore."],
+  "2nde": ["Questions flash – 2nde", "Des séries de questions courtes sur tout le programme de seconde : intervalles, fonctions, vecteurs, repère, inéquations, évolutions, probabilités."],
+  "1ere": ["Questions flash – 1ère spécialité", "Des séries de questions courtes sur tout le programme de spécialité : second degré, dérivation, suites, produit scalaire, probabilités, trigonométrie."],
+  "terminale": ["Questions flash – Terminale", "Des séries de questions courtes sur tout le programme de terminale : limites, logarithme et exponentielle, intégrales, suites."],
   "1ere-tc": ["Automatismes – préparer l'épreuve anticipée", "L'épreuve anticipée de juin dure 2 heures, sans calculatrice, et commence par 6 points de questions d'automatismes. Entraîne-toi ici sur les chapitres déjà vus."],
 };
 
@@ -831,7 +835,7 @@ function pageFlash(n) {
   const contenu = `<section class="bloc">
   <h2>Série de questions flash</h2>
   <p>${esc(intro)}</p>
-  <div class="serie-flash" data-generateurs="${esc(gens.join(","))}" data-nombre="10"><noscript>Cette page a besoin de JavaScript.</noscript></div>
+  <div class="serie-flash" data-generateurs="${esc(gens.join(","))}" data-nombre="10"${n.groupe === "mes-classes" ? "" : ' data-calculatrice="oui"'}><noscript>Cette page a besoin de JavaScript.</noscript></div>
 </section>
 <section class="bloc">
   <h2>S'entraîner chapitre par chapitre</h2>
@@ -879,13 +883,21 @@ const NOMS_GENERATEURS = {
   "3e/statistiques": "Statistiques", "3e/fractions": "Fractions", "3e/ratio": "Ratios",
   "1re/proportion": "Proportions", "1re/coefficient": "Coefficient multiplicateur", "1re/taux": "Taux d'évolution",
   "1re/suite-arithmetique": "Suites arithmétiques", "1re/suite": "Suites : calcul de termes", "1re/affine": "Fonctions affines",
+  "2nde/valeur-absolue": "Valeur absolue et intervalles", "2nde/image": "Image par une fonction", "2nde/vecteurs": "Vecteurs",
+  "2nde/inequation": "Inéquations", "2nde/evolution": "Évolutions en pourcentage", "2nde/repere": "Milieu et distance",
+  "2nde/probabilites": "Probabilités", "1s/second-degre": "Second degré", "1s/derivee": "Dérivation", "1s/suites": "Suites",
+  "1s/produit-scalaire": "Produit scalaire", "1s/proba-cond": "Probabilités conditionnelles", "1s/binomiale": "Loi binomiale",
+  "1s/trigo": "Trigonométrie", "tle/limites": "Limites", "tle/log-exp": "Logarithme et exponentielle", "tle/integrales": "Intégrales",
+  "tle/suites": "Suites et limites",
 };
 function genererFeuilles() {
   const donnees = niveaux.map((n) => ({
     slug: n.slug, label: n.label,
     chapitres: n.chapitres.map((c) => {
       const chemin = c.page ? join(CONTENUS, n.slug, c.page.replace(/\.html$/, ""), "chapitre.json") : null;
-      const gens = chemin && existsSync(chemin) ? lireJson(chemin).entrainement || [] : [];
+      const cheminFiche = c.page ? join(CONTENUS, "fiches", n.slug, c.page.replace(/\.html$/, ".json")) : null;
+      const source = chemin && existsSync(chemin) ? chemin : cheminFiche && existsSync(cheminFiche) ? cheminFiche : null;
+      const gens = source ? lireJson(source).entrainement || [] : [];
       return { titre: c.titre, gens: gens.map((g) => [g, NOMS_GENERATEURS[g] || g]) };
     }).filter((c) => c.gens.length),
   })).filter((n) => n.chapitres.length);

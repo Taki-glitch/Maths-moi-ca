@@ -58,5 +58,8 @@
    "enonce": "<p>Résoudre \\(\\cos x = \\frac{1}{2}\\) sur \\(]-\\pi\\,;\\,\\pi]\\).</p>",
    "corrige": "<p>\\(x = \\frac{\\pi}{3}\\) ou \\(x = -\\frac{\\pi}{3}\\).</p>"
   }
+ ],
+ "entrainement": [
+  "1s/trigo"
  ]
 }

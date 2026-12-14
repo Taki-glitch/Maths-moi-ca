@@ -54,5 +54,8 @@
    "enonce": "<p>Un QCM a 4 questions avec 3 réponses chacune. On répond au hasard. Probabilité d'avoir au moins une bonne réponse ? Nombre moyen de bonnes réponses ?</p>",
    "corrige": "<p>\\(X \\sim \\mathcal{B}(4\\,;\\,\\frac{1}{3})\\). \\(P(X \\geqslant 1) = 1 - \\left(\\frac{2}{3}\\right)^4 = 1 - \\frac{16}{81} = \\frac{65}{81} \\approx 0{,}80\\). \\(E(X) = \\frac{4}{3}\\).</p>"
   }
+ ],
+ "entrainement": [
+  "1s/binomiale"
  ]
 }

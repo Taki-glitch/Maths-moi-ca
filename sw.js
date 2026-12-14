@@ -1,12 +1,16 @@
 // Service worker de Maths-moi-ça : le site reste consultable sans réseau.
 // Fichier généré par scripts/build.mjs à partir de scripts/sw-modele.js : ne pas modifier sw.js.
-const VERSION = "738ca0419671";
+const VERSION = "bc038520fe4c";
 const CACHE = "mmc-" + VERSION;
 const FICHIERS = [
  "automatismes/1ere-tc.html",
+ "automatismes/1ere.html",
+ "automatismes/2nde.html",
  "automatismes/3e.html",
+ "automatismes/4e.html",
  "automatismes/5e.html",
  "automatismes/6e.html",
+ "automatismes/terminale.html",
  "bilan.html",
  "cours/1ere-tc/docs/suites-arithmetiques-cours-complete.pdf",
  "cours/1ere-tc/fonctions-affines-essentiel.html",

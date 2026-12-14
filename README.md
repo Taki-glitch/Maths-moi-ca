@@ -62,6 +62,7 @@ Les exercices sont créés au hasard par `js/exercices.js`, qui contient un gén
 
 - Pour ajouter des exercices à un chapitre, liste les générateurs dans son `chapitre.json` : `"entrainement": ["3e/equation", "3e/produit-nul"]`. La section « S'entraîner » apparaît dès que la première séance du chapitre est en ligne.
 - La page `automatismes/<niveau>.html` propose des séries de 10 questions tirées des chapitres déjà commencés, avec un chronomètre facultatif. Le champ `automatismes` d'un niveau dans `niveaux.json` ajoute des générateurs à cette page, même s'ils ne sont rattachés à aucun chapitre.
+- Générateurs par niveau : `6e/…`, `5e/…`, `3e/…`, `1re/…` (1re tronc commun), `2nde/…`, `1s/…` (1re spécialité) et `tle/…` (Terminale). Pour 4e, 2nde, 1re spécialité et Terminale, les fiches de révision ont aussi un champ `entrainement`, et le champ `automatismes` du niveau remplit sa page de questions flash (qui signale alors que la calculatrice peut servir).
 - L'élève peut répondre « 3,5 », « -7/4 » ou « x = 2 ». Pour donner plusieurs solutions, il les sépare par « ; ».
 
 ## QCM des chapitres
@@ -164,7 +165,7 @@ Avec `"evaluation": "AAAA-MM-JJ"` dans `chapitre.json`, `build.mjs` crée `cours
 
 ## Feuilles d'exercices pour le professeur
 
-`prof/feuilles.html` (hors menu, `noindex`) : choisir un niveau, le nombre d'exercices de chaque générateur de `js/exercices.js`, le parcours (vert, bleu, rouge ou les trois) et le nombre de versions (sujets A à D). « Tirer la feuille » crée de nouveaux nombres à chaque fois. L'impression met une version par page, puis le corrigé de chaque version. Les noms affichés des générateurs sont dans `NOMS_GENERATEURS` (`scripts/build.mjs`) ; les générateurs proposés pour un chapitre sont ceux de son champ `entrainement`.
+`prof/feuilles.html` (hors menu, `noindex`) : choisir un niveau, le nombre d'exercices de chaque générateur de `js/exercices.js`, le parcours (vert, bleu, rouge ou les trois) et le nombre de versions (sujets A à D). « Tirer la feuille » crée de nouveaux nombres à chaque fois. L'impression met une version par page, puis le corrigé de chaque version. Les noms affichés des générateurs sont dans `NOMS_GENERATEURS` (`scripts/build.mjs`) ; les générateurs proposés pour un chapitre sont ceux du champ `entrainement` de son `chapitre.json` ou, pour une fiche de révision, de `_contenus/fiches/<niveau>/<page>.json`.
 
 ## Espace parents
 
