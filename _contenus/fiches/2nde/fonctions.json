@@ -22,7 +22,7 @@
   },
   {
    "type": "propriete",
-   "html": "<p>\\(f(x) = mx + p\\) : croissante si \\(m > 0\\), décroissante si \\(m < 0\\). Elle change de signe en \\(x = -\\frac{p}{m}\\).</p>",
+   "html": "<p>\\(f(x) = mx + p\\) : croissante si \\(m > 0\\), décroissante si \\(m < 0\\), constante si \\(m = 0\\). Si \\(m \\neq 0\\), elle s'annule et change de signe en \\(x = -\\frac{p}{m}\\) ; si \\(m = 0\\), elle garde le signe de \\(p\\).</p>",
    "titre": "Fonctions affines"
   },
   {
