@@ -82,3 +82,98 @@
     document.head.appendChild(s);
   }
 })();
+
+/* ===== Réglages d'affichage (accessibilité) =====
+   Police adaptée aux élèves dys, taille du texte, espacement, fond crème.
+   Les choix sont gardés dans le navigateur (localStorage) et appliqués
+   comme classes sur <html>. Les pages générées les appliquent dès le <head>
+   pour éviter un clignotement ; ce script les réapplique partout. */
+(function () {
+  var CLE = "mmc-affichage";
+  var OPTIONS = {
+    police: { titre: "Police", choix: [["standard", "Standard"], ["dys", "Adaptée dys (OpenDyslexic)"]] },
+    taille: { titre: "Taille du texte", choix: [["0", "Normale"], ["1", "Grande"], ["2", "Très grande"]] },
+    espace: { titre: "Espacement", choix: [["normal", "Normal"], ["large", "Large"]] },
+    fond: { titre: "Fond", choix: [["blanc", "Blanc"], ["creme", "Crème"]] },
+  };
+  var DEFAUT = { police: "standard", taille: "0", espace: "normal", fond: "blanc" };
+
+  function lire() {
+    try { return Object.assign({}, DEFAUT, JSON.parse(localStorage.getItem(CLE) || "{}")); }
+    catch (e) { return Object.assign({}, DEFAUT); }
+  }
+  function appliquer(r) {
+    var c = document.documentElement.classList;
+    c.toggle("a11y-dys", r.police === "dys");
+    c.toggle("a11y-taille-1", r.taille === "1");
+    c.toggle("a11y-taille-2", r.taille === "2");
+    c.toggle("a11y-espace", r.espace === "large");
+    c.toggle("a11y-creme", r.fond === "creme");
+  }
+  function enregistrer(r) {
+    try { localStorage.setItem(CLE, JSON.stringify(r)); } catch (e) { /* navigation privée */ }
+  }
+
+  var reglages = lire();
+  appliquer(reglages);
+
+  function monter() {
+    var header = document.querySelector("header");
+    if (!header || header.querySelector(".affichage-bouton")) return;
+    var bouton = document.createElement("button");
+    bouton.type = "button";
+    bouton.className = "affichage-bouton";
+    bouton.setAttribute("aria-expanded", "false");
+    bouton.setAttribute("aria-controls", "affichage-panneau");
+    bouton.innerHTML = '<span aria-hidden="true">Aa</span> Affichage';
+
+    var panneau = document.createElement("div");
+    panneau.id = "affichage-panneau";
+    panneau.className = "affichage-panneau";
+    panneau.setAttribute("role", "dialog");
+    panneau.setAttribute("aria-label", "Réglages d'affichage");
+    panneau.hidden = true;
+    var html = "<h2>Réglages d'affichage</h2>";
+    Object.keys(OPTIONS).forEach(function (cle) {
+      var o = OPTIONS[cle];
+      html += "<fieldset><legend>" + o.titre + "</legend>" + o.choix.map(function (c) {
+        return '<label><input type="radio" name="aff-' + cle + '" value="' + c[0] + '"' +
+          (reglages[cle] === c[0] ? " checked" : "") + "> " + c[1] + "</label>";
+      }).join("") + "</fieldset>";
+    });
+    html += '<div class="affichage-actions"><button type="button" class="reinit">Revenir à l\'affichage normal</button><button type="button" class="fermer">Fermer</button></div>';
+    panneau.innerHTML = html;
+    header.appendChild(bouton);
+    header.appendChild(panneau);
+
+    function ouvrir(oui) {
+      panneau.hidden = !oui;
+      bouton.setAttribute("aria-expanded", String(oui));
+      if (oui) panneau.querySelector("input:checked").focus();
+      else bouton.focus();
+    }
+    bouton.addEventListener("click", function () { ouvrir(panneau.hidden); });
+    panneau.querySelector(".fermer").addEventListener("click", function () { ouvrir(false); });
+    panneau.addEventListener("keydown", function (e) { if (e.key === "Escape") ouvrir(false); });
+    panneau.addEventListener("change", function (e) {
+      var cle = e.target.name.replace("aff-", "");
+      reglages[cle] = e.target.value;
+      appliquer(reglages);
+      enregistrer(reglages);
+    });
+    panneau.querySelector(".reinit").addEventListener("click", function () {
+      reglages = Object.assign({}, DEFAUT);
+      appliquer(reglages);
+      enregistrer(reglages);
+      panneau.querySelectorAll("input").forEach(function (i) { i.checked = reglages[i.name.replace("aff-", "")] === i.value; });
+    });
+    document.addEventListener("click", function (e) {
+      if (!panneau.hidden && !panneau.contains(e.target) && e.target !== bouton && !bouton.contains(e.target)) {
+        panneau.hidden = true;
+        bouton.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", monter);
+  else monter();
+})();

@@ -82,6 +82,13 @@ Chaque chapitre peut avoir un fichier `qcm.json` dans son dossier (`_contenus/<n
 - La section « Tester ma compréhension : QCM » apparaît dès que le chapitre a au moins 3 questions en ligne. Questions et réponses sont mélangées à chaque essai. L'élève a droit à un second essai ; le score compte les réponses justes du premier coup, et le meilleur score reste dans son navigateur.
 - Dans un fichier JSON, chaque antislash de LaTeX s'écrit en double : `\\dfrac`, `\\times`.
 
+## Accessibilité
+
+- **Réglages d'affichage.** Le bouton « Aa Affichage », en haut à droite de chaque page, permet de choisir une police adaptée aux élèves dys (OpenDyslexic, fichiers dans `fonts/`, licence SIL OFL), un texte plus grand, un espacement large et un fond crème. Les choix restent dans le navigateur de l'élève. Le code est dans `js/site-menu.js` et les styles dans `css/style.css` (classes `a11y-*`).
+- **Images.** Chaque image doit avoir un texte alternatif (`alt="…"`) qui décrit la figure sans donner la réponse. `node scripts/build.mjs` affiche un avertissement pour toute image sans `alt` dans `_contenus/`. Après un import Word, complète les `alt` dans le fichier HTML du bloc.
+- **Impression.** Le bouton « Imprimer le chapitre » (ou Ctrl+P) imprime le titre, les objectifs et les séances, sans le menu, les exercices interactifs, les corrigés ni les coups de pouce.
+- Les emojis des titres sont masqués aux lecteurs d'écran (`<span class="emoji" aria-hidden="true">`).
+
 ## Générer le site à la main
 
 ```bash

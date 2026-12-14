@@ -1,5 +1,5 @@
 :root {
-  --primary: #2c7be5;
+  --primary: #1d68cc;
   --primary-dark: #1e3a5f;
   --primary-soft: #f1f5ff;
   --text: #243447;
@@ -786,30 +786,71 @@ fieldset.question {
 }
 
 /* ===== IMPRESSION ===== */
+/* Imprimer un chapitre : on garde le titre, le « Je sais », les séances
+   (cours, exercices, corrigés publiés) ; on retire la navigation et tout
+   ce qui est interactif. */
 @media print {
-  header,
-  footer,
+  @page { margin: 1.5cm; }
+
   .niveaux-menu,
+  #site-menu,
+  footer,
   .chapter-nav,
   .skip-link,
   .btn,
-  .flash-q button {
+  .btn-secondaire,
+  .button-link,
+  .liens-chapitre,
+  .affichage-bouton,
+  .affichage-panneau,
+  .entrainement,
+  .quiz-bloc,
+  .flash-lien,
+  .sommaire-seances,
+  .flash-q button,
+  noscript {
     display: none !important;
   }
 
+  html, body {
+    background: #fff !important;
+    color: #000;
+    font-size: 11pt;
+  }
+
+  header {
+    background: none !important;
+    color: #000 !important;
+    box-shadow: none !important;
+    padding: 0 0 8px !important;
+    border-bottom: 2px solid #000;
+    text-align: left;
+  }
+  header .site-name { display: none; }
+  header h1 { font-size: 18pt; }
+
+  main { padding: 0 !important; max-width: none !important; }
+
   .bloc {
-    box-shadow: none;
-    border: none;
-    padding: 0;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 0 12px !important;
+    background: none !important;
   }
 
-  details > *:not(summary) {
-    display: block;
+  h2, h3 { break-after: avoid; }
+  .definition, .propriete, .exemple, .methode, table, figure, img, mjx-container[display="true"] {
+    break-inside: avoid;
   }
+  img { max-width: 100% !important; }
 
-  .flash-reponse[hidden] {
-    display: block;
-  }
+  /* Corrigés et coups de pouce restent en ligne : la feuille imprimée sert à chercher. */
+  .sous-bloc.corrige,
+  .sous-bloc.coups-de-pouce,
+  .corrige-attente { display: none !important; }
+
+  a { color: #000; text-decoration: none; }
 }
 
 .contenu-doc h5 {
@@ -968,3 +1009,90 @@ fieldset.question {
 .quiz-expl { border-left: 4px solid #2e7d32; padding: 6px 10px; background: #f6fbf6; border-radius: 4px; }
 .quiz-bilan { font-size: 1.05rem; margin: 6px 0 10px; }
 .quiz-record { color: var(--text-soft); }
+
+/* ===== ACCESSIBILITÉ : réglages d'affichage (js/site-menu.js) ===== */
+@font-face {
+  font-family: "OpenDyslexic";
+  src: url("../fonts/opendyslexic-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "OpenDyslexic";
+  src: url("../fonts/opendyslexic-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Focus visible partout au clavier */
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid #f5a300;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+html.a11y-dys body,
+html.a11y-dys button,
+html.a11y-dys input { font-family: "OpenDyslexic", "Segoe UI", sans-serif; }
+html.a11y-taille-1 { font-size: 112.5%; }
+html.a11y-taille-2 { font-size: 125%; }
+html.a11y-espace body { letter-spacing: 0.04em; word-spacing: 0.12em; line-height: 1.9; }
+html.a11y-espace p, html.a11y-espace li { margin-bottom: 0.8em; }
+html.a11y-espace .contenu-doc, html.a11y-espace .bloc { text-align: left; }
+html.a11y-creme body { background: #fbf5e6; }
+html.a11y-creme .bloc, html.a11y-creme .quiz-q, html.a11y-creme .auto-carte { background: #fffaf0; }
+
+.affichage-bouton {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.affichage-bouton:hover { background: rgba(255, 255, 255, 0.25); }
+header { position: relative; }
+.affichage-panneau {
+  position: absolute;
+  top: 50px;
+  right: 10px;
+  z-index: 50;
+  width: min(320px, calc(100vw - 20px));
+  background: #fff;
+  color: var(--text);
+  text-align: left;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow);
+  padding: 14px 16px;
+}
+.affichage-panneau[hidden] { display: none; }
+.affichage-panneau h2 { font-size: 1.1rem; margin: 0 0 8px; color: var(--primary-dark); }
+.affichage-panneau fieldset { border: none; padding: 0; margin: 0 0 10px; }
+.affichage-panneau legend { font-weight: 700; padding: 0; margin-bottom: 4px; }
+.affichage-panneau label { display: inline-flex; align-items: center; gap: 4px; margin: 0 12px 4px 0; cursor: pointer; }
+.affichage-panneau .affichage-actions { display: flex; justify-content: space-between; gap: 8px; margin-top: 6px; }
+.affichage-panneau .affichage-actions button {
+  font: inherit; font-size: 0.9rem; padding: 6px 12px; border-radius: var(--radius-sm);
+  border: 1px solid var(--primary); background: #fff; color: var(--primary); cursor: pointer;
+}
+.affichage-panneau .affichage-actions .fermer { background: var(--primary); color: #fff; }
+html.a11y-espace h1, html.a11y-espace h2, html.a11y-espace h3, html.a11y-espace header p,
+html.a11y-espace .niveaux-menu { letter-spacing: normal; word-spacing: normal; }
+@media (max-width: 700px) {
+  header { padding-top: 3.8rem; }
+}
+h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
