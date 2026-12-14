@@ -32,7 +32,7 @@ function enregistrerScore(chapitre, score, total) {
   };
 
   const script = document.createElement('script');
-  script.src = 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js';
+  script.src = (document.currentScript ? document.currentScript.src.replace(/js\/[^\/]*$/, '') : '') + 'lib/mathjax/tex-chtml.js';
   script.async = true;
   script.id = 'mathjax-script';
   document.head.appendChild(script);
