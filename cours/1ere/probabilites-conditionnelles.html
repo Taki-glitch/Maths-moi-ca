@@ -22,7 +22,7 @@
 <main id="contenu">
 <section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je sais calculer et interpréter \(P_A(B)\), et ne pas la confondre avec \(P_B(A)\).</li><li>Je sais construire et utiliser un arbre pondéré.</li><li>J'utilise la formule des probabilités totales dans des cas simples.</li><li>Je sais reconnaître deux événements indépendants.</li></ul>
   <p class="programme-ref">Programme : Programme de l'enseignement de spécialité de mathématiques de 1re générale (BOEN n° 14 du 2 avril 2026)</p>
-  <p class="liens-chapitre"><a class="button-link" href="probabilites-conditionnelles-essentiel.html">L'essentiel du chapitre</a> <a class="button-link" href="#exercices">Exercices corrigés</a> <a class="button-link" href="#qcm">Faire le QCM</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer la fiche</button></p></section>
+  <p class="liens-chapitre"><a class="button-link" href="probabilites-conditionnelles-essentiel.html">L'essentiel du chapitre</a> <a class="button-link" href="#exercices">Exercices corrigés</a> <a class="button-link" href="#entrainement">S'entraîner</a> <a class="button-link" href="#qcm">Faire le QCM</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer la fiche</button></p></section>
 <section class="bloc cours" id="cours">
   <h2>Cours</h2>
   <div class="definition"><p>Si \(P(A) \neq 0\) : \(P_A(B)\) \(= \dfrac{P(A \cap B)}{P(A)}\), donc \(P(A \cap B)\) \(= P(A) \times P_A(B)\).</p></div>
@@ -59,7 +59,11 @@
     </li>
   </ol>
 </section>
-
+<section class="bloc entrainement" id="entrainement">
+  <h2>S'entraîner : exercices autocorrigés</h2>
+  <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois.</p>
+  <div class="auto" data-generateurs="1s/proba-cond"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
+</section>
 <section class="bloc quiz-bloc" id="qcm">
   <h2>Tester ma compréhension : QCM</h2>
   <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
@@ -72,6 +76,7 @@
 <script src="../../js/menu-data.js"></script>
 <script src="../../js/site-menu.js"></script>
 <script src="../../js/mathjax.js"></script>
+<script src="../../js/exercices.js"></script>
 <script src="../../js/qcm.js"></script>
 </body>
 </html>

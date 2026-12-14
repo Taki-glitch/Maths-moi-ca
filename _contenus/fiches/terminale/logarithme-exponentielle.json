@@ -55,5 +55,8 @@
    "enonce": "<p>Étudier les variations de \\(g(x) = \\dfrac{\\ln x}{x}\\) sur \\(]0\\,;\\,+\\infty[\\).</p>",
    "corrige": "<p>\\(g'(x) = \\frac{1 - \\ln x}{x^2}\\), positive sur \\(]0\\,;\\,e]\\), négative ensuite. Maximum \\(g(e) = \\frac{1}{e}\\).</p>"
   }
+ ],
+ "entrainement": [
+  "tle/log-exp"
  ]
 }

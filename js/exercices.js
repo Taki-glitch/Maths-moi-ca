@@ -811,6 +811,539 @@
     };
   };
 
+  // ===== 2nde (programme 2026) =====
+  G["2nde/valeur-absolue"] = (niv) => {
+    if (niv === "vert") {
+      const x = arrondi(rnz(-90, 90) / pick([1, 10]), 1);
+      return {
+        enonce: `Donne la valeur absolue ${m(`|${tx(x)}|`)}.`,
+        champs: [{ label: "Résultat", rep: Math.abs(x) }],
+        aide: `La valeur absolue d'un nombre est sa distance à 0 : elle est toujours positive.`,
+        correction: m(`|${tx(x)}| = ${tx(Math.abs(x))}`),
+      };
+    }
+    if (niv === "bleu") {
+      const a = rnz(-12, 12); let b; do b = rnz(-12, 12); while (b === a);
+      return {
+        enonce: `Sur une droite graduée, A a pour abscisse ${m(tx(a))} et B a pour abscisse ${m(tx(b))}. Calcule la distance AB.`,
+        champs: [{ label: "AB =", rep: Math.abs(a - b) }],
+        aide: `La distance entre deux nombres ${m("a")} et ${m("b")} est ${m("|a - b|")}.`,
+        correction: m(`AB = |${tx(a)} - ${par(b)}| = |${tx(a - b)}| = ${tx(Math.abs(a - b))}`),
+      };
+    }
+    const a = rnz(-8, 8), r = ri(1, 7);
+    return {
+      enonce: `Résous l'équation ${m(`|x ${a < 0 ? "+" : "-"} ${tx(Math.abs(a))}| = ${r}`)}.`,
+      champs: [{ label: "Solutions (sépare-les par ;)", type: "ensemble", rep: [a - r, a + r] }],
+      aide: `${m(`|x - a| = r`)} : la distance entre ${m("x")} et ${m("a")} vaut ${m("r")}, donc ${m("x = a - r")} ou ${m("x = a + r")}.`,
+      correction: `La distance entre ${m("x")} et ${m(tx(a))} vaut ${r} : ${m(`x = ${tx(a)} - ${r} = ${tx(a - r)}`)} ou ${m(`x = ${tx(a)} + ${r} = ${tx(a + r)}`)}.`,
+    };
+  };
+
+  G["2nde/image"] = (niv) => {
+    if (niv === "vert") {
+      const a = rnz(-6, 6), b = rnz(-9, 9), x = rnz(-5, 5);
+      return {
+        enonce: `${m(`f(x) = ${lin(a, b)}`)}. Calcule ${m(`f(${tx(x)})`)}.`,
+        champs: [{ label: `f(${fr(x)}) =`, rep: a * x + b }],
+        aide: `Remplace ${m("x")} par ${m(tx(x))}, avec des parenthèses s'il est négatif.`,
+        correction: m(`f(${tx(x)}) = ${tx(a)} \\times ${par(x)} ${b < 0 ? "-" : "+"} ${tx(Math.abs(b))} = ${tx(a * x + b)}`),
+      };
+    }
+    if (niv === "bleu") {
+      const a = rnz(-3, 3), b = ri(-5, 5), c = ri(-6, 6), x = rnz(-4, 4);
+      const v = a * x * x + b * x + c;
+      return {
+        enonce: `${m(`f(x) = ${tri(a, b, c)}`)}. Calcule ${m(`f(${tx(x)})`)}.`,
+        champs: [{ label: `f(${fr(x)}) =`, rep: v }],
+        aide: `Calcule d'abord ${m(`${par(x)}^2`)} : le carré d'un nombre négatif est positif. Puis applique les priorités.`,
+        correction: m(`f(${tx(x)}) = ${tx(a)} \\times ${par(x)}^2 ${b < 0 ? "-" : "+"} ${tx(Math.abs(b))} \\times ${par(x)} ${c < 0 ? "-" : "+"} ${tx(Math.abs(c))} = ${tx(v)}`),
+      };
+    }
+    const r = ri(1, 9), c = ri(-9, 9), k = r * r + c;
+    return {
+      enonce: `${m(`f(x) = x^2 ${c < 0 ? "-" : "+"} ${tx(Math.abs(c))}`)}. Trouve les antécédents de ${m(tx(k))} par ${m("f")}.`,
+      champs: [{ label: "Antécédents (sépare-les par ;)", type: "ensemble", rep: [-r, r] }],
+      aide: `Résous ${m(`f(x) = ${tx(k)}`)}, c'est-à-dire ${m(`x^2 = ${tx(k - c)}`)}. Une équation ${m("x^2 = a")} avec ${m("a > 0")} a deux solutions.`,
+      correction: m(`x^2 ${c < 0 ? "-" : "+"} ${tx(Math.abs(c))} = ${tx(k)} \\iff x^2 = ${r * r} \\iff x = ${r}`) + " ou " + m(`x = -${r}`) + ".",
+    };
+  };
+
+  G["2nde/vecteurs"] = (niv) => {
+    if (niv === "vert") {
+      const xa = ri(-6, 6), ya = ri(-6, 6), xb = ri(-6, 6), yb = ri(-6, 6);
+      return {
+        enonce: `${m(`A(${tx(xa)}\\,;\\,${tx(ya)})`)} et ${m(`B(${tx(xb)}\\,;\\,${tx(yb)})`)}. Donne les coordonnées du vecteur ${m("\\overrightarrow{AB}")}.`,
+        champs: [{ label: "x =", rep: xb - xa }, { label: "y =", rep: yb - ya }],
+        aide: `${m("\\overrightarrow{AB}\\,(x_B - x_A\\,;\\,y_B - y_A)")} : arrivée moins départ.`,
+        correction: m(`\\overrightarrow{AB}\\,(${tx(xb)} - ${par(xa)}\\,;\\,${tx(yb)} - ${par(ya)}) = (${tx(xb - xa)}\\,;\\,${tx(yb - ya)})`),
+      };
+    }
+    if (niv === "bleu") {
+      const a = rnz(-5, 5), b = rnz(-5, 5), c = rnz(-5, 5), d = rnz(-5, 5), k = rnz(-3, 3);
+      return {
+        enonce: `${m(`\\vec u\\,(${tx(a)}\\,;\\,${tx(b)})`)} et ${m(`\\vec v\\,(${tx(c)}\\,;\\,${tx(d)})`)}. Donne les coordonnées de ${m(`\\vec u + ${k === 1 ? "" : k === -1 ? "-" : tx(k)}\\vec v`).replace("+ -", "- ")}.`,
+        champs: [{ label: "x =", rep: a + k * c }, { label: "y =", rep: b + k * d }],
+        aide: `On calcule coordonnée par coordonnée : ${m("x_u + k\\,x_v")} et ${m("y_u + k\\,y_v")}.`,
+        correction: m(`(${tx(a)} + ${par(k)} \\times ${par(c)}\\,;\\,${tx(b)} + ${par(k)} \\times ${par(d)}) = (${tx(a + k * c)}\\,;\\,${tx(b + k * d)})`),
+      };
+    }
+    const a = rnz(-6, 6), b = rnz(-6, 6), col = Math.random() < 0.5, k = rnz(-3, 3);
+    const c = col ? k * a : a + rnz(-2, 2), d = col ? k * b : b;
+    const det = a * d - b * c;
+    return {
+      enonce: `${m(`\\vec u\\,(${tx(a)}\\,;\\,${tx(b)})`)} et ${m(`\\vec v\\,(${tx(c)}\\,;\\,${tx(d)})`)} sont-ils colinéaires ?`,
+      champs: [{ label: "Réponse", type: "choix", choix: ["Oui", "Non"], rep: det === 0 ? "Oui" : "Non" }],
+      aide: `Calcule le déterminant ${m("\\det(\\vec u, \\vec v) = x_u\\,y_v - y_u\\,x_v")} : ils sont colinéaires si et seulement s'il vaut 0.`,
+      correction: m(`\\det(\\vec u, \\vec v) = ${tx(a)} \\times ${par(d)} - ${par(b)} \\times ${par(c)} = ${tx(det)}`) + (det === 0 ? " : les vecteurs sont colinéaires." : " : il n'est pas nul, les vecteurs ne sont pas colinéaires."),
+    };
+  };
+
+  G["2nde/inequation"] = (niv) => {
+    // Réponse : le sens (choix) et la borne.
+    const signe = (s) => ({ "<": "\\lt", ">": "\\gt", "≤": "\\leqslant", "≥": "\\geqslant" }[s]);
+    const inverse = { "<": ">", ">": "<", "≤": "≥", "≥": "≤" };
+    let a, b, c, d, s;
+    if (niv === "vert") { a = ri(2, 6); b = ri(-9, 9); c = 0; d = b + a * rnz(-6, 6); s = pick(["<", "≤", ">", "≥"]); }
+    else if (niv === "bleu") { a = -ri(2, 6); b = ri(-9, 9); c = 0; d = b + a * rnz(-6, 6); s = pick(["<", "≤", ">", "≥"]); }
+    else { a = rnz(-6, 6); do c = rnz(-6, 6); while (c === a); b = ri(-9, 9); d = b + (a - c) * rnz(-5, 5); s = pick(["<", "≤", ">", "≥"]); }
+    const k = a - c, borne = (d - b) / k, sens = k > 0 ? s : inverse[s];
+    const droite = c ? lin(c, d) : tx(d);
+    return {
+      enonce: `Résous ${m(`${lin(a, b)} ${signe(s)} ${droite}`)}. Les solutions sont les réels ${m("x")} tels que :`,
+      champs: [{ label: "x", type: "choix", choix: ["<", ">", "≤", "≥"], rep: sens }, { label: "Borne :", rep: borne }],
+      aide: `Regroupe les ${m("x")} à gauche et les nombres à droite. Quand tu divises par un nombre négatif, le sens de l'inégalité change.`,
+      correction: m(`${lin(k, 0)} ${signe(s)} ${tx(d - b)}`) + (k < 0 ? ` ; on divise par ${m(tx(k))}, négatif : le sens change. ` : " ; on divise par " + m(tx(k)) + ". ") + m(`x ${signe(sens)} ${tx(borne)}`),
+    };
+  };
+
+  G["2nde/evolution"] = (niv) => {
+    if (niv === "vert") {
+      const p = pick([20, 40, 50, 80, 120, 150, 200, 250]), t = pick([5, 10, 15, 20, 25, 30]), h = Math.random() < 0.5;
+      const v = arrondi(p * (1 + (h ? t : -t) / 100), 2);
+      return {
+        enonce: `Un prix de ${fr(p)} € ${h ? "augmente" : "baisse"} de ${t} %. Quel est le nouveau prix ?`,
+        champs: [{ label: "Nouveau prix (€) :", rep: v }],
+        aide: `${h ? "Augmenter" : "Baisser"} de ${t} %, c'est multiplier par ${m(tx(1 + (h ? t : -t) / 100))}.`,
+        correction: m(`${tx(p)} \\times ${tx(1 + (h ? t : -t) / 100)} = ${tx(v)}`) + " €.",
+      };
+    }
+    if (niv === "bleu") {
+      const t1 = pick([10, 20, 25, 30, 50]), t2 = pick([10, 20, 25, 40]), s1 = pick([1, -1]), s2 = pick([1, -1]);
+      const cm = (1 + s1 * t1 / 100) * (1 + s2 * t2 / 100), tg = arrondi((cm - 1) * 100, 4);
+      return {
+        enonce: `Une quantité ${s1 > 0 ? "augmente" : "baisse"} de ${t1} %, puis ${s2 > 0 ? "augmente" : "baisse"} de ${t2} %. Quel est le taux d'évolution global, en % (négatif pour une baisse) ?`,
+        champs: [{ label: "Taux global (%) :", rep: tg, tol: 0.001 }],
+        aide: `On multiplie les coefficients multiplicateurs, puis ${m("t = CM - 1")}.`,
+        correction: m(`${tx(1 + s1 * t1 / 100)} \\times ${tx(1 + s2 * t2 / 100)} = ${tx(arrondi(cm, 6))}`) + `, soit une évolution de ${fr(tg)} %.`,
+      };
+    }
+    const t = pick([10, 20, 25, 30, 40, 50]), h = Math.random() < 0.5;
+    const cm = 1 + (h ? t : -t) / 100, r = arrondi((1 / cm - 1) * 100, 1);
+    return {
+      enonce: `Un prix ${h ? "augmente" : "baisse"} de ${t} %. De quel pourcentage doit-il ${h ? "baisser" : "augmenter"} pour revenir au prix de départ ? Donne le taux réciproque en %, arrondi au dixième (négatif pour une baisse).`,
+      champs: [{ label: "Taux réciproque (%) ≈", rep: r, tol: 0.051 }],
+      aide: `Le coefficient réciproque est ${m("\\dfrac{1}{CM}")}. Le taux réciproque est ${m("\\dfrac{1}{CM} - 1")}.`,
+      correction: m(`\\dfrac{1}{${tx(cm)}} \\approx ${tx(arrondi(1 / cm, 4))}`) + `, soit un taux d'environ ${fr(r)} %.`,
+    };
+  };
+
+  G["2nde/repere"] = (niv) => {
+    if (niv === "vert") {
+      const xa = ri(-8, 8), ya = ri(-8, 8), xb = ri(-8, 8), yb = ri(-8, 8);
+      return {
+        enonce: `${m(`A(${tx(xa)}\\,;\\,${tx(ya)})`)} et ${m(`B(${tx(xb)}\\,;\\,${tx(yb)})`)}. Donne les coordonnées du milieu I de [AB].`,
+        champs: [{ label: "x =", rep: (xa + xb) / 2 }, { label: "y =", rep: (ya + yb) / 2 }],
+        aide: `${m("x_I = \\dfrac{x_A + x_B}{2}")} et ${m("y_I = \\dfrac{y_A + y_B}{2}")}.`,
+        correction: m(`I\\left(\\dfrac{${tx(xa)} + ${par(xb)}}{2}\\,;\\,\\dfrac{${tx(ya)} + ${par(yb)}}{2}\\right) = (${tx((xa + xb) / 2)}\\,;\\,${tx((ya + yb) / 2)})`),
+      };
+    }
+    if (niv === "bleu") {
+      const [dx, dy] = pick([[3, 4], [6, 8], [5, 12], [8, 6], [4, 3], [2, 5], [1, 3], [7, 2]]);
+      const xa = ri(-5, 5), ya = ri(-5, 5), xb = xa + dx * pick([1, -1]), yb = ya + dy * pick([1, -1]);
+      const d2 = dx * dx + dy * dy, d = Math.sqrt(d2);
+      return {
+        enonce: `${m(`A(${tx(xa)}\\,;\\,${tx(ya)})`)} et ${m(`B(${tx(xb)}\\,;\\,${tx(yb)})`)} dans un repère orthonormé. Calcule AB${Number.isInteger(d) ? "" : " (arrondi au centième)"}.`,
+        champs: [{ label: "AB ≈", rep: arrondi(d, 2), tol: 0.0051 }],
+        aide: `${m("AB = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}")}.`,
+        correction: m(`AB = \\sqrt{(${tx(xb - xa)})^2 + (${tx(yb - ya)})^2} = \\sqrt{${d2}}${Number.isInteger(d) ? ` = ${d}` : ` \\approx ${tx(arrondi(d, 2))}`}`),
+      };
+    }
+    const xa = ri(-5, 5), pente = rnz(-4, 4), ya = ri(-6, 6);
+    let xb; do xb = ri(-5, 5); while (xb === xa);
+    const yb = ya + pente * (xb - xa), p = ya - pente * xa;
+    return {
+      enonce: `Donne l'équation réduite ${m("y = mx + p")} de la droite passant par ${m(`A(${tx(xa)}\\,;\\,${tx(ya)})`)} et ${m(`B(${tx(xb)}\\,;\\,${tx(yb)})`)}.`,
+      champs: [{ label: "m =", rep: pente }, { label: "p =", rep: p }],
+      aide: `${m("m = \\dfrac{y_B - y_A}{x_B - x_A}")}, puis ${m("p = y_A - m\\,x_A")}.`,
+      correction: m(`m = \\dfrac{${tx(yb)} - ${par(ya)}}{${tx(xb)} - ${par(xa)}} = ${tx(pente)}`) + " ; " + m(`p = ${tx(ya)} - ${par(pente)} \\times ${par(xa)} = ${tx(p)}`) + " ; " + m(`y = ${lin(pente, p)}`) + ".",
+    };
+  };
+
+  G["2nde/probabilites"] = (niv) => {
+    if (niv === "vert") {
+      const r = ri(2, 9), v = ri(2, 9), b = ri(1, 9), n = r + v + b, coul = pick([["rouge", r], ["verte", v], ["bleue", b]]);
+      return {
+        enonce: `Une urne contient ${r} boules rouges, ${v} vertes et ${b} bleues. On tire une boule au hasard. Quelle est la probabilité qu'elle soit ${coul[0]} ? (fraction acceptée, par exemple 3/14)`,
+        champs: [{ label: "P =", rep: coul[1] / n, tol: 0.0005 }],
+        aide: `Situation d'équiprobabilité : ${m("P = \\dfrac{\\text{nombre de cas favorables}}{\\text{nombre de cas possibles}}")}.`,
+        correction: m(`P = \\dfrac{${coul[1]}}{${n}}${pgcd(coul[1], n) > 1 ? ` = ${frac(coul[1], n)}` : ""}`),
+      };
+    }
+    if (niv === "bleu") {
+      const pa = ri(2, 6) / 10, pb = ri(2, 6) / 10, pab = ri(1, Math.round(Math.min(pa, pb) * 10)) / 10;
+      const v = arrondi(pa + pb - pab, 4);
+      return {
+        enonce: `${m(`P(A) = ${tx(pa)}`)}, ${m(`P(B) = ${tx(pb)}`)} et ${m(`P(A \\cap B) = ${tx(pab)}`)}. Calcule ${m("P(A \\cup B)")}.`,
+        champs: [{ label: "P(A ∪ B) =", rep: v }],
+        aide: `${m("P(A \\cup B) = P(A) + P(B) - P(A \\cap B)")}.`,
+        correction: m(`P(A \\cup B) = ${tx(pa)} + ${tx(pb)} - ${tx(pab)} = ${tx(v)}`),
+      };
+    }
+    const fa = ri(10, 40), fb = ri(10, 40), ga = ri(10, 40), gb = ri(10, 40);
+    const tot = fa + fb, cible = pick([["filles", fa, fa + fb], ["garçons", ga, ga + gb]]);
+    return {
+      enonce: `Dans un lycée, ${fa} filles et ${ga} garçons sont demi-pensionnaires ; ${fb} filles et ${gb} garçons sont externes. On choisit au hasard un élève parmi les ${cible[0]}. Quelle est la probabilité qu'il soit demi-pensionnaire ? (arrondie au centième)`,
+      champs: [{ label: "P ≈", rep: arrondi(cible[1] / cible[2], 2), tol: 0.0051 }],
+      aide: `On ne regarde que la ligne (ou la colonne) des ${cible[0]} : c'est une probabilité conditionnelle, l'effectif total devient ${cible[2]}.`,
+      correction: m(`P = \\dfrac{${cible[1]}}{${cible[2]}} \\approx ${tx(arrondi(cible[1] / cible[2], 2))}`) + (tot ? "" : ""),
+    };
+  };
+
+  // ===== 1re spécialité =====
+  G["1s/second-degre"] = (niv) => {
+    if (niv === "vert") {
+      const a = rnz(-4, 4), b = ri(-8, 8), c = ri(-8, 8);
+      return {
+        enonce: `Calcule le discriminant de ${m(`${tri(a, b, c)}`)}.`,
+        champs: [{ label: "Δ =", rep: b * b - 4 * a * c }],
+        aide: `${m("\\Delta = b^2 - 4ac")}, avec ${m(`a = ${tx(a)}`)}, ${m(`b = ${tx(b)}`)}, ${m(`c = ${tx(c)}`)}.`,
+        correction: m(`\\Delta = ${par(b)}^2 - 4 \\times ${par(a)} \\times ${par(c)} = ${tx(b * b - 4 * a * c)}`),
+      };
+    }
+    if (niv === "bleu") {
+      const a = pick([1, 1, 2, -1, 3]), r1 = ri(-6, 6); let r2; do r2 = ri(-6, 6); while (r2 === r1);
+      const b = -a * (r1 + r2), c = a * r1 * r2, D = b * b - 4 * a * c;
+      return {
+        enonce: `Résous ${m(`${tri(a, b, c)} = 0`)}.`,
+        champs: [{ label: "Solutions (sépare-les par ;)", type: "ensemble", rep: [r1, r2] }],
+        aide: `Calcule ${m("\\Delta")}. S'il est positif : ${m("x_1 = \\dfrac{-b - \\sqrt{\\Delta}}{2a}")} et ${m("x_2 = \\dfrac{-b + \\sqrt{\\Delta}}{2a}")}.`,
+        correction: m(`\\Delta = ${tx(D)} = ${Math.sqrt(D)}^2`) + " ; " + m(`x_1 = \\dfrac{${tx(-b)} - ${Math.sqrt(D)}}{${tx(2 * a)}} = ${tx((-b - Math.sqrt(D)) / (2 * a))}`) + " ; " + m(`x_2 = \\dfrac{${tx(-b)} + ${Math.sqrt(D)}}{${tx(2 * a)}} = ${tx((-b + Math.sqrt(D)) / (2 * a))}`) + ".",
+      };
+    }
+    const a = rnz(-3, 3), al = ri(-5, 5), be = ri(-9, 9);
+    const b = -2 * a * al, c = a * al * al + be;
+    return {
+      enonce: `Donne les coordonnées du sommet de la parabole d'équation ${m(`y = ${tri(a, b, c)}`)}.`,
+      champs: [{ label: "α =", rep: al }, { label: "β =", rep: be }],
+      aide: `${m("\\alpha = -\\dfrac{b}{2a}")}, puis ${m("\\beta = f(\\alpha)")}.`,
+      correction: m(`\\alpha = -\\dfrac{${tx(b)}}{2 \\times ${par(a)}} = ${tx(al)}`) + " ; " + m(`\\beta = f(${tx(al)}) = ${tx(be)}`) + ".",
+    };
+  };
+
+  G["1s/derivee"] = (niv) => {
+    if (niv === "vert") {
+      const a = rnz(-5, 5), b = ri(-8, 8), c = ri(-9, 9), x0 = ri(-4, 4);
+      return {
+        enonce: `${m(`f(x) = ${tri(a, b, c)}`)}. Calcule le nombre dérivé ${m(`f'(${tx(x0)})`)}.`,
+        champs: [{ label: `f'(${fr(x0)}) =`, rep: 2 * a * x0 + b }],
+        aide: `Dérive d'abord : ${m("(ax^2 + bx + c)' = 2ax + b")}. Puis remplace ${m("x")} par ${m(tx(x0))}.`,
+        correction: m(`f'(x) = ${lin(2 * a, b)}`) + " ; " + m(`f'(${tx(x0)}) = ${tx(2 * a)} \\times ${par(x0)} ${b < 0 ? "-" : "+"} ${tx(Math.abs(b))} = ${tx(2 * a * x0 + b)}`),
+      };
+    }
+    if (niv === "bleu") {
+      const a = rnz(-3, 3), b = ri(-4, 4), c = ri(-6, 6), x0 = ri(-3, 3);
+      const v = 3 * a * x0 * x0 + 2 * b * x0 + c;
+      return {
+        enonce: `${m(`f(x) = ${tx(a) === "1" ? "" : tx(a) === "-1" ? "-" : tx(a)}x^3 ${b < 0 ? "-" : "+"} ${tx(Math.abs(b))}x^2 ${c < 0 ? "-" : "+"} ${tx(Math.abs(c))}x`)}. Calcule ${m(`f'(${tx(x0)})`)}.`,
+        champs: [{ label: `f'(${fr(x0)}) =`, rep: v }],
+        aide: `${m("(x^3)' = 3x^2")}, ${m("(x^2)' = 2x")}, ${m("(x)' = 1")}.`,
+        correction: m(`f'(x) = ${tri(3 * a, 2 * b, c)}`) + " ; " + m(`f'(${tx(x0)}) = ${tx(v)}`),
+      };
+    }
+    const a = rnz(-3, 3), b = ri(-6, 6), c = ri(-6, 6), x0 = ri(-3, 3);
+    const mm = 2 * a * x0 + b, y0 = a * x0 * x0 + b * x0 + c, p = y0 - mm * x0;
+    return {
+      enonce: `${m(`f(x) = ${tri(a, b, c)}`)}. Donne l'équation ${m("y = mx + p")} de la tangente à la courbe au point d'abscisse ${m(tx(x0))}.`,
+      champs: [{ label: "m =", rep: mm }, { label: "p =", rep: p }],
+      aide: `${m("y = f'(a)(x - a) + f(a)")} : calcule ${m(`f(${tx(x0)})`)} et ${m(`f'(${tx(x0)})`)}, puis développe.`,
+      correction: m(`f(${tx(x0)}) = ${tx(y0)}`) + ", " + m(`f'(${tx(x0)}) = ${tx(mm)}`) + " ; " + m(`y = ${tx(mm)}(x - ${par(x0)}) + ${par(y0)} = ${lin(mm, p)}`),
+    };
+  };
+
+  G["1s/suites"] = (niv) => {
+    if (niv === "vert") {
+      const u0 = ri(-10, 20), r = rnz(-6, 6), n = ri(5, 30);
+      return {
+        enonce: `${m("(u_n)")} est arithmétique, de premier terme ${m(`u_0 = ${tx(u0)}`)} et de raison ${m(tx(r))}. Calcule ${m(`u_{${n}}`)}.`,
+        champs: [{ label: `u${n} =`, rep: u0 + n * r }],
+        aide: `${m("u_n = u_0 + n\\,r")}.`,
+        correction: m(`u_{${n}} = ${tx(u0)} + ${n} \\times ${par(r)} = ${tx(u0 + n * r)}`),
+      };
+    }
+    if (niv === "bleu") {
+      const u0 = pick([1, 2, 3, 5, -2, 4]), q = pick([2, 3, -2, 0.5]), n = ri(3, 7);
+      const v = arrondi(u0 * q ** n, 6);
+      return {
+        enonce: `${m("(u_n)")} est géométrique, de premier terme ${m(`u_0 = ${tx(u0)}`)} et de raison ${m(tx(q))}. Calcule ${m(`u_{${n}}`)}.`,
+        champs: [{ label: `u${n} =`, rep: v }],
+        aide: `${m("u_n = u_0 \\times q^n")}.`,
+        correction: m(`u_{${n}} = ${tx(u0)} \\times ${par(q)}^{${n}} = ${tx(v)}`),
+      };
+    }
+    const u0 = ri(1, 10), r = ri(1, 5), n = ri(9, 30);
+    const s = (n + 1) * (2 * u0 + n * r) / 2;
+    return {
+      enonce: `${m("(u_n)")} est arithmétique avec ${m(`u_0 = ${u0}`)} et ${m(`r = ${r}`)}. Calcule ${m(`S = u_0 + u_1 + \\cdots + u_{${n}}`)}.`,
+      champs: [{ label: "S =", rep: s }],
+      aide: `Somme de termes consécutifs : ${m("S = \\text{nombre de termes} \\times \\dfrac{\\text{premier} + \\text{dernier}}{2}")}.`,
+      correction: m(`u_{${n}} = ${u0} + ${n} \\times ${r} = ${u0 + n * r}`) + " ; " + m(`S = ${n + 1} \\times \\dfrac{${u0} + ${u0 + n * r}}{2} = ${tx(s)}`),
+    };
+  };
+
+  G["1s/produit-scalaire"] = (niv) => {
+    if (niv === "vert") {
+      const a = rnz(-6, 6), b = rnz(-6, 6), c = rnz(-6, 6), d = rnz(-6, 6);
+      return {
+        enonce: `Dans un repère orthonormé, ${m(`\\vec u\\,(${tx(a)}\\,;\\,${tx(b)})`)} et ${m(`\\vec v\\,(${tx(c)}\\,;\\,${tx(d)})`)}. Calcule ${m("\\vec u \\cdot \\vec v")}.`,
+        champs: [{ label: "u · v =", rep: a * c + b * d }],
+        aide: `${m("\\vec u \\cdot \\vec v = x\\,x' + y\\,y'")}.`,
+        correction: m(`\\vec u \\cdot \\vec v = ${tx(a)} \\times ${par(c)} + ${par(b)} \\times ${par(d)} = ${tx(a * c + b * d)}`),
+      };
+    }
+    if (niv === "bleu") {
+      const u = ri(2, 8), v = ri(2, 8), [ang, cos] = pick([[60, 0.5], [120, -0.5], [90, 0], [0, 1], [180, -1]]);
+      return {
+        enonce: `${m(`\\|\\vec u\\| = ${u}`)}, ${m(`\\|\\vec v\\| = ${v}`)} et l'angle entre ${m("\\vec u")} et ${m("\\vec v")} mesure ${ang}°. Calcule ${m("\\vec u \\cdot \\vec v")}.`,
+        champs: [{ label: "u · v =", rep: u * v * cos }],
+        aide: `${m("\\vec u \\cdot \\vec v = \\|\\vec u\\| \\times \\|\\vec v\\| \\times \\cos(\\vec u, \\vec v)")}.`,
+        correction: m(`\\vec u \\cdot \\vec v = ${u} \\times ${v} \\times \\cos(${ang}^\\circ) = ${u * v} \\times ${tx(cos)} = ${tx(u * v * cos)}`),
+      };
+    }
+    const b = rnz(-5, 5), c = rnz(-5, 5), k = rnz(-6, 6), d = rnz(-4, 4);
+    // u(k ; b) · v(c ; d) = 0 avec c ≠ 0 : on fixe la solution k entière.
+    const y = -k * c / d;
+    if (!Number.isInteger(y)) return G["1s/produit-scalaire"]("rouge");
+    return {
+      enonce: `${m(`\\vec u\\,(x\\,;\\,${tx(y)})`)} et ${m(`\\vec v\\,(${tx(c)}\\,;\\,${tx(d)})`)}. Pour quelle valeur de ${m("x")} sont-ils orthogonaux ?`,
+      champs: [{ label: "x =", rep: k }],
+      aide: `Orthogonaux : ${m("\\vec u \\cdot \\vec v = 0")}. Écris le produit scalaire en fonction de ${m("x")}, puis résous.`,
+      correction: m(`${tx(c)}x + ${par(y)} \\times ${par(d)} = 0 \\iff ${tx(c)}x = ${tx(-y * d)} \\iff x = ${tx(k)}`) + (b ? "" : ""),
+    };
+  };
+
+  G["1s/proba-cond"] = (niv) => {
+    if (niv === "vert") {
+      const pa = pick([0.2, 0.25, 0.4, 0.5, 0.6, 0.8]), pab = arrondi(pa * pick([0.1, 0.2, 0.25, 0.5, 0.75]), 4);
+      return {
+        enonce: `${m(`P(A) = ${tx(pa)}`)} et ${m(`P(A \\cap B) = ${tx(pab)}`)}. Calcule ${m("P_A(B)")}.`,
+        champs: [{ label: "P_A(B) =", rep: arrondi(pab / pa, 6) }],
+        aide: `${m("P_A(B) = \\dfrac{P(A \\cap B)}{P(A)}")}.`,
+        correction: m(`P_A(B) = \\dfrac{${tx(pab)}}{${tx(pa)}} = ${tx(arrondi(pab / pa, 6))}`),
+      };
+    }
+    if (niv === "bleu") {
+      const pa = pick([0.3, 0.4, 0.6, 0.7]), pba = pick([0.1, 0.2, 0.5, 0.9]);
+      return {
+        enonce: `${m(`P(A) = ${tx(pa)}`)} et ${m(`P_A(B) = ${tx(pba)}`)}. Calcule ${m("P(A \\cap B)")}.`,
+        champs: [{ label: "P(A ∩ B) =", rep: arrondi(pa * pba, 6) }],
+        aide: `${m("P(A \\cap B) = P(A) \\times P_A(B)")} : on multiplie le long de la branche de l'arbre.`,
+        correction: m(`P(A \\cap B) = ${tx(pa)} \\times ${tx(pba)} = ${tx(arrondi(pa * pba, 6))}`),
+      };
+    }
+    const pa = pick([0.3, 0.4, 0.6, 0.7]), p1 = pick([0.1, 0.2, 0.5, 0.8]), p2 = pick([0.05, 0.3, 0.4, 0.9]);
+    const v = arrondi(pa * p1 + (1 - pa) * p2, 6);
+    return {
+      enonce: `${m(`P(A) = ${tx(pa)}`)}, ${m(`P_A(B) = ${tx(p1)}`)} et ${m(`P_{\\overline{A}}(B) = ${tx(p2)}`)}. Calcule ${m("P(B)")}.`,
+      champs: [{ label: "P(B) =", rep: v }],
+      aide: `Probabilités totales : ${m("P(B) = P(A)\\,P_A(B) + P(\\overline{A})\\,P_{\\overline{A}}(B)")}.`,
+      correction: m(`P(B) = ${tx(pa)} \\times ${tx(p1)} + ${tx(arrondi(1 - pa, 4))} \\times ${tx(p2)} = ${tx(v)}`),
+    };
+  };
+
+  G["1s/binomiale"] = (niv) => {
+    const comb = (n, k) => { let r = 1; for (let i = 1; i <= k; i++) r = r * (n - k + i) / i; return Math.round(r); };
+    if (niv === "vert") {
+      const n = pick([10, 20, 25, 40, 50, 100]), p = pick([0.1, 0.2, 0.25, 0.3, 0.5]);
+      return {
+        enonce: `${m("X")} suit la loi binomiale ${m(`\\mathcal{B}(${n}\\,;\\,${tx(p)})`)}. Calcule l'espérance ${m("E(X)")}.`,
+        champs: [{ label: "E(X) =", rep: arrondi(n * p, 6) }],
+        aide: `${m("E(X) = n\\,p")}.`,
+        correction: m(`E(X) = ${n} \\times ${tx(p)} = ${tx(arrondi(n * p, 6))}`),
+      };
+    }
+    if (niv === "bleu") {
+      const n = ri(3, 8), p = pick([0.1, 0.2, 0.3, 0.4, 0.5]);
+      const v = arrondi((1 - p) ** n, 3);
+      return {
+        enonce: `${m(`X \\sim \\mathcal{B}(${n}\\,;\\,${tx(p)})`)}. Calcule ${m("P(X = 0)")}, arrondi au millième.`,
+        champs: [{ label: "P(X = 0) ≈", rep: v, tol: 0.00051 }],
+        aide: `${m("X = 0")} : aucun succès sur les ${n} épreuves, donc ${m(`(1 - p)^{${n}}`)}.`,
+        correction: m(`P(X = 0) = ${tx(1 - p)}^{${n}} \\approx ${tx(v)}`),
+      };
+    }
+    const n = ri(4, 6), k = ri(1, n - 1), p = pick([0.2, 0.3, 0.4, 0.5, 0.6]);
+    const v = arrondi(comb(n, k) * p ** k * (1 - p) ** (n - k), 3);
+    return {
+      enonce: `${m(`X \\sim \\mathcal{B}(${n}\\,;\\,${tx(p)})`)}. Calcule ${m(`P(X = ${k})`)}, arrondi au millième.`,
+      champs: [{ label: `P(X = ${k}) ≈`, rep: v, tol: 0.00051 }],
+      aide: `${m("P(X = k) = \\dbinom{n}{k} p^k (1 - p)^{n - k}")}. Ici ${m(`\\dbinom{${n}}{${k}} = ${comb(n, k)}`)}.`,
+      correction: m(`P(X = ${k}) = ${comb(n, k)} \\times ${tx(p)}^{${k}} \\times ${tx(arrondi(1 - p, 4))}^{${n - k}} \\approx ${tx(v)}`),
+    };
+  };
+
+  G["1s/trigo"] = (niv) => {
+    if (niv === "vert") {
+      const [deg, num, den] = pick([[30, 1, 6], [45, 1, 4], [60, 1, 3], [90, 1, 2], [120, 2, 3], [135, 3, 4], [150, 5, 6], [180, 1, 1], [270, 3, 2], [210, 7, 6]]);
+      return {
+        enonce: `Convertis ${deg}° en radians. Écris la mesure sous la forme ${m("k\\pi")} et donne ${m("k")} (fraction acceptée, par exemple 2/3).`,
+        champs: [{ label: "k =", rep: num / den }],
+        aide: `${m("180^\\circ = \\pi")} rad, donc ${m(`${deg}^\\circ = \\dfrac{${deg}}{180}\\pi`)}.`,
+        correction: m(`${deg}^\\circ = \\dfrac{${deg}}{180}\\pi = ${den === 1 ? (num === 1 ? "" : num) : `\\dfrac{${num}}{${den}}`}\\pi`),
+      };
+    }
+    if (niv === "bleu") {
+      const vals = [["\\dfrac{\\pi}{6}", "√3/2", "1/2"], ["\\dfrac{\\pi}{4}", "√2/2", "√2/2"], ["\\dfrac{\\pi}{3}", "1/2", "√3/2"], ["\\dfrac{\\pi}{2}", "0", "1"], ["\\pi", "−1", "0"], ["0", "1", "0"], ["\\dfrac{2\\pi}{3}", "−1/2", "√3/2"]];
+      const [x, c, s] = pick(vals), f = pick(["cos", "sin"]);
+      return {
+        enonce: `Donne la valeur exacte de ${m(`\\${f}\\left(${x}\\right)`)}.`,
+        champs: [{ label: "Valeur", type: "choix", choix: ["0", "1/2", "√2/2", "√3/2", "1", "−1/2", "−1"], rep: f === "cos" ? c : s }],
+        aide: `Place le point sur le cercle trigonométrique : le cosinus est l'abscisse, le sinus est l'ordonnée.`,
+        correction: m(`\\${f}\\left(${x}\\right)`) + ` = ${f === "cos" ? c : s}.`,
+      };
+    }
+    const den = pick([3, 4, 6]), a = pick([1, -1]) * (2 * den * ri(1, 3) + ri(1, den - 1) * pick([1, -1]));
+    // mesure principale de a·π/den : dans ]−π ; π]
+    let k = a / den; while (k > 1) k -= 2; while (k <= -1) k += 2;
+    return {
+      enonce: `Donne la mesure principale de ${m(`\\dfrac{${a}\\pi}{${den}}`)} sous la forme ${m("k\\pi")} avec ${m("k \\in \\left]-1\\,;\\,1\\right]")}. Donne ${m("k")} (fraction acceptée).`,
+      champs: [{ label: "k =", rep: arrondi(k, 8), tol: 1e-6 }],
+      aide: `Ajoute ou retire des tours complets (${m("2\\pi")}, c'est-à-dire ${m(`\\dfrac{${2 * den}\\pi}{${den}}`)}) jusqu'à tomber dans ${m("\\left]-\\pi\\,;\\,\\pi\\right]")}.`,
+      correction: m(`\\dfrac{${a}\\pi}{${den}} = ${frac(Math.round(k * den), den)}\\pi + ${tx(Math.round((a / den - k) / 2))} \\times 2\\pi`) + ", donc la mesure principale est " + m(`${frac(Math.round(k * den), den)}\\pi`) + ".",
+    };
+  };
+
+  // ===== Terminale =====
+  G["tle/limites"] = (niv) => {
+    if (niv === "vert") {
+      const a = rnz(-6, 6), b = ri(-5, 5), c = rnz(-5, 5), d = ri(-5, 5);
+      return {
+        enonce: `Calcule ${m(`\\lim\\limits_{x \\to +\\infty} \\dfrac{${tri(a, b, 1)}}{${tri(c, d, 2)}}`)} (fraction acceptée).`,
+        champs: [{ label: "Limite =", rep: a / c }],
+        aide: `Factorise par le terme de plus haut degré : ${m("x^2")} au numérateur et au dénominateur.`,
+        correction: `La limite est le quotient des termes de plus haut degré : ${m(`\\dfrac{${tri(a, 0, 0)}}{${tri(c, 0, 0)}} = ${frac(a, c)}`)}.`,
+      };
+    }
+    if (niv === "bleu") {
+      const [q, rep] = pick([["0{,}5", "0"], ["1{,}2", "+∞"], ["-0{,}8", "0"], ["3", "+∞"], ["\\dfrac{2}{3}", "0"], ["1", "1"], ["-2", "pas de limite"]]);
+      return {
+        enonce: `Quelle est la limite de ${m(`q^n`)} quand ${m("n \\to +\\infty")}, pour ${m(`q = ${q}`)} ?`,
+        champs: [{ label: "Limite", type: "choix", choix: ["0", "1", "+∞", "pas de limite"], rep }],
+        aide: `Si ${m("-1 < q < 1")}, ${m("q^n \\to 0")}. Si ${m("q > 1")}, ${m("q^n \\to +\\infty")}. Si ${m("q = 1")}, la suite est constante. Si ${m("q \\leqslant -1")}, pas de limite.`,
+        correction: `Pour ${m(`q = ${q}`)} : la limite est ${rep}.`,
+      };
+    }
+    const k = rnz(-5, 5), c = ri(-6, 6);
+    return {
+      enonce: `Calcule ${m(`\\lim\\limits_{x \\to +\\infty} \\left(${tx(k)}x\\,\\mathrm{e}^{-x} ${c < 0 ? "-" : "+"} ${tx(Math.abs(c))}\\right)`)}.`,
+      champs: [{ label: "Limite =", rep: c }],
+      aide: `Croissances comparées : ${m("\\lim\\limits_{x \\to +\\infty} x\\,\\mathrm{e}^{-x} = \\lim\\limits_{x \\to +\\infty} \\dfrac{x}{\\mathrm{e}^{x}} = 0")}.`,
+      correction: `${m("x\\,\\mathrm{e}^{-x} \\to 0")} (croissances comparées), donc la limite est ${m(tx(c))}.`,
+    };
+  };
+
+  G["tle/log-exp"] = (niv) => {
+    if (niv === "vert") {
+      const a = pick([2, 3, 5, 7, 10, 0.5, 4, 20]);
+      const v = arrondi(Math.log(a), 2);
+      return {
+        enonce: `Résous ${m(`\\mathrm{e}^{x} = ${tx(a)}`)}. Donne la solution arrondie au centième.`,
+        champs: [{ label: "x ≈", rep: v, tol: 0.0051 }],
+        aide: `${m("\\mathrm{e}^{x} = a \\iff x = \\ln a")} (pour ${m("a > 0")}).`,
+        correction: m(`x = \\ln ${tx(a)} \\approx ${tx(v)}`),
+      };
+    }
+    if (niv === "bleu") {
+      const a = ri(2, 9), b = ri(2, 9), op = pick(["+", "-"]);
+      const rep = op === "+" ? a * b : a / b;
+      return {
+        enonce: `Écris ${m(`\\ln ${a} ${op} \\ln ${b}`)} sous la forme ${m("\\ln c")}. Donne ${m("c")} (fraction acceptée).`,
+        champs: [{ label: "c =", rep }],
+        aide: op === "+" ? `${m("\\ln a + \\ln b = \\ln(ab)")}.` : `${m("\\ln a - \\ln b = \\ln\\left(\\dfrac{a}{b}\\right)")}.`,
+        correction: m(op === "+" ? `\\ln ${a} + \\ln ${b} = \\ln(${a} \\times ${b}) = \\ln ${a * b}` : `\\ln ${a} - \\ln ${b} = \\ln\\left(${frac(a, b)}\\right)`),
+      };
+    }
+    const q = pick([2, 3, 1.5, 1.1]), N = pick([100, 1000, 5000, 10000, 50]);
+    const n = Math.floor(Math.log(N) / Math.log(q)) + 1;
+    return {
+      enonce: `Quel est le plus petit entier ${m("n")} tel que ${m(`${tx(q)}^{n} > ${tx(N)}`)} ?`,
+      champs: [{ label: "n =", rep: n }],
+      aide: `Applique ${m("\\ln")} (fonction croissante) : ${m(`n \\ln ${tx(q)} > \\ln ${tx(N)}`)}, puis divise par ${m(`\\ln ${tx(q)} > 0`)}.`,
+      correction: m(`n > \\dfrac{\\ln ${tx(N)}}{\\ln ${tx(q)}} \\approx ${tx(arrondi(Math.log(N) / Math.log(q), 3))}`) + `, donc ${m(`n = ${n}`)}.`,
+    };
+  };
+
+  G["tle/integrales"] = (niv) => {
+    if (niv === "vert") {
+      const k = rnz(-6, 6), a = ri(-3, 3), b = a + ri(1, 5);
+      return {
+        enonce: `Calcule ${m(`\\displaystyle\\int_{${a}}^{${b}} ${tx(k)}\\,\\mathrm{d}x`)}.`,
+        champs: [{ label: "Intégrale =", rep: k * (b - a) }],
+        aide: `Une primitive de ${m(tx(k))} est ${m(`${tx(k)}x`)}. ${m("\\int_a^b f = F(b) - F(a)")}.`,
+        correction: m(`\\left[${tx(k)}x\\right]_{${a}}^{${b}} = ${tx(k)} \\times ${par(b)} - ${tx(k)} \\times ${par(a)} = ${tx(k * (b - a))}`),
+      };
+    }
+    if (niv === "bleu") {
+      const mm = rnz(-4, 4) * 2, p = ri(-5, 5), a = ri(-2, 2), b = a + ri(1, 4);
+      const F = (x) => mm / 2 * x * x + p * x, v = F(b) - F(a);
+      return {
+        enonce: `Calcule ${m(`\\displaystyle\\int_{${a}}^{${b}} (${lin(mm, p)})\\,\\mathrm{d}x`)}.`,
+        champs: [{ label: "Intégrale =", rep: v }],
+        aide: `Une primitive de ${m(lin(mm, p))} est ${m(`F(x) = ${tri(mm / 2, p, 0)}`)}. Calcule ${m("F(b) - F(a)")}.`,
+        correction: m(`\\left[${tri(mm / 2, p, 0)}\\right]_{${a}}^{${b}} = ${tx(F(b))} - ${par(F(a))} = ${tx(v)}`),
+      };
+    }
+    const al = rnz(-3, 3) * 3, b = ri(1, 3);
+    const v = al / 3 * b ** 3;
+    return {
+      enonce: `Calcule ${m(`\\displaystyle\\int_{0}^{${b}} ${tx(al)}x^2\\,\\mathrm{d}x`)}.`,
+      champs: [{ label: "Intégrale =", rep: v }],
+      aide: `Une primitive de ${m("x^2")} est ${m("\\dfrac{x^3}{3}")}.`,
+      correction: m(`\\left[${tx(al / 3)}x^3\\right]_{0}^{${b}} = ${tx(al / 3)} \\times ${b ** 3} = ${tx(v)}`),
+    };
+  };
+
+  G["tle/suites"] = (niv) => {
+    if (niv === "vert") {
+      const a = pick([0.5, 2, 0.8, 3, -0.5]), b = rnz(-5, 5); let u0; do u0 = ri(-4, 6); while (Math.abs(u0 - b / (1 - a)) < 1e-9);
+      const u1 = arrondi(a * u0 + b, 6), u2 = arrondi(a * u1 + b, 6);
+      return {
+        enonce: `${m(`u_0 = ${tx(u0)}`)} et ${m(`u_{n+1} = ${tx(a)}\\,u_n ${b < 0 ? "-" : "+"} ${tx(Math.abs(b))}`)}. Calcule ${m("u_2")}.`,
+        champs: [{ label: "u2 =", rep: u2 }],
+        aide: `Calcule d'abord ${m("u_1")} à partir de ${m("u_0")}, puis ${m("u_2")} à partir de ${m("u_1")}.`,
+        correction: m(`u_1 = ${tx(a)} \\times ${par(u0)} ${b < 0 ? "-" : "+"} ${tx(Math.abs(b))} = ${tx(u1)}`) + " ; " + m(`u_2 = ${tx(a)} \\times ${par(u1)} ${b < 0 ? "-" : "+"} ${tx(Math.abs(b))} = ${tx(u2)}`),
+      };
+    }
+    if (niv === "bleu") {
+      const a = pick([0.5, 0.2, 0.8, 0.25, 0.9]), b = ri(1, 9);
+      const l = arrondi(b / (1 - a), 6);
+      return {
+        enonce: `${m(`u_{n+1} = ${tx(a)}\\,u_n + ${b}`)} converge vers un réel ${m("\\ell")} qui vérifie ${m(`\\ell = ${tx(a)}\\,\\ell + ${b}`)}. Calcule ${m("\\ell")}.`,
+        champs: [{ label: "ℓ =", rep: l }],
+        aide: `Résous l'équation du premier degré : ${m(`\\ell - ${tx(a)}\\,\\ell = ${b}`)}.`,
+        correction: m(`${tx(arrondi(1 - a, 4))}\\,\\ell = ${b} \\iff \\ell = \\dfrac{${b}}{${tx(arrondi(1 - a, 4))}} = ${tx(l)}`),
+      };
+    }
+    const u0 = pick([1000, 2000, 500]), q = pick([0.9, 0.8, 0.95]), s = pick([100, 200, 50, 10]);
+    const n = Math.floor(Math.log(s / u0) / Math.log(q)) + 1;
+    return {
+      enonce: `${m(`u_n = ${tx(u0)} \\times ${tx(q)}^{n}`)}. À partir de quel rang ${m("n")} a-t-on ${m(`u_n < ${s}`)} ?`,
+      champs: [{ label: "n =", rep: n }],
+      aide: `${m(`${tx(q)}^{n} < ${tx(s / u0)}`)} ; applique ${m("\\ln")} et attention : ${m(`\\ln ${tx(q)} < 0`)}, le sens de l'inégalité change.`,
+      correction: m(`n > \\dfrac{\\ln ${tx(s / u0)}}{\\ln ${tx(q)}} \\approx ${tx(arrondi(Math.log(s / u0) / Math.log(q), 3))}`) + `, donc ${m(`n = ${n}`)}.`,
+    };
+  };
+
   window.MMC_GENERATEURS = G;
 
   // ---------- Interface ----------
@@ -829,6 +1362,28 @@
   // Une entrée peut être un texte, ou un objet { vert, bleu, rouge } si la méthode change.
   const etapes = (...t) => `<ol>${t.map((x) => `<li>${x}</li>`).join("")}</ol>`;
   const METHODES = {
+    "2nde/valeur-absolue": etapes(`${m("|x - a|")} est la distance entre ${m("x")} et ${m("a")} sur la droite graduée.`, `${m("|x - a| \\le r")} : ${m("x")} est à distance au plus ${m("r")} de ${m("a")}, donc ${m("x \\in [a - r \\,;\\, a + r]")}.`, "Le centre est le milieu de l'intervalle, le rayon la moitié de sa longueur.", `Équation ${m("|x - a| = r")} : ${m("x = a - r")} ou ${m("x = a + r")}.`),
+    "2nde/image": etapes(`Remplace chaque ${m("x")} par la valeur, entre parenthèses si elle est négative.`, "Calcule d'abord les puissances, puis les produits, puis les sommes.", "Pour un antécédent, résous l'équation f(x) = valeur."),
+    "2nde/vecteurs": etapes(`Coordonnées de ${m("\\overrightarrow{AB}")} : ${m("(x_B - x_A \\,;\\, y_B - y_A)")}.`, "Somme : on additionne les abscisses, puis les ordonnées.", `Colinéarité : ${m("\\det(\\vec u, \\vec v) = xy' - x'y")} vaut 0.`),
+    "2nde/inequation": etapes(`Rassemble les ${m("x")} d'un côté, les nombres de l'autre.`, "Divise par le coefficient de x.", "Si ce coefficient est négatif, le sens de l'inégalité change."),
+    "2nde/evolution": etapes(`Coefficient multiplicateur : ${m("1 + \\dfrac{t}{100}")} (hausse) ou ${m("1 - \\dfrac{t}{100}")} (baisse).`, "Évolutions successives : on multiplie les coefficients.", "Taux global = coefficient global − 1, en pourcentage.", `Taux réciproque : coefficient ${m("\\dfrac{1}{CM}")}, puis on retire 1.`),
+    "2nde/repere": etapes(`Milieu : ${m("\\left(\\dfrac{x_A + x_B}{2} \\,;\\, \\dfrac{y_A + y_B}{2}\\right)")}.`, `Distance : ${m("AB = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}")}.`, "Calcule les différences d'abord, puis leurs carrés.", `Équation de droite : ${m("m = \\dfrac{y_B - y_A}{x_B - x_A}")}, puis ${m("p = y_A - m\\,x_A")}.`),
+    "2nde/probabilites": etapes("Compte les issues favorables et les issues possibles.", `${m("P(A) = \\dfrac{\\text{favorables}}{\\text{possibles}}")} quand les issues sont équiprobables.`, `${m("P(\\bar A) = 1 - P(A)")} et ${m("P(A \\cup B) = P(A) + P(B) - P(A \\cap B)")}.`),
+    "1s/second-degre": etapes(`Identifie ${m("a")}, ${m("b")}, ${m("c")} avec leur signe.`, `${m("\\Delta = b^2 - 4ac")}.`, `${m("\\Delta > 0")} : deux racines ${m("\\dfrac{-b \\pm \\sqrt{\\Delta}}{2a}")} ; ${m("\\Delta = 0")} : une racine ${m("-\\dfrac{b}{2a}")} ; ${m("\\Delta < 0")} : aucune.`, `Sommet : ${m("\\alpha = -\\dfrac{b}{2a}")}, ${m("\\beta = f(\\alpha)")}.`),
+    "1s/derivee": etapes(`${m("(x^n)' = nx^{n-1}")}, ${m("(k)' = 0")}, ${m("(ku)' = ku'")}.`, "Dérive terme par terme.", `Nombre dérivé : remplace ${m("x")} dans ${m("f'(x)")}. Tangente : ${m("y = f'(a)(x - a) + f(a)")}.`),
+    "1s/suites": etapes(`Arithmétique : ${m("u_n = u_0 + nr")} ; géométrique : ${m("u_n = u_0 \\times q^n")}.`, `Somme arithmétique : nombre de termes × ${m("\\dfrac{\\text{premier} + \\text{dernier}}{2}")}.`, `Somme géométrique : premier terme × ${m("\\dfrac{1 - q^{\\text{nb termes}}}{1 - q}")}.`),
+    "1s/produit-scalaire": etapes(`En coordonnées : ${m("\\vec u \\cdot \\vec v = xx' + yy'")}.`, `Avec les normes : ${m("\\vec u \\cdot \\vec v = \\|\\vec u\\| \\times \\|\\vec v\\| \\times \\cos\\theta")}.`, "Deux vecteurs sont orthogonaux si leur produit scalaire est nul."),
+    "1s/proba-cond": etapes("Dessine l'arbre pondéré : chaque branche porte une probabilité.", "La somme des branches issues d'un même nœud vaut 1.", "Probabilité d'un chemin : on multiplie. Probabilités totales : on additionne les chemins.", `${m("P_B(A) = \\dfrac{P(A \\cap B)}{P(B)}")}.`),
+    "1s/binomiale": etapes(`Repère ${m("n")} (nombre de répétitions) et ${m("p")} (probabilité du succès).`, `${m("P(X = k) = \\binom{n}{k} p^k (1 - p)^{n - k}")}.`, `Espérance : ${m("E(X) = np")}.`),
+    "1s/trigo": etapes(`Degrés vers radians : multiplie par ${m("\\dfrac{\\pi}{180}")}.`, "Place le point sur le cercle trigonométrique.", "Retire des tours complets (2π) pour te ramener à une valeur connue.", `Valeurs à connaître : ${m("\\dfrac{\\pi}{6}, \\dfrac{\\pi}{4}, \\dfrac{\\pi}{3}, \\dfrac{\\pi}{2}")} et leurs symétriques.`),
+    "tle/limites": {
+      vert: etapes("Repère le terme de plus haut degré en haut et en bas.", "Factorise par ce terme : les autres tendent vers 0.", "La limite est le quotient des coefficients de plus haut degré (s'ils ont le même degré)."),
+      bleu: etapes(`${m("q > 1")} : ${m("q^n \\to +\\infty")}.`, `${m("-1 < q < 1")} : ${m("q^n \\to 0")}.`, `${m("q = 1")} : la suite vaut toujours 1 ; ${m("q \\le -1")} : pas de limite.`),
+      rouge: etapes(`Croissances comparées : ${m("x\\,\\mathrm{e}^{-x} \\to 0")} et ${m("\\dfrac{\\mathrm{e}^x}{x} \\to +\\infty")} en ${m("+\\infty")}.`, "Repère le terme qui tend vers 0 grâce à elles.", "Ajoute la constante qui reste."),
+    },
+    "tle/log-exp": etapes(`${m("e^a = b \\iff a = \\ln b")} (pour ${m("b > 0")}).`, `${m("\\ln(ab) = \\ln a + \\ln b")}, ${m("\\ln(a^n) = n\\ln a")}.`, "Isole l'exponentielle (ou le logarithme) avant d'appliquer la fonction réciproque.", `Seuil ${m("q^n > S")} : applique ln, puis divise par ${m("\\ln q")} (attention, si ${m("\\ln q < 0")} le sens change).`),
+    "tle/integrales": etapes("Trouve une primitive F de f.", `${m("\\displaystyle\\int_a^b f(x)\\,dx = F(b) - F(a)")}.`, "Calcule F(b) et F(a) séparément, puis soustrais."),
+    "tle/suites": etapes("Par récurrence : calcule les termes un par un, en remplaçant le terme précédent.", `Suite géométrique : ${m("q^n \\to 0")} si ${m("|q| < 1")}, ${m("+\\infty")} si ${m("q > 1")}.`, "Suite arithmético-géométrique : cherche le point fixe ℓ (ℓ = aℓ + b).", "La suite v = u − ℓ est géométrique de raison a."),
     "3e/puissances": {
       vert: etapes(`Écris le produit en entier : ${m("a^n = a \\times a \\times \\cdots \\times a")} (${m("n")} facteurs).`, "Calcule de proche en proche.", "Signe : base négative et nombre de facteurs pair, résultat positif ; impair, résultat négatif."),
       bleu: etapes(`Produit : ${m("10^a \\times 10^b = 10^{a+b}")}.`, `Quotient : ${m("\\dfrac{10^a}{10^b} = 10^{a-b}")}.`, "Attention aux exposants négatifs : soustraire un négatif revient à ajouter."),
@@ -1058,7 +1613,7 @@
     if (!ids.length) return;
     const N = Number(el.dataset.nombre) || 10, uid = "serie" + ++compteur;
     el.innerHTML = `<div class="serie-depart">
-      <p>${N} questions rapides tirées des chapitres déjà vus. Réponds de tête ou au brouillon, sans calculatrice.</p>
+      <p>${N} questions rapides tirées ${el.dataset.calculatrice ? "de tout le programme. Garde ta calculatrice à portée de main pour certaines" : "des chapitres déjà vus. Réponds de tête ou au brouillon, sans calculatrice"}.</p>
       <label><input type="checkbox" class="serie-chrono"> Chronomètre : 45 secondes par question</label>
       <p><button type="button" class="btn serie-go">Commencer la série</button></p></div>
       <div class="serie-jeu" hidden></div>`;

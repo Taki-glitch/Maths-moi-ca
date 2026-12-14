@@ -61,5 +61,8 @@
    "enonce": "<p>Donner une valeur approchée de \\(\\sqrt{4{,}1}\\) avec l'approximation affine en 4.</p>",
    "corrige": "<p>\\(f(x) = \\sqrt{x}\\), \\(f(4) = 2\\), \\(f'(4) = \\frac{1}{4}\\). \\(\\sqrt{4{,}1} \\approx 2 + \\frac{1}{4} \\times 0{,}1 = 2{,}025\\) (valeur réelle : 2,0248…).</p>"
   }
+ ],
+ "entrainement": [
+  "1s/derivee"
  ]
 }

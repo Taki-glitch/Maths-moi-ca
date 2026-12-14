@@ -66,5 +66,8 @@
    "enonce": "<p>Un enclos rectangulaire est fermé par 40 m de grillage. Quelles dimensions donnent la plus grande aire ?</p>",
    "corrige": "<p>Côtés \\(x\\) et \\(20 - x\\). Aire \\(A(x) = x(20 - x) = -x^2 + 20x\\), maximale en \\(\\alpha = 10\\) : un carré de 10 m de côté, aire \\(100\\ \\text{m}^2\\).</p>"
   }
+ ],
+ "entrainement": [
+  "1s/second-degre"
  ]
 }

@@ -50,5 +50,8 @@
    "enonce": "<p>\\(u_0 = 1\\), \\(u_{n+1} = \\dfrac{u_n + 4}{2}\\). On admet que \\((u_n)\\) converge. Trouver sa limite.</p>",
    "corrige": "<p>\\(f(x) = \\frac{x + 4}{2}\\) est continue ; \\(\\ell = \\frac{\\ell + 4}{2}\\) donne \\(\\ell = 4\\).</p>"
   }
+ ],
+ "entrainement": [
+  "tle/limites"
  ]
 }

@@ -55,5 +55,8 @@
    "enonce": "<p>Calculer \\(\\displaystyle\\int_0^1 x e^x\\,dx\\) par parties.</p>",
    "corrige": "<p>\\(u = x\\), \\(v' = e^x\\) : \\(\\big[xe^x\\big]_0^1 - \\int_0^1 e^x\\,dx = e - (e - 1) = 1\\).</p>"
   }
+ ],
+ "entrainement": [
+  "tle/integrales"
  ]
 }

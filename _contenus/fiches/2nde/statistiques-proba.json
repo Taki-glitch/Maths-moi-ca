@@ -67,8 +67,8 @@
   }
  ],
  "entrainement": [
-  "1re/coefficient",
-  "1re/taux",
+  "2nde/evolution",
+  "2nde/probabilites",
   "1re/proportion"
  ]
 }

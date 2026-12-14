@@ -55,5 +55,8 @@
    "enonce": "<p>Limite en \\(+\\infty\\) de \\(e^x - x^2\\).</p>",
    "corrige": "<p>\\(e^x\\left(1 - \\frac{x^2}{e^x}\\right)\\) ; \\(\\frac{x^2}{e^x} \\to 0\\) par croissances comparées, donc \\(+\\infty\\).</p>"
   }
+ ],
+ "entrainement": [
+  "tle/limites"
  ]
 }

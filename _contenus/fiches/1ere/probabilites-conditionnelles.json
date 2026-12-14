@@ -55,5 +55,8 @@
    "enonce": "<p>Dans l'exemple du test, que vaut \\(P_{\\overline{T}}(\\overline{M})\\) ? Interpréter.</p>",
    "corrige": "<p>\\(P(\\overline{T} \\cap \\overline{M}) = 0{,}98 \\times 0{,}97 = 0{,}9506\\) ; \\(P(\\overline{T}) = 1 - 0{,}0484 = 0{,}9516\\). Rapport \\(\\approx 0{,}999\\) : un test négatif est très fiable.</p>"
   }
+ ],
+ "entrainement": [
+  "1s/proba-cond"
  ]
 }
