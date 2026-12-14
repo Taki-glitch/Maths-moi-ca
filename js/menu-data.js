@@ -10,6 +10,22 @@ window.MMC_MENU = [
         "Nombres entiers et décimaux"
       ],
       [
+        "droites.html",
+        "Droites perpendiculaires, droites parallèles"
+      ],
+      [
+        "angles.html",
+        "Les angles"
+      ],
+      [
+        "cercle.html",
+        "Cercles et disques"
+      ],
+      [
+        "division.html",
+        "Divisions"
+      ],
+      [
         "triangles.html",
         "Les triangles"
       ],
@@ -53,12 +69,24 @@ window.MMC_MENU = [
         "Nombres relatifs"
       ],
       [
+        "symetrie-axiale.html",
+        "Symétrie axiale"
+      ],
+      [
         "fractions-calculs.html",
         "Fractions"
       ],
       [
         "symetrie-centrale.html",
         "Symétrie centrale"
+      ],
+      [
+        "arithmetique.html",
+        "Arithmétique"
+      ],
+      [
+        "distributivite.html",
+        "Règles de calcul et distributivité"
       ],
       [
         "proportionnalite.html",

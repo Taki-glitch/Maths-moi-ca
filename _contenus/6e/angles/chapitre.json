@@ -1,0 +1,25 @@
+{
+  "slug": "angles",
+  "code": "Ch. 4",
+  "titre": "Les angles",
+  "boRef": "Programme de mathématiques du cycle 3 (arrêté du 17 avril 2025, BOEN n° 16), classe de 6e. Thème « Grandeurs et mesures » et « Espace et géométrie ».",
+  "jeSais": [
+    "Je connais le vocabulaire des angles (sommet, côtés) et la notation.",
+    "Je reconnais un angle aigu, droit, obtus, plat.",
+    "Je mesure et je construis un angle avec un rapporteur."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Le cours du chapitre",
+      "date": "2026-11-02",
+      "blocs": [
+        {
+          "type": "cours",
+          "titre": "Fiche de révision (résumé du cours)",
+          "fichier": "cours.html"
+        }
+      ]
+    }
+  ]
+}

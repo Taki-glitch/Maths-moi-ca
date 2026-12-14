@@ -1,0 +1,25 @@
+{
+  "slug": "symetrie-axiale",
+  "code": "EG1",
+  "titre": "Symétrie axiale",
+  "boRef": "Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026.",
+  "jeSais": [
+    "Je construis le symétrique d’un point, d’un segment, d’une figure par rapport à une droite.",
+    "Je connais les propriétés de conservation de la symétrie axiale.",
+    "Je reconnais un axe de symétrie d’une figure."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Le cours du chapitre",
+      "date": "2026-09-15",
+      "blocs": [
+        {
+          "type": "cours",
+          "titre": "Fiche de révision (résumé du cours)",
+          "fichier": "cours.html"
+        }
+      ]
+    }
+  ]
+}

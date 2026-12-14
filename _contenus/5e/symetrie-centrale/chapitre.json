@@ -1,0 +1,30 @@
+{
+  "slug": "symetrie-centrale",
+  "code": "EG2",
+  "titre": "Symétrie centrale",
+  "boRef": "Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026.",
+  "jeSais": [
+    "Je sais reconnaître et construire une figure par symétrie centrale.",
+    "Je sais démontrer avec les propriétés de la symétrie centrale.",
+    "Je reconnais un centre de symétrie d’une figure."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Le cours du chapitre",
+      "date": "2026-10-07",
+      "blocs": [
+        {
+          "type": "cours",
+          "titre": "Cours : construction de la symétrie centrale",
+          "fichier": "cours.html"
+        },
+        {
+          "type": "cours",
+          "titre": "Cours : propriétés de la symétrie centrale",
+          "fichier": "proprietes.html"
+        }
+      ]
+    }
+  ]
+}

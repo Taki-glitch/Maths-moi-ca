@@ -1,0 +1,25 @@
+{
+  "slug": "droites",
+  "code": "Ch. 2",
+  "titre": "Droites perpendiculaires, droites parallèles",
+  "boRef": "Programme de mathématiques du cycle 3 (arrêté du 17 avril 2025, BOEN n° 16), classe de 6e. Thème « Espace et géométrie ».",
+  "jeSais": [
+    "Je connais le vocabulaire et les notations : droite, demi-droite, segment, point d’intersection.",
+    "Je reconnais et je trace des droites perpendiculaires et des droites parallèles.",
+    "J’utilise les propriétés reliant parallélisme et perpendicularité."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Le cours du chapitre",
+      "date": "2026-09-28",
+      "blocs": [
+        {
+          "type": "cours",
+          "titre": "Fiche de révision (résumé du cours)",
+          "fichier": "cours.html"
+        }
+      ]
+    }
+  ]
+}
