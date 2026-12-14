@@ -37,10 +37,11 @@
     var label = selNiveau.options[selNiveau.selectedIndex].text;
     var versions = [];
     for (var v = 0; v < nbVersions; v++) {
-      var questions = [];
+      var questions = [], rang = 0;
       choix.forEach(function (c) {
         for (var k = 0; k < c.n; k++) {
-          var p = selParcours.value === "melange" ? ["vert", "bleu", "rouge"][k % 3] : selParcours.value;
+          // En mode mélangé, le parcours tourne sur toute la feuille, pas exercice par exercice.
+          var p = selParcours.value === "melange" ? ["vert", "bleu", "rouge"][rang++ % 3] : selParcours.value;
           var q;
           try { q = X.creerQuestion([c.gen], p); } catch (e) { continue; }
           q.parcours = p;
