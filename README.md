@@ -60,6 +60,28 @@ Les exercices sont créés au hasard par `js/exercices.js`, qui contient un gén
 - La page `automatismes/<niveau>.html` propose des séries de 10 questions tirées des chapitres déjà commencés, avec un chronomètre facultatif. Le champ `automatismes` d'un niveau dans `niveaux.json` ajoute des générateurs à cette page, même s'ils ne sont rattachés à aucun chapitre.
 - L'élève peut répondre « 3,5 », « -7/4 » ou « x = 2 ». Pour donner plusieurs solutions, il les sépare par « ; ».
 
+## QCM des chapitres
+
+Chaque chapitre peut avoir un fichier `qcm.json` dans son dossier (`_contenus/<niveau>/<chapitre>/qcm.json`). Chaque question a cette forme :
+
+```json
+{
+  "q": "Combien vaut \\(-3^2\\) ?",
+  "bonne": "\\(-9\\)",
+  "pieges": [
+    ["9", "Sans parenthèses, le carré ne porte que sur 3. C'est \\((-3)^2\\) qui vaut 9."],
+    ["\\(-6\\)", "Tu as calculé \\(-3 \\times 2\\). Le carré, c'est multiplier le nombre par lui-même."]
+  ],
+  "explication": "\\(-3^2 = -(3 \\times 3) = -9\\).",
+  "seance": 2
+}
+```
+
+- Chaque mauvaise réponse (`pieges`) correspond à une erreur classique et a sa propre explication, affichée si l'élève la choisit.
+- `seance` est facultatif : la question n'apparaît qu'une fois cette séance en ligne.
+- La section « Tester ma compréhension : QCM » apparaît dès que le chapitre a au moins 3 questions en ligne. Questions et réponses sont mélangées à chaque essai. L'élève a droit à un second essai ; le score compte les réponses justes du premier coup, et le meilleur score reste dans son navigateur.
+- Dans un fichier JSON, chaque antislash de LaTeX s'écrit en double : `\\dfrac`, `\\times`.
+
 ## Générer le site à la main
 
 ```bash

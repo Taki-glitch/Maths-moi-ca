@@ -1,0 +1,97 @@
+[
+  {
+    "q": "Quelle notation désigne la demi-droite d'origine A passant par B ?",
+    "bonne": "[AB)",
+    "pieges": [
+      [
+        "(AB)",
+        "(AB) est la droite, illimitée des deux côtés."
+      ],
+      [
+        "[AB]",
+        "[AB] est le segment, limité par A et B."
+      ],
+      [
+        "AB",
+        "AB est la longueur du segment [AB]."
+      ]
+    ],
+    "explication": "Le crochet est du côté de l'origine A, la parenthèse du côté illimité : [AB)."
+  },
+  {
+    "q": "Que signifie \\((d_1) \\perp (d_2)\\) ?",
+    "bonne": "Les droites \\((d_1)\\) et \\((d_2)\\) sont perpendiculaires",
+    "pieges": [
+      [
+        "Les droites sont parallèles",
+        "Les droites parallèles se notent \\((d_1) \\parallel (d_2)\\)."
+      ],
+      [
+        "Les droites ne se coupent pas",
+        "Des droites perpendiculaires se coupent en formant un angle droit."
+      ],
+      [
+        "Les droites sont confondues",
+        "Le symbole \\(\\perp\\) indique un angle droit."
+      ]
+    ],
+    "explication": "\\((d_1) \\perp (d_2)\\) : les droites se coupent en formant un angle droit."
+  },
+  {
+    "q": "Deux droites sont perpendiculaires à une même droite. Que peut-on dire d'elles ?",
+    "bonne": "Elles sont parallèles entre elles",
+    "pieges": [
+      [
+        "Elles sont perpendiculaires entre elles",
+        "Fais un schéma : deux droites perpendiculaires à (d) ont la même direction, elles ne se coupent pas."
+      ],
+      [
+        "Elles se coupent sur la droite",
+        "Elles coupent la droite en deux points différents (ou sont confondues)."
+      ],
+      [
+        "On ne peut rien dire",
+        "C'est la propriété P1 du cours."
+      ]
+    ],
+    "explication": "P1 : si deux droites sont perpendiculaires à une même droite, alors elles sont parallèles entre elles."
+  },
+  {
+    "q": "\\((d_1) \\parallel (d_2)\\) et \\((d_3) \\perp (d_1)\\). Que peut-on dire de \\((d_3)\\) et \\((d_2)\\) ?",
+    "bonne": "\\((d_3) \\perp (d_2)\\)",
+    "pieges": [
+      [
+        "\\((d_3) \\parallel (d_2)\\)",
+        "\\((d_3)\\) coupe \\((d_1)\\) à angle droit, donc elle coupe aussi sa parallèle \\((d_2)\\) à angle droit."
+      ],
+      [
+        "Elles ne se coupent pas",
+        "Une droite qui coupe l'une de deux parallèles coupe aussi l'autre."
+      ],
+      [
+        "On ne peut rien dire",
+        "C'est la propriété P2 du cours."
+      ]
+    ],
+    "explication": "P2 : si deux droites sont parallèles et qu'une troisième est perpendiculaire à l'une, alors elle est perpendiculaire à l'autre."
+  },
+  {
+    "q": "Avec quel instrument trace-t-on la perpendiculaire à (d) passant par A ?",
+    "bonne": "L'équerre",
+    "pieges": [
+      [
+        "Le compas seulement",
+        "On peut le faire au compas, mais la méthode du cours utilise l'équerre, plus simple."
+      ],
+      [
+        "Le rapporteur, à 45°",
+        "Une perpendiculaire forme un angle de 90°, pas 45°."
+      ],
+      [
+        "La règle seule",
+        "La règle ne donne pas d'angle droit."
+      ]
+    ],
+    "explication": "On place un côté de l'angle droit de l'équerre le long de (d), on fait glisser jusqu'à A, puis on trace."
+  }
+]

@@ -17,7 +17,7 @@
 <div id="site-menu" data-root="../../"></div>
 <main id="contenu">
 <section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>J’applique les priorités opératoires, avec ou sans parenthèses.</li><li>J’utilise la distributivité simple pour développer ou factoriser.</li><li>J’utilise la distributivité pour calculer mentalement.</li></ul>
-  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026.</p><p><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a></p></section>
+  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026.</p><p class="liens-chapitre"><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a> <a class="button-link" href="#qcm">Faire le QCM</a></p></section>
 
 <section class="bloc seance" id="seance-1">
   <h2>Séance 1 – Le cours du chapitre <span class="date">09/11/2026</span></h2>
@@ -52,6 +52,11 @@
   <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois. Le coup de pouce se débloque après un premier essai.</p>
   <div class="auto" data-generateurs="5e/priorites,5e/distributivite"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
 </section>
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="5e-distributivite"><script type="application/json" class="quiz-data">[{"q":"Combien vaut \\(18 - 3 \\times (2 + 4)\\) ?","bonne":"0","pieges":[["90","Tu as calculé \\(18 - 3\\) en premier. La multiplication est prioritaire sur la soustraction."],["19","Tu as fait \\(18 - 3 \\times 2 + 4\\) : les parenthèses passent en premier."],["12","\\(3 \\times 6 = 18\\), donc \\(18 - 18 = 0\\)."]],"explication":"\\(18 - 3 \\times (2 + 4)\\) \\(= 18 - 3 \\times 6\\) \\(= 18 - 18\\) \\(= 0\\)."},{"q":"Quelle est la forme développée de \\(5(x + 3)\\) ?","bonne":"\\(5x + 15\\)","pieges":[["\\(5x + 3\\)","Le 5 multiplie aussi le 3."],["\\(8x\\)","\\(5x\\) et 15 ne peuvent pas s'additionner."],["\\(5x + 8\\)","Tu as additionné 5 et 3 au lieu de les multiplier."]],"explication":"\\(5(x + 3)\\) \\(= 5 \\times x + 5 \\times 3\\) \\(= 5x + 15\\)."},{"q":"Comment calculer astucieusement \\(17 \\times 99\\) ?","bonne":"\\(17 \\times (100 - 1)\\) \\(= 1\\,700 - 17\\) \\(= 1\\,683\\)","pieges":[["\\(17 \\times 100 - 1 = 1\\,699\\)","Il faut retirer \\(17 \\times 1\\), pas seulement 1."],["\\(17 \\times 100 + 17 = 1\\,717\\)","\\(99 = 100 - 1\\) : on retire 17."],["\\(17 \\times 9 \\times 9 = 1\\,377\\)","\\(99 \\neq 9 \\times 9\\) : \\(9 \\times 9 = 81\\)."]],"explication":"\\(17 \\times 99\\) \\(= 17 \\times (100 - 1)\\) \\(= 17 \\times 100 - 17 \\times 1\\) \\(= 1\\,700 - 17\\) \\(= 1\\,683\\)."},{"q":"Comment factoriser \\(6x - 9\\) ?","bonne":"\\(3(2x - 3)\\)","pieges":[["\\(3(2x - 9)\\)","En développant, on trouve \\(6x - 27\\). Il faut diviser les deux termes par 3."],["\\(-3x\\)","\\(6x\\) et 9 ne sont pas des termes semblables."],["\\(6(x - 9)\\)","\\(6 \\times 9 = 54\\), pas 9."]],"explication":"\\(6x = 3 \\times 2x\\) et \\(9 = 3 \\times 3\\), donc \\(6x - 9 = 3(2x - 3)\\)."},{"q":"Comment réduire \\(3x + 5x\\) ?","bonne":"\\(8x\\)","pieges":[["\\(8x^2\\)","On additionne des \\(x\\), on ne les multiplie pas : \\((3 + 5)x\\)."],["\\(15x\\)","On additionne les coefficients 3 et 5, on ne les multiplie pas."],["On ne peut pas","\\(3x\\) et \\(5x\\) sont des termes semblables : on peut les regrouper."]],"explication":"\\(3x + 5x = (3 + 5)x = 8x\\)."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
+</section>
 
 </main>
 <footer>
@@ -62,5 +67,6 @@
 <script src="../../js/mathjax.js"></script>
 <script src="../../js/chapitre.js"></script>
 <script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

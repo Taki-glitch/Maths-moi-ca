@@ -1,0 +1,135 @@
+[
+  {
+    "q": "Combien vaut \\(\\sqrt{9 + 16}\\) ?",
+    "bonne": "5",
+    "pieges": [
+      [
+        "7",
+        "Tu as calculé \\(\\sqrt{9} + \\sqrt{16} = 3 + 4\\). La racine carrée d'une somme n'est pas la somme des racines carrées : on calcule d'abord \\(9 + 16\\)."
+      ],
+      [
+        "25",
+        "Tu as calculé \\(9 + 16\\) mais oublié de prendre la racine carrée."
+      ],
+      [
+        "12,5",
+        "Prendre la racine carrée, ce n'est pas diviser par 2 : on cherche le nombre positif dont le carré vaut 25."
+      ]
+    ],
+    "explication": "\\(9 + 16 = 25\\) et \\(\\sqrt{25} = 5\\) car \\(5 \\geqslant 0\\) et \\(5^2 = 25\\)."
+  },
+  {
+    "q": "Combien vaut \\(\\sqrt{0{,}09}\\) ?",
+    "bonne": "0,3",
+    "pieges": [
+      [
+        "0,03",
+        "Vérifie avec le carré : \\(0{,}03^2 = 0{,}0009\\), pas 0,09."
+      ],
+      [
+        "0,045",
+        "La racine carrée n'est pas la moitié du nombre."
+      ],
+      [
+        "3",
+        "\\(3^2 = 9\\), pas 0,09. Attention à la virgule."
+      ]
+    ],
+    "explication": "\\(0{,}3^2 = 0{,}3 \\times 0{,}3 = 0{,}09\\), donc \\(\\sqrt{0{,}09} = 0{,}3\\)."
+  },
+  {
+    "q": "Combien vaut \\(2^3\\) ?",
+    "bonne": "8",
+    "pieges": [
+      [
+        "6",
+        "Tu as calculé \\(2 \\times 3\\). L'exposant indique le nombre de facteurs : \\(2^3 = 2 \\times 2 \\times 2\\)."
+      ],
+      [
+        "9",
+        "Tu as calculé \\(3^2\\) : tu as inversé la base et l'exposant."
+      ],
+      [
+        "5",
+        "Tu as additionné 2 et 3. Une puissance est un produit de facteurs égaux."
+      ]
+    ],
+    "explication": "\\(2^3 = 2 \\times 2 \\times 2 = 8\\)."
+  },
+  {
+    "q": "Combien vaut \\(-3^2\\) ?",
+    "bonne": "\\(-9\\)",
+    "pieges": [
+      [
+        "9",
+        "Sans parenthèses, le carré ne porte que sur 3 : \\(-3^2 = -(3 \\times 3)\\). C'est \\((-3)^2\\) qui vaut 9."
+      ],
+      [
+        "\\(-6\\)",
+        "Tu as calculé \\(-3 \\times 2\\). Le carré, c'est multiplier le nombre par lui-même."
+      ],
+      [
+        "6",
+        "Un carré n'est pas un double : \\(3^2 = 3 \\times 3\\)."
+      ]
+    ],
+    "explication": "\\(-3^2 = -(3 \\times 3) = -9\\), alors que \\((-3)^2 = (-3) \\times (-3) = 9\\)."
+  },
+  {
+    "q": "Quelle est l'écriture décimale de \\(10^{-3}\\) ?",
+    "bonne": "0,001",
+    "pieges": [
+      [
+        "\\(-1\\,000\\)",
+        "Un exposant négatif ne rend pas le nombre négatif : \\(10^{-3} = \\dfrac{1}{10^3}\\)."
+      ],
+      [
+        "\\(-30\\)",
+        "Tu as multiplié 10 par \\(-3\\). Une puissance n'est pas un produit par l'exposant."
+      ],
+      [
+        "0,0001",
+        "Il y a un zéro de trop : \\(10^{-n}\\) a \\(n\\) chiffres après la virgule, ici 3."
+      ]
+    ],
+    "explication": "\\(10^{-3} = \\dfrac{1}{10^3} = \\dfrac{1}{1\\,000} = 0{,}001\\) : 3 chiffres après la virgule."
+  },
+  {
+    "q": "Quelle est la notation scientifique de \\(45\\,000\\) ?",
+    "bonne": "\\(4{,}5 \\times 10^4\\)",
+    "pieges": [
+      [
+        "\\(45 \\times 10^3\\)",
+        "C'est bien égal à 45 000, mais en notation scientifique le premier nombre doit être compris entre 1 et 10 (10 exclu)."
+      ],
+      [
+        "\\(4{,}5 \\times 10^3\\)",
+        "\\(4{,}5 \\times 10^3 = 4\\,500\\). Compte de combien de rangs la virgule se déplace : 4 rangs."
+      ],
+      [
+        "\\(0{,}45 \\times 10^5\\)",
+        "Le premier nombre doit être au moins égal à 1 : 0,45 ne convient pas."
+      ]
+    ],
+    "explication": "\\(45\\,000 = 4{,}5 \\times 10\\,000 = 4{,}5 \\times 10^4\\), avec \\(1 \\leqslant 4{,}5 < 10\\)."
+  },
+  {
+    "q": "Comment écrire \\(5^2 \\times 5^3\\) sous la forme d'une seule puissance ?",
+    "bonne": "\\(5^5\\)",
+    "pieges": [
+      [
+        "\\(5^6\\)",
+        "Tu as multiplié les exposants. On compte les facteurs : 2 facteurs 5, puis 3 facteurs 5, soit 5 facteurs."
+      ],
+      [
+        "\\(25^5\\)",
+        "La base ne change pas : on multiplie des 5 entre eux."
+      ],
+      [
+        "\\(10^5\\)",
+        "Tu as additionné les bases. La base reste 5."
+      ]
+    ],
+    "explication": "\\(5^2 \\times 5^3 = (5 \\times 5) \\times (5 \\times 5 \\times 5) = 5^5\\) : on additionne les exposants, \\(5^{2+3}\\)."
+  }
+]

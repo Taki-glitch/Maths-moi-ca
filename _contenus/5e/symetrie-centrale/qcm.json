@@ -1,0 +1,97 @@
+[
+  {
+    "q": "A′ est le symétrique de A par rapport au point O. Que peut-on dire de O ?",
+    "bonne": "O est le milieu du segment [AA′]",
+    "pieges": [
+      [
+        "O est sur la médiatrice de [AA′], mais pas forcément au milieu",
+        "Ça, c'est la symétrie axiale. En symétrie centrale, le centre est exactement le milieu."
+      ],
+      [
+        "O est à égale distance de A et A′, n'importe où",
+        "Il faut aussi que A, O et A′ soient alignés : O est le milieu."
+      ],
+      [
+        "O est le symétrique de A",
+        "Le symétrique de A est A′. O est le centre de la symétrie."
+      ]
+    ],
+    "explication": "Dire que A′ est le symétrique de A par rapport à O signifie que O est le milieu de [AA′]."
+  },
+  {
+    "q": "À quel mouvement correspond une symétrie centrale ?",
+    "bonne": "Un demi-tour (180°) autour du centre",
+    "pieges": [
+      [
+        "Un pliage le long d'une droite",
+        "Le pliage correspond à la symétrie axiale."
+      ],
+      [
+        "Un quart de tour (90°)",
+        "Un quart de tour ne ramène pas A sur la droite (AO). Il faut un demi-tour."
+      ],
+      [
+        "Un glissement",
+        "Un glissement correspond à une translation, pas à une symétrie."
+      ]
+    ],
+    "explication": "La symétrie de centre O fait tourner la figure d'un demi-tour (180°) autour de O."
+  },
+  {
+    "q": "Quel est le symétrique d'une droite (d) par rapport à un point O qui n'est pas sur (d) ?",
+    "bonne": "Une droite parallèle à (d)",
+    "pieges": [
+      [
+        "Une droite perpendiculaire à (d)",
+        "La symétrie centrale conserve la direction des droites : l'image est parallèle."
+      ],
+      [
+        "La droite (d) elle-même",
+        "C'est le cas seulement si O est sur (d)."
+      ],
+      [
+        "Un segment",
+        "Le symétrique d'une droite est une droite."
+      ]
+    ],
+    "explication": "Le symétrique d'une droite par une symétrie centrale est une droite parallèle."
+  },
+  {
+    "q": "Quel est le symétrique du centre O par rapport à lui-même ?",
+    "bonne": "O lui-même",
+    "pieges": [
+      [
+        "Il n'en a pas",
+        "Tout point a un symétrique. O est le milieu du segment [OO], réduit à un point."
+      ],
+      [
+        "Un point situé à 1 cm de O",
+        "La distance de O à O est nulle, donc son symétrique est O."
+      ],
+      [
+        "Le point A",
+        "A n'a pas de lien avec O dans cette question."
+      ]
+    ],
+    "explication": "Le centre O est son propre symétrique."
+  },
+  {
+    "q": "Une figure a un périmètre de 15 cm. Quel est le périmètre de sa symétrique par rapport à un point ?",
+    "bonne": "15 cm",
+    "pieges": [
+      [
+        "30 cm",
+        "La symétrie centrale ne double pas la figure."
+      ],
+      [
+        "7,5 cm",
+        "La symétrie centrale conserve les longueurs."
+      ],
+      [
+        "Cela dépend de la position du centre",
+        "Où que soit le centre, la figure obtenue a les mêmes dimensions."
+      ]
+    ],
+    "explication": "La symétrie centrale conserve les longueurs, les angles, les périmètres et les aires."
+  }
+]

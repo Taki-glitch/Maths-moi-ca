@@ -17,7 +17,7 @@
 <div id="site-menu" data-root="../../"></div>
 <main id="contenu">
 <section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je connais le vocabulaire du cercle : centre, rayon, diamètre, corde.</li><li>Je trace un cercle connaissant son centre et son rayon (ou son diamètre).</li><li>Je distingue cercle et disque.</li><li>Je calcule la longueur d’un cercle avec la formule du périmètre.</li></ul>
-  <p class="programme-ref">Programme : Programme de mathématiques du cycle 3 (arrêté du 17 avril 2025, BOEN n° 16), classe de 6e. Thèmes « Espace et géométrie » et « Grandeurs et mesures ».</p><p><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a></p></section>
+  <p class="programme-ref">Programme : Programme de mathématiques du cycle 3 (arrêté du 17 avril 2025, BOEN n° 16), classe de 6e. Thèmes « Espace et géométrie » et « Grandeurs et mesures ».</p><p class="liens-chapitre"><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a> <a class="button-link" href="#qcm">Faire le QCM</a></p></section>
 
 <section class="bloc seance" id="seance-1">
   <h2>Séance 1 – Le cours du chapitre <span class="date">12/11/2026</span></h2>
@@ -53,6 +53,11 @@
   <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois. Le coup de pouce se débloque après un premier essai.</p>
   <div class="auto" data-generateurs="6e/cercle"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
 </section>
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="6e-cercle"><script type="application/json" class="quiz-data">[{"q":"Un cercle a un diamètre de 10 cm. Quel est son rayon ?","bonne":"5 cm","pieges":[["20 cm","Le diamètre est le double du rayon, pas la moitié."],["10 cm","Le rayon est la moitié du diamètre."],["31,4 cm","C'est la longueur du cercle (\\(\\pi \\times d\\))."]],"explication":"\\(d = 2 \\times r\\), donc \\(r = 10 \\div 2 = 5\\) cm."},{"q":"Comment s'appelle un segment qui joint deux points du cercle ?","bonne":"Une corde","pieges":[["Un rayon","Un rayon joint le centre à un point du cercle."],["Un diamètre, toujours","Un diamètre est une corde particulière, qui passe par le centre."],["Un arc","Un arc est une portion du cercle, pas un segment."]],"explication":"Une corde joint deux points du cercle. Si elle passe par le centre, c'est un diamètre."},{"q":"M est sur le cercle de centre O et de rayon 4 cm. Combien mesure OM ?","bonne":"4 cm","pieges":[["8 cm","8 cm, c'est le diamètre. OM joint le centre à un point du cercle : c'est un rayon."],["2 cm","Tous les points du cercle sont à la distance du rayon du centre."],["On ne peut pas savoir","Tout point du cercle est à 4 cm du centre."]],"explication":"Si M est sur le cercle de centre O et de rayon \\(r\\), alors \\(OM = r = 4\\) cm."},{"q":"Quelle est la différence entre un cercle et un disque ?","bonne":"Le cercle est le bord, le disque est la surface à l'intérieur (bord compris)","pieges":[["Il n'y en a pas","Le cercle est une ligne, le disque une surface."],["Le disque est le bord, le cercle la surface","C'est l'inverse."],["Un disque est un cercle plus grand","La taille n'a rien à voir : à même centre et même rayon, le disque contient le cercle."]],"explication":"Cercle : points à la distance \\(r\\) de O. Disque : points à une distance inférieure ou égale à \\(r\\)."},{"q":"Quelle est la longueur d'un cercle de diamètre 10 cm ?","bonne":"Environ 31,4 cm","pieges":[["Environ 62,8 cm","Tu as fait \\(2 \\times \\pi \\times 10\\) avec le diamètre. C'est \\(\\pi \\times d\\) ou \\(2 \\times \\pi \\times r\\)."],["Environ 78,5 cm","C'est l'aire du disque (\\(\\pi \\times r \\times r\\)), pas la longueur du cercle."],["Environ 13,14 cm","On multiplie par \\(\\pi\\), on n'ajoute pas 3,14."]],"explication":"\\(P\\) \\(= \\pi \\times d\\) \\(= \\pi \\times 10\\) \\(\\approx 31{,}4\\) cm."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
+</section>
 
 </main>
 <footer>
@@ -63,5 +68,6 @@
 <script src="../../js/mathjax.js"></script>
 <script src="../../js/chapitre.js"></script>
 <script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

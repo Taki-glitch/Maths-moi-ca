@@ -17,7 +17,7 @@
 <div id="site-menu" data-root="../../"></div>
 <main id="contenu">
 <section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je sais construire un triangle connaissant ses trois côtés (au compas).</li><li>Je sais dire si trois longueurs permettent de construire un triangle.</li><li>Je sais calculer un angle d’un triangle avec la somme de 180°.</li><li>Je sais utiliser les propriétés des triangles rectangles, isocèles et équilatéraux.</li><li>Je sais construire les médiatrices d’un triangle et son cercle circonscrit.</li></ul>
-  <p class="programme-ref">Programme : Programme de mathématiques du cycle 3 (arrêté du 17 avril 2025, BOEN n° 16 du 17 avril 2025) — Sixième, Espace et géométrie : étude de configurations planes, « Triangles ».</p><p><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a></p></section>
+  <p class="programme-ref">Programme : Programme de mathématiques du cycle 3 (arrêté du 17 avril 2025, BOEN n° 16 du 17 avril 2025) — Sixième, Espace et géométrie : étude de configurations planes, « Triangles ».</p><p class="liens-chapitre"><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a> <a class="button-link" href="#qcm">Faire le QCM</a></p></section>
 
 <section class="bloc seance" id="seance-1">
   <h2>Séance 1 – Construire un triangle connaissant ses trois côtés ; constructibilité <span class="date">14/12/2026</span></h2>
@@ -240,6 +240,11 @@
   <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois. Le coup de pouce se débloque après un premier essai.</p>
   <div class="auto" data-generateurs="6e/triangle-constructible"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
 </section>
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="6e-triangles"><script type="application/json" class="quiz-data">[{"q":"Peut-on construire un triangle de côtés 5 cm, 6 cm et 7 cm ?","bonne":"Oui, car \\(7 \u003c 5 + 6\\)","pieges":[["Non, car \\(7 > 5\\)","On compare le plus grand côté à la somme des deux autres, pas à un seul côté."],["Non, car \\(5 + 6 + 7 = 18\\)","Le périmètre ne permet pas de conclure."],["Oui, on peut construire tous les triangles","Ce n'est pas toujours possible : essaie avec 2 cm, 3 cm et 8 cm."]],"explication":"Le plus grand côté mesure 7 cm et \\(5 + 6 = 11\\). Comme \\(7 \u003c 11\\), le triangle est constructible."},{"q":"Peut-on construire un triangle de côtés 2 cm, 3 cm et 8 cm ?","bonne":"Non, car \\(8 > 2 + 3\\)","pieges":[["Oui, il suffit d'écarter assez le compas","Les arcs de rayon 2 cm et 3 cm sont trop courts pour se couper au-dessus d'un segment de 8 cm."],["Oui, car \\(2 + 3 + 8 = 13\\)","Le périmètre ne permet pas de conclure."],["Oui, car \\(8 > 3\\)","C'est justement parce que le plus grand côté est trop grand que c'est impossible."]],"explication":"\\(2 + 3 = 5\\) et \\(8 > 5\\) : le plus grand côté est plus long que la somme des deux autres. Le triangle n'est pas constructible."},{"q":"Pour construire au compas le triangle EFG avec \\(EF = 6\\) cm, \\(EG = 5\\) cm et \\(FG = 4\\) cm, après avoir tracé [EF], quel arc trace-t-on depuis E ?","bonne":"Un arc de centre E et de rayon 5 cm","pieges":[["Un arc de centre E et de rayon 4 cm","4 cm est la distance de G à F, pas à E."],["Un arc de centre E et de rayon 6 cm","6 cm est la longueur EF, déjà tracée."],["Un cercle de centre G","On ne connaît pas encore la position de G : c'est ce qu'on cherche."]],"explication":"G est à 5 cm de E : arc de centre E et de rayon 5 cm. G est à 4 cm de F : arc de centre F et de rayon 4 cm."},{"q":"Dans le triangle ABC, quel est le côté opposé au sommet A ?","bonne":"[BC]","pieges":[["[AB]","[AB] part de A. Le côté opposé est celui qui ne contient pas A."],["[AC]","[AC] part de A. Le côté opposé est en face de A."],["\\(\\widehat{BAC}\\)","C'est l'angle en A, pas un côté."]],"explication":"Le côté opposé au sommet A est celui qui ne passe pas par A : [BC]."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
+</section>
 <p class="bloc a-venir-seance">Prochaine séance le 17/12/2026 : Somme des angles d’un triangle.</p>
 </main>
 <footer>
@@ -250,5 +255,6 @@
 <script src="../../js/mathjax.js"></script>
 <script src="../../js/chapitre.js"></script>
 <script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

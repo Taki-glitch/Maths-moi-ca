@@ -17,7 +17,7 @@
 <div id="site-menu" data-root="../../"></div>
 <main id="contenu">
 <section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je calcule des termes d’une suite définie de façon explicite ou par récurrence.</li><li>Je représente une suite par un nuage de points.</li><li>Je détermine le sens de variation d’une suite avec le signe de u(n+1) − u(n).</li></ul>
-  <p class="programme-ref">Programme : Programme de mathématiques intégré à l’enseignement scientifique de 1re générale (BOEN n° 14 du 2 avril 2026), thème « Phénomènes d’évolution » : suites numériques.</p><p><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a></p></section>
+  <p class="programme-ref">Programme : Programme de mathématiques intégré à l’enseignement scientifique de 1re générale (BOEN n° 14 du 2 avril 2026), thème « Phénomènes d’évolution » : suites numériques.</p><p class="liens-chapitre"><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a> <a class="button-link" href="#qcm">Faire le QCM</a></p></section>
 
 <section class="bloc seance" id="seance-1">
   <h2>Séance 1 – Le cours du chapitre <span class="date">13/10/2026</span></h2>
@@ -76,6 +76,11 @@
   <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois. Le coup de pouce se débloque après un premier essai.</p>
   <div class="auto" data-generateurs="1re/suite"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
 </section>
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="1ere-tc-generalites-suites"><script type="application/json" class="quiz-data">[{"q":"La suite \\((u_n)\\) est définie par \\(u_n = -3n + 5\\). Combien vaut \\(u_5\\) ?","bonne":"\\(-10\\)","pieges":[["\\(2\\)","C'est \\(u_1\\). Remplace \\(n\\) par 5."],["\\(-20\\)","\\(-3 \\times 5 = -15\\), puis \\(-15 + 5 = -10\\)."],["\\(10\\)","\\(-3 \\times 5\\) est négatif."]],"explication":"\\(u_5\\) \\(= -3 \\times 5 + 5\\) \\(= -15 + 5\\) \\(= -10\\)."},{"q":"La suite \\((v_n)\\) est définie par \\(v_0 = 2\\) et \\(v_{n+1} = 3v_n - 1\\). Combien vaut \\(v_2\\) ?","bonne":"14","pieges":[["5","C'est \\(v_1 = 3 \\times 2 - 1\\). Il faut appliquer la relation une seconde fois."],["17","\\(v_2\\) \\(= 3 \\times v_1 - 1\\) \\(= 3 \\times 5 - 1\\), pas \\(3 \\times 6 - 1\\)."],["5 et 14","On demande un seul terme, \\(v_2\\)."]],"explication":"\\(v_1 = 3 \\times 2 - 1 = 5\\), puis \\(v_2 = 3 \\times 5 - 1 = 14\\). Avec une récurrence, on calcule les termes un par un."},{"q":"Quelle est la différence entre \\((u_n)\\) et \\(u_n\\) ?","bonne":"\\((u_n)\\) est la suite (la liste), \\(u_n\\) est un nombre (le terme de rang \\(n\\))","pieges":[["Il n'y en a aucune","Le cours insiste : la suite est une liste, le terme est un seul nombre."],["\\((u_n)\\) est le premier terme","Le premier terme se note \\(u_0\\)."],["\\(u_n\\) est la suite, \\((u_n)\\) est le terme","C'est l'inverse."]],"explication":"La suite \\((u_n)\\) est une liste ordonnée de nombres ; \\(u_n\\) est le nombre qui occupe le rang \\(n\\)."},{"q":"Pour une suite définie par \\(u_{n+1} - u_n = -2\\) pour tout \\(n\\), que peut-on dire ?","bonne":"Elle est décroissante","pieges":[["Elle est croissante","La différence est négative : chaque terme est plus petit que le précédent."],["Elle est négative","Le signe de \\(u_{n+1} - u_n\\) donne le sens de variation, pas le signe des termes."],["Elle est constante","Elle serait constante si la différence était nulle."]],"explication":"\\(u_{n+1} - u_n \u003c 0\\) pour tout \\(n\\), donc \\(u_{n+1} \u003c u_n\\) : la suite est décroissante."},{"q":"Comment représente-t-on graphiquement une suite \\((u_n)\\) ?","bonne":"Par un nuage de points de coordonnées \\((n\\,;\\,u_n)\\)","pieges":[["Par une droite continue","Une suite modélise un phénomène discret : on ne relie pas les points."],["Par des points de coordonnées \\((u_n\\,;\\,n)\\)","Le rang \\(n\\) se place en abscisse et le terme \\(u_n\\) en ordonnée."],["Par un diagramme circulaire","Ce type de diagramme représente des proportions, pas une suite."]],"explication":"On place les points isolés \\((0\\,;\\,u_0)\\), \\((1\\,;\\,u_1)\\), \\((2\\,;\\,u_2)\\)… sans les relier."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
+</section>
 
 </main>
 <footer>
@@ -86,5 +91,6 @@
 <script src="../../js/mathjax.js"></script>
 <script src="../../js/chapitre.js"></script>
 <script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

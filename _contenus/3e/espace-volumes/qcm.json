@@ -1,0 +1,116 @@
+[
+  {
+    "q": "ABC est rectangle en A. Quelle égalité est vraie ?",
+    "bonne": "\\(BC^2 = AB^2 + AC^2\\)",
+    "pieges": [
+      [
+        "\\(AB^2 = BC^2 + AC^2\\)",
+        "L'hypoténuse est le côté opposé à l'angle droit. Ici l'angle droit est en A, donc l'hypoténuse est [BC]."
+      ],
+      [
+        "\\(BC = AB + AC\\)",
+        "Le théorème porte sur les carrés des longueurs, pas sur les longueurs elles-mêmes."
+      ],
+      [
+        "\\(BC^2 = AB^2 \\times AC^2\\)",
+        "On additionne les carrés des deux côtés de l'angle droit, on ne les multiplie pas."
+      ]
+    ],
+    "explication": "Le triangle est rectangle en A, donc son hypoténuse est [BC] et \\(BC^2 = AB^2 + AC^2\\)."
+  },
+  {
+    "q": "Les côtés de l'angle droit d'un triangle rectangle mesurent 6 cm et 8 cm. Combien mesure l'hypoténuse ?",
+    "bonne": "10 cm",
+    "pieges": [
+      [
+        "14 cm",
+        "Tu as additionné les longueurs. Il faut additionner leurs carrés : \\(36 + 64\\)."
+      ],
+      [
+        "100 cm",
+        "Tu as trouvé \\(BC^2 = 100\\). Il reste à prendre la racine carrée."
+      ],
+      [
+        "\\(\\sqrt{28}\\) cm",
+        "Tu as soustrait \\(64 - 36\\). On soustrait quand on cherche un côté de l'angle droit, pas l'hypoténuse."
+      ]
+    ],
+    "explication": "\\(6^2 + 8^2 = 36 + 64 = 100\\) et \\(\\sqrt{100} = 10\\), donc l'hypoténuse mesure 10 cm."
+  },
+  {
+    "q": "Un triangle a des côtés de 5 cm, 12 cm et 13 cm. Est-il rectangle ?",
+    "bonne": "Oui, car \\(13^2 = 5^2 + 12^2\\)",
+    "pieges": [
+      [
+        "Non, car \\(13 \\neq 5 + 12\\)",
+        "On ne compare pas les longueurs mais leurs carrés."
+      ],
+      [
+        "On ne peut pas savoir sans mesurer un angle",
+        "La réciproque du théorème de Pythagore permet de conclure par le calcul."
+      ],
+      [
+        "Oui, car \\(5 + 12 > 13\\)",
+        "Cette inégalité prouve seulement que le triangle existe. Elle ne dit rien de l'angle droit."
+      ]
+    ],
+    "explication": "Le plus grand côté mesure 13 cm. \\(13^2 = 169\\) et \\(5^2 + 12^2 = 25 + 144 = 169\\). D'après la réciproque du théorème de Pythagore, le triangle est rectangle."
+  },
+  {
+    "q": "Un triangle a des côtés de 4 cm, 6 cm et 7 cm. Est-il rectangle ?",
+    "bonne": "Non, car \\(7^2 \\neq 4^2 + 6^2\\)",
+    "pieges": [
+      [
+        "Oui, car 49 est proche de 52",
+        "L'égalité doit être exacte. Une différence, même petite, montre que le triangle n'est pas rectangle."
+      ],
+      [
+        "On ne peut pas conclure",
+        "Si l'égalité est fausse, la conséquence du théorème de Pythagore permet de conclure : le triangle n'est pas rectangle."
+      ],
+      [
+        "Oui, car \\(4^2 + 6^2 + 7^2 = 101\\)",
+        "On compare le carré du plus grand côté à la somme des carrés des deux autres."
+      ]
+    ],
+    "explication": "\\(7^2 = 49\\) et \\(4^2 + 6^2 = 16 + 36 = 52\\). Comme \\(49 \\neq 52\\), le triangle n'est pas rectangle."
+  },
+  {
+    "q": "On coupe un pavé droit par un plan parallèle à une face. Quelle est la section ?",
+    "bonne": "Un rectangle de mêmes dimensions que cette face",
+    "pieges": [
+      [
+        "Un triangle",
+        "Un plan parallèle à une face coupe les quatre arêtes perpendiculaires à cette face : la section a quatre côtés."
+      ],
+      [
+        "Un rectangle plus petit que cette face",
+        "C'est le cas pour une pyramide ou un cône. Dans un pavé, la section garde les dimensions de la face."
+      ],
+      [
+        "Un carré, toujours",
+        "La section est un carré seulement si la face est un carré."
+      ]
+    ],
+    "explication": "La section d'un pavé droit par un plan parallèle à une face est un rectangle de mêmes dimensions que cette face."
+  },
+  {
+    "q": "On coupe une sphère par un plan. Quelle est la section ?",
+    "bonne": "Un cercle (ou un seul point si le plan est tangent)",
+    "pieges": [
+      [
+        "Une sphère plus petite",
+        "Une section est une figure plane : on ne peut pas obtenir un solide."
+      ],
+      [
+        "Un rectangle",
+        "Une sphère n'a ni arête ni face plane : sa section ne peut pas avoir de côtés droits."
+      ],
+      [
+        "Toujours un grand cercle de même rayon que la sphère",
+        "Le rayon de la section est égal à celui de la sphère seulement si le plan passe par le centre."
+      ]
+    ],
+    "explication": "La section d'une sphère de centre O par un plan est un cercle de centre O′, où (OO′) est perpendiculaire au plan."
+  }
+]

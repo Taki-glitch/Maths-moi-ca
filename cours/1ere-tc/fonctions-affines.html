@@ -17,7 +17,7 @@
 <div id="site-menu" data-root="../../"></div>
 <main id="contenu">
 <section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je reconnais une fonction affine, linéaire ou constante.</li><li>Je détermine l’expression d’une fonction affine à partir de deux valeurs.</li><li>Je représente une fonction affine et je lis graphiquement son coefficient directeur et son ordonnée à l’origine.</li></ul>
-  <p class="programme-ref">Programme : Programme de mathématiques intégré à l’enseignement scientifique de 1re générale (BOEN n° 14 du 2 avril 2026), thème « Phénomènes d’évolution » : variation linéaire.</p><p><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a></p></section>
+  <p class="programme-ref">Programme : Programme de mathématiques intégré à l’enseignement scientifique de 1re générale (BOEN n° 14 du 2 avril 2026), thème « Phénomènes d’évolution » : variation linéaire.</p><p class="liens-chapitre"><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a> <a class="button-link" href="#qcm">Faire le QCM</a></p></section>
 
 <section class="bloc seance" id="seance-1">
   <h2>Séance 1 – Le cours du chapitre <span class="date">10/11/2026</span></h2>
@@ -60,6 +60,11 @@
   <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois. Le coup de pouce se débloque après un premier essai.</p>
   <div class="auto" data-generateurs="1re/affine"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
 </section>
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="1ere-tc-fonctions-affines"><script type="application/json" class="quiz-data">[{"q":"Laquelle de ces fonctions est linéaire ?","bonne":"\\(f(x) = 4x\\)","pieges":[["\\(g(x) = 4x + 1\\)","Elle est affine mais pas linéaire, car \\(b = 1 \\neq 0\\)."],["\\(h(x) = 4\\)","C'est une fonction constante (\\(a = 0\\))."],["\\(k(x) = x^2\\)","Ce n'est pas une fonction affine : \\(x\\) est au carré."]],"explication":"Une fonction linéaire s'écrit \\(f(x) = ax\\) (\\(b = 0\\)). Elle traduit une situation de proportionnalité."},{"q":"Pour la fonction \\(f(x) = -2x + 7\\), quel est le coefficient directeur ?","bonne":"\\(-2\\)","pieges":[["7","7 est l'ordonnée à l'origine \\(b\\)."],["2","Le signe fait partie du coefficient : \\(a = -2\\)."],["\\(x\\)","Le coefficient directeur est le nombre qui multiplie \\(x\\)."]],"explication":"\\(f(x) = ax + b\\) avec \\(a = -2\\) (coefficient directeur) et \\(b = 7\\) (ordonnée à l'origine)."},{"q":"\\(g\\) est affine avec \\(g(5) = 4\\) et \\(g(-2) = 25\\). Combien vaut le coefficient \\(a\\) ?","bonne":"\\(-3\\)","pieges":[["3","\\(\\dfrac{4 - 25}{5 - (-2)}\\) \\(= \\dfrac{-21}{7}\\) : le résultat est négatif."],["\\(-\\dfrac{1}{3}\\)","Tu as inversé le quotient. On divise l'écart des images par l'écart des antécédents."],["\\(-7\\)","\\(5 - (-2) = 7\\), pas 3."]],"explication":"\\(a\\) \\(= \\dfrac{g(5) - g(-2)}{5 - (-2)}\\) \\(= \\dfrac{4 - 25}{7}\\) \\(= \\dfrac{-21}{7}\\) \\(= -3\\)."},{"q":"La longueur d'un ressort vaut \\(L(m) = 12 + 0{,}5m\\) (en cm, \\(m\\) en g). Quelle phrase est juste ?","bonne":"La longueur est une fonction affine de la masse, mais elle n'est pas proportionnelle à la masse","pieges":[["La longueur est proportionnelle à la masse","À vide (\\(m = 0\\)), la longueur vaut 12 cm et non 0 : il n'y a pas proportionnalité."],["L'allongement n'est pas proportionnel à la masse","L'allongement \\(0{,}5m\\) est bien proportionnel à la masse : c'est une fonction linéaire."],["La longueur à vide est de 0,5 cm","0,5 est le coefficient (en cm par gramme). La longueur à vide est \\(L(0) = 12\\) cm."]],"explication":"\\(L(m) = 12 + 0{,}5m\\) est affine avec \\(b = 12 \\neq 0\\) : pas de proportionnalité. L'allongement \\(0{,}5m\\), lui, est proportionnel à la masse."},{"q":"Si \\(a > 0\\), comment est la droite qui représente \\(f(x) = ax + b\\) ?","bonne":"Elle « monte » : la fonction est croissante","pieges":[["Elle « descend »","C'est le cas quand \\(a \u003c 0\\)."],["Elle est horizontale","C'est le cas quand \\(a = 0\\) (fonction constante)."],["Elle passe forcément par l'origine","Elle passe par l'origine seulement si \\(b = 0\\)."]],"explication":"Le coefficient directeur \\(a\\) donne le sens : \\(a > 0\\), croissante ; \\(a \u003c 0\\), décroissante ; \\(a = 0\\), constante."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
+</section>
 
 </main>
 <footer>
@@ -70,5 +75,6 @@
 <script src="../../js/mathjax.js"></script>
 <script src="../../js/chapitre.js"></script>
 <script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

@@ -17,7 +17,7 @@
 <div id="site-menu" data-root="../../"></div>
 <main id="contenu">
 <section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je sais qu’un quotient ne change pas quand on multiplie (ou divise) son numérateur et son dénominateur par un même nombre non nul.</li><li>Je simplifie une fraction et je compare des fractions.</li><li>J’additionne et je soustrais des fractions dont les dénominateurs sont multiples l’un de l’autre.</li><li>Je calcule la fraction d’une quantité.</li></ul>
-  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026.</p><p><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a></p></section>
+  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026.</p><p class="liens-chapitre"><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a> <a class="button-link" href="#qcm">Faire le QCM</a></p></section>
 
 <section class="bloc seance" id="seance-1">
   <h2>Séance 1 – Le cours du chapitre <span class="date">28/09/2026</span></h2>
@@ -49,6 +49,11 @@
   <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois. Le coup de pouce se débloque après un premier essai.</p>
   <div class="auto" data-generateurs="5e/fractions"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
 </section>
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="5e-fractions-calculs"><script type="application/json" class="quiz-data">[{"q":"Quelle fraction est égale à \\(\\dfrac{3}{4}\\) ?","bonne":"\\(\\dfrac{15}{20}\\)","pieges":[["\\(\\dfrac{5}{6}\\)","Tu as ajouté 2 en haut et en bas. On doit multiplier (ou diviser) par un même nombre."],["\\(\\dfrac{4}{3}\\)","C'est l'inverse de \\(\\dfrac{3}{4}\\)."],["\\(\\dfrac{6}{12}\\)","Le numérateur est multiplié par 2 mais le dénominateur par 3."]],"explication":"\\(\\dfrac{3}{4}\\) \\(= \\dfrac{3 \\times 5}{4 \\times 5}\\) \\(= \\dfrac{15}{20}\\)."},{"q":"Combien vaut \\(\\dfrac{1}{4} + \\dfrac{5}{8}\\) ?","bonne":"\\(\\dfrac{7}{8}\\)","pieges":[["\\(\\dfrac{6}{12}\\)","On n'additionne jamais les dénominateurs. On écrit d'abord les deux fractions avec le dénominateur 8."],["\\(\\dfrac{6}{8}\\)","\\(\\dfrac{1}{4} = \\dfrac{2}{8}\\) : il faut aussi multiplier le numérateur par 2."],["\\(\\dfrac{5}{32}\\)","Tu as multiplié les fractions au lieu de les additionner."]],"explication":"\\(\\dfrac{1}{4} + \\dfrac{5}{8}\\) \\(= \\dfrac{2}{8} + \\dfrac{5}{8}\\) \\(= \\dfrac{7}{8}\\)."},{"q":"Quelle fraction est la plus grande : \\(\\dfrac{2}{3}\\) ou \\(\\dfrac{7}{12}\\) ?","bonne":"\\(\\dfrac{2}{3}\\)","pieges":[["\\(\\dfrac{7}{12}\\)","Ses nombres sont plus grands, mais il faut comparer au même dénominateur : \\(\\dfrac{2}{3} = \\dfrac{8}{12}\\)."],["Elles sont égales","\\(\\dfrac{2}{3} = \\dfrac{8}{12}\\), et \\(8 \\neq 7\\)."],["On ne peut pas les comparer","On peut, en les écrivant avec le même dénominateur."]],"explication":"\\(\\dfrac{2}{3} = \\dfrac{8}{12}\\) et \\(\\dfrac{8}{12} > \\dfrac{7}{12}\\), donc \\(\\dfrac{2}{3} > \\dfrac{7}{12}\\)."},{"q":"Combien valent les \\(\\dfrac{3}{4}\\) de 20 € ?","bonne":"15 €","pieges":[["5 €","C'est un quart de 20 €. Il en faut trois."],["26,67 €","Tu as divisé 20 par \\(\\dfrac{3}{4}\\). Prendre une fraction, c'est multiplier."],["23 €","On ne fait pas \\(20 + 3\\) : on calcule \\(20 \\times \\dfrac{3}{4}\\)."]],"explication":"\\(20 \\times \\dfrac{3}{4}\\) \\(= \\dfrac{60}{4}\\) \\(= 15\\) €."},{"q":"Quelle est la forme simplifiée de \\(\\dfrac{18}{24}\\) ?","bonne":"\\(\\dfrac{3}{4}\\)","pieges":[["\\(\\dfrac{9}{24}\\)","On ne divise que le numérateur. Il faut diviser les deux par le même nombre."],["\\(\\dfrac{6}{12}\\)","On divise 18 par 3 et 24 par 2. Il faut le même diviseur en haut et en bas."],["\\(\\dfrac{12}{18}\\)","Tu as retiré 6 en haut et en bas. On divise par 6."]],"explication":"\\(\\dfrac{18}{24}\\) \\(= \\dfrac{18 \\div 6}{24 \\div 6}\\) \\(= \\dfrac{3}{4}\\)."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
+</section>
 
 </main>
 <footer>
@@ -59,5 +64,6 @@
 <script src="../../js/mathjax.js"></script>
 <script src="../../js/chapitre.js"></script>
 <script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

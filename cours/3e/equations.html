@@ -17,7 +17,7 @@
 <div id="site-menu" data-root="../../"></div>
 <main id="contenu">
 <section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je sais traduire un problème par une mise en équation.</li><li>Je sais résoudre une équation produit nul.</li><li>Je sais reconnaître et utiliser l’identité remarquable  a² − b² = (a + b)(a − b).</li></ul>
-  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (2020), thème « Nombres et calculs » : utiliser le calcul littéral, résoudre des équations du premier degré et des équations produit nul.</p><p><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a></p></section>
+  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (2020), thème « Nombres et calculs » : utiliser le calcul littéral, résoudre des équations du premier degré et des équations produit nul.</p><p class="liens-chapitre"><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a> <a class="button-link" href="#qcm">Faire le QCM</a></p></section>
 <section class="bloc sommaire-seances" aria-label="Séances du chapitre"><h2>Séances</h2><ul><li><a href="#seance-1">Séance 1 – Résoudre un problème par la mise en équation</a></li><li><a href="#seance-2">Séance 2 – Résoudre une équation de la forme A × B = 0</a></li></ul></section>
 <section class="bloc seance" id="seance-2">
   <h2>Séance 2 – Résoudre une équation de la forme A × B = 0 <span class="date">11/12/2026</span></h2>
@@ -261,6 +261,11 @@
   <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois. Le coup de pouce se débloque après un premier essai.</p>
   <div class="auto" data-generateurs="3e/equation,3e/identite,3e/produit-nul"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
 </section>
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="3e-equations"><script type="application/json" class="quiz-data">[{"q":"Quelle est la solution de \\(3x + 5 = 20\\) ?","bonne":"5","pieges":[["\\(\\dfrac{25}{3}\\)","Tu as ajouté 5 au lieu de le soustraire. On soustrait 5 des deux côtés : \\(3x = 15\\)."],["12","Tu as fait \\(15 - 3\\). Pour isoler \\(x\\) dans \\(3x = 15\\), on divise par 3."],["45","Tu as multiplié par 3 au lieu de diviser."]],"explication":"\\(3x + 5 = 20\\), donc \\(3x = 15\\), donc \\(x = 5\\). Vérification : \\(3 \\times 5 + 5 = 20\\)."},{"q":"Quelle est la solution de \\(5x - 4 = 2x + 11\\) ?","bonne":"5","pieges":[["\\(\\dfrac{7}{3}\\)","Le \\(-4\\) passe de l'autre côté en devenant \\(+4\\) : \\(3x = 15\\), pas \\(3x = 7\\)."],["\\(\\dfrac{15}{7}\\)","En soustrayant \\(2x\\) des deux côtés, on obtient \\(3x\\), pas \\(7x\\)."],["15","On a bien \\(3x = 15\\), mais il reste à diviser par 3."]],"explication":"\\(5x - 2x = 11 + 4\\), soit \\(3x = 15\\), donc \\(x = 5\\)."},{"q":"Quelles sont les solutions de \\((x - 3)(x + 7) = 0\\) ?","bonne":"\\(3\\) et \\(-7\\)","pieges":[["\\(-3\\) et \\(7\\)","Attention aux signes : \\(x - 3 = 0\\) donne \\(x = 3\\)."],["\\(3\\) seulement","Un produit est nul si l'un au moins des facteurs est nul : il y a deux équations à résoudre."],["\\(-21\\)","Inutile de développer : on utilise la règle du produit nul."]],"explication":"Un produit est nul si l'un de ses facteurs est nul : \\(x - 3 = 0\\) ou \\(x + 7 = 0\\), donc \\(x = 3\\) ou \\(x = -7\\)."},{"q":"Quelles sont les solutions de \\(x(2x - 5) = 0\\) ?","bonne":"\\(0\\) et \\(\\dfrac{5}{2}\\)","pieges":[["\\(\\dfrac{5}{2}\\) seulement","Le premier facteur est \\(x\\) : \\(x = 0\\) est aussi une solution."],["\\(0\\) et \\(5\\)","\\(2x - 5 = 0\\) donne \\(2x = 5\\), donc \\(x = \\dfrac{5}{2}\\)."],["\\(0\\) et \\(-\\dfrac{5}{2}\\)","\\(2x - 5 = 0\\) donne \\(2x = +5\\)."]],"explication":"\\(x = 0\\) ou \\(2x - 5 = 0\\), donc \\(x = 0\\) ou \\(x = \\dfrac{5}{2}\\)."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
+</section>
 <p class="bloc a-venir-seance">Prochaine séance le 15/12/2026 : L’identité remarquable (a + b)(a − b) = a² − b².</p>
 </main>
 <footer>
@@ -271,5 +276,6 @@
 <script src="../../js/mathjax.js"></script>
 <script src="../../js/chapitre.js"></script>
 <script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

@@ -1,0 +1,97 @@
+[
+  {
+    "q": "A′ est le symétrique de A par rapport à la droite (d). Que représente (d) pour le segment [AA′] ?",
+    "bonne": "Sa médiatrice",
+    "pieges": [
+      [
+        "Une droite parallèle à [AA′]",
+        "L'axe est perpendiculaire à [AA′], pas parallèle."
+      ],
+      [
+        "Une droite qui passe par A",
+        "Si A n'est pas sur l'axe, l'axe ne passe pas par A : il passe par le milieu de [AA′]."
+      ],
+      [
+        "Sa droite support",
+        "La droite support contient A et A′. L'axe, lui, coupe [AA′] en son milieu."
+      ]
+    ],
+    "explication": "(d) est perpendiculaire à [AA′] et passe par son milieu : c'est la médiatrice de [AA′]."
+  },
+  {
+    "q": "Un triangle a une aire de 12 cm². Quelle est l'aire de son symétrique par rapport à une droite ?",
+    "bonne": "12 cm²",
+    "pieges": [
+      [
+        "24 cm²",
+        "La symétrie ne double pas la figure : elle la retourne comme un pliage."
+      ],
+      [
+        "6 cm²",
+        "La symétrie axiale conserve les longueurs, donc les aires."
+      ],
+      [
+        "On ne peut pas savoir",
+        "La symétrie axiale conserve les aires : c'est une propriété du cours."
+      ]
+    ],
+    "explication": "La symétrie axiale conserve les longueurs, les angles, les périmètres et les aires."
+  },
+  {
+    "q": "Comment construire le symétrique d'un cercle de rayon 3 cm par rapport à une droite ?",
+    "bonne": "On construit le symétrique du centre et on trace un cercle de même rayon, 3 cm",
+    "pieges": [
+      [
+        "On trace un cercle de même centre et de rayon 6 cm",
+        "Le symétrique d'un cercle a le même rayon, mais son centre est le symétrique du centre."
+      ],
+      [
+        "On construit le symétrique de trois points du cercle et on les relie",
+        "On obtiendrait un triangle. Pour un cercle, il suffit du centre et du rayon."
+      ],
+      [
+        "On ne peut pas, un cercle n'a pas de sommet",
+        "On construit le symétrique du centre, puis on garde le même rayon."
+      ]
+    ],
+    "explication": "Le symétrique d'un cercle est un cercle de même rayon, dont le centre est le symétrique du centre."
+  },
+  {
+    "q": "Combien d'axes de symétrie a un segment ?",
+    "bonne": "2",
+    "pieges": [
+      [
+        "1",
+        "Il y a la médiatrice, mais aussi la droite support du segment."
+      ],
+      [
+        "0",
+        "Un segment se superpose à lui-même par pliage le long de sa médiatrice."
+      ],
+      [
+        "Une infinité",
+        "C'est le cas du cercle. Le segment n'en a que deux."
+      ]
+    ],
+    "explication": "Un segment a 2 axes de symétrie : sa médiatrice et sa droite support."
+  },
+  {
+    "q": "Le point A est sur l'axe (d). Où est son symétrique ?",
+    "bonne": "En A lui-même",
+    "pieges": [
+      [
+        "De l'autre côté de l'axe, à 1 cm",
+        "A est à une distance 0 de l'axe, donc son symétrique aussi."
+      ],
+      [
+        "Il n'a pas de symétrique",
+        "Tout point a un symétrique. Un point de l'axe est son propre symétrique."
+      ],
+      [
+        "Sur une perpendiculaire à l'axe, loin de A",
+        "La distance à l'axe est nulle : le symétrique est confondu avec A."
+      ]
+    ],
+    "explication": "Un point de l'axe ne bouge pas lors du pliage : il est son propre symétrique."
+  }
+]
