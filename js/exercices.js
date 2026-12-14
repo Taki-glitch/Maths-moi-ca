@@ -1119,5 +1119,5 @@
   else init();
 
   // Pour les tests automatiques.
-  window.MMC_EXERCICES = { lireNombre, verifier, G, cartesPouce, couper };
+  window.MMC_EXERCICES = { lireNombre, verifier, G, cartesPouce, couper, creerQuestion, champsHTML, typeset };
 })();

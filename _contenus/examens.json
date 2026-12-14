@@ -1,0 +1,448 @@
+{
+ "brevet": {
+  "cle": "brevet",
+  "niveau": "3e",
+  "titre": "Préparer le brevet",
+  "sousTitre": "Mathématiques – 3ème",
+  "description": "L'épreuve de mathématiques du brevet dure 2 heures et compte pour 20 points. La partie 1 (6 points, 20 minutes, sans calculatrice) est une série de questions d'automatismes : on répond sans justifier. La partie 2 (14 points, 1 h 40, avec calculatrice) est formée d'exercices de raisonnement et de résolution de problèmes, où la rédaction compte.",
+  "source": "Sujets de référence du brevet 2027 publiés sur Éduscol",
+  "intro": "Un sujet blanc complet, dans les conditions du brevet. Les questions et les exercices changent à chaque fois.",
+  "partie1": {
+   "gens": [
+    "3e/fractions",
+    "3e/puissances",
+    "3e/identite",
+    "3e/equation",
+    "3e/racine",
+    "3e/notation-scientifique",
+    "3e/ratio",
+    "5e/priorites",
+    "5e/proportionnalite",
+    "1re/coefficient",
+    "6e/decimaux",
+    "3e/developper"
+   ],
+   "n": 9,
+   "minutes": 20,
+   "points": 6,
+   "calculatrice": false,
+   "niveau": "vert"
+  },
+  "partie2": {
+   "minutes": 100,
+   "points": 14,
+   "calculatrice": true,
+   "exercices": [
+    {
+     "id": "toboggan",
+     "theme": "geometrie",
+     "titre": "Le toboggan",
+     "points": 5,
+     "contexte": "<p>Le profil d'un toboggan est un triangle \\(ABC\\) rectangle en \\(B\\), avec \\(AB = 2{,}4\\) m (la hauteur) et \\(BC = 3{,}2\\) m (au sol). Une barre de renfort \\([DE]\\) est fixée parallèlement à \\([AB]\\), avec \\(D\\) sur \\([BC]\\), \\(E\\) sur \\([AC]\\) et \\(CD = 2\\) m.</p>",
+     "questions": [
+      {
+       "q": "Calculer la longueur \\(AC\\) de la glissière.",
+       "points": 2,
+       "corrige": "Le triangle \\(ABC\\) est rectangle en \\(B\\). D'après le théorème de Pythagore : \\(AC^2 = AB^2 + BC^2 = 2{,}4^2 + 3{,}2^2 = 5{,}76 + 10{,}24 = 16\\). Donc \\(AC = \\sqrt{16} = 4\\) m."
+      },
+      {
+       "q": "Calculer la longueur \\(DE\\) de la barre.",
+       "points": 2,
+       "corrige": "Les droites \\((DE)\\) et \\((AB)\\) sont parallèles, \\(D \\in [CB]\\) et \\(E \\in [CA]\\). D'après le théorème de Thalès : \\(\\dfrac{CD}{CB} = \\dfrac{DE}{BA}\\), soit \\(\\dfrac{2}{3{,}2} = \\dfrac{DE}{2{,}4}\\). Donc \\(DE = \\dfrac{2 \\times 2{,}4}{3{,}2} = 1{,}5\\) m."
+      },
+      {
+       "q": "Calculer la mesure de l'angle \\(\\widehat{ACB}\\), arrondie au degré.",
+       "points": 1,
+       "corrige": "Dans le triangle \\(ABC\\) rectangle en \\(B\\) : \\(\\tan \\widehat{ACB} = \\dfrac{AB}{BC} = \\dfrac{2{,}4}{3{,}2} = 0{,}75\\). À la calculatrice, \\(\\widehat{ACB} \\approx 37^\\circ\\)."
+      }
+     ]
+    },
+    {
+     "id": "piscine",
+     "theme": "fonctions",
+     "titre": "Deux tarifs à la piscine",
+     "points": 5,
+     "contexte": "<p>Une piscine propose deux tarifs. Tarif A : 4 € l'entrée. Tarif B : un abonnement annuel de 30 €, puis 2,50 € l'entrée. On note \\(x\\) le nombre d'entrées dans l'année.</p>",
+     "questions": [
+      {
+       "q": "Calculer le prix payé pour 10 entrées avec chacun des tarifs.",
+       "points": 1,
+       "corrige": "Tarif A : \\(10 \\times 4 = 40\\) €. Tarif B : \\(30 + 10 \\times 2{,}5 = 55\\) €."
+      },
+      {
+       "q": "On note \\(f(x)\\) le prix avec le tarif A et \\(g(x)\\) le prix avec le tarif B. Exprimer \\(f(x)\\) et \\(g(x)\\) en fonction de \\(x\\).",
+       "points": 1,
+       "corrige": "\\(f(x) = 4x\\) et \\(g(x) = 2{,}5x + 30\\)."
+      },
+      {
+       "q": "Résoudre l'équation \\(4x = 2{,}5x + 30\\). Que représente la solution ?",
+       "points": 2,
+       "corrige": "\\(4x - 2{,}5x = 30\\), donc \\(1{,}5x = 30\\), donc \\(x = 20\\). Pour 20 entrées, les deux tarifs coûtent le même prix (80 €)."
+      },
+      {
+       "q": "Lucas prévoit d'aller 25 fois à la piscine. Quel tarif doit-il choisir ?",
+       "points": 1,
+       "corrige": "\\(f(25) = 100\\) € et \\(g(25) = 2{,}5 \\times 25 + 30 = 92{,}50\\) €. Le tarif B est le plus avantageux."
+      }
+     ]
+    },
+    {
+     "id": "urne",
+     "theme": "probabilites",
+     "titre": "Le jeu de l'urne",
+     "points": 4,
+     "contexte": "<p>Une urne contient 5 boules rouges, 3 boules vertes et 2 boules bleues, indiscernables au toucher. On tire une boule au hasard.</p>",
+     "questions": [
+      {
+       "q": "Quelle est la probabilité de tirer une boule rouge ?",
+       "points": 1,
+       "corrige": "Il y a 10 boules dont 5 rouges : \\(P(R) = \\dfrac{5}{10} = \\dfrac{1}{2}\\)."
+      },
+      {
+       "q": "Quelle est la probabilité de ne pas tirer une boule verte ?",
+       "points": 1,
+       "corrige": "\\(P(V) = \\dfrac{3}{10}\\), donc la probabilité de ne pas tirer une verte est \\(1 - \\dfrac{3}{10} = \\dfrac{7}{10}\\)."
+      },
+      {
+       "q": "Combien de boules vertes faut-il ajouter pour que la probabilité de tirer une boule verte soit égale à \\(\\dfrac{1}{2}\\) ?",
+       "points": 2,
+       "corrige": "Avec \\(n\\) boules vertes ajoutées : \\(\\dfrac{3 + n}{10 + n} = \\dfrac{1}{2}\\), donc \\(2(3 + n) = 10 + n\\), \\(6 + 2n = 10 + n\\), \\(n = 4\\). On vérifie : \\(\\dfrac{7}{14} = \\dfrac{1}{2}\\)."
+      }
+     ]
+    },
+    {
+     "id": "course",
+     "theme": "statistiques",
+     "titre": "Le 100 mètres",
+     "points": 4,
+     "contexte": "<p>Voici les temps (en secondes) de sept élèves au 100 mètres : 13,2 ; 14,1 ; 12,8 ; 15,0 ; 13,6 ; 14,5 ; 13,0.</p>",
+     "questions": [
+      {
+       "q": "Calculer le temps moyen, arrondi au centième.",
+       "points": 2,
+       "corrige": "Somme : \\(13{,}2 + 14{,}1 + 12{,}8 + 15{,}0 + 13{,}6 + 14{,}5 + 13{,}0 = 96{,}2\\). Moyenne : \\(\\dfrac{96{,}2}{7} \\approx 13{,}74\\) s."
+      },
+      {
+       "q": "Déterminer la médiane de cette série.",
+       "points": 1,
+       "corrige": "Dans l'ordre croissant : 12,8 ; 13,0 ; 13,2 ; <strong>13,6</strong> ; 14,1 ; 14,5 ; 15,0. Il y a 7 valeurs : la médiane est la 4e, soit 13,6 s."
+      },
+      {
+       "q": "Calculer l'étendue de la série.",
+       "points": 1,
+       "corrige": "\\(15{,}0 - 12{,}8 = 2{,}2\\) s."
+      }
+     ]
+    },
+    {
+     "id": "lots",
+     "theme": "arithmetique",
+     "titre": "Des lots identiques",
+     "points": 4,
+     "contexte": "<p>Une association a reçu 252 cahiers et 180 stylos. Elle veut faire des lots identiques en utilisant tous les cahiers et tous les stylos.</p>",
+     "questions": [
+      {
+       "q": "Décomposer 252 et 180 en produits de facteurs premiers.",
+       "points": 2,
+       "corrige": "\\(252 = 2^2 \\times 3^2 \\times 7\\) et \\(180 = 2^2 \\times 3^2 \\times 5\\)."
+      },
+      {
+       "q": "Quel est le nombre maximal de lots ?",
+       "points": 1,
+       "corrige": "Le nombre de lots divise 252 et 180. Le plus grand diviseur commun est \\(2^2 \\times 3^2 = 36\\) : 36 lots au maximum."
+      },
+      {
+       "q": "Que contient alors chaque lot ?",
+       "points": 1,
+       "corrige": "\\(252 \\div 36 = 7\\) cahiers et \\(180 \\div 36 = 5\\) stylos par lot."
+      }
+     ]
+    },
+    {
+     "id": "programme",
+     "theme": "calcul",
+     "titre": "Un programme de calcul",
+     "points": 5,
+     "contexte": "<p>Programme : choisir un nombre ; lui ajouter 3 ; élever le résultat au carré ; soustraire le carré du nombre de départ.</p>",
+     "questions": [
+      {
+       "q": "Quel résultat obtient-on en choisissant 2 ?",
+       "points": 1,
+       "corrige": "\\(2 + 3 = 5\\) ; \\(5^2 = 25\\) ; \\(25 - 2^2 = 21\\)."
+      },
+      {
+       "q": "Quel résultat obtient-on en choisissant \\(-5\\) ?",
+       "points": 1,
+       "corrige": "\\(-5 + 3 = -2\\) ; \\((-2)^2 = 4\\) ; \\(4 - (-5)^2 = 4 - 25 = -21\\)."
+      },
+      {
+       "q": "On choisit un nombre \\(x\\). Montrer que le résultat est \\(6x + 9\\).",
+       "points": 2,
+       "corrige": "Le résultat est \\((x + 3)^2 - x^2 = x^2 + 6x + 9 - x^2 = 6x + 9\\)."
+      },
+      {
+       "q": "Quel nombre faut-il choisir pour obtenir 0 ?",
+       "points": 1,
+       "corrige": "\\(6x + 9 = 0\\) donne \\(6x = -9\\), soit \\(x = -1{,}5\\)."
+      }
+     ]
+    },
+    {
+     "id": "aquarium",
+     "theme": "grandeurs",
+     "titre": "L'aquarium",
+     "points": 5,
+     "contexte": "<p>Un aquarium a la forme d'un pavé droit de 60 cm de longueur, 30 cm de largeur et 40 cm de hauteur. Rappel : \\(1\\ \\text{L} = 1\\ \\text{dm}^3 = 1\\,000\\ \\text{cm}^3\\).</p>",
+     "questions": [
+      {
+       "q": "Calculer le volume de l'aquarium en \\(\\text{cm}^3\\), puis en litres.",
+       "points": 2,
+       "corrige": "\\(V = 60 \\times 30 \\times 40 = 72\\,000\\ \\text{cm}^3\\), soit 72 L."
+      },
+      {
+       "q": "On le remplit aux trois quarts. Quel volume d'eau contient-il ?",
+       "points": 1,
+       "corrige": "\\(\\dfrac{3}{4} \\times 72 = 54\\) L."
+      },
+      {
+       "q": "Un robinet débite 6 litres par minute. Combien de temps faut-il pour verser ces 54 litres ?",
+       "points": 1,
+       "corrige": "\\(54 \\div 6 = 9\\) minutes."
+      },
+      {
+       "q": "L'aquarium coûtait 120 €. Il est soldé à \\(-15\\,\\%\\). Quel est son nouveau prix ?",
+       "points": 1,
+       "corrige": "\\(120 \\times (1 - 0{,}15) = 120 \\times 0{,}85 = 102\\) €."
+      }
+     ]
+    },
+    {
+     "id": "echelle",
+     "theme": "trigonometrie",
+     "titre": "L'échelle contre le mur",
+     "points": 4,
+     "contexte": "<p>Une échelle de 5 m est posée contre un mur vertical. Elle forme avec le sol horizontal un angle de \\(70^\\circ\\).</p>",
+     "questions": [
+      {
+       "q": "À quelle hauteur le haut de l'échelle touche-t-il le mur ? Arrondir au centième.",
+       "points": 2,
+       "corrige": "Le mur, le sol et l'échelle forment un triangle rectangle ; l'échelle est l'hypoténuse. \\(\\sin 70^\\circ = \\dfrac{h}{5}\\), donc \\(h = 5 \\sin 70^\\circ \\approx 4{,}70\\) m."
+      },
+      {
+       "q": "À quelle distance du mur se trouve le pied de l'échelle ? Arrondir au centième.",
+       "points": 1,
+       "corrige": "\\(\\cos 70^\\circ = \\dfrac{d}{5}\\), donc \\(d = 5 \\cos 70^\\circ \\approx 1{,}71\\) m."
+      },
+      {
+       "q": "Pour être en sécurité, l'angle avec le sol doit être compris entre \\(65^\\circ\\) et \\(75^\\circ\\). Si on place le pied à 1,5 m du mur, est-ce sûr ?",
+       "points": 1,
+       "corrige": "\\(\\cos \\alpha = \\dfrac{1{,}5}{5} = 0{,}3\\), donc \\(\\alpha \\approx 72{,}5^\\circ\\). C'est entre \\(65^\\circ\\) et \\(75^\\circ\\) : l'échelle est sûre."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "epreuve-anticipee": {
+  "cle": "epreuve-anticipee",
+  "niveau": "1ere-tc",
+  "titre": "Préparer l'épreuve anticipée",
+  "sousTitre": "Mathématiques – 1ère (tronc commun)",
+  "description": "L'épreuve anticipée de mathématiques a lieu en juin de la classe de première. Elle dure 2 heures, sans calculatrice, et compte pour 20 points (coefficient 2). La partie 1 (6 points) est une liste de questions à réponses courtes sur les automatismes. La partie 2 (14 points) est formée de deux ou trois exercices indépendants. Deux points portent sur la qualité de la rédaction.",
+  "source": "Note de service du BO spécial n° 4 du 17 septembre 2026",
+  "intro": "Un sujet blanc complet, dans les conditions de l'épreuve, sans calculatrice. Les questions et les exercices changent à chaque fois.",
+  "partie1": {
+   "gens": [
+    "1re/proportion",
+    "1re/coefficient",
+    "1re/taux",
+    "1re/suite-arithmetique",
+    "1re/suite",
+    "1re/affine",
+    "3e/fractions",
+    "3e/puissances",
+    "3e/equation",
+    "3e/developper",
+    "5e/priorites",
+    "3e/identite"
+   ],
+   "n": 12,
+   "minutes": 25,
+   "points": 6,
+   "calculatrice": false,
+   "niveau": "vert"
+  },
+  "partie2": {
+   "minutes": 95,
+   "points": 14,
+   "calculatrice": false,
+   "exercices": [
+    {
+     "id": "population",
+     "theme": "information-chiffree",
+     "titre": "Évolution d'une population",
+     "points": 7,
+     "contexte": "<p>En 2024, une ville compte 40 000 habitants. Sa population augmente de 5 % en 2025, puis diminue de 4 % en 2026.</p>",
+     "questions": [
+      {
+       "q": "Calculer la population en 2025.",
+       "points": 1,
+       "corrige": "\\(40\\,000 \\times 1{,}05 = 42\\,000\\) habitants."
+      },
+      {
+       "q": "Calculer la population en 2026.",
+       "points": 1,
+       "corrige": "\\(42\\,000 \\times 0{,}96 = 40\\,320\\) habitants."
+      },
+      {
+       "q": "Déterminer le taux d'évolution global entre 2024 et 2026.",
+       "points": 2,
+       "corrige": "Coefficient global : \\(1{,}05 \\times 0{,}96 = 1{,}008\\). Taux global : \\(1{,}008 - 1 = 0{,}008\\), soit \\(+0{,}8\\,\\%\\). (Ce n'est pas \\(5 - 4 = 1\\,\\%\\) : les évolutions se multiplient.)"
+      },
+      {
+       "q": "Une autre ville a vu sa population augmenter de 25 %. Quel taux d'évolution ramènerait sa population à la valeur de départ ?",
+       "points": 2,
+       "corrige": "Coefficient réciproque : \\(\\dfrac{1}{1{,}25} = 0{,}8\\). Taux : \\(0{,}8 - 1 = -0{,}2\\), soit une baisse de \\(20\\,\\%\\)."
+      },
+      {
+       "q": "En 2026, 30 % des habitants ont moins de 20 ans, et 40 % d'entre eux sont lycéens. Quelle proportion des habitants est lycéenne ?",
+       "points": 1,
+       "corrige": "Proportion de proportion : \\(0{,}30 \\times 0{,}40 = 0{,}12\\), soit \\(12\\,\\%\\) des habitants."
+      }
+     ]
+    },
+    {
+     "id": "abonnes",
+     "theme": "suites",
+     "titre": "Deux façons de gagner des abonnés",
+     "points": 7,
+     "contexte": "<p>Une chaîne a 500 abonnés. Modèle 1 : elle gagne 80 abonnés par mois ; on note \\(u_n\\) le nombre d'abonnés après \\(n\\) mois (\\(u_0 = 500\\)). Modèle 2 : le nombre d'abonnés augmente de 10 % par mois ; on note \\(v_n\\) (\\(v_0 = 500\\)).</p>",
+     "questions": [
+      {
+       "q": "Calculer \\(u_1\\) et \\(u_2\\).",
+       "points": 1,
+       "corrige": "\\(u_1 = 500 + 80 = 580\\) et \\(u_2 = 580 + 80 = 660\\)."
+      },
+      {
+       "q": "Quelle est la nature de la suite \\((u_n)\\) ? Exprimer \\(u_n\\) en fonction de \\(n\\).",
+       "points": 1,
+       "corrige": "On ajoute 80 chaque mois : \\((u_n)\\) est arithmétique de raison 80. Donc \\(u_n = 500 + 80n\\)."
+      },
+      {
+       "q": "Calculer \\(u_{12}\\) et interpréter.",
+       "points": 1,
+       "corrige": "\\(u_{12} = 500 + 80 \\times 12 = 1\\,460\\) : avec le modèle 1, la chaîne a 1 460 abonnés au bout d'un an."
+      },
+      {
+       "q": "Calculer \\(v_1\\) et \\(v_2\\).",
+       "points": 1,
+       "corrige": "\\(v_1 = 500 \\times 1{,}1 = 550\\) et \\(v_2 = 550 \\times 1{,}1 = 605\\)."
+      },
+      {
+       "q": "Quelle est la nature de la suite \\((v_n)\\) ? Exprimer \\(v_n\\) en fonction de \\(n\\).",
+       "points": 1,
+       "corrige": "On multiplie par 1,1 chaque mois : \\((v_n)\\) est géométrique de raison 1,1. Donc \\(v_n = 500 \\times 1{,}1^n\\)."
+      },
+      {
+       "q": "Comparer \\(u_3\\) et \\(v_3\\). Quel modèle donne le plus d'abonnés après 3 mois ?",
+       "points": 2,
+       "corrige": "\\(u_3 = 500 + 240 = 740\\) et \\(v_3 = 605 \\times 1{,}1 = 665{,}5\\). Après 3 mois, le modèle 1 donne plus d'abonnés (mais le modèle 2, géométrique de raison supérieure à 1, finira par le dépasser)."
+      }
+     ]
+    },
+    {
+     "id": "balle",
+     "theme": "fonctions",
+     "titre": "Le lancer de balle",
+     "points": 7,
+     "contexte": "<p>On lance une balle depuis le sol. Sa hauteur, en mètres, au bout de \\(t\\) secondes est \\(h(t) = -5t^2 + 20t\\), pour \\(t\\) entre 0 et 4.</p>",
+     "questions": [
+      {
+       "q": "Calculer \\(h(1)\\).",
+       "points": 1,
+       "corrige": "\\(h(1) = -5 + 20 = 15\\) m."
+      },
+      {
+       "q": "Montrer que \\(h(t) = 5t(4 - t)\\).",
+       "points": 1,
+       "corrige": "\\(5t(4 - t) = 20t - 5t^2 = -5t^2 + 20t = h(t)\\)."
+      },
+      {
+       "q": "Au bout de combien de temps la balle retombe-t-elle au sol ?",
+       "points": 1,
+       "corrige": "\\(h(t) = 0\\) équivaut à \\(5t = 0\\) ou \\(4 - t = 0\\), soit \\(t = 0\\) (départ) ou \\(t = 4\\). La balle retombe au bout de 4 s."
+      },
+      {
+       "q": "Quelle est la hauteur maximale atteinte ? Justifier.",
+       "points": 2,
+       "corrige": "La courbe est une parabole tournée vers le bas (\\(a = -5 < 0\\)). Son sommet est au milieu des racines 0 et 4, donc en \\(t = 2\\). Hauteur maximale : \\(h(2) = -20 + 40 = 20\\) m."
+      },
+      {
+       "q": "À quels instants la balle est-elle à 15 m de haut ?",
+       "points": 2,
+       "corrige": "\\(-5t^2 + 20t = 15\\) équivaut à \\(t^2 - 4t + 3 = 0\\), soit \\((t - 1)(t - 3) = 0\\) (on vérifie en développant). Donc \\(t = 1\\) s ou \\(t = 3\\) s."
+      }
+     ]
+    },
+    {
+     "id": "pieces",
+     "theme": "probabilites",
+     "titre": "Contrôle qualité",
+     "points": 7,
+     "contexte": "<p>Une machine fabrique des pièces ; 5 % d'entre elles sont défectueuses. On prélève deux pièces au hasard ; les deux prélèvements sont indépendants. On note \\(D\\) l'événement « la pièce est défectueuse ».</p>",
+     "questions": [
+      {
+       "q": "Quelle est la probabilité qu'une pièce prélevée ne soit pas défectueuse ?",
+       "points": 1,
+       "corrige": "\\(P(\\overline{D}) = 1 - 0{,}05 = 0{,}95\\)."
+      },
+      {
+       "q": "Représenter la situation par un arbre, puis calculer la probabilité que les deux pièces soient défectueuses.",
+       "points": 2,
+       "corrige": "Arbre à deux niveaux, avec \\(0{,}05\\) sur les branches \\(D\\) et \\(0{,}95\\) sur les branches \\(\\overline{D}\\). Par indépendance : \\(P = 0{,}05 \\times 0{,}05 = 0{,}0025\\)."
+      },
+      {
+       "q": "Calculer la probabilité qu'aucune pièce ne soit défectueuse.",
+       "points": 2,
+       "corrige": "\\(0{,}95 \\times 0{,}95 = 0{,}9025\\)."
+      },
+      {
+       "q": "En déduire la probabilité qu'au moins une des deux pièces soit défectueuse.",
+       "points": 2,
+       "corrige": "C'est l'événement contraire de « aucune défectueuse » : \\(1 - 0{,}9025 = 0{,}0975\\)."
+      }
+     ]
+    },
+    {
+     "id": "taxi",
+     "theme": "fonctions-affines",
+     "titre": "Deux compagnies de taxi",
+     "points": 7,
+     "contexte": "<p>La compagnie A facture \\(f(x) = 1{,}5x + 4\\) euros pour \\(x\\) kilomètres, la compagnie B facture \\(g(x) = 2x + 1\\) euros.</p>",
+     "questions": [
+      {
+       "q": "Calculer le prix d'une course de 10 km avec la compagnie A.",
+       "points": 1,
+       "corrige": "\\(f(10) = 15 + 4 = 19\\) €."
+      },
+      {
+       "q": "Quel est le coefficient directeur de \\(f\\) ? Que représente-t-il ? Et l'ordonnée à l'origine ?",
+       "points": 2,
+       "corrige": "Le coefficient directeur est 1,5 : chaque kilomètre coûte 1,50 €. L'ordonnée à l'origine, 4, est la prise en charge (prix fixe au départ)."
+      },
+      {
+       "q": "Pour quelle distance les deux compagnies demandent-elles le même prix ?",
+       "points": 2,
+       "corrige": "\\(1{,}5x + 4 = 2x + 1\\) donne \\(3 = 0{,}5x\\), soit \\(x = 6\\) km (prix : 13 €)."
+      },
+      {
+       "q": "Pour quelles distances la compagnie B est-elle moins chère ?",
+       "points": 2,
+       "corrige": "\\(2x + 1 < 1{,}5x + 4\\) équivaut à \\(0{,}5x < 3\\), soit \\(x < 6\\). La compagnie B est moins chère pour moins de 6 km."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

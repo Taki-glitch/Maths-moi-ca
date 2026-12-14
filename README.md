@@ -91,6 +91,10 @@ Chaque chapitre peut avoir un fichier `qcm.json` dans son dossier (`_contenus/<n
 
 `js/figures.js` contient des figures de géométrie dont on déplace les points à la souris, au doigt ou au clavier (flèches) : triangle-angles, angle-mesure, cercle, symetrie-axiale, symetrie-centrale, translation, mediatrices, hauteurs, pythagore, thales, trigonometrie. `_contenus/figures.json` dit quelles figures afficher dans quel chapitre (`"5e/symetrie-axiale": ["symetrie-axiale"]`) : section « Manipuler la figure » dans les chapitres de l'année (dès la première séance en ligne), bloc injecté entre `<!-- figures:debut -->` et `<!-- figures:fin -->` dans les anciennes fiches.
 
+## Préparer le brevet et l'épreuve anticipée
+
+`_contenus/examens.json` décrit les deux examens (brevet pour la 3e, épreuve anticipée pour la 1re tronc commun) : format de l'épreuve, générateurs de la partie 1 (automatismes), exercices de la partie 2 (`contexte`, `questions` avec `points` et `corrige`, `theme`). `scripts/build.mjs` génère `preparation/brevet.html` et `preparation/epreuve-anticipee.html` : l'épreuve en bref, une série d'automatismes, les exercices par thème avec corrigé, et un sujet blanc chronométré (`js/examen.js`) : partie 1 corrigée automatiquement, partie 2 sur copie puis auto-évaluée question par question, note sur 20 gardée dans le navigateur. Pour ajouter un exercice, il suffit de l'ajouter à la liste : le sujet blanc choisit des exercices de thèmes différents dont le total fait 14 points.
+
 ## Mon bilan
 
 `bilan.html` (générée par `scripts/build.mjs`, script `js/bilan.js`) montre à l'élève ses résultats chapitre par chapitre : meilleur et dernier score au QCM, exercices en ligne et questions flash réussis parmi les 10 derniers. Chaque chapitre est classé « Maîtrisé » (80 % et plus), « En bonne voie » (50 % et plus) ou « À retravailler », et la page propose les trois chapitres à revoir en priorité. Les résultats restent dans le navigateur (`mmc-qcm-<id>` et `mmc-exos` dans localStorage) ; l'élève peut copier un résumé pour te l'envoyer, l'imprimer ou tout effacer.

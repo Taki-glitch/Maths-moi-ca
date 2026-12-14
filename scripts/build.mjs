@@ -146,7 +146,14 @@ function genererNiveau(n) {
   <p>Des séries de 10 questions corrigées automatiquement, tirées des chapitres déjà vus.</p>
   <p><a class="button-link" href="../automatismes/${n.slug}.html">Faire une série</a></p></section>`
     : "";
+  const ex = Object.entries(EXAMENS).find(([, e]) => e.niveau === n.slug);
+  const examen = ex
+    ? `<section class="bloc flash-lien"><h2>${esc(ex[1].titre)}</h2>
+  <p>Automatismes, exercices de type examen avec corrigé, et sujet blanc chronométré.</p>
+  <p><a class="button-link" href="../preparation/${ex[0]}.html">Se préparer</a></p></section>`
+    : "";
   const contenu = `${flash}
+${examen}
 <section class="bloc sommaire">
   <h2>${n.groupe === "mes-classes" ? `Chapitres ${anneeScolaire}` : "Chapitres"}</h2>
   <ol class="progression">
@@ -189,6 +196,7 @@ function genererAccueil(publies) {
     <a class="carte-niveau-lien" href="niveaux/${n.slug}.html"><span class="carte-niveau-nom">${esc(n.label)}</span><span class="carte-niveau-sous">Tous les chapitres</span></a>
     ${enCours ? `<a class="carte-niveau-extra" href="cours/${n.slug}/${enCours.page}">En ce moment : ${esc(enCours.titre)}</a>` : ""}
     ${n.aFlash ? `<a class="carte-niveau-extra" href="automatismes/${n.slug}.html">${n.slug === "1ere-tc" ? "Automatismes" : "Questions flash"}</a>` : ""}
+    ${Object.entries(EXAMENS).filter(([, e]) => e.niveau === n.slug).map(([f, e]) => `<a class="carte-niveau-extra" href="preparation/${f}.html">${esc(e.titre)}</a>`).join("")}
   </li>`;
   }).join("\n  ")}
 </ul>
@@ -463,6 +471,53 @@ function injecterQcmFiches() {
   }
 }
 
+// ---------- Préparation aux examens ----------
+// _contenus/examens.json : brevet (3e) et épreuve anticipée (1re tronc commun).
+// Une page par examen : l'épreuve en bref, série d'automatismes, exercices par thème
+// avec corrigé, et sujet blanc chronométré (js/examen.js).
+const CHEMIN_EXAMENS = join(CONTENUS, "examens.json");
+const EXAMENS = existsSync(CHEMIN_EXAMENS) ? lireJson(CHEMIN_EXAMENS) : {};
+function genererExamens() {
+  for (const [nomFichier, ex] of Object.entries(EXAMENS)) {
+    const exos = ex.partie2.exercices.map((e) => `<article class="examen-exo">
+    <h3>${esc(e.titre)} <span class="muted">(${e.points} points)</span></h3>
+    ${couperFormules(e.contexte)}
+    <ol class="examen-questions">
+      ${e.questions.map((q) => `<li>${couperFormules(q.q)}<details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction">${couperFormules(q.corrige)}</div></details></li>`).join("\n      ")}
+    </ol>
+  </article>`).join("\n  ");
+    const contenu = `
+<section class="bloc">
+  <h2>L'épreuve en bref</h2>
+  <p>${esc(ex.description)}</p>
+  <p class="programme-ref">Source : ${esc(ex.source)}.</p>
+  <p class="liens-chapitre"><a class="button-link" href="#automatismes">Automatismes</a> <a class="button-link" href="#exercices-themes">Exercices par thème</a> <a class="button-link" href="#sujet-blanc">Sujet blanc</a></p>
+</section>
+<section class="bloc" id="automatismes">
+  <h2>S'entraîner aux automatismes (partie 1)</h2>
+  <div class="serie-flash" data-generateurs="${esc(ex.partie1.gens.join(","))}" data-nombre="${ex.partie1.n}"></div>
+</section>
+<section class="bloc" id="exercices-themes">
+  <h2>Exercices de type examen (partie 2)</h2>
+  <p class="consigne">Cherche chaque exercice sur une feuille${ex.partie2.calculatrice ? ", avec ta calculatrice" : ", sans calculatrice"}, en justifiant. Ouvre le corrigé seulement après.</p>
+  ${exos}
+</section>
+<section class="bloc" id="sujet-blanc">
+  <h2>Sujet blanc chronométré</h2>
+  <div id="examen" aria-live="polite"><p>Le sujet blanc a besoin de JavaScript.</p></div>
+  <script type="application/json" id="examen-data">${JSON.stringify({
+    cle: ex.cle, intro: ex.intro, partie1: ex.partie1,
+    partie2: { ...ex.partie2, exercices: ex.partie2.exercices.map((e) => ({ ...e, contexte: couperFormules(e.contexte), questions: e.questions.map((q) => ({ ...q, q: couperFormules(q.q), corrige: couperFormules(q.corrige) })) })) },
+  }).replace(/</g, "\\u003c")}</script>
+</section>`;
+    ecrire(join(ROOT, "preparation", `${nomFichier}.html`), page({
+      titre: ex.titre, sousTitre: ex.sousTitre, racine: "../", contenu, niveau: ex.niveau,
+      scripts: ["js/mathjax.js", "js/exercices.js", "js/examen.js"],
+      description: `${ex.titre} : automatismes, exercices corrigés et sujet blanc`,
+    }));
+  }
+}
+
 // ---------- Mon bilan ----------
 // Page qui lit les résultats gardés dans le navigateur de l'élève (QCM, exercices,
 // questions flash) et les présente chapitre par chapitre. Rien n'est envoyé ailleurs.
@@ -580,6 +635,7 @@ genererAccueil(publies);
 injecterQcmFiches();
 injecterFiguresFiches();
 genererBilan();
+genererExamens();
 ajouterTeteAppliAuxFiches();
 genererServiceWorker();
 console.log("Terminé.");

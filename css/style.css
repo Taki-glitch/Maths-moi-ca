@@ -1346,3 +1346,22 @@ button, input, select, textarea { font-family: inherit; }
 .fig-infos p { margin: .3rem 0; }
 @media (pointer: coarse) { .fig-poignee { r: 14px; } }
 @media print { .fig-boutons { display: none; } .fig-poignee { display: none; } }
+
+/* ===== Préparation aux examens (js/examen.js) ===== */
+.examen-parties li + li { margin-top: .4rem; }
+.examen-exo { border: 1px solid #dde1e8; border-radius: 12px; padding: .8rem 1rem; margin: 0 0 1rem; overflow-x: auto; }
+.examen-exo h3 { margin-top: 0; }
+.examen-questions > li + li { margin-top: .7rem; }
+.examen-questions details { margin-top: .3rem; }
+.examen-barre { position: sticky; top: 0; z-index: 5; display: flex; justify-content: space-between; align-items: center; gap: 1rem; background: var(--niv); color: #fff; padding: .6rem 1rem; border-radius: 10px; margin-bottom: .8rem; }
+.examen-temps { white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 700; background: rgba(255, 255, 255, .18); padding: .15rem .6rem; border-radius: 999px; }
+.examen-temps.bientot { background: #fff4d6; color: #8a3a10; }
+.examen-p1 ol { padding-left: 1.4rem; }
+.examen-q { margin-bottom: 1rem; padding: .4rem .6rem; border-radius: 10px; }
+.examen-q.is-good { background: #eef7f1; }
+.examen-q.is-bad { background: #fdeeee; }
+.examen-auto { display: block; margin-top: .4rem; font-weight: 700; }
+.examen-note { font-size: 1.1rem; background: var(--niv-clair); padding: .6rem .9rem; border-radius: 10px; }
+.examen-histo { margin: .3rem 0; }
+@media print { #sujet-blanc, #automatismes { display: none !important; } .examen-exo details { display: block; } }
+.examen-en-cours #exercices-themes, .examen-en-cours #automatismes { display: none; }
