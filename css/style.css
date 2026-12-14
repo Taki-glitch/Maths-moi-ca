@@ -1447,3 +1447,33 @@ button, input, select, textarea { font-family: inherit; }
 .evaluation-choix button[aria-pressed="true"] { background: var(--niv); color: #fff; }
 .evaluation-resume { font-weight: 700; }
 .evaluation-plan ol li { margin-bottom: 6px; }
+
+/* Feuilles d'exercices pour le professeur (prof/feuilles.html) */
+.feuilles-ligne { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-bottom: 10px; }
+.feuilles-ligne label, .feuilles-titre { display: flex; flex-direction: column; gap: 4px; font-weight: 700; }
+.feuilles-ligne select, .feuilles-titre input, .feuilles-gen select { padding: 6px 8px; border: 2px solid #c9ced8; border-radius: 8px; font-size: 1rem; background: #fff; }
+.feuilles-titre { max-width: 420px; margin-bottom: 12px; }
+.feuilles-chapitre { border: 1px solid #e6e8ee; border-radius: 10px; margin: 0 0 10px; padding: 8px 12px; }
+.feuilles-chapitre legend { font-weight: 700; padding: 0 4px; }
+.feuilles-gen { display: inline-flex; align-items: center; gap: 8px; margin: 4px 18px 4px 0; }
+.feuille-page { background: #fff; border-radius: 12px; padding: 18px 22px; margin: 0 0 18px; box-shadow: 0 1px 3px rgba(20, 30, 50, .08); }
+.feuille-tete { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; border-bottom: 2px solid #222; padding-bottom: 8px; margin-bottom: 10px; }
+.feuille-liste > li { margin-bottom: 10px; break-inside: avoid; }
+.feuille-liste p { margin: 0 0 4px; overflow-wrap: anywhere; }
+.feuille-reponse { min-height: 4.5em; border-bottom: 1px dotted #999; }
+.feuille-parcours { font-size: .8rem; font-weight: 700; padding: 1px 6px; border-radius: 6px; color: #fff; }
+.feuille-vert { background: #2f7d4f; } .feuille-bleu { background: #2457a6; } .feuille-rouge { background: #b3261e; }
+.feuille-sol { color: #1d3b2a; }
+.feuille-rep { font-size: .95rem; }
+.feuille-page mjx-container { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+@media print {
+  .feuilles-reglages { display: none !important; }
+  .feuille-page { box-shadow: none; padding: 0; margin: 0; border-radius: 0; break-after: page; font-size: 11pt; }
+  .feuille-page:last-child { break-after: auto; }
+  .feuille-parcours { color: #000; background: none; border: 1px solid #000; }
+}
+
+/* Espace parents */
+.parents-classe h3 a { color: var(--niv); }
+.parents-eval { background: #fff4f2; border-left: 5px solid #c0392b; border-radius: 8px; padding: 8px 12px; }
+footer a { color: inherit; }

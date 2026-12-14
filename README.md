@@ -161,3 +161,16 @@ Une tâche programmée (Claude, connecteur Google Drive, du lundi au vendredi à
 ## Prépare ton évaluation
 
 Avec `"evaluation": "AAAA-MM-JJ"` dans `chapitre.json`, `build.mjs` crée `cours/<niveau>/<chapitre>-evaluation.html` jusqu'au jour J. On y trouve : le compte à rebours, « Je fais le point » sur les capacités (`js/evaluation.js`, gardé dans le navigateur), un plan de révision daté (J−7 à la veille ; les étapes déjà passées sont à faire le jour même) et les séances vues. Un bandeau s'affiche en haut du chapitre, et l'accueil liste les évaluations des trois semaines à venir. La date peut venir du Drive (dossier « Évaluation (jj/mm/aa) ») ou d'un fichier `… .evaluation` déposé dans `_depot/` (voir `_depot/LISEZMOI.md`).
+
+## Feuilles d'exercices pour le professeur
+
+`prof/feuilles.html` (hors menu, `noindex`) : choisir un niveau, le nombre d'exercices de chaque générateur de `js/exercices.js`, le parcours (vert, bleu, rouge ou les trois) et le nombre de versions (sujets A à D). « Tirer la feuille » crée de nouveaux nombres à chaque fois. L'impression met une version par page, puis le corrigé de chaque version. Les noms affichés des générateurs sont dans `NOMS_GENERATEURS` (`scripts/build.mjs`) ; les générateurs proposés pour un chapitre sont ceux de son champ `entrainement`.
+
+## Espace parents
+
+`parents.html` (lien en bas de chaque page) est généré par `genererParents()`. Pour chaque classe suivie, on y trouve :
+- le chapitre en cours (`enCours` dans `niveaux.json`, sinon le dernier chapitre publié) et ses trois dernières séances ;
+- les capacités du chapitre et la prochaine évaluation ;
+- des conseils pour aider à la maison, à modifier dans `CONSEILS_PARENTS`.
+
+Une présentation générale du site ouvre la page.

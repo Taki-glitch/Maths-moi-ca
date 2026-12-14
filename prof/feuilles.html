@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta name="robots" content="noindex">
+  <meta charset="UTF-8">
+  <title>Feuilles d'exercices – Maths-moi-ça</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Générateur de feuilles d'exercices">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../icones/icone-192.png">
+  <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
+</head>
+<body data-niveau="accueil">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header>
+  <p class="site-name"><a href="../index.html">Maths-moi-ça</a></p>
+  <h1>Feuilles d'exercices</h1>
+  <p>Pour le professeur : feuilles à imprimer, avec corrigé</p>
+</header>
+<div id="site-menu" data-root="../"></div>
+<main id="contenu">
+<section class="bloc feuilles-reglages">
+  <h2>Composer une feuille</h2>
+  <p class="consigne">Choisis les exercices et leur nombre, puis « Tirer la feuille ». Chaque tirage donne de nouveaux nombres. Avec plusieurs versions (sujets A, B…), deux voisins n'ont pas les mêmes calculs. Le corrigé est imprimé à part, à la suite.</p>
+  <div class="feuilles-ligne">
+    <label>Niveau <select id="f-niveau"><option value="6e">6ème</option><option value="5e">5ème</option><option value="3e">3ème</option><option value="1ere-tc">1ère (tronc commun)</option></select></label>
+    <label>Parcours <select id="f-parcours"><option value="vert">Vert</option><option value="bleu" selected>Bleu</option><option value="rouge">Rouge</option><option value="melange">Vert, bleu et rouge</option></select></label>
+    <label>Versions <select id="f-versions"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+  </div>
+  <label class="feuilles-titre">Titre de la feuille <input id="f-titre" type="text" value="Exercices"></label>
+  <div id="f-choix"></div>
+  <p><button type="button" class="btn" id="f-tirer">Tirer la feuille</button> <button type="button" class="btn-secondaire" id="f-imprimer" disabled>Imprimer</button></p>
+  <p class="feuilles-etat" aria-live="polite"></p>
+</section>
+<div id="feuille"></div>
+<script type="application/json" id="feuilles-data">[{"slug":"6e","label":"6ème","chapitres":[{"titre":"Nombres entiers et décimaux","gens":[["6e/decimaux","Nombres décimaux"]]},{"titre":"Cercles et disques","gens":[["6e/cercle","Cercle (rayon, diamètre)"]]},{"titre":"Divisions","gens":[["6e/division","Division"]]},{"titre":"Les triangles","gens":[["6e/triangle-constructible","Triangle constructible ?"]]}]},{"slug":"5e","label":"5ème","chapitres":[{"titre":"Nombres relatifs","gens":[["5e/relatifs","Nombres relatifs"]]},{"titre":"Fractions","gens":[["5e/fractions","Fractions"]]},{"titre":"Arithmétique","gens":[["5e/arithmetique","Multiples, diviseurs, nombres premiers"]]},{"titre":"Règles de calcul et distributivité","gens":[["5e/priorites","Priorités opératoires"],["5e/distributivite","Distributivité"]]},{"titre":"Situations de proportionnalité","gens":[["5e/proportionnalite","Proportionnalité"]]},{"titre":"Aires","gens":[["5e/aires","Aires"]]}]},{"slug":"3e","label":"3ème","chapitres":[{"titre":"Racines carrées et puissances","gens":[["3e/puissances","Puissances"],["3e/racine","Racines carrées"],["3e/notation-scientifique","Notation scientifique"]]},{"titre":"Pythagore et sections de solides","gens":[["3e/pythagore","Pythagore"]]},{"titre":"Statistiques","gens":[["3e/statistiques","Statistiques"]]},{"titre":"Calcul littéral","gens":[["3e/developper","Développer"]]},{"titre":"Fractions et ratios","gens":[["3e/fractions","Fractions"],["3e/ratio","Ratios"]]},{"titre":"Équations et identité remarquable","gens":[["3e/equation","Équations"],["3e/identite","Identité remarquable"],["3e/produit-nul","Équation produit nul"]]}]},{"slug":"1ere-tc","label":"1ère (tronc commun)","chapitres":[{"titre":"Information chiffrée et automatismes","gens":[["1re/proportion","Proportions"],["1re/coefficient","Coefficient multiplicateur"],["1re/taux","Taux d'évolution"]]},{"titre":"Généralités sur les suites","gens":[["1re/suite","Suites : calcul de termes"]]},{"titre":"Fonctions affines (variation linéaire)","gens":[["1re/affine","Fonctions affines"]]},{"titre":"Suites arithmétiques","gens":[["1re/suite-arithmetique","Suites arithmétiques"]]}]}]</script>
+</main>
+<footer>
+  <p>© 2026 – Maths-moi-ça · <a href="../parents.html">Espace parents</a></p>
+</footer>
+<script src="../js/menu-data.js"></script>
+<script src="../js/site-menu.js"></script>
+<script src="../js/mathjax.js"></script>
+<script src="../js/exercices.js"></script>
+<script src="../js/feuilles.js"></script>
+</body>
+</html>
