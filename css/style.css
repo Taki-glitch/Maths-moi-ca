@@ -1365,3 +1365,16 @@ button, input, select, textarea { font-family: inherit; }
 .examen-histo { margin: .3rem 0; }
 @media print { #sujet-blanc, #automatismes { display: none !important; } .examen-exo details { display: block; } }
 .examen-en-cours #exercices-themes, .examen-en-cours #automatismes { display: none; }
+
+/* ===== Fiches de révision générées (_contenus/fiches) ===== */
+.remarque { background: #fff3ec; border-left: 6px solid #b8501a; border-radius: var(--radius-md); padding: 14px 16px; margin: 12px 0 20px; }
+.bloc-titre { margin: 0 0 .35rem; }
+.cours .definition, .cours .propriete, .cours .exemple, .cours .methode, .cours .remarque { overflow-x: auto; }
+.exos-fiche { padding-left: 1.4rem; }
+.exos-fiche > li { margin-bottom: 1.2rem; }
+.exo-tete { margin: 0 0 .3rem; }
+.exo-parcours { display: inline-block; font-size: .85rem; font-weight: 700; padding: .1rem .6rem; border-radius: 999px; }
+.exo-vert .exo-parcours { background: #e3f2e8; color: #1f5c38; }
+.exo-bleu .exo-parcours { background: #e6eefa; color: #1d4685; }
+.exo-rouge .exo-parcours { background: #fbe4e4; color: #8f1d1d; }
+.erreurs li + li { margin-top: .35rem; }

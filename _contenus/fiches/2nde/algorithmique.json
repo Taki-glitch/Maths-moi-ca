@@ -1,0 +1,66 @@
+{
+ "objectifs": [
+  "Je sais utiliser des variables et des affectations en Python.",
+  "J'écris des instructions conditionnelles et des boucles (bornées et non bornées).",
+  "J'écris et j'utilise des fonctions.",
+  "Je manipule des listes simples."
+ ],
+ "cours": [
+  {
+   "type": "definition",
+   "html": "<p>Une <strong>variable</strong> a un nom et une valeur. L'affectation <code>x = 3</code> donne la valeur 3 à <code>x</code> ; <code>x = x + 1</code> augmente <code>x</code> de 1.</p>"
+  },
+  {
+   "type": "methode",
+   "html": "<pre><code>if n % 2 == 0:\n    print(\"pair\")\nelse:\n    print(\"impair\")</code></pre>",
+   "titre": "Instruction conditionnelle"
+  },
+  {
+   "type": "methode",
+   "html": "<p>Boucle bornée (nombre de tours connu) : <code>for i in range(10):</code> répète 10 fois, avec <code>i</code> de 0 à 9. Boucle non bornée : <code>while condition:</code> répète tant que la condition est vraie.</p>",
+   "titre": "Boucles"
+  },
+  {
+   "type": "methode",
+   "html": "<pre><code>def f(x):\n    return 3 * x ** 2 - 1</code></pre><p><code>f(2)</code> renvoie 11.</p>",
+   "titre": "Fonctions"
+  },
+  {
+   "type": "definition",
+   "html": "<p>Une <strong>liste</strong> s'écrit <code>L = [4, 7, 1]</code>. <code>L[0]</code> vaut 4, <code>len(L)</code> vaut 3, <code>L.append(9)</code> ajoute 9 à la fin.</p>",
+   "titre": "Listes"
+  },
+  {
+   "type": "exemple",
+   "html": "<pre><code>def seuil():\n    n = 0\n    u = 100\n    while u < 200:\n        u = u * 1.05\n        n = n + 1\n    return n</code></pre><p>Renvoie le nombre d'années pour qu'un capital de 100 placé à 5 % dépasse 200 (ici 15).</p>",
+   "titre": "Algorithme de seuil"
+  }
+ ],
+ "erreurs": [
+  "Confondre <code>=</code> (affectation) et <code>==</code> (test d'égalité).",
+  "Oublier l'indentation sous <code>if</code>, <code>for</code>, <code>while</code> ou <code>def</code>.",
+  "Croire que <code>range(5)</code> va jusqu'à 5."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>Que vaut <code>a</code> après : <code>a = 2</code>, <code>b = 5</code>, <code>a = a + b</code>, <code>a = a * 2</code> ?</p>",
+   "corrige": "<p>\\(a = 7\\), puis \\(a = 14\\).</p>"
+  },
+  {
+   "parcours": "vert",
+   "enonce": "<p>Combien de fois s'affiche « Bonjour » avec <code>for i in range(3, 8): print(\"Bonjour\")</code> ?</p>",
+   "corrige": "<p><code>i</code> prend les valeurs 3, 4, 5, 6, 7 : 5 fois.</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Écrire une fonction <code>maximum(a, b)</code> qui renvoie le plus grand des deux nombres.</p>",
+   "corrige": "<pre><code>def maximum(a, b):\n    if a &gt; b:\n        return a\n    return b</code></pre>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>Écrire une fonction <code>somme(n)</code> qui renvoie \\(1 + 2 + \\cdots + n\\).</p>",
+   "corrige": "<pre><code>def somme(n):\n    s = 0\n    for k in range(1, n + 1):\n        s = s + k\n    return s</code></pre><p>Vérification : <code>somme(100)</code> vaut 5 050.</p>"
+  }
+ ]
+}

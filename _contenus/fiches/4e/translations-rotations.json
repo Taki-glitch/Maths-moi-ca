@@ -1,0 +1,57 @@
+{
+ "objectifs": [
+  "Je sais construire l'image d'une figure par une translation.",
+  "Je sais construire l'image d'une figure par une rotation.",
+  "Je connais les propriétés de conservation de ces transformations."
+ ],
+ "cours": [
+  {
+   "type": "definition",
+   "html": "<p>La <strong>translation</strong> qui transforme \\(A\\) en \\(A'\\) fait glisser chaque point dans la même direction, le même sens et sur la même longueur que de \\(A\\) à \\(A'\\). Si \\(M\\) a pour image \\(M'\\), alors \\(AA'M'M\\) est un parallélogramme.</p>"
+  },
+  {
+   "type": "definition",
+   "html": "<p>La <strong>rotation</strong> de centre \\(O\\) et d'angle \\(\\alpha\\) fait tourner chaque point autour de \\(O\\) d'un angle \\(\\alpha\\), dans un sens donné. Si \\(M'\\) est l'image de \\(M\\), alors \\(OM' = OM\\) et \\(\\widehat{MOM'} = \\alpha\\).</p>"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Translations et rotations (comme les symétries) conservent les longueurs, les angles, les aires, le parallélisme et l'alignement. L'image d'une figure est une figure superposable.</p>",
+   "titre": "Conservation"
+  },
+  {
+   "type": "methode",
+   "html": "<p>Pour construire l'image de \\(M\\) par la rotation de centre \\(O\\), d'angle \\(60^\\circ\\) dans le sens inverse des aiguilles d'une montre : tracer \\([OM]\\), reporter l'angle de \\(60^\\circ\\) au rapporteur, puis reporter la longueur \\(OM\\) au compas.</p>",
+   "titre": "Construire avec une rotation"
+  },
+  {
+   "type": "remarque",
+   "html": "<p>Une symétrie centrale de centre \\(O\\) est une rotation de centre \\(O\\) et d'angle \\(180^\\circ\\).</p>"
+  }
+ ],
+ "erreurs": [
+  "Se tromper de sens de rotation.",
+  "Faire glisser la figure d'une longueur différente pour chaque point dans une translation."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>La translation transforme \\(A\\) en \\(B\\). Quelle est l'image de \\(B\\) si \\(A\\), \\(B\\), \\(C\\) sont alignés dans cet ordre avec \\(AB = BC\\) ?</p>",
+   "corrige": "<p>\\(B\\) glisse de la même longueur, dans la même direction et le même sens : son image est \\(C\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Un triangle \\(ABC\\) a une aire de \\(12\\ \\text{cm}^2\\) et \\(AB = 5\\) cm. On le fait tourner de \\(90^\\circ\\) autour de \\(A\\). Que valent l'aire de l'image et la longueur \\(A'B'\\) ?</p>",
+   "corrige": "<p>Une rotation conserve les aires et les longueurs : aire \\(12\\ \\text{cm}^2\\) et \\(A'B' = 5\\) cm (ici \\(A' = A\\), car \\(A\\) est le centre).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Par quelle rotation passe-t-on d'une aiguille de montre sur 12 h à la même aiguille sur 3 h ?</p>",
+   "corrige": "<p>Rotation de centre le centre du cadran, d'angle \\(90^\\circ\\), dans le sens des aiguilles d'une montre.</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>\\(M'\\) est l'image de \\(M\\) par la rotation de centre \\(O\\) d'angle \\(60^\\circ\\). Quelle est la nature du triangle \\(OMM'\\) ?</p>",
+   "corrige": "<p>\\(OM = OM'\\) : il est isocèle en \\(O\\), avec un angle au sommet de \\(60^\\circ\\). Les deux autres angles valent \\((180 - 60) \\div 2 = 60^\\circ\\) : il est équilatéral.</p>"
+  }
+ ]
+}

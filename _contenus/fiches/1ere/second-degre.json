@@ -1,0 +1,70 @@
+{
+ "objectifs": [
+  "Je sais passer d'une forme à l'autre : développée, canonique, factorisée.",
+  "Je sais calculer le discriminant et résoudre \\(ax^2 + bx + c = 0\\).",
+  "Je sais étudier le signe d'un trinôme et ses variations.",
+  "Je sais utiliser la somme et le produit des racines."
+ ],
+ "cours": [
+  {
+   "type": "definition",
+   "html": "<p>Un <strong>trinôme</strong> est une fonction \\(f(x) = ax^2 + bx + c\\) avec \\(a \\neq 0\\). Sa forme canonique est \\(f(x) = a(x - \\alpha)^2 + \\beta\\), avec \\(\\alpha = -\\dfrac{b}{2a}\\) et \\(\\beta = f(\\alpha)\\).</p>"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Discriminant \\(\\Delta = b^2 - 4ac\\).</p><ul><li>\\(\\Delta > 0\\) : deux racines \\(x_{1,2} = \\dfrac{-b \\pm \\sqrt{\\Delta}}{2a}\\) et \\(f(x) = a(x - x_1)(x - x_2)\\).</li><li>\\(\\Delta = 0\\) : une racine double \\(-\\dfrac{b}{2a}\\).</li><li>\\(\\Delta < 0\\) : aucune racine réelle.</li></ul>",
+   "titre": "Racines"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>\\(f(x)\\) est du signe de \\(a\\) sauf entre les racines (quand il y en a).</p>",
+   "titre": "Signe du trinôme"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Si \\(a > 0\\), \\(f\\) est décroissante sur \\(]-\\infty\\,;\\,\\alpha]\\) puis croissante : minimum \\(\\beta\\) en \\(\\alpha\\). Si \\(a < 0\\), c'est l'inverse : maximum. La parabole a pour axe de symétrie \\(x = \\alpha\\).</p>",
+   "titre": "Variations"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Si \\(f\\) a deux racines : \\(x_1 + x_2 = -\\dfrac{b}{a}\\) et \\(x_1 x_2 = \\dfrac{c}{a}\\).</p>",
+   "titre": "Somme et produit"
+  },
+  {
+   "type": "exemple",
+   "html": "<p>\\(2x^2 - 4x - 6 = 0\\) : \\(\\Delta = 16 + 48 = 64\\), \\(x = \\frac{4 \\pm 8}{4}\\), soit \\(3\\) et \\(-1\\). \\(2x^2 - 4x - 6 = 2(x - 3)(x + 1)\\).</p>"
+  }
+ ],
+ "erreurs": [
+  "Se tromper de signe dans \\(\\Delta\\) quand \\(c < 0\\).",
+  "Oublier le coefficient \\(a\\) dans la forme factorisée.",
+  "Dire « signe de \\(a\\) entre les racines »."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>Résoudre \\(x^2 - 6x + 8 = 0\\).</p>",
+   "corrige": "<p>\\(\\Delta = 36 - 32 = 4\\) ; \\(x = \\frac{6 \\pm 2}{2}\\) : 2 et 4.</p>"
+  },
+  {
+   "parcours": "vert",
+   "enonce": "<p>Forme canonique de \\(x^2 + 4x + 1\\).</p>",
+   "corrige": "<p>\\(\\alpha = -2\\), \\(\\beta = 4 - 8 + 1 = -3\\) : \\((x + 2)^2 - 3\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Résoudre \\(-x^2 + 2x + 3 > 0\\).</p>",
+   "corrige": "<p>Racines : \\(-1\\) et 3 (\\(\\Delta = 16\\)). \\(a = -1 < 0\\) : positif entre les racines, solution \\(]-1\\,;\\,3[\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>\\(3\\) est racine de \\(2x^2 - 5x - 3\\). Trouver l'autre sans \\(\\Delta\\).</p>",
+   "corrige": "<p>\\(x_1 x_2 = \\frac{c}{a} = -\\frac{3}{2}\\), donc \\(x_2 = -\\frac{1}{2}\\).</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>Un enclos rectangulaire est fermé par 40 m de grillage. Quelles dimensions donnent la plus grande aire ?</p>",
+   "corrige": "<p>Côtés \\(x\\) et \\(20 - x\\). Aire \\(A(x) = x(20 - x) = -x^2 + 20x\\), maximale en \\(\\alpha = 10\\) : un carré de 10 m de côté, aire \\(100\\ \\text{m}^2\\).</p>"
+  }
+ ]
+}

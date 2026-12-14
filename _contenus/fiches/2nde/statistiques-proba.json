@@ -1,0 +1,74 @@
+{
+ "objectifs": [
+  "Je sais calculer moyenne, médiane, écart-type d'une série, y compris par classes.",
+  "Je sais lire un tableau croisé et calculer des fréquences conditionnelles.",
+  "Je sais calculer un taux d'évolution, un coefficient multiplicateur, une évolution réciproque.",
+  "Je sais calculer des probabilités, y compris conditionnelles, avec un tableau ou un arbre."
+ ],
+ "cours": [
+  {
+   "type": "definition",
+   "html": "<p>L'<strong>écart-type</strong> \\(\\sigma\\) mesure la dispersion autour de la moyenne : plus il est grand, plus les valeurs sont dispersées. On le calcule à la calculatrice ou au tableur.</p>"
+  },
+  {
+   "type": "methode",
+   "html": "<p>Dans un tableau croisé, la <strong>fréquence conditionnelle</strong> de \\(B\\) parmi \\(A\\) est \\(\\dfrac{\\text{effectif de } A \\text{ et } B}{\\text{effectif de } A}\\).</p>",
+   "titre": "Tableaux croisés"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Une évolution de \\(t\\,\\%\\) correspond au coefficient \\(CM = 1 + \\frac{t}{100}\\). Évolutions successives : on multiplie les coefficients. L'évolution réciproque a pour coefficient \\(\\frac{1}{CM}\\).</p>",
+   "titre": "Évolutions"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>\\(P(\\overline{A}) = 1 - P(A)\\) ; \\(P(A \\cup B) = P(A) + P(B) - P(A \\cap B)\\).</p>",
+   "titre": "Probabilités"
+  },
+  {
+   "type": "definition",
+   "html": "<p>La probabilité de \\(B\\) <strong>sachant</strong> \\(A\\) est \\(P_A(B) = \\dfrac{P(A \\cap B)}{P(A)}\\). Dans un arbre, on multiplie les probabilités le long d'un chemin.</p>",
+   "titre": "Probabilités conditionnelles"
+  },
+  {
+   "type": "exemple",
+   "html": "<p>Sur 200 élèves, 120 font du sport, dont 45 au club de foot. Fréquence du foot parmi les sportifs : \\(\\frac{45}{120} = 0{,}375\\).</p>"
+  }
+ ],
+ "erreurs": [
+  "Additionner des pourcentages successifs : \\(+10\\,\\%\\) puis \\(-10\\,\\%\\) ne fait pas \\(0\\,\\%\\) mais \\(-1\\,\\%\\).",
+  "Confondre \\(P_A(B)\\) et \\(P_B(A)\\)."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>Un prix passe de 80 € à 92 €. Quel est le taux d'évolution ?</p>",
+   "corrige": "<p>\\(\\frac{92 - 80}{80} = 0{,}15\\), soit \\(+15\\,\\%\\).</p>"
+  },
+  {
+   "parcours": "vert",
+   "enonce": "<p>Une hausse de 20 % puis une baisse de 20 %. Évolution globale ?</p>",
+   "corrige": "<p>\\(1{,}2 \\times 0{,}8 = 0{,}96\\) : baisse de \\(4\\,\\%\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Dans un lycée : 300 élèves, 180 filles dont 54 internes, 120 garçons dont 30 internes. Fréquence des internes parmi les filles ? Parmi les internes, fréquence des filles ?</p>",
+   "corrige": "<p>\\(\\frac{54}{180} = 0{,}3\\). Internes : 84 ; \\(\\frac{54}{84} \\approx 0{,}64\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>\\(P(A) = 0{,}4\\), \\(P_A(B) = 0{,}3\\). Calculer \\(P(A \\cap B)\\).</p>",
+   "corrige": "<p>\\(0{,}4 \\times 0{,}3 = 0{,}12\\).</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>Après une baisse de 25 %, quelle hausse permet de revenir au prix initial ?</p>",
+   "corrige": "<p>\\(\\frac{1}{0{,}75} = \\frac{4}{3} \\approx 1{,}333\\) : hausse d'environ \\(33{,}3\\,\\%\\).</p>"
+  }
+ ],
+ "entrainement": [
+  "1re/coefficient",
+  "1re/taux",
+  "1re/proportion"
+ ]
+}

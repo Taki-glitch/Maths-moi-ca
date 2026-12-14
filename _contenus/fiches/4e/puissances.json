@@ -1,0 +1,73 @@
+{
+ "objectifs": [
+  "Je connais la notation \\(a^n\\) et \\(a^{-n}\\).",
+  "Je sais calculer avec les puissances de 10.",
+  "J'utilise la notation scientifique.",
+  "Je connais les préfixes de nano à giga."
+ ],
+ "cours": [
+  {
+   "type": "definition",
+   "html": "<p>Pour un nombre \\(a\\) et un entier \\(n \\geqslant 1\\) : \\(a^n = a \\times a \\times \\cdots \\times a\\) (\\(n\\) facteurs). Pour \\(a \\neq 0\\) : \\(a^0 = 1\\) et \\(a^{-n} = \\dfrac{1}{a^n}\\).</p>"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Pour tous entiers \\(m\\) et \\(n\\) : \\(10^m \\times 10^n = 10^{m+n}\\), \\(\\dfrac{10^m}{10^n} = 10^{m-n}\\), \\((10^m)^n = 10^{mn}\\).</p>",
+   "titre": "Puissances de 10"
+  },
+  {
+   "type": "exemple",
+   "html": "<p>\\(10^3 = 1\\,000\\) ; \\(10^{-2} = 0{,}01\\) ; \\(10^5 \\times 10^{-3} = 10^2\\).</p>"
+  },
+  {
+   "type": "definition",
+   "html": "<p>La <strong>notation scientifique</strong> d'un nombre positif est \\(a \\times 10^n\\), avec \\(1 \\leqslant a < 10\\) et \\(n\\) entier relatif.</p><p>Exemples : \\(45\\,000 = 4{,}5 \\times 10^4\\) ; \\(0{,}0072 = 7{,}2 \\times 10^{-3}\\).</p>",
+   "titre": "Notation scientifique"
+  },
+  {
+   "type": "methode",
+   "html": "<p>Préfixes : giga (G) \\(= 10^9\\), méga (M) \\(= 10^6\\), kilo (k) \\(= 10^3\\), milli (m) \\(= 10^{-3}\\), micro (µ) \\(= 10^{-6}\\), nano (n) \\(= 10^{-9}\\).</p>",
+   "titre": "À connaître"
+  },
+  {
+   "type": "remarque",
+   "html": "<p>\\((-2)^4 = 16\\) mais \\(-2^4 = -16\\) : la puissance s'applique d'abord, le signe ensuite.</p>"
+  }
+ ],
+ "erreurs": [
+  "Confondre \\(2^3\\) et \\(2 \\times 3\\).",
+  "Écrire \\(10^{-2}\\) comme un nombre négatif : c'est \\(0{,}01\\).",
+  "Donner \\(45 \\times 10^3\\) comme notation scientifique : il faut \\(1 \\leqslant a < 10\\)."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>Calculer \\(3^4\\), \\((-1)^7\\) et \\(5^0\\).</p>",
+   "corrige": "<p>\\(3^4 = 81\\), \\((-1)^7 = -1\\) (nombre impair de facteurs), \\(5^0 = 1\\).</p>"
+  },
+  {
+   "parcours": "vert",
+   "enonce": "<p>Écrire sous forme décimale : \\(10^4\\), \\(10^{-3}\\), \\(2{,}5 \\times 10^2\\).</p>",
+   "corrige": "<p>\\(10\\,000\\) ; \\(0{,}001\\) ; \\(250\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Écrire sous la forme \\(10^n\\) : \\(A = 10^7 \\times 10^{-4}\\) et \\(B = \\dfrac{10^2}{10^{-3}}\\).</p>",
+   "corrige": "<p>\\(A = 10^{7 + (-4)} = 10^3\\) ; \\(B = 10^{2 - (-3)} = 10^5\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Donner la notation scientifique de \\(380\\,000\\) et de \\(0{,}000\\,56\\).</p>",
+   "corrige": "<p>\\(3{,}8 \\times 10^5\\) et \\(5{,}6 \\times 10^{-4}\\).</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>La lumière parcourt environ \\(3 \\times 10^5\\) km par seconde. Le Soleil est à environ \\(1{,}5 \\times 10^8\\) km de la Terre. Combien de temps met la lumière du Soleil pour nous parvenir ?</p>",
+   "corrige": "<p>\\(t = \\dfrac{1{,}5 \\times 10^8}{3 \\times 10^5} = 0{,}5 \\times 10^3 = 500\\) s, soit 8 min 20 s.</p>"
+  }
+ ],
+ "entrainement": [
+  "3e/puissances",
+  "3e/notation-scientifique"
+ ]
+}

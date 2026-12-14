@@ -1,0 +1,59 @@
+{
+ "objectifs": [
+  "Je sais calculer et interpréter \\(P_A(B)\\), et ne pas la confondre avec \\(P_B(A)\\).",
+  "Je sais construire et utiliser un arbre pondéré.",
+  "J'utilise la formule des probabilités totales dans des cas simples.",
+  "Je sais reconnaître deux événements indépendants."
+ ],
+ "cours": [
+  {
+   "type": "definition",
+   "html": "<p>Si \\(P(A) \\neq 0\\) : \\(P_A(B) = \\dfrac{P(A \\cap B)}{P(A)}\\), donc \\(P(A \\cap B) = P(A) \\times P_A(B)\\).</p>"
+  },
+  {
+   "type": "methode",
+   "html": "<p>Sur un arbre : la somme des probabilités issues d'un même nœud vaut 1 ; la probabilité d'un chemin est le produit des probabilités de ses branches.</p>",
+   "titre": "Arbre pondéré"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Si \\(A\\) et \\(\\overline{A}\\) partagent l'univers : \\(P(B) = P(A \\cap B) + P(\\overline{A} \\cap B)\\).</p>",
+   "titre": "Probabilités totales"
+  },
+  {
+   "type": "definition",
+   "html": "<p>\\(A\\) et \\(B\\) sont <strong>indépendants</strong> si \\(P(A \\cap B) = P(A) \\times P(B)\\), c'est-à-dire \\(P_A(B) = P(B)\\) quand \\(P(A) \\neq 0\\).</p>",
+   "titre": "Indépendance"
+  },
+  {
+   "type": "exemple",
+   "html": "<p>Test : 2 % des personnes sont malades ; le test est positif pour 95 % des malades et 3 % des non-malades. \\(P(T) = 0{,}02 \\times 0{,}95 + 0{,}98 \\times 0{,}03 = 0{,}0484\\). \\(P_T(M) = \\frac{0{,}019}{0{,}0484} \\approx 0{,}39\\).</p>"
+  }
+ ],
+ "erreurs": [
+  "Confondre « incompatibles » (\\(A \\cap B = \\varnothing\\)) et « indépendants ».",
+  "Prendre \\(P_A(B)\\) pour \\(P(A \\cap B)\\)."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>\\(P(A) = 0{,}6\\), \\(P(A \\cap B) = 0{,}24\\). Calculer \\(P_A(B)\\).</p>",
+   "corrige": "<p>\\(0{,}24 \\div 0{,}6 = 0{,}4\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>\\(P(A) = 0{,}3\\), \\(P_A(B) = 0{,}5\\), \\(P_{\\overline{A}}(B) = 0{,}2\\). Calculer \\(P(B)\\) puis \\(P_B(A)\\).</p>",
+   "corrige": "<p>\\(P(B) = 0{,}15 + 0{,}7 \\times 0{,}2 = 0{,}29\\). \\(P_B(A) = \\frac{0{,}15}{0{,}29} \\approx 0{,}52\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>\\(P(A) = 0{,}5\\), \\(P(B) = 0{,}4\\), \\(P(A \\cap B) = 0{,}2\\). \\(A\\) et \\(B\\) sont-ils indépendants ?</p>",
+   "corrige": "<p>\\(0{,}5 \\times 0{,}4 = 0{,}2 = P(A \\cap B)\\) : oui.</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>Dans l'exemple du test, que vaut \\(P_{\\overline{T}}(\\overline{M})\\) ? Interpréter.</p>",
+   "corrige": "<p>\\(P(\\overline{T} \\cap \\overline{M}) = 0{,}98 \\times 0{,}97 = 0{,}9506\\) ; \\(P(\\overline{T}) = 1 - 0{,}0484 = 0{,}9516\\). Rapport \\(\\approx 0{,}999\\) : un test négatif est très fiable.</p>"
+  }
+ ]
+}

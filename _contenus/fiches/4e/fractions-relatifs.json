@@ -1,0 +1,73 @@
+{
+ "objectifs": [
+  "Je sais additionner, soustraire, multiplier et diviser des nombres relatifs.",
+  "Je sais additionner et soustraire des fractions.",
+  "Je sais multiplier et diviser des fractions.",
+  "Je sais utiliser l'inverse d'un nombre."
+ ],
+ "cours": [
+  {
+   "type": "propriete",
+   "html": "<p>Le produit (ou le quotient) de deux nombres de <strong>même signe</strong> est positif ; de <strong>signes contraires</strong>, il est négatif. Avec plusieurs facteurs : positif si le nombre de facteurs négatifs est pair.</p>",
+   "titre": "Règle des signes"
+  },
+  {
+   "type": "exemple",
+   "html": "<p>\\((-4) \\times (-5) = 20\\) ; \\((-24) \\div 6 = -4\\) ; \\((-1) \\times (-2) \\times (-3) = -6\\).</p>"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>\\(\\dfrac{a}{c} + \\dfrac{b}{c} = \\dfrac{a + b}{c}\\). Pour des dénominateurs différents, on se ramène d'abord à un dénominateur commun.</p>",
+   "titre": "Additionner des fractions"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>\\(\\dfrac{a}{b} \\times \\dfrac{c}{d} = \\dfrac{a \\times c}{b \\times d}\\). Diviser par \\(\\dfrac{c}{d}\\), c'est multiplier par son inverse \\(\\dfrac{d}{c}\\).</p>",
+   "titre": "Multiplier et diviser"
+  },
+  {
+   "type": "exemple",
+   "html": "<p>\\(\\dfrac{2}{3} + \\dfrac{1}{4} = \\dfrac{8}{12} + \\dfrac{3}{12} = \\dfrac{11}{12}\\) ; \\(\\dfrac{3}{5} \\div \\dfrac{9}{10} = \\dfrac{3}{5} \\times \\dfrac{10}{9} = \\dfrac{30}{45} = \\dfrac{2}{3}\\).</p>"
+  },
+  {
+   "type": "remarque",
+   "html": "<p>Pensez à simplifier avant de multiplier : c'est plus rapide.</p>"
+  }
+ ],
+ "erreurs": [
+  "Additionner les dénominateurs : \\(\\dfrac{1}{2} + \\dfrac{1}{3} \\neq \\dfrac{2}{5}\\).",
+  "Oublier la règle des signes avec plusieurs facteurs négatifs.",
+  "Diviser sans prendre l'inverse de la deuxième fraction."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>Calculer \\(A = (-7) \\times 3\\), \\(B = (-36) \\div (-4)\\), \\(C = -5 - (-8)\\).</p>",
+   "corrige": "<p>\\(A = -21\\), \\(B = 9\\), \\(C = -5 + 8 = 3\\).</p>"
+  },
+  {
+   "parcours": "vert",
+   "enonce": "<p>Calculer \\(\\dfrac{5}{7} - \\dfrac{2}{7}\\) et \\(\\dfrac{3}{4} \\times \\dfrac{2}{9}\\).</p>",
+   "corrige": "<p>\\(\\dfrac{3}{7}\\) ; \\(\\dfrac{6}{36} = \\dfrac{1}{6}\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Calculer \\(\\dfrac{5}{6} - \\dfrac{3}{4}\\).</p>",
+   "corrige": "<p>\\(\\dfrac{10}{12} - \\dfrac{9}{12} = \\dfrac{1}{12}\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Calculer \\(\\dfrac{-4}{5} \\div \\dfrac{8}{15}\\).</p>",
+   "corrige": "<p>\\(\\dfrac{-4}{5} \\times \\dfrac{15}{8} = -\\dfrac{60}{40} = -\\dfrac{3}{2}\\).</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>Un jardin est planté pour \\(\\dfrac{2}{5}\\) en légumes et pour \\(\\dfrac{1}{3}\\) en fleurs. Le reste est en gazon. Quelle fraction est en gazon ? Si le jardin mesure \\(600\\ \\text{m}^2\\), quelle est l'aire du gazon ?</p>",
+   "corrige": "<p>\\(\\dfrac{2}{5} + \\dfrac{1}{3} = \\dfrac{6}{15} + \\dfrac{5}{15} = \\dfrac{11}{15}\\). Gazon : \\(1 - \\dfrac{11}{15} = \\dfrac{4}{15}\\). Aire : \\(\\dfrac{4}{15} \\times 600 = 160\\ \\text{m}^2\\).</p>"
+  }
+ ],
+ "entrainement": [
+  "5e/relatifs",
+  "3e/fractions"
+ ]
+}

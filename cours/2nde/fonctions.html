@@ -2,94 +2,87 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Fonctions – Seconde</title>
+  <title>Fonctions – Maths-moi-ça</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fonctions – fiche de révision, exercices corrigés et QCM (2nde)">
   <link rel="stylesheet" href="../../css/style.css">
   <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="apple-touch-icon" href="../../icones/icone-192.png">
   <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
 </head>
-
-<body>
-
+<body data-niveau="autre">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <header>
-  <h1><span class="emoji" aria-hidden="true">📈</span> Fonctions</h1>
-  <p>Niveau : Seconde</p>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>Fonctions</h1>
+  <p>2nde · Fiche de révision</p>
 </header>
-
 <div id="site-menu" data-root="../../"></div>
-
-
-
-
-<main>
-
-<section class="bloc cours">
-  <div class="definition">
-    Une fonction associe à chaque nombre x un unique nombre f(x).
-  </div>
-
-  <div class="propriete">
-    L’image de x est f(x) et l’antécédent est la valeur de x associée.
-  </div>
-
-  <div class="exemple">
-    Si $f(x)=x^2$, l’image de 3 est 9.
-  </div>
+<main id="contenu">
+<section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je sais calculer une image et déterminer des antécédents (par le calcul ou graphiquement).</li><li>Je connais les fonctions de référence : affine, carré, inverse, racine carrée, cube, valeur absolue.</li><li>Je sais lire un tableau de variations et étudier la parité d'une fonction.</li><li>Je sais dresser un tableau de signes d'un produit ou d'un quotient.</li></ul>
+  <p class="programme-ref">Programme : Programme de mathématiques de seconde générale et technologique (BOEN n° 14 du 2 avril 2026)</p>
+  <p class="liens-chapitre"><a class="button-link" href="#exercices">Exercices corrigés</a> <a class="button-link" href="#entrainement">S'entraîner</a> <a class="button-link" href="#qcm">Faire le QCM</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer la fiche</button></p></section>
+<section class="bloc cours" id="cours">
+  <h2>Cours</h2>
+  <div class="definition"><p>Une fonction \(f\) associe à chaque nombre \(x\) de son <strong>ensemble de définition</strong> un unique nombre \(f(x)\), l'<strong>image</strong> de \(x\). Si \(f(a) = b\), \(a\) est <strong>un antécédent</strong> de \(b\).</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Fonctions de référence</strong></p><ul><li>\(x \mapsto x^2\) : définie sur \(\mathbb{R}\), décroissante sur \(]-\infty\,;\,0]\), croissante sur \([0\,;\,+\infty[\), paire.</li><li>\(x \mapsto \frac{1}{x}\) : définie sur \(\mathbb{R}^*\), décroissante sur \(]-\infty\,;\,0[\) et sur \(]0\,;\,+\infty[\), impaire.</li><li>\(x \mapsto \sqrt{x}\) : définie et croissante sur \([0\,;\,+\infty[\).</li><li>\(x \mapsto x^3\) : croissante sur \(\mathbb{R}\), impaire.</li><li>\(x \mapsto |x|\) : décroissante puis croissante, paire.</li></ul></div>
+  <div class="definition"><p class="bloc-titre"><strong>Parité</strong></p><p>\(f\) est <strong>paire</strong> si \(f(-x) = f(x)\) pour tout \(x\) : sa courbe est symétrique par rapport à l'axe des ordonnées. Elle est <strong>impaire</strong> si \(f(-x) = -f(x)\) : courbe symétrique par rapport à l'origine.</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Fonctions affines</strong></p><p>\(f(x) = mx + p\) : croissante si \(m > 0\), décroissante si \(m < 0\). Elle change de signe en \(x = -\frac{p}{m}\).</p></div>
+  <div class="methode"><p class="bloc-titre"><strong>Tableau de signes</strong></p><p>Pour le signe de \((2x - 4)(x + 1)\) : chaque facteur s'annule en 2 et en \(-1\). On fait une ligne par facteur, puis on applique la règle des signes. Le produit est positif sur \(]-\infty\,;\,-1]\) et sur \([2\,;\,+\infty[\), négatif entre les deux.</p></div>
+  <div class="remarque"><p class="bloc-titre"><strong>Attention</strong></p><p>Un quotient \(\frac{A}{B}\) a le même signe que \(A \times B\), mais il n'existe pas quand \(B = 0\) : double barre dans le tableau.</p></div>
 </section>
+<section class="bloc erreurs"><h2>Erreurs fréquentes</h2><ul><li>Confondre image et antécédent.</li><li>Croire que \(x \mapsto \frac{1}{x}\) est décroissante sur \(\mathbb{R}^*\) tout entier : \(-1 < 1\) mais \(\frac{1}{-1} < \frac{1}{1}\).</li><li>Écrire \(\sqrt{a + b}\) \(= \sqrt{a} + \sqrt{b}\).</li></ul></section>
 
-<section class="bloc exercices">
-  <h2><span class="emoji" aria-hidden="true">✏️</span> Exercices</h2>
-  <ol>
-    <li>Écrire un exemple lié au chapitre « Fonctions ».</li>
-    <li>Résoudre un exercice simple de ce chapitre.</li>
+<section class="bloc exercices" id="exercices">
+  <h2>Exercices corrigés</h2>
+  <p class="consigne">Cherche d'abord sur ta feuille, puis vérifie avec le corrigé.</p>
+  <ol class="exos-fiche">
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>Soit \(f(x) = x^2 - 2x\). Calculer \(f(3)\) et \(f(-1)\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(f(3) = 9 - 6 = 3\) ; \(f(-1) = 1 + 2 = 3\).</p></div></details>
+    </li>
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>Résoudre \(x^2 = 16\), puis \(\sqrt{x} = 3\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(x = 4\) ou \(x = -4\) ; \(x = 9\).</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>Étudier la parité de \(f(x) = x^3 - x\) et de \(g(x) = x^2 + 1\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(f(-x) = -x^3 + x = -f(x)\) : \(f\) est impaire. \(g(-x) = x^2 + 1 = g(x)\) : \(g\) est paire.</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>Dresser le tableau de signes de \((3 - x)(x + 2)\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(3 - x\) s'annule en 3 (positif avant, négatif après) ; \(x + 2\) s'annule en \(-2\) (négatif avant, positif après). Produit : négatif sur \(]-\infty\,;\,-2[\), positif sur \(]-2\,;\,3[\), négatif sur \(]3\,;\,+\infty[\).</p></div></details>
+    </li>
+    <li class="exo exo-rouge">
+      <p class="exo-tete"><span class="exo-parcours">Rouge · je relève le défi</span></p>
+      <p>Comparer \(\dfrac{1}{2{,}01}\) et \(\dfrac{1}{1{,}99}\) sans calculatrice, puis \((-3{,}1)^2\) et \((-2{,}9)^2\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>La fonction inverse est décroissante sur \(]0\,;\,+\infty[\) et \(1{,}99 < 2{,}01\), donc \(\frac{1}{2{,}01} < \frac{1}{1{,}99}\). La fonction carré est décroissante sur \(]-\infty\,;\,0]\) et \(-3{,}1 < -2{,}9\), donc \((-3{,}1)^2 > (-2{,}9)^2\).</p></div></details>
+    </li>
   </ol>
-
-  <button class="btn" onclick="toggleCorrection()">Voir / cacher le corrigé</button>
-
-  <div id="correction" class="correction hidden">
-    <ol>
-      <li>Réponse possible : Si $f(x)=x^2$, l’image de 3 est 9.</li>
-      <li>Utiliser la propriété : L’image de x est f(x) et l’antécédent est la valeur de x associée.</li>
-    </ol>
-  </div>
 </section>
-
-<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->
+<section class="bloc entrainement" id="entrainement">
+  <h2>S'entraîner : exercices autocorrigés</h2>
+  <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois.</p>
+  <div class="auto" data-generateurs="1re/affine"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
+</section>
 <section class="bloc quiz-bloc" id="qcm">
   <h2>Tester ma compréhension : QCM</h2>
   <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
   <div class="quiz" data-qcm="fiche-2nde-fonctions"><script type="application/json" class="quiz-data">[{"q":"Soit \\(f(x) = x^2 - 3\\). Quelle est l'image de \\(-2\\) ?","bonne":"1","pieges":[["\\(-7\\)","\\((-2)^2 = 4\\), pas \\(-4\\)."],["\\(-1\\)","\\((-2)^2 = 4\\), puis \\(4 - 3 = 1\\)."],["7","On soustrait 3 : \\(4 - 3\\)."]],"explication":"\\(f(-2)\\) \\(= (-2)^2 - 3\\) \\(= 4 - 3\\) \\(= 1\\)."},{"q":"Sur quel intervalle la fonction carré est-elle décroissante ?","bonne":"\\(]-\\infty\\,;\\,0]\\)","pieges":[["\\([0\\,;\\,+\\infty[\\)","Sur cet intervalle, elle est croissante."],["\\(\\mathbb{R}\\)","\\(1^2 \u003c 2^2\\) : elle n'est pas décroissante partout."],["nulle part","\\((-3)^2 > (-1)^2\\) : elle décroît sur les négatifs."]],"explication":"La parabole descend jusqu'à l'origine puis remonte : décroissante sur \\(]-\\infty\\,;\\,0]\\), croissante sur \\([0\\,;\\,+\\infty[\\)."},{"q":"Quelle valeur n'a pas d'image par la fonction inverse \\(x \\mapsto \\dfrac{1}{x}\\) ?","bonne":"0","pieges":[["1","\\(\\frac{1}{1} = 1\\) existe."],["\\(-1\\)","\\(\\frac{1}{-1} = -1\\) existe."],["aucune","On ne peut pas diviser par 0."]],"explication":"La fonction inverse est définie sur \\(\\mathbb{R}^*\\) \\(= ]-\\infty\\,;\\,0[ \\cup ]0\\,;\\,+\\infty[\\)."},{"q":"Si \\(f\\) est croissante sur \\([1\\,;\\,5]\\), alors :","bonne":"\\(f(2) \\leqslant f(4)\\)","pieges":[["\\(f(2) \\geqslant f(4)\\)","C'est le cas d'une fonction décroissante."],["\\(f(2) \u003c 0\\)","Croissante ne dit rien du signe."],["\\(f(4) = 2f(2)\\)","Croissante ne veut pas dire proportionnelle."]],"explication":"Une fonction croissante conserve l'ordre : \\(2 \\leqslant 4\\) donne \\(f(2) \\leqslant f(4)\\)."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
-<!-- qcm-fiche:fin -->
-
-<section class="bloc flashcards">
-  <h2><span class="emoji" aria-hidden="true">🗂</span> Flashcards – Fonctions</h2>
-
-  <div class="flashcard">
-    <p>Définition clé</p>
-    <div class="reponse">Une fonction associe à chaque nombre x un unique nombre f(x).</div>
-  </div>
-
-  <div class="flashcard">
-    <p>Propriété à retenir</p>
-    <div class="reponse">L’image de x est f(x) et l’antécédent est la valeur de x associée.</div>
-  </div>
-</section>
-
 </main>
-
 <footer>
   <p>© 2026 – Maths-moi-ça</p>
 </footer>
-
-<script src="../../js/progression.js"></script>
-<script src="../../js/qcm-flashcards.js"></script>
-<script>
-function toggleCorrection(){document.getElementById("correction").classList.toggle("hidden");}
-</script>
-
-<script src="../../js/qcm.js"></script>
+<script src="../../js/menu-data.js"></script>
 <script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+<script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

@@ -1,0 +1,59 @@
+{
+ "objectifs": [
+  "Je connais les limites des fonctions de référence.",
+  "Je sais utiliser les opérations sur les limites et lever certaines formes indéterminées.",
+  "J'utilise les croissances comparées.",
+  "J'interprète une limite par une asymptote."
+ ],
+ "cours": [
+  {
+   "type": "propriete",
+   "html": "<p>En \\(+\\infty\\) : \\(x^n \\to +\\infty\\), \\(\\frac{1}{x^n} \\to 0\\), \\(\\sqrt{x} \\to +\\infty\\), \\(e^x \\to +\\infty\\), \\(\\ln x \\to +\\infty\\). En \\(-\\infty\\) : \\(e^x \\to 0\\). En \\(0^+\\) : \\(\\frac{1}{x} \\to +\\infty\\), \\(\\ln x \\to -\\infty\\).</p>",
+   "titre": "Limites de référence"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Formes indéterminées : \\(\\infty - \\infty\\), \\(0 \\times \\infty\\), \\(\\frac{\\infty}{\\infty}\\), \\(\\frac{0}{0}\\). On les lève en factorisant par le terme dominant.</p>"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Pour tout entier \\(n\\) : \\(\\displaystyle\\lim_{x \\to +\\infty} \\frac{e^x}{x^n} = +\\infty\\), \\(\\displaystyle\\lim_{x \\to +\\infty} \\frac{\\ln x}{x} = 0\\), \\(\\displaystyle\\lim_{x \\to -\\infty} x e^x = 0\\).</p>",
+   "titre": "Croissances comparées"
+  },
+  {
+   "type": "definition",
+   "html": "<p>Si \\(\\lim_{x \\to \\pm\\infty} f(x) = \\ell\\), la droite \\(y = \\ell\\) est asymptote horizontale. Si \\(\\lim_{x \\to a} f(x) = \\pm\\infty\\), la droite \\(x = a\\) est asymptote verticale.</p>",
+   "titre": "Asymptotes"
+  },
+  {
+   "type": "exemple",
+   "html": "<p>\\(\\displaystyle\\lim_{x \\to +\\infty} \\frac{2x^2 - 1}{x^2 + 3} = \\lim \\frac{2 - 1/x^2}{1 + 3/x^2} = 2\\).</p>"
+  }
+ ],
+ "erreurs": [
+  "Conclure \\(\\infty - \\infty = 0\\).",
+  "Oublier de préciser le côté (0⁺ ou 0⁻) pour une limite en un point."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>Limite en \\(+\\infty\\) de \\(f(x) = x^3 - 4x^2 + 1\\).</p>",
+   "corrige": "<p>\\(x^3(1 - \\frac{4}{x} + \\frac{1}{x^3}) \\to +\\infty\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Limite en \\(+\\infty\\) de \\(\\dfrac{3x + 1}{x^2 - 2}\\).</p>",
+   "corrige": "<p>\\(\\frac{x(3 + 1/x)}{x^2(1 - 2/x^2)} = \\frac{3 + 1/x}{x(1 - 2/x^2)} \\to 0\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Limite en \\(1^+\\) de \\(\\dfrac{2}{x - 1}\\). Interpréter.</p>",
+   "corrige": "<p>\\(x - 1 \\to 0^+\\), donc \\(+\\infty\\) : asymptote verticale \\(x = 1\\).</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>Limite en \\(+\\infty\\) de \\(e^x - x^2\\).</p>",
+   "corrige": "<p>\\(e^x\\left(1 - \\frac{x^2}{e^x}\\right)\\) ; \\(\\frac{x^2}{e^x} \\to 0\\) par croissances comparées, donc \\(+\\infty\\).</p>"
+  }
+ ]
+}

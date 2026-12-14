@@ -2,82 +2,87 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Calcul littéral – 4ème</title>
+  <title>Calcul littéral – Maths-moi-ça</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Calcul littéral – fiche de révision, exercices corrigés et QCM (4ème)">
   <link rel="stylesheet" href="../../css/style.css">
   <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="apple-touch-icon" href="../../icones/icone-192.png">
   <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
 </head>
-
-<body>
-
+<body data-niveau="autre">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <header>
-  <h1><span class="emoji" aria-hidden="true">🧮</span> Calcul littéral</h1>
-  <p>Niveau : 4ème</p>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>Calcul littéral</h1>
+  <p>4ème · Fiche de révision</p>
 </header>
-
 <div id="site-menu" data-root="../../"></div>
-
-
-
-
-<main>
-
-<section class="bloc cours">
-  <h2><span class="emoji" aria-hidden="true">📘</span> Cours</h2>
-  <div class="definition">Le calcul littéral utilise des lettres (x, y...) pour représenter des nombres inconnus ou variables.</div>
-  <div class="propriete">Réduire une expression : regrouper les termes semblables (ex : 3x + 5x = 8x).</div>
-  <div class="propriete">Développer : k(a+b)=ka+kb ; Factoriser : ka+kb=k(a+b).</div>
-  <div class="exemple">Exemple : $A=2(3x-4)+x$ $= 6x-8+x$ $= 7x-8$.</div>
+<main id="contenu">
+<section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je sais produire et utiliser une expression littérale.</li><li>Je sais réduire une expression.</li><li>Je sais développer avec la simple distributivité \(k(a + b)\) et la double distributivité \((a + b)(c + d)\).</li><li>Je sais factoriser par un facteur commun simple.</li><li>Je sais tester une égalité en remplaçant la lettre par un nombre.</li></ul>
+  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (2020), en vigueur en 4e jusqu'en 2026-2027</p>
+  <p class="liens-chapitre"><a class="button-link" href="#exercices">Exercices corrigés</a> <a class="button-link" href="#entrainement">S'entraîner</a> <a class="button-link" href="#qcm">Faire le QCM</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer la fiche</button></p></section>
+<section class="bloc cours" id="cours">
+  <h2>Cours</h2>
+  <div class="definition"><p>Une <strong>expression littérale</strong> contient une ou plusieurs lettres qui désignent des nombres. Par exemple, le périmètre d'un carré de côté \(c\) est \(4c\).</p><p>On peut supprimer le signe \(\times\) devant une lettre ou une parenthèse : \(3 \times x = 3x\), \(a \times b = ab\), \(2 \times (x + 1) = 2(x + 1)\).</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Réduire une expression</strong></p><p><strong>Réduire</strong>, c'est regrouper les termes de même nature : \(5x + 3 - 2x + 4 = 3x + 7\) et \(x \times x = x^2\).</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Distributivité</strong></p><p>Pour tous nombres \(k\), \(a\), \(b\) : \(k(a + b) = ka + kb\) et \(k(a - b) = ka - kb\).</p><p>Pour tous nombres \(a\), \(b\), \(c\), \(d\) : \((a + b)(c + d)\) \(= ac + ad + bc + bd\).</p></div>
+  <div class="exemple"><p>\(3(2x - 5) = 6x - 15\).</p><p>\((x + 2)(x - 3)\) \(= x^2 - 3x + 2x - 6\) \(= x^2 - x - 6\).</p></div>
+  <div class="methode"><p class="bloc-titre"><strong>Méthode</strong></p><p><strong>Factoriser</strong>, c'est transformer une somme en produit. On repère un facteur commun : \(6x + 9\) \(= 3 \times 2x + 3 \times 3\) \(= 3(2x + 3)\).</p></div>
+  <div class="remarque"><p class="bloc-titre"><strong>Attention</strong></p><p>Un signe moins devant une parenthèse change tous les signes à l'intérieur : \(-(x - 4) = -x + 4\).</p></div>
 </section>
+<section class="bloc erreurs"><h2>Erreurs fréquentes</h2><ul><li>Écrire \(2x + 3x = 5x^2\) : on additionne des \(x\), on obtient \(5x\).</li><li>Oublier un produit dans la double distributivité : il y a toujours 4 produits.</li><li>Écrire \(x \times x = 2x\) au lieu de \(x^2\).</li><li>Oublier de distribuer le facteur au deuxième terme : \(3(x + 2) \neq 3x + 2\).</li></ul></section>
 
-<section class="bloc exercices">
-  <h2><span class="emoji" aria-hidden="true">✏️</span> Exercices d'entraînement</h2>
-  <ol>
-    <li>Réduire : A = 4x + 7 - 2x + 3.</li>
-    <li>Développer : B = 5(2x - 1).</li>
-    <li>Factoriser : C = 9x + 27.</li>
-    <li>Calculer D pour x = -2 : D = 3x² - x + 4.</li>
+<section class="bloc exercices" id="exercices">
+  <h2>Exercices corrigés</h2>
+  <p class="consigne">Cherche d'abord sur ta feuille, puis vérifie avec le corrigé.</p>
+  <ol class="exos-fiche">
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>Réduire \(A = 4x + 7 - x + 2\) et \(B = 3x \times 2x\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(A = 3x + 9\) et \(B = 6x^2\).</p></div></details>
+    </li>
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>Développer \(C = 5(2x - 3)\) et \(D = -2(x + 4)\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(C = 10x - 15\) et \(D = -2x - 8\).</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>Développer et réduire \(E = (x + 3)(2x - 1)\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(E\) \(= 2x^2 - x + 6x - 3\) \(= 2x^2 + 5x - 3\).</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>Factoriser \(F = 12x - 8\) et \(G = x^2 + 5x\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(F = 4(3x - 2)\) et \(G = x(x + 5)\).</p></div></details>
+    </li>
+    <li class="exo exo-rouge">
+      <p class="exo-tete"><span class="exo-parcours">Rouge · je relève le défi</span></p>
+      <p>Un rectangle a pour longueur \(x + 5\) et pour largeur \(x\). Exprimer son aire et son périmètre en fonction de \(x\), sous forme développée et réduite. Calculer l'aire pour \(x = 3\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>Aire : \(x(x + 5) = x^2 + 5x\). Périmètre : \(2(x + 5) + 2x = 4x + 10\). Pour \(x = 3\) : aire \(= 9 + 15 = 24\).</p></div></details>
+    </li>
   </ol>
-  <button class="btn" onclick="toggleCorrection()">Voir / cacher le corrigé</button>
-  <div id="correction" class="correction hidden">
-    <ol>
-    <li>$A = (4x-2x)+(7+3)=2x+10$.</li>
-    <li>$B = 10x - 5$.</li>
-    <li>$C = 9(x+3)$.</li>
-    <li>$D = 3\times4 - (-2) + 4$ $= 12 + 2 + 4 = 18$.</li>
-    </ol>
-  </div>
 </section>
-
-<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->
+<section class="bloc entrainement" id="entrainement">
+  <h2>S'entraîner : exercices autocorrigés</h2>
+  <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois.</p>
+  <div class="auto" data-generateurs="5e/distributivite,3e/developper"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
+</section>
 <section class="bloc quiz-bloc" id="qcm">
   <h2>Tester ma compréhension : QCM</h2>
   <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
   <div class="quiz" data-qcm="fiche-4e-calcul-litteral"><script type="application/json" class="quiz-data">[{"q":"Quelle est la forme réduite de \\(3x + 2 + 5x - 7\\) ?","bonne":"\\(8x - 5\\)","pieges":[["\\(3x\\)","On ne peut pas additionner des \\(x\\) et des nombres seuls : \\(8x\\) et \\(-5\\) restent séparés."],["\\(8x + 9\\)","\\(2 - 7 = -5\\)."],["\\(15x - 5\\)","On additionne les coefficients : \\(3 + 5 = 8\\)."]],"explication":"On regroupe les termes en \\(x\\) : \\(3x + 5x = 8x\\), et les nombres : \\(2 - 7 = -5\\)."},{"q":"Quelle est la forme développée de \\(4(2x - 3)\\) ?","bonne":"\\(8x - 12\\)","pieges":[["\\(8x - 3\\)","Le 4 multiplie aussi le \\(-3\\)."],["\\(6x - 7\\)","On multiplie, on n'additionne pas."],["\\(8x + 12\\)","\\(4 \\times (-3) = -12\\)."]],"explication":"\\(4(2x - 3)\\) \\(= 4 \\times 2x - 4 \\times 3\\) \\(= 8x - 12\\)."},{"q":"Pour \\(x = -2\\), combien vaut \\(x^2 + 3x\\) ?","bonne":"\\(-2\\)","pieges":[["10","\\((-2)^2 = 4\\) et \\(3 \\times (-2) = -6\\), donc \\(4 - 6\\)."],["\\(-10\\)","\\((-2)^2\\) est positif : \\((-2) \\times (-2) = 4\\)."],["2","\\(4 + (-6) = -2\\)."]],"explication":"\\((-2)^2 + 3 \\times (-2)\\) \\(= 4 - 6\\) \\(= -2\\)."},{"q":"Quelle est la forme développée de \\((x + 1)(x + 4)\\) ?","bonne":"\\(x^2 + 5x + 4\\)","pieges":[["\\(x^2 + 4\\)","Il manque les produits \\(x \\times 4\\) et \\(1 \\times x\\)."],["\\(2x + 5\\)","\\(x \\times x = x^2\\)."],["\\(x^2 + 4x + 5\\)","\\(4x + x = 5x\\) et \\(1 \\times 4 = 4\\)."]],"explication":"\\((x + 1)(x + 4)\\) \\(= x^2 + 4x + x + 4\\) \\(= x^2 + 5x + 4\\)."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
-<!-- qcm-fiche:fin -->
-
-<section class="bloc flashcards">
-  <h2><span class="emoji" aria-hidden="true">🗂</span> Flashcards – Calcul littéral</h2>
-  <div class="flashcard"><p>Définition clé</p><div class="reponse">Le calcul littéral utilise des lettres (x, y...) pour représenter des nombres inconnus ou variables.</div></div>
-  <div class="flashcard"><p>Méthode clé</p><div class="reponse">Développer : k(a+b)=ka+kb ; Factoriser : ka+kb=k(a+b).</div></div>
-</section>
-
 </main>
-
 <footer>
   <p>© 2026 – Maths-moi-ça</p>
 </footer>
-
-<script src="../../js/progression.js"></script>
-<script src="../../js/qcm-flashcards.js"></script>
-<script>
-function toggleCorrection(){document.getElementById("correction").classList.toggle("hidden");}
-</script>
-
-<script src="../../js/qcm.js"></script>
+<script src="../../js/menu-data.js"></script>
 <script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+<script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

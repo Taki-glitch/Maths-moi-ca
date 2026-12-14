@@ -2,94 +2,87 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Équations et inéquations – Seconde</title>
+  <title>Équations et inéquations – Maths-moi-ça</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Équations et inéquations – fiche de révision, exercices corrigés et QCM (2nde)">
   <link rel="stylesheet" href="../../css/style.css">
   <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="apple-touch-icon" href="../../icones/icone-192.png">
   <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
 </head>
-
-<body>
-
+<body data-niveau="autre">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <header>
-  <h1><span class="emoji" aria-hidden="true">➕</span> Équations et inéquations</h1>
-  <p>Niveau : Seconde</p>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>Équations et inéquations</h1>
+  <p>2nde · Fiche de révision</p>
 </header>
-
 <div id="site-menu" data-root="../../"></div>
-
-
-
-
-<main>
-
-<section class="bloc cours">
-  <div class="definition">
-    Une inéquation compare deux expressions avec <, >, ≤ ou ≥.
-  </div>
-
-  <div class="propriete">
-    On inverse le sens de l’inégalité quand on multiplie par un nombre négatif.
-  </div>
-
-  <div class="exemple">
-    −2x>6 donc x<−3.
-  </div>
+<main id="contenu">
+<section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je sais résoudre une équation du premier degré et une équation produit nul.</li><li>Je sais résoudre \(x^2 = a\).</li><li>Je sais comparer deux quantités par leur différence ou leur quotient.</li><li>Je sais étudier le signe d'un produit ou d'un quotient pour résoudre une inéquation simple.</li></ul>
+  <p class="programme-ref">Programme : Programme de mathématiques de seconde générale et technologique (BOEN n° 14 du 2 avril 2026)</p>
+  <p class="liens-chapitre"><a class="button-link" href="#exercices">Exercices corrigés</a> <a class="button-link" href="#entrainement">S'entraîner</a> <a class="button-link" href="#qcm">Faire le QCM</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer la fiche</button></p></section>
+<section class="bloc cours" id="cours">
+  <h2>Cours</h2>
+  <div class="methode"><p class="bloc-titre"><strong>Équation du premier degré</strong></p><p>On isole l'inconnue en effectuant les mêmes opérations sur les deux membres : \(3x - 5\) \(= x + 7\) \(\iff 2x\) \(= 12\) \(\iff x\) \(= 6\).</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Produit nul</strong></p><p>Un produit est nul si et seulement si l'un au moins de ses facteurs est nul : \(A \times B = 0 \iff A = 0\) ou \(B = 0\).</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Équation x² = a</strong></p><p>\(x^2 = a\) a deux solutions \(\sqrt{a}\) et \(-\sqrt{a}\) si \(a > 0\), une solution 0 si \(a = 0\), aucune si \(a < 0\).</p></div>
+  <div class="methode"><p class="bloc-titre"><strong>Comparer deux quantités</strong></p><p>Pour comparer \(A\) et \(B\) : on étudie le signe de \(A - B\) (si \(A - B > 0\), alors \(A > B\)) ; pour des quantités positives, on peut comparer \(\frac{A}{B}\) à 1.</p></div>
+  <div class="methode"><p class="bloc-titre"><strong>Inéquation et tableau de signes</strong></p><p>Pour résoudre \((x - 1)(x + 3) \leqslant 0\) : tableau de signes des deux facteurs, puis lecture des intervalles où le produit est négatif ou nul : \([-3\,;\,1]\).</p></div>
+  <div class="remarque"><p class="bloc-titre"><strong>Attention</strong></p><p>Multiplier ou diviser une inégalité par un nombre <strong>négatif</strong> change son sens.</p></div>
 </section>
+<section class="bloc erreurs"><h2>Erreurs fréquentes</h2><ul><li>Diviser par \(x\) dans \(x^2 = 3x\) : on perd la solution 0 ; il faut factoriser \(x(x - 3) = 0\).</li><li>Oublier la solution négative de \(x^2 = a\).</li></ul></section>
 
-<section class="bloc exercices">
-  <h2><span class="emoji" aria-hidden="true">✏️</span> Exercices</h2>
-  <ol>
-    <li>Écrire un exemple lié au chapitre « Équations et inéquations ».</li>
-    <li>Résoudre un exercice simple de ce chapitre.</li>
+<section class="bloc exercices" id="exercices">
+  <h2>Exercices corrigés</h2>
+  <p class="consigne">Cherche d'abord sur ta feuille, puis vérifie avec le corrigé.</p>
+  <ol class="exos-fiche">
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>Résoudre \(5x + 2 = 3x - 8\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(2x = -10\), \(x = -5\).</p></div></details>
+    </li>
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>Résoudre \((2x - 6)(x + 4) = 0\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(2x - 6 = 0\) ou \(x + 4 = 0\) : \(x = 3\) ou \(x = -4\).</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>Résoudre \(x^2 = 5x\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(x^2 - 5x = 0\), \(x(x - 5) = 0\) : \(x = 0\) ou \(x = 5\).</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>Résoudre \(\dfrac{x - 2}{x + 1} \geqslant 0\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>Valeur interdite \(-1\). Tableau de signes : le quotient est positif ou nul sur \(]-\infty\,;\,-1[ \cup [2\,;\,+\infty[\).</p></div></details>
+    </li>
+    <li class="exo exo-rouge">
+      <p class="exo-tete"><span class="exo-parcours">Rouge · je relève le défi</span></p>
+      <p>Comparer \(A = n^2 + 1\) et \(B = 2n\) pour tout réel \(n\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(A - B\) \(= n^2 - 2n + 1\) \(= (n - 1)^2 \geqslant 0\), donc \(A \geqslant B\), avec égalité pour \(n = 1\).</p></div></details>
+    </li>
   </ol>
-
-  <button class="btn" onclick="toggleCorrection()">Voir / cacher le corrigé</button>
-
-  <div id="correction" class="correction hidden">
-    <ol>
-      <li>Réponse possible : −2x>6 donc x<−3.</li>
-      <li>Utiliser la propriété : On inverse le sens de l’inégalité quand on multiplie par un nombre négatif.</li>
-    </ol>
-  </div>
 </section>
-
-<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->
+<section class="bloc entrainement" id="entrainement">
+  <h2>S'entraîner : exercices autocorrigés</h2>
+  <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois.</p>
+  <div class="auto" data-generateurs="3e/equation,3e/produit-nul"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
+</section>
 <section class="bloc quiz-bloc" id="qcm">
   <h2>Tester ma compréhension : QCM</h2>
   <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
   <div class="quiz" data-qcm="fiche-2nde-equations-inequations"><script type="application/json" class="quiz-data">[{"q":"Quelle est la solution de \\(3x - 7 = 2x + 1\\) ?","bonne":"\\(x = 8\\)","pieges":[["\\(x = -6\\)","En passant \\(-7\\) de l'autre côté, il devient \\(+7\\) : \\(x = 1 + 7\\)."],["\\(x = \\dfrac{8}{5}\\)","On soustrait \\(2x\\) des deux côtés, on ne les ajoute pas."],["\\(x = 6\\)","\\(1 + 7 = 8\\)."]],"explication":"\\(3x - 2x = 1 + 7\\), donc \\(x = 8\\)."},{"q":"Quel est l'ensemble des solutions de \\(-2x > 6\\) ?","bonne":"\\(]-\\infty\\,;\\,-3[\\)","pieges":[["\\(]-3\\,;\\,+\\infty[\\)","En divisant par un nombre négatif, on change le sens de l'inégalité."],["\\(]3\\,;\\,+\\infty[\\)","\\(6 \\div (-2) = -3\\), et le sens change."],["\\(]-\\infty\\,;\\,-3]\\)","L'inégalité est stricte : \\(-3\\) n'est pas solution."]],"explication":"On divise par \\(-2 \u003c 0\\) donc on change le sens : \\(x \u003c -3\\)."},{"q":"Quelles sont les solutions de \\((x - 2)(x + 5) = 0\\) ?","bonne":"\\(2\\) et \\(-5\\)","pieges":[["\\(-2\\) et \\(5\\)","\\(x - 2 = 0\\) donne \\(x = 2\\), et \\(x + 5 = 0\\) donne \\(x = -5\\)."],["\\(10\\)","On ne développe pas : un produit est nul si l'un des facteurs est nul."],["\\(2\\) seulement","L'autre facteur peut aussi être nul."]],"explication":"Produit nul : \\(x - 2 = 0\\) ou \\(x + 5 = 0\\), donc \\(x = 2\\) ou \\(x = -5\\)."},{"q":"Quelles sont les solutions de \\(x^2 = 9\\) ?","bonne":"\\(3\\) et \\(-3\\)","pieges":[["\\(3\\) seulement","\\((-3)^2 = 9\\) aussi."],["\\(4{,}5\\)","\\(x^2\\) n'est pas \\(2x\\)."],["aucune","9 est positif, l'équation a deux solutions."]],"explication":"\\(x^2 = 9\\) équivaut à \\(x = 3\\) ou \\(x = -3\\)."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
-<!-- qcm-fiche:fin -->
-
-<section class="bloc flashcards">
-  <h2><span class="emoji" aria-hidden="true">🗂</span> Flashcards – Équations et inéquations</h2>
-
-  <div class="flashcard">
-    <p>Définition clé</p>
-    <div class="reponse">Une inéquation compare deux expressions avec <, >, ≤ ou ≥.</div>
-  </div>
-
-  <div class="flashcard">
-    <p>Propriété à retenir</p>
-    <div class="reponse">On inverse le sens de l’inégalité quand on multiplie par un nombre négatif.</div>
-  </div>
-</section>
-
 </main>
-
 <footer>
   <p>© 2026 – Maths-moi-ça</p>
 </footer>
-
-<script src="../../js/progression.js"></script>
-<script src="../../js/qcm-flashcards.js"></script>
-<script>
-function toggleCorrection(){document.getElementById("correction").classList.toggle("hidden");}
-</script>
-
-<script src="../../js/qcm.js"></script>
+<script src="../../js/menu-data.js"></script>
 <script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+<script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

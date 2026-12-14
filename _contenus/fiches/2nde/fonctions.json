@@ -1,0 +1,73 @@
+{
+ "objectifs": [
+  "Je sais calculer une image et déterminer des antécédents (par le calcul ou graphiquement).",
+  "Je connais les fonctions de référence : affine, carré, inverse, racine carrée, cube, valeur absolue.",
+  "Je sais lire un tableau de variations et étudier la parité d'une fonction.",
+  "Je sais dresser un tableau de signes d'un produit ou d'un quotient."
+ ],
+ "cours": [
+  {
+   "type": "definition",
+   "html": "<p>Une fonction \\(f\\) associe à chaque nombre \\(x\\) de son <strong>ensemble de définition</strong> un unique nombre \\(f(x)\\), l'<strong>image</strong> de \\(x\\). Si \\(f(a) = b\\), \\(a\\) est <strong>un antécédent</strong> de \\(b\\).</p>"
+  },
+  {
+   "type": "propriete",
+   "html": "<ul><li>\\(x \\mapsto x^2\\) : définie sur \\(\\mathbb{R}\\), décroissante sur \\(]-\\infty\\,;\\,0]\\), croissante sur \\([0\\,;\\,+\\infty[\\), paire.</li><li>\\(x \\mapsto \\frac{1}{x}\\) : définie sur \\(\\mathbb{R}^*\\), décroissante sur \\(]-\\infty\\,;\\,0[\\) et sur \\(]0\\,;\\,+\\infty[\\), impaire.</li><li>\\(x \\mapsto \\sqrt{x}\\) : définie et croissante sur \\([0\\,;\\,+\\infty[\\).</li><li>\\(x \\mapsto x^3\\) : croissante sur \\(\\mathbb{R}\\), impaire.</li><li>\\(x \\mapsto |x|\\) : décroissante puis croissante, paire.</li></ul>",
+   "titre": "Fonctions de référence"
+  },
+  {
+   "type": "definition",
+   "html": "<p>\\(f\\) est <strong>paire</strong> si \\(f(-x) = f(x)\\) pour tout \\(x\\) : sa courbe est symétrique par rapport à l'axe des ordonnées. Elle est <strong>impaire</strong> si \\(f(-x) = -f(x)\\) : courbe symétrique par rapport à l'origine.</p>",
+   "titre": "Parité"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>\\(f(x) = mx + p\\) : croissante si \\(m > 0\\), décroissante si \\(m < 0\\). Elle change de signe en \\(x = -\\frac{p}{m}\\).</p>",
+   "titre": "Fonctions affines"
+  },
+  {
+   "type": "methode",
+   "html": "<p>Pour le signe de \\((2x - 4)(x + 1)\\) : chaque facteur s'annule en 2 et en \\(-1\\). On fait une ligne par facteur, puis on applique la règle des signes. Le produit est positif sur \\(]-\\infty\\,;\\,-1]\\) et sur \\([2\\,;\\,+\\infty[\\), négatif entre les deux.</p>",
+   "titre": "Tableau de signes"
+  },
+  {
+   "type": "remarque",
+   "html": "<p>Un quotient \\(\\frac{A}{B}\\) a le même signe que \\(A \\times B\\), mais il n'existe pas quand \\(B = 0\\) : double barre dans le tableau.</p>"
+  }
+ ],
+ "erreurs": [
+  "Confondre image et antécédent.",
+  "Croire que \\(x \\mapsto \\frac{1}{x}\\) est décroissante sur \\(\\mathbb{R}^*\\) tout entier : \\(-1 < 1\\) mais \\(\\frac{1}{-1} < \\frac{1}{1}\\).",
+  "Écrire \\(\\sqrt{a + b} = \\sqrt{a} + \\sqrt{b}\\)."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>Soit \\(f(x) = x^2 - 2x\\). Calculer \\(f(3)\\) et \\(f(-1)\\).</p>",
+   "corrige": "<p>\\(f(3) = 9 - 6 = 3\\) ; \\(f(-1) = 1 + 2 = 3\\).</p>"
+  },
+  {
+   "parcours": "vert",
+   "enonce": "<p>Résoudre \\(x^2 = 16\\), puis \\(\\sqrt{x} = 3\\).</p>",
+   "corrige": "<p>\\(x = 4\\) ou \\(x = -4\\) ; \\(x = 9\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Étudier la parité de \\(f(x) = x^3 - x\\) et de \\(g(x) = x^2 + 1\\).</p>",
+   "corrige": "<p>\\(f(-x) = -x^3 + x = -f(x)\\) : \\(f\\) est impaire. \\(g(-x) = x^2 + 1 = g(x)\\) : \\(g\\) est paire.</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Dresser le tableau de signes de \\((3 - x)(x + 2)\\).</p>",
+   "corrige": "<p>\\(3 - x\\) s'annule en 3 (positif avant, négatif après) ; \\(x + 2\\) s'annule en \\(-2\\) (négatif avant, positif après). Produit : négatif sur \\(]-\\infty\\,;\\,-2[\\), positif sur \\(]-2\\,;\\,3[\\), négatif sur \\(]3\\,;\\,+\\infty[\\).</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>Comparer \\(\\dfrac{1}{2{,}01}\\) et \\(\\dfrac{1}{1{,}99}\\) sans calculatrice, puis \\((-3{,}1)^2\\) et \\((-2{,}9)^2\\).</p>",
+   "corrige": "<p>La fonction inverse est décroissante sur \\(]0\\,;\\,+\\infty[\\) et \\(1{,}99 < 2{,}01\\), donc \\(\\frac{1}{2{,}01} < \\frac{1}{1{,}99}\\). La fonction carré est décroissante sur \\(]-\\infty\\,;\\,0]\\) et \\(-3{,}1 < -2{,}9\\), donc \\((-3{,}1)^2 > (-2{,}9)^2\\).</p>"
+  }
+ ],
+ "entrainement": [
+  "1re/affine"
+ ]
+}

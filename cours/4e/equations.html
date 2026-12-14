@@ -2,82 +2,86 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Équations – 4ème</title>
+  <title>Équations – Maths-moi-ça</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Équations – fiche de révision, exercices corrigés et QCM (4ème)">
   <link rel="stylesheet" href="../../css/style.css">
   <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="apple-touch-icon" href="../../icones/icone-192.png">
   <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
 </head>
-
-<body>
-
+<body data-niveau="autre">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <header>
-  <h1><span class="emoji" aria-hidden="true">➕</span> Équations</h1>
-  <p>Niveau : 4ème</p>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>Équations</h1>
+  <p>4ème · Fiche de révision</p>
 </header>
-
 <div id="site-menu" data-root="../../"></div>
-
-
-
-
-<main>
-
-<section class="bloc cours">
-  <h2><span class="emoji" aria-hidden="true">📘</span> Cours</h2>
-  <div class="definition">Résoudre une équation, c’est trouver la valeur de l’inconnue qui rend l’égalité vraie.</div>
-  <div class="propriete">On effectue la même opération dans les deux membres pour conserver l’égalité.</div>
-  <div class="propriete">On isole l’inconnue en simplifiant progressivement.</div>
-  <div class="exemple">Exemple : 3x - 7 = 11 donc 3x = 18 puis x = 6.</div>
+<main id="contenu">
+<section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je sais vérifier si un nombre est solution d'une équation.</li><li>Je sais résoudre une équation du premier degré \(ax + b = cx + d\).</li><li>Je sais mettre un problème en équation.</li></ul>
+  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (2020), en vigueur en 4e jusqu'en 2026-2027</p>
+  <p class="liens-chapitre"><a class="button-link" href="#exercices">Exercices corrigés</a> <a class="button-link" href="#entrainement">S'entraîner</a> <a class="button-link" href="#qcm">Faire le QCM</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer la fiche</button></p></section>
+<section class="bloc cours" id="cours">
+  <h2>Cours</h2>
+  <div class="definition"><p>Une <strong>équation</strong> est une égalité qui contient une inconnue. Une <strong>solution</strong> est une valeur de l'inconnue qui rend l'égalité vraie.</p><p>Exemple : 4 est solution de \(2x + 1 = 9\) car \(2 \times 4 + 1 = 9\).</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Règles de transformation</strong></p><p>On obtient une équation qui a les mêmes solutions si l'on :</p><ul><li>ajoute ou soustrait le même nombre aux deux membres ;</li><li>multiplie ou divise les deux membres par le même nombre <strong>non nul</strong>.</li></ul></div>
+  <div class="methode"><p class="bloc-titre"><strong>Résoudre une équation</strong></p><ol><li>Regrouper les termes en \(x\) dans un membre, les nombres dans l'autre.</li><li>Réduire.</li><li>Diviser par le coefficient de \(x\).</li><li>Vérifier.</li></ol></div>
+  <div class="exemple"><p>\(5x - 3 = 2x + 9\) ; \(5x - 2x = 9 + 3\) ; \(3x = 12\) ; \(x = 4\). Vérification : \(5 \times 4 - 3 = 17\) et \(2 \times 4 + 9 = 17\).</p></div>
+  <div class="methode"><p class="bloc-titre"><strong>Mettre un problème en équation</strong></p><ol><li>Choisir l'inconnue et l'écrire (« soit \(x\) le prix… »).</li><li>Traduire l'énoncé par une équation.</li><li>Résoudre.</li><li>Répondre par une phrase et vérifier que la réponse a du sens.</li></ol></div>
 </section>
+<section class="bloc erreurs"><h2>Erreurs fréquentes</h2><ul><li>Changer de membre sans changer le signe : \(x + 5 = 8\) donne \(x = 8 - 5\), pas \(8 + 5\).</li><li>Diviser seulement un des deux membres.</li><li>Oublier la phrase de réponse dans un problème.</li></ul></section>
 
-<section class="bloc exercices">
-  <h2><span class="emoji" aria-hidden="true">✏️</span> Exercices d'entraînement</h2>
-  <ol>
-    <li>Résoudre : x + 9 = 17.</li>
-    <li>Résoudre : 5x = 45.</li>
-    <li>Résoudre : 4x - 3 = 21.</li>
-    <li>Résoudre : 2(x+3)=18.</li>
+<section class="bloc exercices" id="exercices">
+  <h2>Exercices corrigés</h2>
+  <p class="consigne">Cherche d'abord sur ta feuille, puis vérifie avec le corrigé.</p>
+  <ol class="exos-fiche">
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>Le nombre 3 est-il solution de \(4x - 5 = 2x + 1\) ?</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(4 \times 3 - 5 = 7\) et \(2 \times 3 + 1 = 7\) : oui.</p></div></details>
+    </li>
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>Résoudre \(x + 7 = 2\) puis \(3x = -12\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(x = 2 - 7 = -5\) ; \(x = -12 \div 3 = -4\).</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>Résoudre \(7x - 4 = 3x + 10\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(4x = 14\), donc \(x = 3{,}5\).</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>Résoudre \(2(x - 3) = 5x + 9\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(2x - 6 = 5x + 9\), \(-3x = 15\), \(x = -5\).</p></div></details>
+    </li>
+    <li class="exo exo-rouge">
+      <p class="exo-tete"><span class="exo-parcours">Rouge · je relève le défi</span></p>
+      <p>Léa a 3 fois l'âge de son frère. Dans 10 ans, elle n'aura plus que 2 fois son âge. Quel âge ont-ils ?</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>Soit \(x\) l'âge du frère. \(3x + 10 = 2(x + 10)\), donc \(3x + 10 = 2x + 20\), \(x = 10\). Le frère a 10 ans et Léa 30 ans. Vérification : dans 10 ans, 40 = 2 × 20.</p></div></details>
+    </li>
   </ol>
-  <button class="btn" onclick="toggleCorrection()">Voir / cacher le corrigé</button>
-  <div id="correction" class="correction hidden">
-    <ol>
-    <li>x = 8.</li>
-    <li>x = 9.</li>
-    <li>4x=24 donc x=6.</li>
-    <li>x+3=9 donc x=6.</li>
-    </ol>
-  </div>
 </section>
-
-<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->
+<section class="bloc entrainement" id="entrainement">
+  <h2>S'entraîner : exercices autocorrigés</h2>
+  <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois.</p>
+  <div class="auto" data-generateurs="3e/equation"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
+</section>
 <section class="bloc quiz-bloc" id="qcm">
   <h2>Tester ma compréhension : QCM</h2>
   <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
   <div class="quiz" data-qcm="fiche-4e-equations"><script type="application/json" class="quiz-data">[{"q":"Quelle est la solution de \\(x - 7 = 3\\) ?","bonne":"10","pieges":[["4","Pour isoler \\(x\\), on ajoute 7 des deux côtés, on ne soustrait pas."],["\\(-4\\)","\\(x = 3 + 7\\)."],["21","On n'a pas à multiplier : on ajoute 7."]],"explication":"\\(x - 7 = 3\\), donc \\(x = 3 + 7 = 10\\)."},{"q":"Quelle est la solution de \\(4x = 18\\) ?","bonne":"4,5","pieges":[["14","On divise par 4, on ne soustrait pas 4."],["72","On divise par 4, on ne multiplie pas."],["\\(\\dfrac{4}{18}\\)","C'est l'inverse : \\(x = \\dfrac{18}{4}\\)."]],"explication":"\\(x = \\dfrac{18}{4} = 4{,}5\\)."},{"q":"Quelle est la solution de \\(2x + 3 = 5x - 9\\) ?","bonne":"4","pieges":[["\\(-4\\)","\\(2x - 5x = -9 - 3\\) donne \\(-3x = -12\\), donc \\(x = 4\\)."],["\\(\\dfrac{6}{7}\\)","On rassemble les \\(x\\) d'un même côté en soustrayant, pas en additionnant."],["12","On a bien \\(3x = 12\\), il reste à diviser par 3."]],"explication":"\\(3 + 9 = 5x - 2x\\), soit \\(12 = 3x\\), donc \\(x = 4\\). Vérification : \\(2 \\times 4 + 3\\) \\(= 11\\) \\(= 5 \\times 4 - 9\\)."},{"q":"Le nombre 2 est-il solution de \\(3x - 1 = x + 3\\) ?","bonne":"Oui, car \\(3 \\times 2 - 1 = 5\\) et \\(2 + 3 = 5\\)","pieges":[["Non, car \\(3 \\times 2 - 1 \\neq 2\\)","On compare les deux membres de l'équation, pas un membre avec 2."],["On ne peut pas savoir sans résoudre","Il suffit de remplacer \\(x\\) par 2 dans les deux membres."],["Non, car \\(3x\\) et \\(x\\) sont différents","Pour tester une valeur, on calcule chaque membre."]],"explication":"On remplace \\(x\\) par 2 : les deux membres valent 5, donc 2 est solution."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
-<!-- qcm-fiche:fin -->
-
-<section class="bloc flashcards">
-  <h2><span class="emoji" aria-hidden="true">🗂</span> Flashcards – Équations</h2>
-  <div class="flashcard"><p>Définition clé</p><div class="reponse">Résoudre une équation, c’est trouver la valeur de l’inconnue qui rend l’égalité vraie.</div></div>
-  <div class="flashcard"><p>Méthode clé</p><div class="reponse">On isole l’inconnue en simplifiant progressivement.</div></div>
-</section>
-
 </main>
-
 <footer>
   <p>© 2026 – Maths-moi-ça</p>
 </footer>
-
-<script src="../../js/progression.js"></script>
-<script src="../../js/qcm-flashcards.js"></script>
-<script>
-function toggleCorrection(){document.getElementById("correction").classList.toggle("hidden");}
-</script>
-
-<script src="../../js/qcm.js"></script>
+<script src="../../js/menu-data.js"></script>
 <script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+<script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

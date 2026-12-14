@@ -1,0 +1,60 @@
+{
+ "objectifs": [
+  "Je sais calculer une moyenne, y compris pondérée.",
+  "Je sais déterminer une médiane.",
+  "Je sais calculer une étendue et interpréter ces indicateurs.",
+  "Je sais lire et construire un diagramme."
+ ],
+ "cours": [
+  {
+   "type": "definition",
+   "html": "<p>La <strong>moyenne</strong> d'une série est la somme des valeurs divisée par l'effectif total. Avec des effectifs, c'est une <strong>moyenne pondérée</strong> : \\(\\bar{x} = \\dfrac{n_1 x_1 + n_2 x_2 + \\cdots}{n_1 + n_2 + \\cdots}\\).</p>"
+  },
+  {
+   "type": "definition",
+   "html": "<p>La <strong>médiane</strong> partage la série rangée dans l'ordre croissant en deux groupes de même effectif : au moins la moitié des valeurs lui sont inférieures ou égales, au moins la moitié supérieures ou égales.</p>"
+  },
+  {
+   "type": "methode",
+   "html": "<ol><li>Ranger les valeurs dans l'ordre croissant.</li><li>Effectif impair \\(N\\) : la médiane est la valeur de rang \\(\\dfrac{N + 1}{2}\\).</li><li>Effectif pair : c'est la moyenne des valeurs de rangs \\(\\dfrac{N}{2}\\) et \\(\\dfrac{N}{2} + 1\\).</li></ol>",
+   "titre": "Trouver la médiane"
+  },
+  {
+   "type": "definition",
+   "html": "<p>L'<strong>étendue</strong> est la différence entre la plus grande et la plus petite valeur. Elle mesure la dispersion.</p>"
+  },
+  {
+   "type": "exemple",
+   "html": "<p>Série : 8 ; 12 ; 9 ; 15 ; 11. Moyenne : \\(55 \\div 5 = 11\\). Rangée : 8 ; 9 ; <strong>11</strong> ; 12 ; 15, médiane 11. Étendue : \\(15 - 8 = 7\\).</p>"
+  }
+ ],
+ "erreurs": [
+  "Oublier de ranger la série avant de chercher la médiane.",
+  "Diviser par le nombre de valeurs différentes au lieu de l'effectif total."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>Calculer la moyenne et l'étendue de : 14 ; 9 ; 17 ; 12 ; 13.</p>",
+   "corrige": "<p>Moyenne : \\(65 \\div 5 = 13\\). Étendue : \\(17 - 9 = 8\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Trouver la médiane de : 7 ; 3 ; 10 ; 5 ; 8 ; 12.</p>",
+   "corrige": "<p>Rangée : 3 ; 5 ; 7 ; 8 ; 10 ; 12. Effectif pair : médiane \\(= \\dfrac{7 + 8}{2} = 7{,}5\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Notes : 8 (3 élèves), 12 (5 élèves), 15 (2 élèves). Calculer la moyenne.</p>",
+   "corrige": "<p>\\(\\dfrac{3 \\times 8 + 5 \\times 12 + 2 \\times 15}{10} = \\dfrac{24 + 60 + 30}{10} = 11{,}4\\).</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>Après 4 contrôles, la moyenne de Tom est 11. Quelle note doit-il avoir au 5e pour obtenir 12 de moyenne ?</p>",
+   "corrige": "<p>Total actuel : \\(4 \\times 11 = 44\\). Il faut un total de \\(5 \\times 12 = 60\\). Note : \\(60 - 44 = 16\\).</p>"
+  }
+ ],
+ "entrainement": [
+  "3e/statistiques"
+ ]
+}

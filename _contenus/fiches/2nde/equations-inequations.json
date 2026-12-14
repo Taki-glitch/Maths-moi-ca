@@ -1,0 +1,74 @@
+{
+ "objectifs": [
+  "Je sais résoudre une équation du premier degré et une équation produit nul.",
+  "Je sais résoudre \\(x^2 = a\\).",
+  "Je sais comparer deux quantités par leur différence ou leur quotient.",
+  "Je sais étudier le signe d'un produit ou d'un quotient pour résoudre une inéquation simple."
+ ],
+ "cours": [
+  {
+   "type": "methode",
+   "html": "<p>On isole l'inconnue en effectuant les mêmes opérations sur les deux membres : \\(3x - 5 = x + 7 \\iff 2x = 12 \\iff x = 6\\).</p>",
+   "titre": "Équation du premier degré"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Un produit est nul si et seulement si l'un au moins de ses facteurs est nul : \\(A \\times B = 0 \\iff A = 0\\) ou \\(B = 0\\).</p>",
+   "titre": "Produit nul"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>\\(x^2 = a\\) a deux solutions \\(\\sqrt{a}\\) et \\(-\\sqrt{a}\\) si \\(a > 0\\), une solution 0 si \\(a = 0\\), aucune si \\(a < 0\\).</p>",
+   "titre": "Équation x² = a"
+  },
+  {
+   "type": "methode",
+   "html": "<p>Pour comparer \\(A\\) et \\(B\\) : on étudie le signe de \\(A - B\\) (si \\(A - B > 0\\), alors \\(A > B\\)) ; pour des quantités positives, on peut comparer \\(\\frac{A}{B}\\) à 1.</p>",
+   "titre": "Comparer deux quantités"
+  },
+  {
+   "type": "methode",
+   "html": "<p>Pour résoudre \\((x - 1)(x + 3) \\leqslant 0\\) : tableau de signes des deux facteurs, puis lecture des intervalles où le produit est négatif ou nul : \\([-3\\,;\\,1]\\).</p>",
+   "titre": "Inéquation et tableau de signes"
+  },
+  {
+   "type": "remarque",
+   "html": "<p>Multiplier ou diviser une inégalité par un nombre <strong>négatif</strong> change son sens.</p>"
+  }
+ ],
+ "erreurs": [
+  "Diviser par \\(x\\) dans \\(x^2 = 3x\\) : on perd la solution 0 ; il faut factoriser \\(x(x - 3) = 0\\).",
+  "Oublier la solution négative de \\(x^2 = a\\)."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>Résoudre \\(5x + 2 = 3x - 8\\).</p>",
+   "corrige": "<p>\\(2x = -10\\), \\(x = -5\\).</p>"
+  },
+  {
+   "parcours": "vert",
+   "enonce": "<p>Résoudre \\((2x - 6)(x + 4) = 0\\).</p>",
+   "corrige": "<p>\\(2x - 6 = 0\\) ou \\(x + 4 = 0\\) : \\(x = 3\\) ou \\(x = -4\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Résoudre \\(x^2 = 5x\\).</p>",
+   "corrige": "<p>\\(x^2 - 5x = 0\\), \\(x(x - 5) = 0\\) : \\(x = 0\\) ou \\(x = 5\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Résoudre \\(\\dfrac{x - 2}{x + 1} \\geqslant 0\\).</p>",
+   "corrige": "<p>Valeur interdite \\(-1\\). Tableau de signes : le quotient est positif ou nul sur \\(]-\\infty\\,;\\,-1[ \\cup [2\\,;\\,+\\infty[\\).</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>Comparer \\(A = n^2 + 1\\) et \\(B = 2n\\) pour tout réel \\(n\\).</p>",
+   "corrige": "<p>\\(A - B = n^2 - 2n + 1 = (n - 1)^2 \\geqslant 0\\), donc \\(A \\geqslant B\\), avec égalité pour \\(n = 1\\).</p>"
+  }
+ ],
+ "entrainement": [
+  "3e/equation",
+  "3e/produit-nul"
+ ]
+}

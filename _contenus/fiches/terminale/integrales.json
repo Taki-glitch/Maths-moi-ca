@@ -1,0 +1,59 @@
+{
+ "objectifs": [
+  "Je sais déterminer des primitives des fonctions usuelles.",
+  "Je sais calculer une intégrale et l'interpréter comme une aire.",
+  "J'utilise la linéarité, la relation de Chasles et la positivité.",
+  "Je sais calculer une valeur moyenne et utiliser l'intégration par parties."
+ ],
+ "cours": [
+  {
+   "type": "definition",
+   "html": "<p>\\(F\\) est une <strong>primitive</strong> de \\(f\\) sur \\(I\\) si \\(F' = f\\). Les primitives de \\(f\\) sont les \\(F + C\\). Exemples : \\(x^n \\to \\frac{x^{n+1}}{n + 1}\\), \\(\\frac{1}{x} \\to \\ln x\\) (\\(x > 0\\)), \\(e^{ax} \\to \\frac{1}{a}e^{ax}\\), \\(u'e^u \\to e^u\\), \\(\\frac{u'}{u} \\to \\ln u\\) (\\(u > 0\\)).</p>"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Si \\(f\\) est continue sur \\([a\\,;\\,b]\\) et \\(F\\) une primitive : \\(\\displaystyle\\int_a^b f(x)\\,dx = F(b) - F(a)\\). Si \\(f \\geqslant 0\\), c'est l'aire sous la courbe, en unités d'aire.</p>",
+   "titre": "Calcul d'une intégrale"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Linéarité ; Chasles : \\(\\int_a^b f + \\int_b^c f = \\int_a^c f\\) ; positivité : si \\(f \\geqslant 0\\) sur \\([a\\,;\\,b]\\) (\\(a \\leqslant b\\)), \\(\\int_a^b f \\geqslant 0\\).</p>",
+   "titre": "Propriétés"
+  },
+  {
+   "type": "definition",
+   "html": "<p>Valeur moyenne de \\(f\\) sur \\([a\\,;\\,b]\\) : \\(\\mu = \\dfrac{1}{b - a}\\displaystyle\\int_a^b f(x)\\,dx\\).</p>"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>\\(\\displaystyle\\int_a^b u(x)v'(x)\\,dx = \\big[u(x)v(x)\\big]_a^b - \\int_a^b u'(x)v(x)\\,dx\\).</p>",
+   "titre": "Intégration par parties"
+  }
+ ],
+ "erreurs": [
+  "Oublier de diviser par \\(a\\) pour la primitive de \\(e^{ax}\\).",
+  "Calculer \\(F(a) - F(b)\\)."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>Calculer \\(\\displaystyle\\int_1^3 (2x + 1)\\,dx\\).</p>",
+   "corrige": "<p>\\(\\big[x^2 + x\\big]_1^3 = 12 - 2 = 10\\).</p>"
+  },
+  {
+   "parcours": "vert",
+   "enonce": "<p>Une primitive de \\(f(x) = 3e^{3x} + \\frac{2}{x}\\) sur \\(]0\\,;\\,+\\infty[\\) ?</p>",
+   "corrige": "<p>\\(F(x) = e^{3x} + 2\\ln x\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Valeur moyenne de \\(x \\mapsto x^2\\) sur \\([0\\,;\\,3]\\).</p>",
+   "corrige": "<p>\\(\\frac{1}{3}\\big[\\frac{x^3}{3}\\big]_0^3 = \\frac{1}{3} \\times 9 = 3\\).</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>Calculer \\(\\displaystyle\\int_0^1 x e^x\\,dx\\) par parties.</p>",
+   "corrige": "<p>\\(u = x\\), \\(v' = e^x\\) : \\(\\big[xe^x\\big]_0^1 - \\int_0^1 e^x\\,dx = e - (e - 1) = 1\\).</p>"
+  }
+ ]
+}

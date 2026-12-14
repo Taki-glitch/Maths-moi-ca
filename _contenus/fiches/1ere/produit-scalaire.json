@@ -1,0 +1,64 @@
+{
+ "objectifs": [
+  "Je sais calculer un produit scalaire de plusieurs façons.",
+  "Je sais démontrer une orthogonalité.",
+  "J'utilise le théorème d'Al-Kashi et le projeté orthogonal."
+ ],
+ "cours": [
+  {
+   "type": "definition",
+   "html": "<p>\\(\\vec{u} \\cdot \\vec{v} = \\|\\vec{u}\\| \\times \\|\\vec{v}\\| \\times \\cos(\\vec{u}, \\vec{v})\\). Dans une base orthonormée : \\(\\vec{u} \\cdot \\vec{v} = xx' + yy'\\).</p>"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Si \\(H\\) est le projeté orthogonal de \\(C\\) sur \\((AB)\\) : \\(\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = \\overrightarrow{AB} \\cdot \\overrightarrow{AH}\\), égal à \\(AB \\times AH\\) si même sens, \\(-AB \\times AH\\) sinon.</p>",
+   "titre": "Projection"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>\\(\\vec{u} \\perp \\vec{v}\\) si et seulement si \\(\\vec{u} \\cdot \\vec{v} = 0\\).</p>",
+   "titre": "Orthogonalité"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Dans un triangle \\(ABC\\) : \\(BC^2 = AB^2 + AC^2 - 2\\,AB \\times AC \\times \\cos\\widehat{A}\\).</p>",
+   "titre": "Théorème d'Al-Kashi"
+  },
+  {
+   "type": "propriete",
+   "html": "<p>Le produit scalaire est symétrique et bilinéaire : \\(\\vec{u} \\cdot (\\vec{v} + \\vec{w}) = \\vec{u} \\cdot \\vec{v} + \\vec{u} \\cdot \\vec{w}\\), \\(\\|\\vec{u} + \\vec{v}\\|^2 = \\|\\vec{u}\\|^2 + 2\\vec{u} \\cdot \\vec{v} + \\|\\vec{v}\\|^2\\).</p>",
+   "titre": "Règles de calcul"
+  }
+ ],
+ "erreurs": [
+  "Oublier le signe quand le projeté est de l'autre côté.",
+  "Prendre le sinus au lieu du cosinus."
+ ],
+ "exercices": [
+  {
+   "parcours": "vert",
+   "enonce": "<p>\\(\\vec{u}(3\\,;\\,-1)\\), \\(\\vec{v}(2\\,;\\,6)\\). Calculer \\(\\vec{u} \\cdot \\vec{v}\\). Conclure.</p>",
+   "corrige": "<p>\\(6 - 6 = 0\\) : vecteurs orthogonaux.</p>"
+  },
+  {
+   "parcours": "vert",
+   "enonce": "<p>\\(\\|\\vec{u}\\| = 4\\), \\(\\|\\vec{v}\\| = 5\\), angle \\(\\frac{\\pi}{3}\\). Calculer \\(\\vec{u} \\cdot \\vec{v}\\).</p>",
+   "corrige": "<p>\\(4 \\times 5 \\times \\frac{1}{2} = 10\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Triangle \\(ABC\\) : \\(AB = 5\\), \\(AC = 8\\), \\(\\widehat{A} = 60^\\circ\\). Calculer \\(BC\\).</p>",
+   "corrige": "<p>\\(BC^2 = 25 + 64 - 2 \\times 5 \\times 8 \\times \\frac{1}{2} = 49\\), \\(BC = 7\\).</p>"
+  },
+  {
+   "parcours": "bleu",
+   "enonce": "<p>Carré \\(ABCD\\) de côté 4. Calculer \\(\\overrightarrow{AB} \\cdot \\overrightarrow{AC}\\).</p>",
+   "corrige": "<p>Le projeté de \\(C\\) sur \\((AB)\\) est \\(B\\) : \\(\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = AB^2 = 16\\).</p>"
+  },
+  {
+   "parcours": "rouge",
+   "enonce": "<p>\\(A(1\\,;\\,2)\\), \\(B(4\\,;\\,3)\\), \\(C(2\\,;\\,5)\\). Calculer \\(\\overrightarrow{AB} \\cdot \\overrightarrow{AC}\\) puis une mesure de \\(\\widehat{BAC}\\) au degré près.</p>",
+   "corrige": "<p>\\(\\overrightarrow{AB}(3\\,;\\,1)\\), \\(\\overrightarrow{AC}(1\\,;\\,3)\\) : produit \\(= 6\\). \\(AB = AC = \\sqrt{10}\\), donc \\(\\cos\\widehat{A} = \\frac{6}{10} = 0{,}6\\), \\(\\widehat{A} \\approx 53^\\circ\\).</p>"
+  }
+ ]
+}

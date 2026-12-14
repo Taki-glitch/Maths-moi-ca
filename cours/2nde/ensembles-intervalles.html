@@ -2,94 +2,83 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Ensembles et intervalles – Seconde</title>
+  <title>Ensembles et intervalles – Maths-moi-ça</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ensembles et intervalles – fiche de révision, exercices corrigés et QCM (2nde)">
   <link rel="stylesheet" href="../../css/style.css">
   <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="apple-touch-icon" href="../../icones/icone-192.png">
   <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
 </head>
-
-<body>
-
+<body data-niveau="autre">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <header>
-  <h1><span class="emoji" aria-hidden="true">🔢</span> Ensembles et intervalles</h1>
-  <p>Niveau : Seconde</p>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>Ensembles et intervalles</h1>
+  <p>2nde · Fiche de révision</p>
 </header>
-
 <div id="site-menu" data-root="../../"></div>
-
-
-
-
-<main>
-
-<section class="bloc cours">
-  <div class="definition">
-    Les ensembles de nombres permettent de décrire des domaines de définition.
-  </div>
-
-  <div class="propriete">
-    Un intervalle peut être ouvert, fermé ou semi-ouvert.
-  </div>
-
-  <div class="exemple">
-    [2;5[ contient 2 mais pas 5.
-  </div>
+<main id="contenu">
+<section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je connais les ensembles \(\mathbb{N}\), \(\mathbb{Z}\), \(\mathbb{D}\), \(\mathbb{Q}\), \(\mathbb{R}\) et je sais y placer un nombre.</li><li>Je sais écrire un ensemble de réels sous forme d'intervalle, d'inégalité ou de valeur absolue.</li><li>Je connais la valeur absolue et son lien avec la distance.</li><li>Je sais utiliser multiples, diviseurs et nombres pairs et impairs.</li></ul>
+  <p class="programme-ref">Programme : Programme de mathématiques de seconde générale et technologique (BOEN n° 14 du 2 avril 2026)</p>
+  <p class="liens-chapitre"><a class="button-link" href="#exercices">Exercices corrigés</a> <a class="button-link" href="#qcm">Faire le QCM</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer la fiche</button></p></section>
+<section class="bloc cours" id="cours">
+  <h2>Cours</h2>
+  <div class="definition"><p class="bloc-titre"><strong>Ensembles de nombres</strong></p><p>\(\mathbb{N} \subset \mathbb{Z} \subset \mathbb{D} \subset \mathbb{Q} \subset \mathbb{R}\) : entiers naturels, entiers relatifs, décimaux, rationnels (quotients d'entiers), réels. Exemples : \(-3 \in \mathbb{Z}\), \(0{,}25 \in \mathbb{D}\), \(\frac{1}{3} \in \mathbb{Q}\) mais \(\frac{1}{3} \notin \mathbb{D}\), \(\sqrt{2} \notin \mathbb{Q}\) (irrationnel).</p></div>
+  <div class="definition"><p class="bloc-titre"><strong>Intervalles</strong></p><p>L'ensemble des réels \(x\) tels que \(a \leqslant x < b\) est l'intervalle \([a\,;\,b[\). Le crochet est tourné vers le nombre quand il est inclus. Avec l'infini, le crochet est toujours ouvert : \(x \geqslant 2\) s'écrit \([2\,;\,+\infty[\).</p></div>
+  <div class="definition"><p>La <strong>valeur absolue</strong> de \(x\) est \(|x| = x\) si \(x \geqslant 0\) et \(|x| = -x\) si \(x < 0\). \(|a - b|\) est la distance entre \(a\) et \(b\) sur la droite graduée.</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Valeur absolue et intervalle</strong></p><p>\(|x - a| \leqslant r\) équivaut à \(a - r \leqslant x \leqslant a + r\), c'est-à-dire \(x \in [a - r\,;\,a + r]\).</p></div>
+  <div class="exemple"><p>\(|x - 3| \leqslant 2\) : les réels à une distance au plus 2 de 3, soit \([1\,;\,5]\).</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Multiples et parité</strong></p><p>Un entier pair s'écrit \(2k\), un entier impair \(2k + 1\) (\(k\) entier). \(a\) est un multiple de \(b\) s'il existe un entier \(k\) tel que \(a = kb\). La somme de deux multiples de \(b\) est un multiple de \(b\).</p></div>
+  <div class="exemple"><p>La somme de deux impairs est paire : \((2k + 1) + (2m + 1)\) \(= 2(k + m + 1)\).</p></div>
 </section>
+<section class="bloc erreurs"><h2>Erreurs fréquentes</h2><ul><li>Fermer le crochet en \(\pm\infty\).</li><li>Croire que \(|{-x}| = x\) toujours : si \(x < 0\), \(|{-x}| = -x\).</li><li>Penser que \(\frac{1}{3}\) est décimal.</li></ul></section>
 
-<section class="bloc exercices">
-  <h2><span class="emoji" aria-hidden="true">✏️</span> Exercices</h2>
-  <ol>
-    <li>Écrire un exemple lié au chapitre « Ensembles et intervalles ».</li>
-    <li>Résoudre un exercice simple de ce chapitre.</li>
+<section class="bloc exercices" id="exercices">
+  <h2>Exercices corrigés</h2>
+  <p class="consigne">Cherche d'abord sur ta feuille, puis vérifie avec le corrigé.</p>
+  <ol class="exos-fiche">
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>À quels ensembles appartient chaque nombre : \(7\), \(-2\), \(0{,}5\), \(\dfrac{2}{3}\), \(\pi\) ?</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(7\) : tous. \(-2\) : \(\mathbb{Z}, \mathbb{D}, \mathbb{Q}, \mathbb{R}\). \(0{,}5\) : \(\mathbb{D}, \mathbb{Q}, \mathbb{R}\). \(\frac{2}{3}\) : \(\mathbb{Q}, \mathbb{R}\). \(\pi\) : \(\mathbb{R}\) seulement.</p></div></details>
+    </li>
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>Écrire sous forme d'intervalle : \(-1 < x \leqslant 4\) ; \(x < 0\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(]-1\,;\,4]\) ; \(]-\infty\,;\,0[\).</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>Calculer \(|3 - 8|\), \(|{-5}| + |2|\) et résoudre \(|x - 1| = 4\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(5\) ; \(7\) ; les réels à distance 4 de 1 : \(x = -3\) ou \(x = 5\).</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>Écrire \(|x + 2| < 3\) sous forme d'intervalle.</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(|x - (-2)| < 3\) : \(-5 < x < 1\), soit \(]-5\,;\,1[\).</p></div></details>
+    </li>
+    <li class="exo exo-rouge">
+      <p class="exo-tete"><span class="exo-parcours">Rouge · je relève le défi</span></p>
+      <p>Démontrer que le produit de deux entiers consécutifs est pair.</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>Parmi \(n\) et \(n + 1\), l'un est pair, donc s'écrit \(2k\). Le produit vaut \(2k \times m = 2(km)\) : il est pair.</p></div></details>
+    </li>
   </ol>
-
-  <button class="btn" onclick="toggleCorrection()">Voir / cacher le corrigé</button>
-
-  <div id="correction" class="correction hidden">
-    <ol>
-      <li>Réponse possible : [2;5[ contient 2 mais pas 5.</li>
-      <li>Utiliser la propriété : Un intervalle peut être ouvert, fermé ou semi-ouvert.</li>
-    </ol>
-  </div>
 </section>
 
-<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->
 <section class="bloc quiz-bloc" id="qcm">
   <h2>Tester ma compréhension : QCM</h2>
   <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
   <div class="quiz" data-qcm="fiche-2nde-ensembles-intervalles"><script type="application/json" class="quiz-data">[{"q":"Quel intervalle correspond aux réels \\(x\\) tels que \\(-2 \\leqslant x \u003c 5\\) ?","bonne":"\\([-2\\,;\\,5[\\)","pieges":[["\\(]-2\\,;\\,5]\\)","Les crochets sont inversés : \\(-2\\) est inclus, 5 est exclu."],["\\([-2\\,;\\,5]\\)","5 n'est pas inclus car l'inégalité est stricte."],["\\(]-2\\,;\\,5[\\)","\\(-2\\) est inclus car l'inégalité est large."]],"explication":"Le crochet est tourné vers le nombre quand il est inclus : \\([-2\\,;\\,5[\\)."},{"q":"Le nombre \\(\\dfrac{1}{3}\\) appartient à :","bonne":"\\(\\mathbb{Q}\\) mais pas à \\(\\mathbb{D}\\)","pieges":[["\\(\\mathbb{D}\\)","\\(\\frac{1}{3} = 0{,}333\\ldots\\) n'a pas d'écriture décimale finie."],["\\(\\mathbb{Z}\\)","Ce n'est pas un entier."],["aucun de ces ensembles, il est irrationnel","C'est un quotient de deux entiers : il est rationnel."]],"explication":"\\(\\frac{1}{3}\\) est un quotient d'entiers (rationnel) mais son écriture décimale est infinie : il n'est pas décimal."},{"q":"Lequel de ces nombres est irrationnel ?","bonne":"\\(\\sqrt{2}\\)","pieges":[["\\(\\sqrt{9}\\)","\\(\\sqrt{9} = 3\\), c'est un entier."],["\\(0{,}25\\)","\\(0{,}25 = \\frac{1}{4}\\), c'est un décimal."],["\\(-\\dfrac{7}{3}\\)","C'est un quotient d'entiers : il est rationnel."]],"explication":"\\(\\sqrt{2}\\) ne peut pas s'écrire comme quotient de deux entiers : il est irrationnel."},{"q":"Que vaut \\([0\\,;\\,4] \\cap [2\\,;\\,6]\\) ?","bonne":"\\([2\\,;\\,4]\\)","pieges":[["\\([0\\,;\\,6]\\)","C'est la réunion \\(\\cup\\). L'intersection garde ce qui est commun aux deux."],["\\([4\\,;\\,2]\\)","Un intervalle s'écrit de la plus petite borne à la plus grande."],["\\(\\varnothing\\)","Les deux intervalles se chevauchent entre 2 et 4."]],"explication":"Les réels communs aux deux intervalles sont ceux de 2 à 4 : \\([2\\,;\\,4]\\)."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
-<!-- qcm-fiche:fin -->
-
-<section class="bloc flashcards">
-  <h2><span class="emoji" aria-hidden="true">🗂</span> Flashcards – Ensembles et intervalles</h2>
-
-  <div class="flashcard">
-    <p>Définition clé</p>
-    <div class="reponse">Les ensembles de nombres permettent de décrire des domaines de définition.</div>
-  </div>
-
-  <div class="flashcard">
-    <p>Propriété à retenir</p>
-    <div class="reponse">Un intervalle peut être ouvert, fermé ou semi-ouvert.</div>
-  </div>
-</section>
-
 </main>
-
 <footer>
   <p>© 2026 – Maths-moi-ça</p>
 </footer>
-
-<script src="../../js/progression.js"></script>
-<script src="../../js/qcm-flashcards.js"></script>
-<script>
-function toggleCorrection(){document.getElementById("correction").classList.toggle("hidden");}
-</script>
-
-<script src="../../js/qcm.js"></script>
+<script src="../../js/menu-data.js"></script>
 <script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

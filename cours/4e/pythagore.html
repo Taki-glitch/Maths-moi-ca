@@ -2,91 +2,92 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Théorème de Pythagore – 4ème</title>
+  <title>Théorème de Pythagore – Maths-moi-ça</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Théorème de Pythagore – fiche de révision, exercices corrigés et QCM (4ème)">
   <link rel="stylesheet" href="../../css/style.css">
   <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="apple-touch-icon" href="../../icones/icone-192.png">
   <meta name="theme-color" content="#2b3648">
+  <script>try{var r=JSON.parse(localStorage.getItem("mmc-affichage")||"{}"),c=document.documentElement.classList;if(r.police==="dys")c.add("a11y-dys");if(r.taille==="1"||r.taille==="2")c.add("a11y-taille-"+r.taille);if(r.espace==="large")c.add("a11y-espace");if(r.fond==="creme")c.add("a11y-creme")}catch(e){}</script>
 </head>
-
-<body>
-
+<body data-niveau="autre">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 <header>
-  <h1><span class="emoji" aria-hidden="true">📐</span> Théorème de Pythagore</h1>
-  <p>Niveau : 4ème</p>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>Théorème de Pythagore</h1>
+  <p>4ème · Fiche de révision</p>
 </header>
-
 <div id="site-menu" data-root="../../"></div>
-
-
-
-
-<main>
-
-<section class="bloc cours">
-  <h2><span class="emoji" aria-hidden="true">📘</span> Cours</h2>
-  <div class="definition">Dans un triangle rectangle, le carré de l’hypoténuse est égal à la somme des carrés des deux autres côtés.</div>
-  <div class="propriete">Si ABC est rectangle en A, alors BC² = AB² + AC².</div>
-  <div class="propriete">On peut aussi vérifier qu’un triangle est rectangle avec la réciproque du théorème.</div>
-  <div class="exemple">Exemple : 6² + 8² = 36 + 64 = 100 = 10².</div>
+<main id="contenu">
+<section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je sais repérer l'hypoténuse d'un triangle rectangle.</li><li>Je sais calculer une longueur avec le théorème de Pythagore.</li><li>Je sais démontrer qu'un triangle est rectangle ou ne l'est pas.</li></ul>
+  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (2020), en vigueur en 4e jusqu'en 2026-2027</p>
+  <p class="liens-chapitre"><a class="button-link" href="#figures">Manipuler la figure</a> <a class="button-link" href="#exercices">Exercices corrigés</a> <a class="button-link" href="#entrainement">S'entraîner</a> <a class="button-link" href="#qcm">Faire le QCM</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer la fiche</button></p></section>
+<section class="bloc cours" id="cours">
+  <h2>Cours</h2>
+  <div class="definition"><p>Dans un triangle rectangle, l'<strong>hypoténuse</strong> est le côté opposé à l'angle droit. C'est le plus long côté.</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Théorème de Pythagore</strong></p><p>Si le triangle \(ABC\) est rectangle en \(A\), alors \(BC^2 = AB^2 + AC^2\).</p></div>
+  <div class="propriete"><p class="bloc-titre"><strong>Réciproque et contraposée</strong></p><p>Dans un triangle \(ABC\) dont \([BC]\) est le plus long côté : si \(BC^2 = AB^2 + AC^2\), alors le triangle est rectangle en \(A\). Si \(BC^2 \neq AB^2 + AC^2\), il n'est pas rectangle.</p></div>
+  <div class="exemple"><p>\(ABC\) rectangle en \(A\), \(AB = 6\) cm, \(AC = 8\) cm. \(BC^2 = 36 + 64 = 100\), donc \(BC = \sqrt{100} = 10\) cm.</p></div>
+  <div class="methode"><p class="bloc-titre"><strong>Rédiger</strong></p><ol><li>Citer le triangle rectangle et l'angle droit.</li><li>Écrire l'égalité de Pythagore avec les bonnes lettres.</li><li>Remplacer et calculer.</li><li>Prendre la racine carrée (valeur exacte, puis arrondie si demandé).</li></ol></div>
+  <div class="remarque"><p class="bloc-titre"><strong>Attention</strong></p><p>Pour un côté de l'angle droit, on soustrait : \(AB^2 = BC^2 - AC^2\).</p></div>
 </section>
-
-<section class="bloc exercices">
-  <h2><span class="emoji" aria-hidden="true">✏️</span> Exercices d'entraînement</h2>
-  <ol>
-    <li>Dans un triangle rectangle, AB=6 cm et AC=8 cm. Calculer BC.</li>
-    <li>Un triangle a pour côtés 5 cm, 12 cm et 13 cm. Est-il rectangle ?</li>
-    <li>Dans un triangle rectangle, BC=15 cm et AB=9 cm. Calculer AC.</li>
-    <li>Un écran mesure 48 cm sur 36 cm. Quelle est sa diagonale ?</li>
-  </ol>
-  <button class="btn" onclick="toggleCorrection()">Voir / cacher le corrigé</button>
-  <div id="correction" class="correction hidden">
-    <ol>
-    <li>BC²=36+64=100 donc BC=10 cm.</li>
-    <li>Oui, car 5²+12²=25+144=169=13².</li>
-    <li>AC²=15²-9²=225-81=144 donc AC=12 cm.</li>
-    <li>d²=48²+36²=2304+1296=3600 donc d=60 cm.</li>
-    </ol>
-  </div>
-</section>
-
-<!-- figures:debut (généré depuis _contenus/figures.json, ne pas modifier ici) -->
+<section class="bloc erreurs"><h2>Erreurs fréquentes</h2><ul><li>Additionner les longueurs au lieu de leurs carrés.</li><li>Utiliser la réciproque sans prendre le plus long côté.</li><li>Oublier la racine carrée à la fin.</li></ul></section>
 <section class="bloc figures" id="figures">
   <h2>Manipuler la figure</h2>
   <div class="figure-interactive" data-figure="pythagore"></div>
   <noscript>Les figures à manipuler ont besoin de JavaScript.</noscript>
 </section>
-<!-- figures:fin -->
-
-<!-- qcm-fiche:debut (généré depuis _contenus/fiches-qcm, ne pas modifier ici) -->
+<section class="bloc exercices" id="exercices">
+  <h2>Exercices corrigés</h2>
+  <p class="consigne">Cherche d'abord sur ta feuille, puis vérifie avec le corrigé.</p>
+  <ol class="exos-fiche">
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>\(EFG\) est rectangle en \(E\), \(EF = 5\) cm, \(EG = 12\) cm. Calculer \(FG\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(FG^2 = 25 + 144 = 169\), donc \(FG = 13\) cm.</p></div></details>
+    </li>
+    <li class="exo exo-vert">
+      <p class="exo-tete"><span class="exo-parcours">Vert · je m'entraîne</span></p>
+      <p>\(RST\) est rectangle en \(R\), \(ST = 10\) cm, \(RS = 6\) cm. Calculer \(RT\).</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(RT^2 = 100 - 36 = 64\), donc \(RT = 8\) cm.</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>Un triangle a des côtés de 9 cm, 12 cm et 15 cm. Est-il rectangle ?</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>Plus grand côté : 15. \(15^2 = 225\) et \(9^2 + 12^2 = 81 + 144 = 225\). D'après la réciproque du théorème de Pythagore, le triangle est rectangle.</p></div></details>
+    </li>
+    <li class="exo exo-bleu">
+      <p class="exo-tete"><span class="exo-parcours">Bleu · j'approfondis</span></p>
+      <p>Un triangle a des côtés de 6 cm, 7 cm et 9 cm. Est-il rectangle ?</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(9^2 = 81\) et \(6^2 + 7^2 = 85\). \(81 \neq 85\) : le triangle n'est pas rectangle.</p></div></details>
+    </li>
+    <li class="exo exo-rouge">
+      <p class="exo-tete"><span class="exo-parcours">Rouge · je relève le défi</span></p>
+      <p>Une télévision « 50 pouces » a une diagonale de 127 cm et une largeur de 111 cm. Quelle est sa hauteur, arrondie au cm ?</p>
+      <details class="solution"><summary>Voir le corrigé</summary><div class="auto-correction"><p>\(h^2\) \(= 127^2 - 111^2\) \(= 16\,129 - 12\,321\) \(= 3\,808\), donc \(h = \sqrt{3\,808} \approx 62\) cm.</p></div></details>
+    </li>
+  </ol>
+</section>
+<section class="bloc entrainement" id="entrainement">
+  <h2>S'entraîner : exercices autocorrigés</h2>
+  <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois.</p>
+  <div class="auto" data-generateurs="3e/pythagore"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
+</section>
 <section class="bloc quiz-bloc" id="qcm">
   <h2>Tester ma compréhension : QCM</h2>
   <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
   <div class="quiz" data-qcm="fiche-4e-pythagore"><script type="application/json" class="quiz-data">[{"q":"ABC est rectangle en B. Quelle est son hypoténuse ?","bonne":"[AC]","pieges":[["[AB]","L'hypoténuse est le côté opposé à l'angle droit, ici en B."],["[BC]","[BC] part de B : c'est un côté de l'angle droit."],["Le côté le plus court","L'hypoténuse est le plus long côté."]],"explication":"L'angle droit est en B : l'hypoténuse est le côté opposé, [AC]."},{"q":"Un triangle rectangle a des côtés de l'angle droit de 5 cm et 12 cm. Combien mesure l'hypoténuse ?","bonne":"13 cm","pieges":[["17 cm","On additionne les carrés, pas les longueurs."],["169 cm","C'est le carré de l'hypoténuse. Il faut prendre la racine carrée."],["\\(\\sqrt{119}\\) cm","On soustrait seulement pour trouver un côté de l'angle droit."]],"explication":"\\(5^2 + 12^2 = 25 + 144 = 169\\), donc l'hypoténuse mesure \\(\\sqrt{169} = 13\\) cm."},{"q":"Hypoténuse 10 cm, un côté de 6 cm. Combien mesure le troisième côté ?","bonne":"8 cm","pieges":[["\\(\\sqrt{136}\\) cm","On cherche un côté de l'angle droit : on soustrait, \\(100 - 36\\)."],["4 cm","On soustrait les carrés, pas les longueurs."],["64 cm","64 est le carré du côté cherché."]],"explication":"\\(10^2 = 6^2 + x^2\\), donc \\(x^2 = 100 - 36 = 64\\) et \\(x = 8\\) cm."},{"q":"Un triangle a des côtés de 6, 8 et 11 cm. Est-il rectangle ?","bonne":"Non, car \\(11^2 \\neq 6^2 + 8^2\\)","pieges":[["Oui, car \\(6 + 8 > 11\\)","Cette inégalité dit seulement que le triangle existe."],["Oui, car \\(6^2 + 8^2 = 100\\)","On compare 100 au carré du plus grand côté : \\(11^2 = 121\\)."],["On ne peut pas savoir","Si l'égalité de Pythagore est fausse, le triangle n'est pas rectangle."]],"explication":"\\(11^2 = 121\\) et \\(6^2 + 8^2 = 100\\). Comme \\(121 \\neq 100\\), le triangle n'est pas rectangle."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
-<!-- qcm-fiche:fin -->
-
-<section class="bloc flashcards">
-  <h2><span class="emoji" aria-hidden="true">🗂</span> Flashcards – Théorème de Pythagore</h2>
-  <div class="flashcard"><p>Définition clé</p><div class="reponse">Dans un triangle rectangle, le carré de l’hypoténuse est égal à la somme des carrés des deux autres côtés.</div></div>
-  <div class="flashcard"><p>Méthode clé</p><div class="reponse">On peut aussi vérifier qu’un triangle est rectangle avec la réciproque du théorème.</div></div>
-</section>
-
 </main>
-
 <footer>
   <p>© 2026 – Maths-moi-ça</p>
 </footer>
-
-<script src="../../js/progression.js"></script>
-<script src="../../js/qcm-flashcards.js"></script>
-<script>
-function toggleCorrection(){document.getElementById("correction").classList.toggle("hidden");}
-</script>
-
+<script src="../../js/menu-data.js"></script>
+<script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+<script src="../../js/exercices.js"></script>
 <script src="../../js/qcm.js"></script>
 <script src="../../js/figures.js"></script>
-<script src="../../js/site-menu.js"></script>
 </body>
 </html>
