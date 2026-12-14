@@ -10,6 +10,9 @@
     "Je pose une addition ou une soustraction de décimaux et j’estime un ordre de grandeur.",
     "Je multiplie et je divise par 10, 100, 1 000 et par 0,1 ; 0,01 ; 0,001."
   ],
+  "entrainement": [
+    "6e/decimaux"
+  ],
   "seances": [
     {
       "numero": 1,

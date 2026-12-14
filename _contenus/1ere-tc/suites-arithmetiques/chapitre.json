@@ -9,6 +9,9 @@
     "Je sais utiliser la forme explicite  uₙ = u₀ + n × r.",
     "Je sais représenter une suite arithmétique et en déduire son sens de variation."
   ],
+  "entrainement": [
+    "1re/suite-arithmetique"
+  ],
   "seances": [
     {
       "numero": 1,

@@ -9,6 +9,9 @@
     "Je distingue cercle et disque.",
     "Je calcule la longueur d’un cercle avec la formule du périmètre."
   ],
+  "entrainement": [
+    "6e/cercle"
+  ],
   "seances": [
     {
       "numero": 1,

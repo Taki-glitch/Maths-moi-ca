@@ -8,6 +8,9 @@
     "Je calcule l’aire d’un disque.",
     "Je convertis des unités d’aire."
   ],
+  "entrainement": [
+    "5e/aires"
+  ],
   "seances": [
     {
       "numero": 1,

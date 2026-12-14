@@ -52,6 +52,14 @@ Classes suivies en 2026-2027 : 6e, 5e, 3e et 1re (tronc commun, mathématiques d
 
 4. Pousser sur `main`. L'action GitHub « Publier les séances » régénère le site, puis repasse toutes les heures en journée pour mettre en ligne les séances du jour et les corrigés des séances terminées.
 
+## Exercices autocorrigés et questions flash
+
+Les exercices sont créés au hasard par `js/exercices.js`, qui contient un générateur par type d'exercice, chacun avec trois niveaux : vert, bleu et rouge. Chaque générateur fournit l'énoncé, la réponse attendue, un coup de pouce et une correction.
+
+- Pour ajouter des exercices à un chapitre, liste les générateurs dans son `chapitre.json` : `"entrainement": ["3e/equation", "3e/produit-nul"]`. La section « S'entraîner » apparaît dès que la première séance du chapitre est en ligne.
+- La page `automatismes/<niveau>.html` propose des séries de 10 questions tirées des chapitres déjà commencés, avec un chronomètre facultatif. Le champ `automatismes` d'un niveau dans `niveaux.json` ajoute des générateurs à cette page, même s'ils ne sont rattachés à aucun chapitre.
+- L'élève peut répondre « 3,5 », « -7/4 » ou « x = 2 ». Pour donner plusieurs solutions, il les sépare par « ; ».
+
 ## Générer le site à la main
 
 ```bash
