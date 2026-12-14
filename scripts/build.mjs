@@ -1,0 +1,318 @@
+#!/usr/bin/env node
+// Génère les pages du site à partir de _contenus/.
+//
+//   node scripts/build.mjs            -> génère avec l'heure actuelle (heure de Paris)
+//   node scripts/build.mjs --date 2026-12-15T18:30   -> simule une autre date
+//
+// Ce qui est généré :
+//   - js/menu-data.js             (menu de toutes les pages)
+//   - index.html                  (accueil)
+//   - niveaux/<niveau>.html       (une page par niveau)
+//   - cours/<niveau>/<slug>.html  (chapitres décrits par _contenus/<niveau>/<slug>/chapitre.json)
+//
+// Règle de publication : une séance apparaît le jour de la séance, son corrigé
+// seulement après l'heure de fin de la séance (champ "fin", 18:00 par défaut).
+// Les fichiers de _contenus/ ne sont pas publiés (dossier ignoré par GitHub Pages).
+
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+const CONTENUS = join(ROOT, "_contenus");
+const NOM_SITE = "Maths-moi-ça";
+const FIN_PAR_DEFAUT = "18:00";
+
+// ---------- Date courante, en heure de Paris ----------
+
+function maintenantParis() {
+  const arg = process.argv.indexOf("--date");
+  if (arg > -1) return process.argv[arg + 1].replace(" ", "T").slice(0, 16);
+  const parts = new Intl.DateTimeFormat("sv-SE", {
+    timeZone: "Europe/Paris",
+    year: "numeric", month: "2-digit", day: "2-digit",
+    hour: "2-digit", minute: "2-digit", hour12: false,
+  }).format(new Date());
+  return parts.replace(" ", "T"); // "2026-12-14T16:05"
+}
+const NOW = maintenantParis();
+const estPasse = (date, heure = "00:00") => `${date}T${heure}` <= NOW;
+
+// ---------- Outils ----------
+
+const lire = (p) => readFileSync(p, "utf8");
+const lireJson = (p) => JSON.parse(lire(p));
+const ecrire = (p, contenu) => {
+  mkdirSync(dirname(p), { recursive: true });
+  const ancien = existsSync(p) ? lire(p) : null;
+  if (ancien !== contenu) {
+    writeFileSync(p, contenu);
+    console.log("  écrit", p.replace(ROOT + "/", ""));
+  }
+};
+const esc = (s = "") =>
+  String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const dateFr = (iso) => {
+  const [a, m, j] = iso.split("-");
+  return `${j}/${m}/${a}`;
+};
+
+function page({ titre, sousTitre, racine, contenu, scripts = [], description = "" }) {
+  return `<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>${esc(titre)} – ${NOM_SITE}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  ${description ? `<meta name="description" content="${esc(description)}">` : ""}
+  <link rel="stylesheet" href="${racine}css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header>
+  <p class="site-name"><a href="${racine}index.html">${NOM_SITE}</a></p>
+  <h1>${esc(titre)}</h1>
+  ${sousTitre ? `<p>${sousTitre}</p>` : ""}
+</header>
+<div id="site-menu" data-root="${racine}"></div>
+<main id="contenu">
+${contenu}
+</main>
+<footer>
+  <p>© ${NOW.slice(0, 4)} – ${NOM_SITE}</p>
+</footer>
+<script src="${racine}js/menu-data.js"></script>
+<script src="${racine}js/site-menu.js"></script>
+${scripts.map((s) => `<script src="${racine}${s}"></script>`).join("\n")}
+</body>
+</html>
+`;
+}
+
+// ---------- Données ----------
+
+const { niveaux, anneeScolaire } = lireJson(join(CONTENUS, "niveaux.json"));
+
+function chapitreGenere(niveau, slug) {
+  const p = join(CONTENUS, niveau, slug.replace(/\.html$/, ""), "chapitre.json");
+  return existsSync(p) ? p : null;
+}
+
+// ---------- Menu ----------
+
+function genererMenu() {
+  const menu = niveaux.map((n) => ({
+    slug: n.slug,
+    label: n.label,
+    groupe: n.groupe,
+    chapitres: n.chapitres.filter((c) => c.page).map((c) => [c.page, c.titre]),
+  }));
+  ecrire(
+    join(ROOT, "js/menu-data.js"),
+    `// Fichier généré par scripts/build.mjs à partir de _contenus/niveaux.json : ne pas modifier à la main.\nwindow.MMC_MENU = ${JSON.stringify(menu, null, 2)};\n`
+  );
+}
+
+// ---------- Pages niveaux ----------
+
+function genererNiveau(n) {
+  const progression = n.chapitres.filter((c) => !c.fiche);
+  const fiches = n.chapitres.filter((c) => c.fiche);
+  const ligne = (c) => {
+    const code = c.code ? `<span class="chap-code">${esc(c.code)}</span> ` : "";
+    const badge = c.enCours ? ' <span class="badge">en cours</span>' : "";
+    return c.page
+      ? `<li>${code}<a href="../cours/${n.slug}/${c.page}">${esc(c.titre)}</a>${badge}</li>`
+      : `<li class="a-venir">${code}${esc(c.titre)} <span class="badge badge-muted">pas encore en ligne</span>${badge}</li>`;
+  };
+  const contenu = `
+<section class="bloc sommaire">
+  <h2>${n.groupe === "mes-classes" ? `Chapitres ${anneeScolaire}` : "Chapitres"}</h2>
+  <ol class="progression">
+    ${progression.map(ligne).join("\n    ")}
+  </ol>
+  <p class="programme-ref">Référence : ${esc(n.programme)}.</p>
+</section>
+${fiches.length ? `
+<section class="bloc sommaire">
+  <h2>Fiches de révision</h2>
+  <ul>
+    ${fiches.map(ligne).join("\n    ")}
+  </ul>
+</section>` : ""}`;
+  ecrire(
+    join(ROOT, "niveaux", `${n.slug}.html`),
+    page({ titre: `Mathématiques – ${n.label}`, sousTitre: "Choisis un chapitre", racine: "../", contenu })
+  );
+}
+
+// ---------- Accueil ----------
+
+function genererAccueil(publies) {
+  const mesClasses = niveaux.filter((n) => n.groupe === "mes-classes");
+  const autres = niveaux.filter((n) => n.groupe !== "mes-classes");
+  const derniers = publies
+    .sort((a, b) => (a.date < b.date ? 1 : -1))
+    .slice(0, 6)
+    .map((p) => `<li><a href="${p.href}">${esc(p.titre)} – ${esc(p.niveau)}</a> <span class="muted">(séance du ${dateFr(p.date)})</span></li>`)
+    .join("\n      ");
+  const contenu = `
+<section class="hero">
+  <h2>Les cours de l'année, séance après séance</h2>
+  <p>Retrouve le cours, les exercices par parcours (vert, bleu, rouge), les coups de pouce et les corrigés de chaque séance.</p>
+  <div class="quick-actions">
+    ${mesClasses.map((n) => `<a class="button-link" href="niveaux/${n.slug}.html">${esc(n.label)}</a>`).join("\n    ")}
+  </div>
+</section>
+<section class="bloc">
+  <h2>Dernières séances en ligne</h2>
+  <ul class="link-list">
+      ${derniers || "<li>Aucune séance publiée pour l'instant.</li>"}
+  </ul>
+</section>
+<section class="bloc" id="autres-niveaux">
+  <h2>Autres niveaux</h2>
+  <p>Fiches de révision conformes aux programmes en vigueur :</p>
+  <ul class="link-list">
+    ${autres.map((n) => `<li><a href="niveaux/${n.slug}.html">${esc(n.label)}</a></li>`).join("\n    ")}
+  </ul>
+</section>`;
+  ecrire(join(ROOT, "index.html"), page({ titre: "Les maths, séance après séance", racine: "", contenu }));
+}
+
+// ---------- Pages chapitres ----------
+
+const TITRES_BLOCS = {
+  flash: "Questions flash",
+  cours: "Cours",
+  exercices: "Exercices",
+  "coups-de-pouce": "Coups de pouce",
+  corrige: "Corrigé",
+  document: "Document",
+};
+
+function blocFlash(questions, id) {
+  return `<div class="flash" data-flash="${id}">
+  <p class="consigne">Réponds dans ta tête ou sur ton brouillon, puis vérifie.</p>
+  <ol>
+    ${questions
+      .map(
+        (q, i) => `<li class="flash-q">
+      <div class="flash-enonce">${q.q}</div>
+      <button type="button" class="btn btn-small" aria-expanded="false" aria-controls="${id}-r${i}">Voir la réponse</button>
+      <div class="flash-reponse" id="${id}-r${i}" hidden>${q.r}</div>
+    </li>`
+      )
+      .join("\n    ")}
+  </ol>
+</div>`;
+}
+
+function genererChapitre(niveau, infoNiveau, cheminJson, publies) {
+  const dossier = dirname(cheminJson);
+  const ch = lireJson(cheminJson);
+  const slug = ch.slug;
+  // Une séance apparaît le jour J, à condition d'avoir au moins un document.
+  const seances = ch.seances.filter((s) => estPasse(s.date) && s.blocs.length);
+  const prochaine = ch.seances.find((s) => !estPasse(s.date));
+
+  const sections = seances
+    .slice()
+    .reverse() // la séance la plus récente en premier
+    .map((s, idx) => {
+      const fin = s.fin || FIN_PAR_DEFAUT;
+      const corrigeDispo = estPasse(s.date, fin);
+      const blocs = s.blocs
+        .map((b, j) => {
+          const id = `s${s.numero}-b${j}`;
+          const titre = b.titre || TITRES_BLOCS[b.type];
+          if (b.type === "corrige" && !corrigeDispo) {
+            return `<section class="sous-bloc corrige-attente"><h3>${esc(titre)}</h3><p>Le corrigé sera en ligne après la séance du ${dateFr(s.date)}.</p></section>`;
+          }
+          let corps;
+          if (b.type === "flash") corps = blocFlash(lireJson(join(dossier, b.fichier)), id);
+          else if (b.type === "document")
+            corps = `<p><a class="button-link" href="${esc(b.lien)}">${esc(b.libelle || "Télécharger")}</a></p>`;
+          else corps = lire(join(dossier, b.fichier));
+          const replie = b.type === "corrige" || b.type === "coups-de-pouce";
+          const intro = b.type === "coups-de-pouce"
+            ? `<p class="consigne">Cherche d'abord seul(e). Ouvre la carte de ton exercice seulement si tu bloques.</p>`
+            : "";
+          return replie
+            ? `<section class="sous-bloc ${b.type}"><h3>${esc(titre)}</h3>${intro}<details><summary>Afficher ${b.type === "corrige" ? "le corrigé" : "les coups de pouce"}</summary><div class="contenu-doc">${corps}</div></details></section>`
+            : `<section class="sous-bloc ${b.type}"><h3>${esc(titre)}</h3><div class="contenu-doc">${corps}</div></section>`;
+        })
+        .join("\n");
+      return `<section class="bloc seance" id="seance-${s.numero}">
+  <h2>Séance ${s.numero} – ${esc(s.titre)} <span class="date">${dateFr(s.date)}</span></h2>
+  ${blocs}
+</section>`;
+    })
+    .join("\n");
+
+  const jeSais = ch.jeSais?.length
+    ? `<section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul>${ch.jeSais.map((j) => `<li>${esc(j)}</li>`).join("")}</ul>
+  ${ch.boRef ? `<p class="programme-ref">Programme : ${esc(ch.boRef)}</p>` : ""}</section>`
+    : "";
+
+  const sommaire = seances.length > 1
+    ? `<section class="bloc sommaire-seances" aria-label="Séances du chapitre"><h2>Séances</h2><ul>${seances
+        .map((s) => `<li><a href="#seance-${s.numero}">Séance ${s.numero} – ${esc(s.titre)}</a></li>`)
+        .join("")}</ul></section>`
+    : "";
+
+  const aVenir = prochaine
+    ? `<p class="bloc a-venir-seance">Prochaine séance le ${dateFr(prochaine.date)} : ${esc(prochaine.titre)}.</p>`
+    : "";
+
+  const contenu = `${jeSais}
+${sommaire}
+${sections || `<section class="bloc"><p>Le chapitre commence le ${dateFr(ch.seances[0].date)}. Les documents seront en ligne au fil des séances.</p></section>`}
+${aVenir}`;
+
+  ecrire(
+    join(ROOT, "cours", niveau, `${slug}.html`),
+    page({
+      titre: ch.titre,
+      sousTitre: `${esc(infoNiveau.label)}${ch.code ? ` · Chapitre ${esc(ch.code)}` : ""}`,
+      racine: "../../",
+      contenu,
+      scripts: ["js/mathjax.js", "js/chapitre.js"],
+      description: `${ch.titre} – cours, exercices et corrigés (${infoNiveau.label})`,
+    })
+  );
+
+  if (seances.length) {
+    publies.push({
+      titre: ch.titre,
+      niveau: infoNiveau.label,
+      date: seances[seances.length - 1].date,
+      href: `cours/${niveau}/${slug}.html`,
+    });
+  }
+}
+
+// ---------- Lancement ----------
+
+console.log(`Génération du site (date de référence : ${NOW.replace("T", " ")}, heure de Paris)`);
+genererMenu();
+const publies = [];
+for (const n of niveaux) {
+  genererNiveau(n);
+  for (const c of n.chapitres) {
+    if (!c.page) continue;
+    const p = chapitreGenere(n.slug, c.page);
+    if (p) genererChapitre(n.slug, n, p, publies);
+  }
+}
+// Chapitres présents dans _contenus mais absents de niveaux.json : on prévient.
+for (const n of niveaux) {
+  const d = join(CONTENUS, n.slug);
+  if (!existsSync(d)) continue;
+  for (const slug of readdirSync(d)) {
+    if (!n.chapitres.some((c) => c.page === `${slug}.html`))
+      console.warn(`  ! ${n.slug}/${slug} existe dans _contenus mais n'est pas listé dans niveaux.json`);
+  }
+}
+genererAccueil(publies);
+console.log("Terminé.");

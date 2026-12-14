@@ -1,0 +1,66 @@
+{
+  "slug": "triangles",
+  "code": "7",
+  "titre": "Les triangles",
+  "boRef": "Programme de mathématiques du cycle 3 (arrêté du 17 avril 2025, BOEN n° 16 du 17 avril 2025) — Sixième, Espace et géométrie : étude de configurations planes, « Triangles ».",
+  "jeSais": [
+    "Je sais construire un triangle connaissant ses trois côtés (au compas).",
+    "Je sais dire si trois longueurs permettent de construire un triangle.",
+    "Je sais calculer un angle d’un triangle avec la somme de 180°.",
+    "Je sais utiliser les propriétés des triangles rectangles, isocèles et équilatéraux.",
+    "Je sais construire les médiatrices d’un triangle et son cercle circonscrit."
+  ],
+  "seances": [
+    {
+      "numero": 1,
+      "titre": "Construire un triangle connaissant ses trois côtés ; constructibilité",
+      "date": "2026-12-14",
+      "blocs": [
+        {
+          "type": "flash",
+          "fichier": "s1-flash.json"
+        },
+        {
+          "type": "cours",
+          "titre": "Cours (partie I)",
+          "fichier": "s1-cours.html"
+        },
+        {
+          "type": "exercices",
+          "titre": "Exercices (parcours vert, bleu, rouge)",
+          "fichier": "s1-exercices.html"
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titre": "Somme des angles d’un triangle",
+      "date": "2026-12-17",
+      "blocs": []
+    },
+    {
+      "numero": 3,
+      "titre": "Triangles rectangles",
+      "date": "2026-12-18",
+      "blocs": []
+    },
+    {
+      "numero": 4,
+      "titre": "Triangles isocèles et équilatéraux",
+      "date": "2027-01-04",
+      "blocs": []
+    },
+    {
+      "numero": 5,
+      "titre": "Médiatrices et cercle circonscrit",
+      "date": "2027-01-07",
+      "blocs": []
+    },
+    {
+      "numero": 6,
+      "titre": "Tâche complexe : le parc des Trois Tilleuls",
+      "date": "2027-01-08",
+      "blocs": []
+    }
+  ]
+}

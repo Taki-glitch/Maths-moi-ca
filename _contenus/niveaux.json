@@ -1,0 +1,132 @@
+{
+  "_aide": "Fichier unique qui décrit les niveaux et les chapitres du site. Le menu, les pages niveaux et l'accueil sont générés à partir de lui par scripts/build.mjs. Champs d'un chapitre : titre, code (numérotation de la progression), page (fichier dans cours/<niveau>/, absent = pas encore en ligne), fiche (true = fiche de révision générique, hors progression).",
+  "anneeScolaire": "2026-2027",
+  "niveaux": [
+    {
+      "slug": "6e", "label": "6ème", "groupe": "mes-classes",
+      "programme": "Programme de mathématiques du cycle 3 (arrêté du 17 avril 2025, BOEN n° 16 du 17 avril 2025)",
+      "chapitres": [
+        { "code": "Ch. 1 et 3", "titre": "Nombres entiers et décimaux", "page": "nombres-entiers.html" },
+        { "code": "Ch. 2", "titre": "Droites perpendiculaires, droites parallèles" },
+        { "code": "Ch. 4", "titre": "Les angles" },
+        { "code": "Ch. 5", "titre": "Le cercle" },
+        { "code": "Ch. 6", "titre": "Division" },
+        { "code": "Ch. 7", "titre": "Les triangles", "page": "triangles.html", "enCours": true },
+        { "titre": "Nombres décimaux", "page": "decimaux.html", "fiche": true },
+        { "titre": "Fractions", "page": "fractions.html", "fiche": true },
+        { "titre": "Géométrie", "page": "geometrie.html", "fiche": true },
+        { "titre": "Périmètres et aires", "page": "perimetres-aires.html", "fiche": true },
+        { "titre": "Proportionnalité", "page": "proportionnalite.html", "fiche": true },
+        { "titre": "Statistiques", "page": "statistiques.html", "fiche": true },
+        { "titre": "Probabilités", "page": "probabilites.html", "fiche": true }
+      ]
+    },
+    {
+      "slug": "5e", "label": "5ème", "groupe": "mes-classes",
+      "programme": "Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026",
+      "chapitres": [
+        { "code": "NC1", "titre": "Nombres relatifs", "page": "nombres-relatifs.html" },
+        { "code": "EG1", "titre": "Symétrie axiale" },
+        { "code": "NC2", "titre": "Fractions", "page": "fractions-calculs.html" },
+        { "code": "EG2", "titre": "Symétrie centrale", "page": "symetrie-centrale.html" },
+        { "code": "NC3", "titre": "Arithmétique" },
+        { "code": "NC4", "titre": "Règles de calcul et distributivité" },
+        { "code": "EG3", "titre": "Repérage dans le plan" },
+        { "code": "OG1", "titre": "Situations de proportionnalité", "page": "proportionnalite.html" },
+        { "code": "GM1", "titre": "Aires", "page": "aires-volumes.html" },
+        { "code": "NC5", "titre": "Additionner des nombres relatifs" },
+        { "code": "EG4", "titre": "Hauteurs et médiatrices d'un triangle", "page": "hauteurs-mediatrices.html", "enCours": true },
+        { "titre": "Angles et triangles", "page": "angles-triangles.html", "fiche": true },
+        { "titre": "Statistiques et probabilités", "page": "statistiques-probabilites.html", "fiche": true }
+      ]
+    },
+    {
+      "slug": "3e", "label": "3ème", "groupe": "mes-classes",
+      "programme": "Programme de mathématiques du cycle 4 (2020) ; le nouveau programme (BOEN n° 10 du 5 mars 2026) ne s'appliquera en 3e qu'à la rentrée 2028",
+      "chapitres": [
+        { "code": "A", "titre": "Racines carrées et puissances" },
+        { "code": "B", "titre": "Sections de solides et calculs dans l'espace", "page": "espace-volumes.html" },
+        { "code": "C", "titre": "Statistiques" },
+        { "code": "D", "titre": "Calcul littéral" },
+        { "code": "E", "titre": "Fractions et ratios" },
+        { "code": "F", "titre": "Repérage dans l'espace" },
+        { "code": "G", "titre": "Équations et identité remarquable", "page": "equations.html", "enCours": true },
+        { "code": "H", "titre": "Arithmétique", "page": "arithmetique.html" },
+        { "code": "I", "titre": "Notion de fonction" },
+        { "code": "J", "titre": "Transformations, agrandissements et réductions" },
+        { "code": "K", "titre": "Théorème de Thalès", "page": "thales.html" },
+        { "code": "L", "titre": "Fonctions linéaires et affines, pourcentages", "page": "fonctions-affines.html" },
+        { "code": "M", "titre": "Vitesses, distances et durées" },
+        { "code": "N", "titre": "Trigonométrie", "page": "trigonometrie.html" },
+        { "code": "O", "titre": "Probabilités", "page": "probabilites.html" }
+      ]
+    },
+    {
+      "slug": "1ere-tc", "label": "1ère (tronc commun)", "groupe": "mes-classes",
+      "programme": "Programme de mathématiques intégré à l'enseignement scientifique de 1re générale (BOEN n° 14 du 2 avril 2026), évalué à l'épreuve anticipée de mathématiques",
+      "chapitres": [
+        { "code": "A", "titre": "Information chiffrée et automatismes" },
+        { "code": "C2", "titre": "Généralités sur les suites" },
+        { "code": "C1", "titre": "Fonctions affines (variation linéaire)" },
+        { "code": "C3", "titre": "Suites arithmétiques", "page": "suites-arithmetiques.html" },
+        { "code": "C5", "titre": "Modélisation quadratique", "enCours": true },
+        { "code": "C4", "titre": "Suites géométriques" },
+        { "code": "C6", "titre": "Fonctions exponentielles" },
+        { "code": "B", "titre": "Probabilités : indépendance et répétition d'épreuves" }
+      ]
+    },
+    {
+      "slug": "4e", "label": "4ème", "groupe": "autres",
+      "programme": "Programme de mathématiques du cycle 4 (2020), en vigueur en 4e jusqu'en 2026-2027",
+      "chapitres": [
+        { "titre": "Calcul littéral", "page": "calcul-litteral.html" },
+        { "titre": "Puissances", "page": "puissances.html" },
+        { "titre": "Équations", "page": "equations.html" },
+        { "titre": "Théorème de Pythagore", "page": "pythagore.html" },
+        { "titre": "Translations et rotations", "page": "translations-rotations.html" },
+        { "titre": "Fractions et nombres relatifs", "page": "fractions-relatifs.html" },
+        { "titre": "Statistiques", "page": "statistiques.html" }
+      ]
+    },
+    {
+      "slug": "2nde", "label": "2nde", "groupe": "autres",
+      "programme": "Programme de mathématiques de seconde générale et technologique (BOEN n° 14 du 2 avril 2026)",
+      "chapitres": [
+        { "titre": "Ensembles et intervalles", "page": "ensembles-intervalles.html" },
+        { "titre": "Fonctions", "page": "fonctions.html" },
+        { "titre": "Vecteurs", "page": "vecteurs.html" },
+        { "titre": "Équations et inéquations", "page": "equations-inequations.html" },
+        { "titre": "Statistiques et probabilités", "page": "statistiques-proba.html" },
+        { "titre": "Géométrie repérée", "page": "geometrie-repere.html" },
+        { "titre": "Algorithmique", "page": "algorithmique.html" },
+        { "titre": "Repères Seconde pro", "page": "programme-technologique-professionnel.html" }
+      ]
+    },
+    {
+      "slug": "1ere", "label": "1ère spécialité", "groupe": "autres",
+      "programme": "Programme de l'enseignement de spécialité de mathématiques de 1re générale (BOEN n° 14 du 2 avril 2026)",
+      "chapitres": [
+        { "titre": "Second degré", "page": "second-degre.html" },
+        { "titre": "Dérivation", "page": "derivee.html" },
+        { "titre": "Suites numériques", "page": "suites.html" },
+        { "titre": "Trigonométrie", "page": "trigonometrie.html" },
+        { "titre": "Produit scalaire", "page": "produit-scalaire.html" },
+        { "titre": "Probabilités conditionnelles", "page": "probabilites-conditionnelles.html" },
+        { "titre": "Indépendance et loi binomiale", "page": "loi-binomiale.html" },
+        { "titre": "Repères 1ère techno", "page": "programme-technologique.html" }
+      ]
+    },
+    {
+      "slug": "terminale", "label": "Terminale", "groupe": "autres",
+      "programme": "Programme de l'enseignement de spécialité de mathématiques de terminale générale (BOEN spécial n° 8 du 25 juillet 2019), en vigueur jusqu'en 2026-2027",
+      "chapitres": [
+        { "titre": "Suites et récurrence", "page": "suites.html" },
+        { "titre": "Limites de fonctions", "page": "limites.html" },
+        { "titre": "Continuité", "page": "continuite.html" },
+        { "titre": "Logarithme et exponentielle", "page": "logarithme-exponentielle.html" },
+        { "titre": "Intégrales", "page": "integrales.html" },
+        { "titre": "Repères Terminale techno", "page": "programme-technologique.html" }
+      ]
+    }
+  ]
+}

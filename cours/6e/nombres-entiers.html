@@ -84,23 +84,23 @@
 <section class="bloc qcm">
   <h2>📝 QCM – Nombres entiers</h2>
 
-  <div class="question">
-    <p>1️⃣ Le nombre −4 est :</p>
+  <fieldset class="question">
+    <legend>1. Le nombre −4 est :</legend>
     <label><input type="radio" name="q1" data-correct="true"> un entier</label><br>
     <label><input type="radio" name="q1"> un décimal</label>
-  </div>
+  </fieldset>
 
-  <div class="question">
-    <p>2️⃣ 0 est :</p>
+  <fieldset class="question">
+    <legend>2. 0 est :</legend>
     <label><input type="radio" name="q2" data-correct="true"> un entier</label><br>
     <label><input type="radio" name="q2"> une fraction</label>
-  </div>
+  </fieldset>
 
   <button class="btn" onclick="verifierQCM('6e-nombres-entiers')">
     Vérifier mes réponses
   </button>
 
-  <p id="qcm-result"></p>
+  <p id="qcm-result" aria-live="polite"></p>
 </section>
 
 <section class="bloc flashcards">
@@ -120,7 +120,7 @@
 </main>
 
 <footer>
-  <p>© 2026 – Maths moi ça</p>
+  <p>© 2026 – Maths-moi-ça</p>
 </footer>
 
 <script src="../../js/progression.js"></script>

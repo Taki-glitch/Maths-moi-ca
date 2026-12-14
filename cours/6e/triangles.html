@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Les triangles – Maths-moi-ça</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Les triangles – cours, exercices et corrigés (6ème)">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header>
+  <p class="site-name"><a href="../../index.html">Maths-moi-ça</a></p>
+  <h1>Les triangles</h1>
+  <p>6ème · Chapitre 7</p>
+</header>
+<div id="site-menu" data-root="../../"></div>
+<main id="contenu">
+<section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je sais construire un triangle connaissant ses trois côtés (au compas).</li><li>Je sais dire si trois longueurs permettent de construire un triangle.</li><li>Je sais calculer un angle d’un triangle avec la somme de 180°.</li><li>Je sais utiliser les propriétés des triangles rectangles, isocèles et équilatéraux.</li><li>Je sais construire les médiatrices d’un triangle et son cercle circonscrit.</li></ul>
+  <p class="programme-ref">Programme : Programme de mathématiques du cycle 3 (arrêté du 17 avril 2025, BOEN n° 16 du 17 avril 2025) — Sixième, Espace et géométrie : étude de configurations planes, « Triangles ».</p></section>
+
+<section class="bloc seance" id="seance-1">
+  <h2>Séance 1 – Construire un triangle connaissant ses trois côtés ; constructibilité <span class="date">14/12/2026</span></h2>
+  <section class="sous-bloc flash"><h3>Questions flash</h3><div class="contenu-doc"><div class="flash" data-flash="s1-b0">
+  <p class="consigne">Réponds dans ta tête ou sur ton brouillon, puis vérifie.</p>
+  <ol>
+    <li class="flash-q">
+      <div class="flash-enonce">Comment s’appelle le segment qui joint le centre d’un cercle à un point du cercle ?</div>
+      <button type="button" class="btn btn-small" aria-expanded="false" aria-controls="s1-b0-r0">Voir la réponse</button>
+      <div class="flash-reponse" id="s1-b0-r0" hidden>Un rayon.</div>
+    </li>
+    <li class="flash-q">
+      <div class="flash-enonce">Un cercle a un rayon de 3 cm. Quel est son diamètre ?</div>
+      <button type="button" class="btn btn-small" aria-expanded="false" aria-controls="s1-b0-r1">Voir la réponse</button>
+      <div class="flash-reponse" id="s1-b0-r1" hidden>6 cm.</div>
+    </li>
+    <li class="flash-q">
+      <div class="flash-enonce">Convertis 45 mm en cm.</div>
+      <button type="button" class="btn btn-small" aria-expanded="false" aria-controls="s1-b0-r2">Voir la réponse</button>
+      <div class="flash-reponse" id="s1-b0-r2" hidden>4,5 cm.</div>
+    </li>
+    <li class="flash-q">
+      <div class="flash-enonce">Le point \(M\) est à 4 cm du point \(A\). Sur quelle figure se trouve \(M\) ?</div>
+      <button type="button" class="btn btn-small" aria-expanded="false" aria-controls="s1-b0-r3">Voir la réponse</button>
+      <div class="flash-reponse" id="s1-b0-r3" hidden>Sur le cercle de centre \(A\) et de rayon 4 cm.</div>
+    </li>
+    <li class="flash-q">
+      <div class="flash-enonce">Calcule \(4{,}5 + 3{,}8\).</div>
+      <button type="button" class="btn btn-small" aria-expanded="false" aria-controls="s1-b0-r4">Voir la réponse</button>
+      <div class="flash-reponse" id="s1-b0-r4" hidden>8,3.</div>
+    </li>
+    <li class="flash-q">
+      <div class="flash-enonce">Combien un triangle a-t-il de sommets, de côtés, d’angles ?</div>
+      <button type="button" class="btn btn-small" aria-expanded="false" aria-controls="s1-b0-r5">Voir la réponse</button>
+      <div class="flash-reponse" id="s1-b0-r5" hidden>3 sommets, 3 côtés, 3 angles.</div>
+    </li>
+  </ol>
+</div></div></section>
+<section class="sous-bloc cours"><h3>Cours (partie I)</h3><div class="contenu-doc"><blockquote>
+<p><em><strong>Objectif du chapitre.</strong> Je sais construire un triangle, calculer un angle d’un triangle, reconnaître les triangles particuliers et tracer le cercle circonscrit à un triangle.</em></p>
+</blockquote>
+<h4 id="i.-généralités-sur-les-triangles">I. Généralités sur les triangles</h4>
+<blockquote>
+<p><strong>Définition.</strong> Un triangle est une figure formée par trois points non alignés, appelés <strong>sommets</strong>, reliés par trois segments, appelés <strong>côtés</strong>. Un triangle possède trois angles.</p>
+<p><em><strong>Vocabulaire.</strong> Dans le triangle</em> <span class="math inline">\(ABC\)</span> <em>: les sommets sont</em> <span class="math inline">\(A\)</span><em>,</em> <span class="math inline">\(B\)</span> <em>et</em> <span class="math inline">\(C\)</span> <em>; les côtés sont</em> <span class="math inline">\(\lbrack AB\rbrack\)</span><em>,</em> <span class="math inline">\(\lbrack BC\rbrack\)</span> <em>et</em> <span class="math inline">\(\lbrack AC\rbrack\)</span> <em>; les angles sont</em> <span class="math inline">\(\widehat{BAC}\)</span> <em>(en</em> <span class="math inline">\(A\)</span><em>),</em> <span class="math inline">\(\widehat{ABC}\)</span> <em>(en</em> <span class="math inline">\(B\)</span><em>) et</em> <span class="math inline">\(\widehat{ACB}\)</span> <em>(en</em> <span class="math inline">\(C\)</span><em>).</em> <span class="math inline">\(AB\)</span> <em>désigne la <strong>longueur</strong> du côté</em> <span class="math inline">\(\lbrack AB\rbrack\)</span><em>. Le côté</em> <span class="math inline">\(\lbrack BC\rbrack\)</span> <em>est le côté <strong>opposé</strong> au sommet</em> <span class="math inline">\(A\)</span><em>.</em></p>
+</blockquote>
+<h5 id="construire-un-triangle-connaissant-ses-trois-côtés">1. Construire un triangle connaissant ses trois côtés</h5>
+<blockquote>
+<p><strong>Méthode (au compas).</strong> Construire le triangle <span class="math inline">\(EFG\)</span> tel que <span class="math inline">\(EF = 6\)</span> cm, <span class="math inline">\(FG = 4\)</span> cm et <span class="math inline">\(EG = 5\)</span> cm.</p>
+</blockquote>
+<ol type="1">
+<li><blockquote>
+<p>Je fais un <strong>schéma à main levée</strong> et je code les longueurs.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Je trace avec la règle graduée le segment <span class="math inline">\(\lbrack EF\rbrack\)</span> de longueur 6 cm.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Le point <span class="math inline">\(G\)</span> est à 5 cm de <span class="math inline">\(E\)</span> : je trace un arc de cercle de centre <span class="math inline">\(E\)</span> et de rayon 5 cm.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Le point <span class="math inline">\(G\)</span> est à 4 cm de <span class="math inline">\(F\)</span> : je trace un arc de cercle de centre <span class="math inline">\(F\)</span> et de rayon 4 cm.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Je nomme <span class="math inline">\(G\)</span> l’un des deux points d’intersection des arcs.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Je trace les segments <span class="math inline">\(\lbrack EG\rbrack\)</span> et <span class="math inline">\(\lbrack FG\rbrack\)</span> et je code la figure.</p>
+</blockquote></li>
+</ol>
+<blockquote>
+<p><em><strong>Remarque.</strong> Les deux points d’intersection sont symétriques par rapport à la droite</em> <span class="math inline">\((EF)\)</span> <em>: on obtient deux triangles identiques, on peut choisir n’importe lequel. On peut aussi positionner le triangle autrement sur la feuille.</em></p>
+</blockquote>
+<h5 id="peut-on-toujours-construire-un-triangle">2. Peut-on toujours construire un triangle ?</h5>
+<p>Avec trois longueurs données, les cercles ne se coupent pas toujours : <strong>on ne peut pas toujours construire un triangle</strong>.</p>
+<blockquote>
+<p><strong>Propriété (inégalité triangulaire — constatée avec le compas, admise).</strong> Dans un triangle <span class="math inline">\(ABC\)</span> (non aplati), chaque côté est strictement plus court que la somme des deux autres : <span class="math inline">\(AB &lt; AC + CB\)</span>, <span class="math inline">\(AC &lt; AB + BC\)</span> et <span class="math inline">\(BC &lt; BA + AC\)</span>.</p>
+<p>On peut construire un triangle quand <strong>la longueur du plus grand côté est strictement inférieure à la somme des deux autres</strong>.</p>
+<p><strong>Méthode.</strong> Pour savoir si un triangle est constructible : (1) je repère le plus grand côté ; (2) j’additionne les deux autres côtés ; (3) je compare.</p>
+<p><strong>Exemples.</strong></p>
+</blockquote>
+<ul>
+<li><blockquote>
+<p>5 cm ; 6 cm ; 7 cm : le plus grand côté est 7 cm et <span class="math inline">\(5 + 6 = 11\)</span>. Comme <span class="math inline">\(7 &lt; 11\)</span>, le triangle est constructible.</p>
+</blockquote></li>
+<li><blockquote>
+<p>3 cm ; 4 cm ; 8 cm : <span class="math inline">\(3 + 4 = 7\)</span> et <span class="math inline">\(8 &gt; 7\)</span>. Les deux cercles ne se coupent pas : le triangle n’existe pas.</p>
+</blockquote></li>
+<li><blockquote>
+<p>4 cm ; 5 cm ; 9 cm : <span class="math inline">\(4 + 5 = 9\)</span>. Les cercles se touchent en un seul point, les trois points sont <strong>alignés</strong> : on obtient un triangle « aplati », ce n’est pas un triangle.</p>
+</blockquote></li>
+</ul>
+<blockquote>
+<p><strong>Attention.</strong> On compare le plus grand côté à la somme des <strong>deux autres</strong> (pas à un seul d’entre eux, ni à la somme des deux plus grands).</p>
+<p><strong>À retenir (I). Trois longueurs permettent de construire un triangle quand la plus grande est strictement inférieure à la somme des deux autres.</strong></p>
+</blockquote>
+</div></section>
+<section class="sous-bloc exercices"><h3>Exercices (parcours vert, bleu, rouge)</h3><div class="contenu-doc"><h4 id="exercices-construire-un-triangle-constructibilité">Exercices — Construire un triangle, constructibilité</h4>
+<blockquote>
+<p><strong>Parcours Vert</strong></p>
+</blockquote>
+<p><strong>Exercice 1</strong> — <em>Constructible ou non ?</em> (Calculer, Raisonner)</p>
+<p>Pour chaque ligne, complète le tableau et réponds.</p>
+<table>
+<colgroup>
+<col />
+<col />
+<col />
+<col />
+<col />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Longueurs (cm)</strong></th>
+<th><strong>Plus grande longueur</strong></th>
+<th><strong>Somme des deux autres</strong></th>
+<th><strong>Comparaison</strong></th>
+<th><strong>Constructible ?</strong></th>
+</tr>
+<tr class="odd">
+<th>a) 4 ; 6 ; 8</th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+<tr class="header">
+<th>b) 3 ; 5 ; 9</th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+<tr class="odd">
+<th>c) 2,5 ; 2,5 ; 5</th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+<tr class="header">
+<th>d) 7 ; 7 ; 7</th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<p><strong>Exercice 2</strong> — <em>Construire au compas</em> (Représenter, Communiquer)</p>
+<p>Construis le triangle <span class="math inline">\(ABC\)</span> tel que <span class="math inline">\(AB = 6\)</span> cm, <span class="math inline">\(AC = 4,5\)</span> cm et <span class="math inline">\(BC = 5\)</span> cm.</p>
+<ol type="a">
+<li><blockquote>
+<p>Fais un schéma à main levée et code les longueurs.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Trace le segment <span class="math inline">\(\lbrack AB\rbrack\)</span>.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Trace un arc de cercle de centre <span class="math inline">\(A\)</span> et de rayon 4,5 cm.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Trace un arc de cercle de centre <span class="math inline">\(B\)</span> et de rayon 5 cm.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Nomme <span class="math inline">\(C\)</span> un point d’intersection et trace <span class="math inline">\(\lbrack AC\rbrack\)</span> et <span class="math inline">\(\lbrack BC\rbrack\)</span>.</p>
+</blockquote></li>
+</ol>
+<blockquote>
+<p><strong>Parcours Bleu</strong></p>
+</blockquote>
+<p><strong>Exercice 3</strong> — <em>Un cercle et un triangle</em> (Représenter, Raisonner)</p>
+<ol type="a">
+<li><blockquote>
+<p>Construis le triangle <span class="math inline">\(DEF\)</span> tel que <span class="math inline">\(DE = 7,2\)</span> cm, <span class="math inline">\(EF = 5,4\)</span> cm et <span class="math inline">\(DF = 6,3\)</span> cm.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Trace le cercle de centre <span class="math inline">\(D\)</span> passant par <span class="math inline">\(E\)</span>. Le point <span class="math inline">\(F\)</span> est-il à l’intérieur du cercle, sur le cercle ou à l’extérieur ? Justifie en comparant deux longueurs.</p>
+</blockquote></li>
+</ol>
+<p><strong>Exercice 4</strong> — <em>Peut-on le tracer ?</em> (Raisonner, Communiquer)</p>
+<p>Max trace le schéma à main levée d’un triangle <span class="math inline">\(ABC\)</span> avec <span class="math inline">\(AB = 12\)</span> cm, <span class="math inline">\(BC = 5\)</span> cm et <span class="math inline">\(AC = 6\)</span> cm. Sa camarade lui dit : « Tu n’arriveras pas à le construire en vraie grandeur. »</p>
+<ol type="a">
+<li><blockquote>
+<p>Explique pourquoi elle a raison.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Quelle est la plus petite longueur entière (en cm) que Max peut donner à <span class="math inline">\(AC\)</span> pour que le triangle soit constructible ?</p>
+</blockquote></li>
+</ol>
+<blockquote>
+<p><strong>Parcours Rouge</strong></p>
+</blockquote>
+<p><strong>Exercice 5</strong> — <em>Toutes les possibilités</em> (Chercher, Raisonner)</p>
+<p>Dans un triangle <span class="math inline">\(ABC\)</span>, <span class="math inline">\(AB = 5\)</span> cm et <span class="math inline">\(BC = 8\)</span> cm. La longueur <span class="math inline">\(AC\)</span> est un nombre entier de centimètres.</p>
+<ol type="a">
+<li><blockquote>
+<p>Quelles sont toutes les valeurs possibles pour <span class="math inline">\(AC\)</span> ? Justifie.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Construis le triangle pour la plus petite valeur trouvée.</p>
+</blockquote></li>
+</ol>
+<p><strong>Exercice 6</strong> — <em>Périmètre 12</em> (Chercher, Raisonner, Communiquer)</p>
+<p>Les côtés d’un triangle mesurent un nombre entier de centimètres et son périmètre est égal à 12 cm.</p>
+<ol type="a">
+<li><blockquote>
+<p>Trouve tous les triangles possibles (deux triangles qui ont les mêmes longueurs de côtés comptent pour un seul). Explique comment tu t’organises pour n’en oublier aucun.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Parmi eux, lesquels sont isocèles ? équilatéraux ?</p>
+</blockquote></li>
+</ol>
+</div></section>
+</section>
+<p class="bloc a-venir-seance">Prochaine séance le 17/12/2026 : Somme des angles d’un triangle.</p>
+</main>
+<footer>
+  <p>© 2026 – Maths-moi-ça</p>
+</footer>
+<script src="../../js/menu-data.js"></script>
+<script src="../../js/site-menu.js"></script>
+<script src="../../js/mathjax.js"></script>
+<script src="../../js/chapitre.js"></script>
+</body>
+</html>

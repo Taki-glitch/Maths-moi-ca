@@ -81,20 +81,20 @@
 <section class="bloc qcm">
   <h2>📝 QCM – Probabilités</h2>
 
-  <div class="question">
-    <p>1️⃣ La probabilité d’un événement impossible est :</p>
+  <fieldset class="question">
+    <legend>1. La probabilité d’un événement impossible est :</legend>
     <label><input type="radio" name="q1" data-correct="true"> 0</label><br>
     <label><input type="radio" name="q1"> 1</label>
-  </div>
+  </fieldset>
 
-  <div class="question">
-    <p>2️⃣ Avec un dé, la probabilité d’obtenir un nombre pair est :</p>
+  <fieldset class="question">
+    <legend>2. Avec un dé, la probabilité d’obtenir un nombre pair est :</legend>
     <label><input type="radio" name="q2" data-correct="true"> $\dfrac{1}{2}$</label><br>
     <label><input type="radio" name="q2"> $\dfrac{1}{3}$</label>
-  </div>
+  </fieldset>
 
   <button class="btn" onclick="verifierQCM('6e-probabilites')">Vérifier mes réponses</button>
-  <p id="qcm-result"></p>
+  <p id="qcm-result" aria-live="polite"></p>
 </section>
 
 <section class="bloc flashcards">
@@ -114,7 +114,7 @@
 </main>
 
 <footer>
-  <p>© 2026 – Maths moi ça</p>
+  <p>© 2026 – Maths-moi-ça</p>
 </footer>
 
 <script src="../../js/progression.js"></script>

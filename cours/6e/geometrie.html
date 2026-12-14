@@ -74,20 +74,20 @@
 </section>
 
 <section class="bloc qcm">
-  <div class="question">
-    <p>1️⃣ Combien de côtés a un triangle ?</p>
+  <fieldset class="question">
+    <legend>1. Combien de côtés a un triangle ?</legend>
     <label><input type="radio" name="q1" data-correct="true"> 3</label><br>
     <label><input type="radio" name="q1"> 4</label>
-  </div>
+  </fieldset>
 
-  <div class="question">
-    <p>2️⃣ Un segment est :</p>
+  <fieldset class="question">
+    <legend>2. Un segment est :</legend>
     <label><input type="radio" name="q2" data-correct="true"> Limité</label><br>
     <label><input type="radio" name="q2"> Infini</label>
-  </div>
+  </fieldset>
 
   <button class="btn" onclick="verifierQCM('6e-geometrie')">Vérifier</button>
-  <p id="qcm-result"></p>
+  <p id="qcm-result" aria-live="polite"></p>
 </section>
 
 <section class="bloc flashcards">
@@ -104,7 +104,7 @@
 
 </main>
 
-<footer>© 2026 – Maths moi ça</footer>
+<footer>© 2026 – Maths-moi-ça</footer>
 
 <script src="../../js/progression.js"></script>
 <script src="../../js/qcm-flashcards.js"></script>

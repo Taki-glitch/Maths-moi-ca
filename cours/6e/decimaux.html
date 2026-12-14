@@ -73,20 +73,20 @@
 <section class="bloc qcm">
   <h2>📝 QCM – Nombres décimaux</h2>
 
-  <div class="question">
-    <p>1️⃣ 2,7 est :</p>
+  <fieldset class="question">
+    <legend>1. 2,7 est :</legend>
     <label><input type="radio" name="q1" data-correct="true"> un nombre décimal</label><br>
     <label><input type="radio" name="q1"> un entier</label>
-  </div>
+  </fieldset>
 
-  <div class="question">
-    <p>2️⃣ Partie entière de 5,9 :</p>
+  <fieldset class="question">
+    <legend>2. Partie entière de 5,9 :</legend>
     <label><input type="radio" name="q2" data-correct="true"> 5</label><br>
     <label><input type="radio" name="q2"> 9</label>
-  </div>
+  </fieldset>
 
   <button class="btn" onclick="verifierQCM('6e-decimaux')">Vérifier mes réponses</button>
-  <p id="qcm-result"></p>
+  <p id="qcm-result" aria-live="polite"></p>
 </section>
 
 <section class="bloc flashcards">
@@ -105,7 +105,7 @@
 
 </main>
 
-<footer><p>© 2026 – Maths moi ça</p></footer>
+<footer><p>© 2026 – Maths-moi-ça</p></footer>
 
 <script src="../../js/progression.js"></script>
 <script src="../../js/qcm-flashcards.js"></script>
