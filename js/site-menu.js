@@ -45,7 +45,46 @@
     };
 
     // Tous les niveaux au même rang (ordre fixé par scripts/build.mjs).
-    menu.forEach(function (n) { ajouterNiveau(n, ul); });
+    // Les deux filières de 1re sont regroupées sous une seule entrée « 1ère ».
+    var FILIERES = { "1ere-tc": "Tronc commun (enseignement scientifique)", "1ere": "Spécialité mathématiques" };
+    var premiereFaite = false;
+    menu.forEach(function (n) {
+      if (!FILIERES[n.slug]) { ajouterNiveau(n, ul); return; }
+      if (premiereFaite) return;
+      premiereFaite = true;
+      var li = document.createElement("li");
+      li.className = "has-submenu menu-premiere";
+      li.dataset.niveau = "1ere-tc";
+      var lien = document.createElement("a");
+      lien.href = root + "niveaux/premiere.html";
+      lien.textContent = "1ère";
+      var dansPremiere = /\/niveaux\/premiere\.html$/.test(chemin) || menu.some(function (x) {
+        return FILIERES[x.slug] && (chemin.indexOf("/niveaux/" + x.slug + ".html") > -1 || chemin.indexOf("/cours/" + x.slug + "/") > -1);
+      });
+      if (dansPremiere) {
+        lien.classList.add("active");
+        lien.setAttribute("aria-current", "true");
+      }
+      li.appendChild(lien);
+      var sub = document.createElement("ul");
+      sub.className = "submenu";
+      menu.filter(function (x) { return FILIERES[x.slug]; }).forEach(function (x) {
+        var cli = document.createElement("li");
+        cli.dataset.niveau = x.slug;
+        var ca = document.createElement("a");
+        ca.href = root + "niveaux/" + x.slug + ".html";
+        ca.innerHTML = '<span class="pastille" aria-hidden="true"></span>';
+        ca.appendChild(document.createTextNode(FILIERES[x.slug]));
+        if (chemin.indexOf("/niveaux/" + x.slug + ".html") > -1 || chemin.indexOf("/cours/" + x.slug + "/") > -1) {
+          ca.classList.add("current-page");
+          ca.setAttribute("aria-current", "page");
+        }
+        cli.appendChild(ca);
+        sub.appendChild(cli);
+      });
+      li.appendChild(sub);
+      ul.appendChild(li);
+    });
 
     // Lien vers la page « Mon bilan » (résultats de l'élève).
     var lb = document.createElement("li");

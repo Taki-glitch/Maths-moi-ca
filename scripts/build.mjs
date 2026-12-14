@@ -212,6 +212,24 @@ function genererAccueil(publies) {
   ecrire(join(ROOT, "index.html"), page({ titre: "Les maths, séance après séance", racine: "", contenu }));
 }
 
+// ---------- Page « 1ère » : choix de la filière ----------
+
+function genererPremiere() {
+  const filieres = [
+    ["1ere-tc", "Tronc commun", "Mathématiques de l'enseignement scientifique, pour tous les élèves de 1re générale."],
+    ["1ere", "Spécialité mathématiques", "Pour les élèves qui ont choisi la spécialité mathématiques."],
+  ].filter(([slug]) => niveaux.some((n) => n.slug === slug));
+  const contenu = `
+<section class="intro-accueil"><p>Choisis ta filière.</p></section>
+<ul class="cartes-niveaux cartes-filieres" aria-label="Filières de 1re">
+  ${filieres.map(([slug, nom, texte]) => `<li class="carte-niveau" data-niveau="${slug}">
+    <a class="carte-niveau-lien" href="${slug}.html"><span class="carte-niveau-nom">${esc(nom)}</span><span class="carte-niveau-sous">Tous les chapitres</span></a>
+    <p class="carte-niveau-texte">${esc(texte)}</p>
+  </li>`).join("\n  ")}
+</ul>`;
+  ecrire(join(ROOT, "niveaux", "premiere.html"), page({ titre: "Mathématiques – 1ère", sousTitre: "Choisis ta filière", racine: "../", contenu }));
+}
+
 // ---------- Pages chapitres ----------
 
 const TITRES_BLOCS = {
@@ -699,6 +717,7 @@ for (const n of niveaux) {
   }
 }
 genererAccueil(publies);
+genererPremiere();
 genererFiches();
 injecterQcmFiches();
 injecterFiguresFiches();
