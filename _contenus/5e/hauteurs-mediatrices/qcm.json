@@ -1,0 +1,97 @@
+[
+  {
+    "q": "Qu'est-ce que la hauteur issue du sommet A dans un triangle ABC ?",
+    "bonne": "La droite qui passe par A et qui est perpendiculaire à (BC)",
+    "pieges": [
+      [
+        "La droite qui passe par A et par le milieu de [BC]",
+        "C'est la médiane, pas la hauteur. La hauteur est perpendiculaire au côté opposé."
+      ],
+      [
+        "La droite perpendiculaire à [BC] en son milieu",
+        "C'est la médiatrice de [BC]. Elle ne passe pas forcément par A."
+      ],
+      [
+        "Le côté le plus long du triangle",
+        "Une hauteur est une droite qui passe par un sommet."
+      ]
+    ],
+    "explication": "La hauteur issue d'un sommet passe par ce sommet et est perpendiculaire au côté opposé."
+  },
+  {
+    "q": "Combien un triangle a-t-il de hauteurs ?",
+    "bonne": "3",
+    "pieges": [
+      [
+        "1",
+        "Il y en a une par sommet."
+      ],
+      [
+        "2",
+        "Chacun des trois sommets a sa hauteur."
+      ],
+      [
+        "6",
+        "Une seule hauteur par sommet, donc 3."
+      ]
+    ],
+    "explication": "Un triangle a trois sommets, donc trois hauteurs."
+  },
+  {
+    "q": "Dans un triangle rectangle en A, où sont deux des hauteurs ?",
+    "bonne": "Ce sont les côtés [AB] et [AC] (les côtés de l'angle droit)",
+    "pieges": [
+      [
+        "À l'extérieur du triangle",
+        "C'est le cas d'un triangle qui a un angle obtus."
+      ],
+      [
+        "Il n'y en a qu'une",
+        "Il y en a toujours trois ; deux d'entre elles sont les côtés de l'angle droit."
+      ],
+      [
+        "Ce sont les médiatrices des côtés",
+        "Hauteurs et médiatrices sont deux droites différentes."
+      ]
+    ],
+    "explication": "(AB) passe par B et est perpendiculaire à (AC), le côté opposé à B : c'est la hauteur issue de B. De même pour (AC)."
+  },
+  {
+    "q": "Avec quel instrument trace-t-on une hauteur ?",
+    "bonne": "L'équerre (en prolongeant le côté opposé si besoin)",
+    "pieges": [
+      [
+        "Le compas seulement",
+        "On cherche une perpendiculaire passant par un sommet : l'équerre est l'outil adapté."
+      ],
+      [
+        "Le rapporteur, en mesurant 45°",
+        "Une hauteur forme un angle droit (90°) avec le côté opposé."
+      ],
+      [
+        "La règle graduée, en prenant le milieu",
+        "Le milieu sert pour la médiane ou la médiatrice, pas pour la hauteur."
+      ]
+    ],
+    "explication": "On place l'équerre le long du côté opposé (prolongé si besoin) et on trace la perpendiculaire passant par le sommet."
+  },
+  {
+    "q": "Peut-on construire un triangle de côtés 3 cm, 4 cm et 8 cm ?",
+    "bonne": "Non, car \\(8 > 3 + 4\\)",
+    "pieges": [
+      [
+        "Oui, toujours",
+        "Le plus grand côté doit être plus court que la somme des deux autres."
+      ],
+      [
+        "Oui, car \\(3 + 4 + 8 = 15\\)",
+        "On compare le plus grand côté à la somme des deux autres."
+      ],
+      [
+        "Oui, mais il sera aplati",
+        "Il est aplati quand le plus grand côté est égal à la somme des deux autres. Ici il est plus grand : impossible."
+      ]
+    ],
+    "explication": "Inégalité triangulaire : \\(8 > 3 + 4 = 7\\), donc les deux arcs de cercle ne se coupent pas. Le triangle n'est pas constructible."
+  }
+]

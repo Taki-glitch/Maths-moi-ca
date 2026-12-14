@@ -17,7 +17,7 @@
 <div id="site-menu" data-root="../../"></div>
 <main id="contenu">
 <section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je reconnais multiples et diviseurs et j’utilise les critères de divisibilité.</li><li>Je reconnais un nombre premier.</li><li>Je décompose un entier en produit de facteurs premiers.</li></ul>
-  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026.</p><p><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a></p></section>
+  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026.</p><p class="liens-chapitre"><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a> <a class="button-link" href="#qcm">Faire le QCM</a></p></section>
 
 <section class="bloc seance" id="seance-1">
   <h2>Séance 1 – Le cours du chapitre <span class="date">03/11/2026</span></h2>
@@ -48,6 +48,11 @@
   <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois. Le coup de pouce se débloque après un premier essai.</p>
   <div class="auto" data-generateurs="5e/arithmetique"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
 </section>
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="5e-arithmetique"><script type="application/json" class="quiz-data">[{"q":"Lequel de ces nombres est premier ?","bonne":"23","pieges":[["1","1 n'a qu'un seul diviseur. Un nombre premier en a exactement deux."],["91","\\(91 = 7 \\times 13\\) : il a d'autres diviseurs que 1 et lui-même."],["27","\\(27 = 3 \\times 9\\). La somme de ses chiffres, 9, est divisible par 3."]],"explication":"23 a exactement deux diviseurs, 1 et 23 : il est premier."},{"q":"Quel nombre est divisible par 3 ?","bonne":"4 251","pieges":[["4 253","\\(4 + 2 + 5 + 3 = 14\\), qui n'est pas divisible par 3."],["1 003","Se terminer par 3 ne suffit pas : \\(1 + 0 + 0 + 3 = 4\\)."],["2 450","\\(2 + 4 + 5 + 0 = 11\\), qui n'est pas divisible par 3."]],"explication":"Un entier est divisible par 3 si la somme de ses chiffres l'est : \\(4 + 2 + 5 + 1 = 12\\)."},{"q":"Quelle est la décomposition de 60 en produit de facteurs premiers ?","bonne":"\\(2^2 \\times 3 \\times 5\\)","pieges":[["\\(6 \\times 10\\)","C'est bien 60, mais 6 et 10 ne sont pas premiers."],["\\(2 \\times 3 \\times 5\\)","Ce produit vaut 30. Il manque un facteur 2."],["\\(4 \\times 15\\)","4 et 15 ne sont pas premiers."]],"explication":"\\(60\\) \\(= 2 \\times 30\\) \\(= 2 \\times 2 \\times 15\\) \\(= 2 \\times 2 \\times 3 \\times 5\\) \\(= 2^2 \\times 3 \\times 5\\)."},{"q":"\\(42 = 6 \\times 7\\). Quelle phrase est juste ?","bonne":"42 est un multiple de 6, et 6 est un diviseur de 42","pieges":[["6 est un multiple de 42","C'est l'inverse : le plus grand nombre est le multiple."],["42 est un diviseur de 7","7 est un diviseur de 42, pas l'inverse."],["42 est premier","42 a beaucoup de diviseurs : 1, 2, 3, 6, 7…"]],"explication":"\\(42 = 6 \\times 7\\) : 42 est un multiple de 6 (et de 7), et 6 (et 7) sont des diviseurs de 42."},{"q":"Quel est le seul nombre premier pair ?","bonne":"2","pieges":[["0","0 a une infinité de diviseurs : il n'est pas premier."],["4","4 est divisible par 2 : il a trois diviseurs."],["Il n'y en a pas","2 a exactement deux diviseurs, 1 et 2."]],"explication":"2 est premier. Tout autre nombre pair est divisible par 2, donc n'est pas premier."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
+</section>
 
 </main>
 <footer>
@@ -58,5 +63,6 @@
 <script src="../../js/mathjax.js"></script>
 <script src="../../js/chapitre.js"></script>
 <script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

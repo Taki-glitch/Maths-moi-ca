@@ -17,7 +17,7 @@
 <div id="site-menu" data-root="../../"></div>
 <main id="contenu">
 <section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je connais la valeur de chaque chiffre selon son rang (système décimal de position).</li><li>J’écris un nombre décimal de plusieurs façons (écriture à virgule, fraction décimale, décomposition).</li><li>Je compare, je range, j’encadre et j’intercale des nombres décimaux.</li><li>Je pose une addition ou une soustraction de décimaux et j’estime un ordre de grandeur.</li><li>Je multiplie et je divise par 10, 100, 1 000 et par 0,1 ; 0,01 ; 0,001.</li></ul>
-  <p class="programme-ref">Programme : Programme de mathématiques du cycle 3 (arrêté du 17 avril 2025, BOEN n° 16), classe de 6e. Thème « Nombres, calcul et résolution de problèmes ».</p><p><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a></p></section>
+  <p class="programme-ref">Programme : Programme de mathématiques du cycle 3 (arrêté du 17 avril 2025, BOEN n° 16), classe de 6e. Thème « Nombres, calcul et résolution de problèmes ».</p><p class="liens-chapitre"><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a> <a class="button-link" href="#qcm">Faire le QCM</a></p></section>
 
 <section class="bloc seance" id="seance-1">
   <h2>Séance 1 – Le cours du chapitre <span class="date">07/09/2026</span></h2>
@@ -91,6 +91,11 @@
   <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois. Le coup de pouce se débloque après un premier essai.</p>
   <div class="auto" data-generateurs="6e/decimaux"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
 </section>
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="6e-nombres-entiers"><script type="application/json" class="quiz-data">[{"q":"Dans 458,206, quel est le chiffre des dixièmes ?","bonne":"2","pieges":[["0","C'est le chiffre des centièmes. Les dixièmes sont juste après la virgule."],["8","8 est le chiffre des unités, juste avant la virgule."],["4 582","4 582 est le nombre de dixièmes. On demande le chiffre."]],"explication":"Le premier chiffre après la virgule est celui des dixièmes : dans 458,206, c'est 2."},{"q":"Quel est le plus grand nombre : 5,154 ou 5,2 ?","bonne":"5,2","pieges":[["5,154","Avoir plus de chiffres ne rend pas un nombre plus grand. On compare les dixièmes : 1 \u003c 2."],["Ils sont égaux","Au rang des dixièmes, 1 et 2 sont différents."],["On ne peut pas les comparer","On compare les parties entières, puis les chiffres un par un en partant de la gauche."]],"explication":"Mêmes parties entières (5). Au rang des dixièmes : \\(1 \u003c 2\\), donc \\(5{,}154 \u003c 5{,}2\\)."},{"q":"Quelle écriture est égale à 24,35 ?","bonne":"\\(\\dfrac{2\\,435}{100}\\)","pieges":[["\\(\\dfrac{2\\,435}{10}\\)","\\(\\dfrac{2\\,435}{10} = 243{,}5\\). Il y a deux chiffres après la virgule : on divise par 100."],["\\(24 + \\dfrac{35}{10}\\)","35 centièmes s'écrit \\(\\dfrac{35}{100}\\)."],["\\(\\dfrac{24}{35}\\)","La virgule n'est pas une barre de fraction."]],"explication":"\\(24{,}35\\) \\(= \\dfrac{2\\,435}{100}\\) \\(= 24 + \\dfrac{35}{100}\\)."},{"q":"Quel nombre peut-on intercaler entre 5,6 et 5,7 ?","bonne":"5,65","pieges":[["5,8","5,8 est plus grand que 5,7."],["5,06","5,06 est plus petit que 5,6 : regarde le chiffre des dixièmes."],["Aucun, ils se suivent","Entre deux nombres décimaux, on peut toujours en trouver d'autres, par exemple 5,65."]],"explication":"\\(5{,}6 = 5{,}60\\) et \\(5{,}7 = 5{,}70\\) : on peut intercaler \\(5{,}65\\) (et bien d'autres)."},{"q":"Quel est l'encadrement de 8,7 à l'unité près ?","bonne":"\\(8 \u003c 8{,}7 \u003c 9\\)","pieges":[["\\(8{,}6 \u003c 8{,}7 \u003c 8{,}8\\)","C'est un encadrement au dixième près. À l'unité, on utilise des nombres entiers consécutifs."],["\\(7 \u003c 8{,}7 \u003c 8\\)","8,7 est plus grand que 8."],["\\(8 \u003c 8{,}7 \u003c 10\\)","À l'unité près, les deux bornes sont des entiers qui se suivent."]],"explication":"8,7 est entre les entiers consécutifs 8 et 9 : \\(8 \u003c 8{,}7 \u003c 9\\)."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
+</section>
 
 </main>
 <footer>
@@ -101,5 +106,6 @@
 <script src="../../js/mathjax.js"></script>
 <script src="../../js/chapitre.js"></script>
 <script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

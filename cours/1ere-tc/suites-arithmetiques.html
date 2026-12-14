@@ -17,7 +17,7 @@
 <div id="site-menu" data-root="../../"></div>
 <main id="contenu">
 <section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je sais reconnaître une suite arithmétique et donner sa raison.</li><li>Je sais calculer des termes avec la relation de récurrence.</li><li>Je sais utiliser la forme explicite  uₙ = u₀ + n × r.</li><li>Je sais représenter une suite arithmétique et en déduire son sens de variation.</li></ul>
-  <p class="programme-ref">Programme : Programme de mathématiques intégré à l’enseignement scientifique de 1re générale (BOEN n° 14 du 2 avril 2026), thème « Phénomènes d’évolution » : variation linéaire.</p><p><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a></p></section>
+  <p class="programme-ref">Programme : Programme de mathématiques intégré à l’enseignement scientifique de 1re générale (BOEN n° 14 du 2 avril 2026), thème « Phénomènes d’évolution » : variation linéaire.</p><p class="liens-chapitre"><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a> <a class="button-link" href="#qcm">Faire le QCM</a></p></section>
 
 <section class="bloc seance" id="seance-1">
   <h2>Séance 1 – Cours complet et exercices corrigés <span class="date">23/11/2026</span></h2>
@@ -81,6 +81,11 @@
   <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois. Le coup de pouce se débloque après un premier essai.</p>
   <div class="auto" data-generateurs="1re/suite-arithmetique"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
 </section>
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="1ere-tc-suites-arithmetiques"><script type="application/json" class="quiz-data">[{"q":"Laquelle de ces suites est arithmétique ?","bonne":"\\(w_0 = 1\\) et \\(w_{n+1} = w_n - 2\\)","pieges":[["\\(v_0 = 5\\) et \\(v_{n+1} = 2v_n\\)","On multiplie par 2 à chaque fois : on n'ajoute pas toujours le même nombre."],["\\(t_n = n^2\\)","Les écarts 1, 3, 5… ne sont pas constants."],["\\(s_0 = 1\\) et \\(s_{n+1} = s_n + n\\)","On ajoute \\(n\\), qui change à chaque étape."]],"explication":"\\(w_{n+1} = w_n + (-2)\\) : on ajoute toujours \\(-2\\). C'est une suite arithmétique de raison \\(-2\\)."},{"q":"\\((u_n)\\) est arithmétique avec \\(u_0 = 1\\,000\\) et de raison 500. Combien vaut \\(u_6\\) ?","bonne":"4 000","pieges":[["3 500","Tu as calculé \\(u_5\\). \\(u_n = u_0 + nr\\) avec \\(n = 6\\)."],["4 500","Tu as ajouté 7 fois la raison. Entre \\(u_0\\) et \\(u_6\\), il y a 6 pas."],["3 000","Tu as calculé \\(6 \\times 500\\) sans ajouter le premier terme."]],"explication":"\\(u_6\\) \\(= u_0 + 6r\\) \\(= 1\\,000 + 6 \\times 500\\) \\(= 4\\,000\\)."},{"q":"Une suite arithmétique vérifie \\(u_3 = 11\\) et \\(u_7 = 23\\). Quelle est sa raison ?","bonne":"3","pieges":[["12","12 est l'écart entre \\(u_3\\) et \\(u_7\\). Il y a 4 pas entre les rangs 3 et 7."],["2,4","Tu as divisé par 5. Il y a \\(7 - 3 = 4\\) pas."],["\\(\\dfrac{23}{7}\\)","Ce serait juste si \\(u_0\\) valait 0. On utilise l'écart entre les deux termes connus."]],"explication":"\\(u_7 = u_3 + 4r\\), donc \\(23 = 11 + 4r\\), donc \\(r = 3\\)."},{"q":"Une suite arithmétique a une raison négative. Que peut-on dire ?","bonne":"Elle est décroissante","pieges":[["Ses termes sont tous négatifs","Une suite de premier terme 100 et de raison \\(-1\\) a beaucoup de termes positifs."],["Elle est croissante","On retire le même nombre à chaque étape : les termes diminuent."],["Elle est constante","Elle est constante seulement si la raison vaut 0."]],"explication":"\\(u_{n+1} - u_n = r \u003c 0\\) : la suite est décroissante."},{"q":"Comment sont placés les points \\((n\\,;\\,u_n)\\) d'une suite arithmétique ?","bonne":"Ils sont alignés","pieges":[["Ils sont sur une courbe qui monte de plus en plus vite","C'est le cas d'une croissance qui s'accélère. Ici, on ajoute toujours la même quantité."],["Ils sont placés au hasard","La raison constante crée un même écart vertical à chaque pas."],["Ils sont tous sur l'axe des abscisses","Ce n'est vrai que pour la suite nulle."]],"explication":"\\(u_n = u_0 + nr\\) : c'est la forme \\(an + b\\). Les points sont sur une droite, comme pour une fonction affine."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
+</section>
 
 </main>
 <footer>
@@ -91,5 +96,6 @@
 <script src="../../js/mathjax.js"></script>
 <script src="../../js/chapitre.js"></script>
 <script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

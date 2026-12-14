@@ -1,0 +1,202 @@
+[
+  {
+    "q": "Peut-on construire un triangle de côtés 5 cm, 6 cm et 7 cm ?",
+    "bonne": "Oui, car \\(7 < 5 + 6\\)",
+    "pieges": [
+      [
+        "Non, car \\(7 > 5\\)",
+        "On compare le plus grand côté à la somme des deux autres, pas à un seul côté."
+      ],
+      [
+        "Non, car \\(5 + 6 + 7 = 18\\)",
+        "Le périmètre ne permet pas de conclure."
+      ],
+      [
+        "Oui, on peut construire tous les triangles",
+        "Ce n'est pas toujours possible : essaie avec 2 cm, 3 cm et 8 cm."
+      ]
+    ],
+    "explication": "Le plus grand côté mesure 7 cm et \\(5 + 6 = 11\\). Comme \\(7 < 11\\), le triangle est constructible.",
+    "seance": 1
+  },
+  {
+    "q": "Peut-on construire un triangle de côtés 2 cm, 3 cm et 8 cm ?",
+    "bonne": "Non, car \\(8 > 2 + 3\\)",
+    "pieges": [
+      [
+        "Oui, il suffit d'écarter assez le compas",
+        "Les arcs de rayon 2 cm et 3 cm sont trop courts pour se couper au-dessus d'un segment de 8 cm."
+      ],
+      [
+        "Oui, car \\(2 + 3 + 8 = 13\\)",
+        "Le périmètre ne permet pas de conclure."
+      ],
+      [
+        "Oui, car \\(8 > 3\\)",
+        "C'est justement parce que le plus grand côté est trop grand que c'est impossible."
+      ]
+    ],
+    "explication": "\\(2 + 3 = 5\\) et \\(8 > 5\\) : le plus grand côté est plus long que la somme des deux autres. Le triangle n'est pas constructible.",
+    "seance": 1
+  },
+  {
+    "q": "Pour construire au compas le triangle EFG avec \\(EF = 6\\) cm, \\(EG = 5\\) cm et \\(FG = 4\\) cm, après avoir tracé [EF], quel arc trace-t-on depuis E ?",
+    "bonne": "Un arc de centre E et de rayon 5 cm",
+    "pieges": [
+      [
+        "Un arc de centre E et de rayon 4 cm",
+        "4 cm est la distance de G à F, pas à E."
+      ],
+      [
+        "Un arc de centre E et de rayon 6 cm",
+        "6 cm est la longueur EF, déjà tracée."
+      ],
+      [
+        "Un cercle de centre G",
+        "On ne connaît pas encore la position de G : c'est ce qu'on cherche."
+      ]
+    ],
+    "explication": "G est à 5 cm de E : arc de centre E et de rayon 5 cm. G est à 4 cm de F : arc de centre F et de rayon 4 cm.",
+    "seance": 1
+  },
+  {
+    "q": "Dans le triangle ABC, quel est le côté opposé au sommet A ?",
+    "bonne": "[BC]",
+    "pieges": [
+      [
+        "[AB]",
+        "[AB] part de A. Le côté opposé est celui qui ne contient pas A."
+      ],
+      [
+        "[AC]",
+        "[AC] part de A. Le côté opposé est en face de A."
+      ],
+      [
+        "\\(\\widehat{BAC}\\)",
+        "C'est l'angle en A, pas un côté."
+      ]
+    ],
+    "explication": "Le côté opposé au sommet A est celui qui ne passe pas par A : [BC].",
+    "seance": 1
+  },
+  {
+    "q": "Dans un triangle, deux angles mesurent 50° et 70°. Combien mesure le troisième ?",
+    "bonne": "60°",
+    "pieges": [
+      [
+        "120°",
+        "C'est la somme des deux angles connus. Il faut la retirer de 180°."
+      ],
+      [
+        "240°",
+        "La somme des angles d'un triangle vaut 180°, pas 360°."
+      ],
+      [
+        "20°",
+        "Tu as calculé \\(70 - 50\\). On fait \\(180 - 50 - 70\\)."
+      ]
+    ],
+    "explication": "La somme des angles d'un triangle vaut 180° : \\(180 - 50 - 70 = 60\\)°.",
+    "seance": 2
+  },
+  {
+    "q": "Un triangle peut-il avoir deux angles droits ?",
+    "bonne": "Non, car la somme des angles vaudrait déjà 180° sans le troisième",
+    "pieges": [
+      [
+        "Oui, c'est un rectangle",
+        "Un rectangle a quatre côtés : ce n'est pas un triangle."
+      ],
+      [
+        "Oui, s'il est grand",
+        "La somme des angles vaut 180° quelle que soit la taille du triangle."
+      ],
+      [
+        "Oui, s'il est isocèle",
+        "Avec deux angles de 90°, le troisième mesurerait 0° : impossible."
+      ]
+    ],
+    "explication": "\\(90 + 90 = 180\\) : le troisième angle mesurerait 0°, ce qui est impossible.",
+    "seance": 2
+  },
+  {
+    "q": "Dans un triangle rectangle en A, comment s'appelle le côté [BC] ?",
+    "bonne": "L'hypoténuse",
+    "pieges": [
+      [
+        "La hauteur",
+        "[BC] est en face de l'angle droit : c'est l'hypoténuse."
+      ],
+      [
+        "Le côté de l'angle droit",
+        "Les côtés de l'angle droit sont [AB] et [AC]."
+      ],
+      [
+        "La médiatrice",
+        "Une médiatrice est une droite, pas un côté."
+      ]
+    ],
+    "explication": "L'hypoténuse est le côté opposé à l'angle droit ; c'est le plus long des trois côtés.",
+    "seance": 3
+  },
+  {
+    "q": "Un triangle isocèle en A a un angle de 40° en A. Combien mesurent ses deux autres angles ?",
+    "bonne": "70° chacun",
+    "pieges": [
+      [
+        "40° chacun",
+        "Dans un triangle isocèle en A, ce sont les angles à la base, en B et C, qui sont égaux."
+      ],
+      [
+        "140° chacun",
+        "\\(180 - 40 = 140\\), mais ce total se partage entre les deux angles à la base."
+      ],
+      [
+        "60° chacun",
+        "60°, c'est pour le triangle équilatéral."
+      ]
+    ],
+    "explication": "Les angles à la base sont égaux : \\((180 - 40) \\div 2 = 70\\)°.",
+    "seance": 4
+  },
+  {
+    "q": "Combien mesure chaque angle d'un triangle équilatéral ?",
+    "bonne": "60°",
+    "pieges": [
+      [
+        "90°",
+        "Trois angles de 90° feraient 270°, plus que 180°."
+      ],
+      [
+        "180°",
+        "180° est la somme des trois angles."
+      ],
+      [
+        "45°",
+        "Trois angles de 45° feraient 135°."
+      ]
+    ],
+    "explication": "Les trois angles sont égaux et leur somme vaut 180° : \\(180 \\div 3 = 60\\)°.",
+    "seance": 4
+  },
+  {
+    "q": "Comment s'appelle le cercle qui passe par les trois sommets d'un triangle ?",
+    "bonne": "Le cercle circonscrit, de centre le point d'intersection des médiatrices",
+    "pieges": [
+      [
+        "Le cercle inscrit",
+        "Le cercle inscrit est à l'intérieur du triangle et touche les côtés, il ne passe pas par les sommets."
+      ],
+      [
+        "Le cercle de centre un sommet",
+        "Un cercle de centre A ne passe pas par A."
+      ],
+      [
+        "Le cercle de diamètre le plus grand côté, toujours",
+        "C'est vrai seulement pour un triangle rectangle."
+      ]
+    ],
+    "explication": "Le centre du cercle circonscrit est à égale distance des trois sommets : c'est le point d'intersection des médiatrices des côtés.",
+    "seance": 5
+  }
+]

@@ -1,0 +1,97 @@
+[
+  {
+    "q": "Laquelle de ces suites est arithmétique ?",
+    "bonne": "\\(w_0 = 1\\) et \\(w_{n+1} = w_n - 2\\)",
+    "pieges": [
+      [
+        "\\(v_0 = 5\\) et \\(v_{n+1} = 2v_n\\)",
+        "On multiplie par 2 à chaque fois : on n'ajoute pas toujours le même nombre."
+      ],
+      [
+        "\\(t_n = n^2\\)",
+        "Les écarts 1, 3, 5… ne sont pas constants."
+      ],
+      [
+        "\\(s_0 = 1\\) et \\(s_{n+1} = s_n + n\\)",
+        "On ajoute \\(n\\), qui change à chaque étape."
+      ]
+    ],
+    "explication": "\\(w_{n+1} = w_n + (-2)\\) : on ajoute toujours \\(-2\\). C'est une suite arithmétique de raison \\(-2\\)."
+  },
+  {
+    "q": "\\((u_n)\\) est arithmétique avec \\(u_0 = 1\\,000\\) et de raison 500. Combien vaut \\(u_6\\) ?",
+    "bonne": "4 000",
+    "pieges": [
+      [
+        "3 500",
+        "Tu as calculé \\(u_5\\). \\(u_n = u_0 + nr\\) avec \\(n = 6\\)."
+      ],
+      [
+        "4 500",
+        "Tu as ajouté 7 fois la raison. Entre \\(u_0\\) et \\(u_6\\), il y a 6 pas."
+      ],
+      [
+        "3 000",
+        "Tu as calculé \\(6 \\times 500\\) sans ajouter le premier terme."
+      ]
+    ],
+    "explication": "\\(u_6 = u_0 + 6r = 1\\,000 + 6 \\times 500 = 4\\,000\\)."
+  },
+  {
+    "q": "Une suite arithmétique vérifie \\(u_3 = 11\\) et \\(u_7 = 23\\). Quelle est sa raison ?",
+    "bonne": "3",
+    "pieges": [
+      [
+        "12",
+        "12 est l'écart entre \\(u_3\\) et \\(u_7\\). Il y a 4 pas entre les rangs 3 et 7."
+      ],
+      [
+        "2,4",
+        "Tu as divisé par 5. Il y a \\(7 - 3 = 4\\) pas."
+      ],
+      [
+        "\\(\\dfrac{23}{7}\\)",
+        "Ce serait juste si \\(u_0\\) valait 0. On utilise l'écart entre les deux termes connus."
+      ]
+    ],
+    "explication": "\\(u_7 = u_3 + 4r\\), donc \\(23 = 11 + 4r\\), donc \\(r = 3\\)."
+  },
+  {
+    "q": "Une suite arithmétique a une raison négative. Que peut-on dire ?",
+    "bonne": "Elle est décroissante",
+    "pieges": [
+      [
+        "Ses termes sont tous négatifs",
+        "Une suite de premier terme 100 et de raison \\(-1\\) a beaucoup de termes positifs."
+      ],
+      [
+        "Elle est croissante",
+        "On retire le même nombre à chaque étape : les termes diminuent."
+      ],
+      [
+        "Elle est constante",
+        "Elle est constante seulement si la raison vaut 0."
+      ]
+    ],
+    "explication": "\\(u_{n+1} - u_n = r < 0\\) : la suite est décroissante."
+  },
+  {
+    "q": "Comment sont placés les points \\((n\\,;\\,u_n)\\) d'une suite arithmétique ?",
+    "bonne": "Ils sont alignés",
+    "pieges": [
+      [
+        "Ils sont sur une courbe qui monte de plus en plus vite",
+        "C'est le cas d'une croissance qui s'accélère. Ici, on ajoute toujours la même quantité."
+      ],
+      [
+        "Ils sont placés au hasard",
+        "La raison constante crée un même écart vertical à chaque pas."
+      ],
+      [
+        "Ils sont tous sur l'axe des abscisses",
+        "Ce n'est vrai que pour la suite nulle."
+      ]
+    ],
+    "explication": "\\(u_n = u_0 + nr\\) : c'est la forme \\(an + b\\). Les points sont sur une droite, comme pour une fonction affine."
+  }
+]

@@ -17,7 +17,7 @@
 <div id="site-menu" data-root="../../"></div>
 <main id="contenu">
 <section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je reconnais une situation de proportionnalité.</li><li>J’utilise les propriétés de linéarité et le coefficient de proportionnalité.</li><li>Je complète un tableau de proportionnalité, y compris avec un passage à l’unité.</li></ul>
-  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026.</p><p><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a></p></section>
+  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026.</p><p class="liens-chapitre"><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a> <a class="button-link" href="#qcm">Faire le QCM</a></p></section>
 
 <section class="bloc seance" id="seance-1">
   <h2>Séance 1 – Le cours du chapitre <span class="date">16/11/2026</span></h2>
@@ -55,6 +55,11 @@
   <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois. Le coup de pouce se débloque après un premier essai.</p>
   <div class="auto" data-generateurs="5e/proportionnalite"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
 </section>
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="5e-proportionnalite"><script type="application/json" class="quiz-data">[{"q":"Pour 2 personnes, il faut 100 g de farine. Combien pour 6 personnes, si les quantités sont proportionnelles ?","bonne":"300 g","pieges":[["104 g","On ne rajoute pas 4 g. On multiplie par 3 car 6 personnes, c'est 3 fois 2 personnes."],["600 g","Tu as multiplié par 6. On passe de 2 à 6 personnes en multipliant par 3."],["200 g","200 g, c'est pour 4 personnes."]],"explication":"6 personnes, c'est \\(3 \\times 2\\) personnes, donc \\(3 \\times 100 = 300\\) g."},{"q":"3 cahiers coûtent 4,50 €. Combien coûtent 7 cahiers ?","bonne":"10,50 €","pieges":[["8,50 €","Tu as ajouté 4 € pour 4 cahiers de plus. Passe par le prix d'un cahier : 1,50 €."],["31,50 €","Tu as multiplié 4,50 par 7 : c'est le prix de 21 cahiers."],["1,50 €","C'est le prix d'un seul cahier."]],"explication":"Passage à l'unité : \\(4{,}50 \\div 3 = 1{,}50\\) € par cahier, donc \\(7 \\times 1{,}50 = 10{,}50\\) €."},{"q":"Dans ce tableau, les grandeurs sont-elles proportionnelles ? Personnes : 2 ; 4 ; 5. Prix : 6 € ; 12 € ; 14 €.","bonne":"Non, car \\(5 \\times 3 = 15 \\neq 14\\)","pieges":[["Oui, car les prix augmentent","Augmenter ensemble ne suffit pas : il faut multiplier toujours par le même nombre."],["Oui, car \\(4 = 2 \\times 2\\) et \\(12 = 6 \\times 2\\)","C'est vrai pour les deux premières colonnes, mais il faut vérifier toutes les colonnes."],["On ne peut pas savoir","On calcule le quotient prix ÷ personnes dans chaque colonne : 3 ; 3 ; 2,8."]],"explication":"\\(6 \\div 2 = 3\\), \\(12 \\div 4 = 3\\), mais \\(14 \\div 5 = 2{,}8\\). Le coefficient n'est pas toujours le même."},{"q":"Pour 4 personnes il faut 200 g, pour 6 personnes 300 g. Comment trouver la quantité pour 10 personnes ?","bonne":"On additionne : \\(200 + 300 = 500\\) g","pieges":[["On multiplie : \\(200 \\times 300\\)","10 personnes, c'est 4 personnes + 6 personnes : on additionne les quantités."],["On ajoute 4 : \\(300 + 4\\)","On ne rajoute pas un nombre fixe. On utilise la linéarité."],["On ne peut pas","La linéarité additive permet de conclure : 10 = 4 + 6."]],"explication":"Linéarité additive : 10 personnes = 4 + 6 personnes, donc \\(200 + 300 = 500\\) g."},{"q":"Quel est le coefficient de proportionnalité dans le tableau : Personnes 2 ; 4 ; 6. Farine (g) 100 ; 200 ; 300 ?","bonne":"50","pieges":[["2","2 est le coefficient entre deux colonnes (de 2 à 4 personnes). Le coefficient fait passer d'une ligne à l'autre."],["100","100 g est la quantité pour 2 personnes, pas pour 1."],["98","On ne soustrait pas : on cherche le nombre par lequel on multiplie."]],"explication":"\\(100 \\div 2 = 50\\) : on passe de la ligne « personnes » à la ligne « farine » en multipliant par 50."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
+</section>
 
 </main>
 <footer>
@@ -65,5 +70,6 @@
 <script src="../../js/mathjax.js"></script>
 <script src="../../js/chapitre.js"></script>
 <script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

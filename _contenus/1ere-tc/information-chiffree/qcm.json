@@ -1,0 +1,116 @@
+[
+  {
+    "q": "Dans un groupe de 40 élèves, 30 % jouent d'un instrument. Combien d'élèves cela représente-t-il ?",
+    "bonne": "12",
+    "pieges": [
+      [
+        "30",
+        "30 % n'est pas 30 élèves : on applique la proportion au total, \\(40 \\times 0{,}3\\)."
+      ],
+      [
+        "10",
+        "Tu as calculé 25 % (un quart). 30 %, c'est \\(0{,}3\\)."
+      ],
+      [
+        "13,3",
+        "Tu as calculé \\(40 \\div 3\\). 30 % ne veut pas dire « un tiers »."
+      ]
+    ],
+    "explication": "Appliquer un pourcentage, c'est multiplier le total par la proportion : \\(40 \\times 0{,}3 = 12\\)."
+  },
+  {
+    "q": "Quel est le coefficient multiplicateur associé à une baisse de 15 % ?",
+    "bonne": "0,85",
+    "pieges": [
+      [
+        "1,15",
+        "C'est le coefficient d'une hausse de 15 %. Pour une baisse : \\(1 - 0{,}15\\)."
+      ],
+      [
+        "0,15",
+        "Multiplier par 0,15 donne 15 % de la valeur, pas la valeur après la baisse."
+      ],
+      [
+        "\\(-0{,}15\\)",
+        "C'est le taux d'évolution. Le coefficient est \\(1 + t = 1 - 0{,}15\\)."
+      ]
+    ],
+    "explication": "\\(CM = 1 + t = 1 - 0{,}15 = 0{,}85\\). Une baisse de 15 % revient à garder 85 % de la valeur."
+  },
+  {
+    "q": "Un prix passe de 80 € à 92 €. Quel est le taux d'évolution ?",
+    "bonne": "+15 %",
+    "pieges": [
+      [
+        "+12 %",
+        "12 € est la variation absolue. Le taux est la variation divisée par la valeur de départ : \\(\\dfrac{12}{80}\\)."
+      ],
+      [
+        "+13 %",
+        "Tu as divisé par la valeur d'arrivée. On divise par la valeur de départ, 80."
+      ],
+      [
+        "+115 %",
+        "1,15 est le coefficient multiplicateur. Le taux est \\(1{,}15 - 1 = 0{,}15\\)."
+      ]
+    ],
+    "explication": "\\(t = \\dfrac{V_A - V_D}{V_D} = \\dfrac{92 - 80}{80} = \\dfrac{12}{80} = 0{,}15\\), soit +15 %."
+  },
+  {
+    "q": "Un article subit une hausse de 10 % puis une baisse de 10 %. Quelle est l'évolution globale ?",
+    "bonne": "Une baisse de 1 %",
+    "pieges": [
+      [
+        "Aucune évolution",
+        "Les deux pourcentages ne s'appliquent pas à la même valeur. On multiplie les coefficients : \\(1{,}1 \\times 0{,}9\\)."
+      ],
+      [
+        "Une hausse de 1 %",
+        "\\(1{,}1 \\times 0{,}9 = 0{,}99 < 1\\) : c'est une baisse."
+      ],
+      [
+        "Une baisse de 20 %",
+        "Une hausse et une baisse ne s'additionnent pas ainsi. On multiplie les coefficients."
+      ]
+    ],
+    "explication": "\\(CM_{\\text{global}} = 1{,}10 \\times 0{,}90 = 0{,}99\\) et \\(t = 0{,}99 - 1 = -0{,}01\\) : baisse de 1 %."
+  },
+  {
+    "q": "Un prix augmente de 20 %. Quelle baisse le fait revenir à sa valeur de départ ?",
+    "bonne": "Environ 16,7 %",
+    "pieges": [
+      [
+        "20 %",
+        "La baisse s'applique au nouveau prix, plus grand. Le coefficient réciproque est \\(\\dfrac{1}{1{,}2}\\)."
+      ],
+      [
+        "80 %",
+        "0,8 serait le coefficient d'une baisse de 20 %, qui ne compense pas la hausse."
+      ],
+      [
+        "25 %",
+        "25 % est la hausse qui compenserait une baisse de 20 %, pas l'inverse."
+      ]
+    ],
+    "explication": "Coefficient réciproque : \\(\\dfrac{1}{1{,}2} \\approx 0{,}833\\), soit une baisse d'environ 16,7 %."
+  },
+  {
+    "q": "Un taux de chômage passe de 10 % à 15 %. Quelle phrase est juste ?",
+    "bonne": "Il augmente de 5 points, soit un taux d'évolution de +50 %",
+    "pieges": [
+      [
+        "Il augmente de 5 %",
+        "La différence entre deux pourcentages se compte en points. Le taux d'évolution est \\(\\dfrac{15 - 10}{10} = 0{,}5\\)."
+      ],
+      [
+        "Il augmente de 50 points",
+        "\\(15 - 10 = 5\\) points. Les +50 % sont le taux d'évolution."
+      ],
+      [
+        "Il augmente de 150 %",
+        "1,5 est le coefficient multiplicateur ; le taux est \\(1{,}5 - 1 = 0{,}5\\)."
+      ]
+    ],
+    "explication": "\\(15 - 10 = 5\\) points de pourcentage, et \\(\\dfrac{15 - 10}{10} = 0{,}5\\), soit un taux d'évolution de +50 %."
+  }
+]

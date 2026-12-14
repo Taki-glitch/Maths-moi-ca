@@ -17,7 +17,7 @@
 <div id="site-menu" data-root="../../"></div>
 <main id="contenu">
 <section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je connais les nombres relatifs, positifs et négatifs, et la notion d’opposé.</li><li>Je repère un point sur une droite graduée par son abscisse.</li><li>Je compare et je range des nombres relatifs.</li></ul>
-  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026.</p><p><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a></p></section>
+  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026.</p><p class="liens-chapitre"><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a> <a class="button-link" href="#qcm">Faire le QCM</a></p></section>
 
 <section class="bloc seance" id="seance-1">
   <h2>Séance 1 – Le cours du chapitre <span class="date">07/09/2026</span></h2>
@@ -48,6 +48,11 @@
   <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois. Le coup de pouce se débloque après un premier essai.</p>
   <div class="auto" data-generateurs="5e/relatifs"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
 </section>
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="5e-nombres-relatifs"><script type="application/json" class="quiz-data">[{"q":"Quel est le plus grand de ces deux nombres : \\(-3\\) ou \\(-5{,}2\\) ?","bonne":"\\(-3\\)","pieges":[["\\(-5{,}2\\)","Entre deux nombres négatifs, le plus grand est celui qui a la plus petite distance à zéro."],["Ils sont égaux","Ils n'ont pas la même distance à zéro : 3 et 5,2."],["On ne peut pas comparer des nombres négatifs","On peut : sur une droite graduée, le plus grand est le plus à droite."]],"explication":"\\(-3\\) est plus proche de zéro que \\(-5{,}2\\), il est plus à droite sur la droite graduée : \\(-3 > -5{,}2\\)."},{"q":"Quel est l'opposé de \\(-4{,}5\\) ?","bonne":"\\(4{,}5\\)","pieges":[["\\(-4{,}5\\)","C'est le même nombre. L'opposé a la même distance à zéro et le signe contraire."],["\\(\\dfrac{1}{4{,}5}\\)","C'est l'inverse, une autre notion."],["0","L'opposé de \\(-4{,}5\\) est le nombre qui, ajouté à \\(-4{,}5\\), donne 0."]],"explication":"Deux nombres opposés ont la même distance à zéro et des signes contraires : l'opposé de \\(-4{,}5\\) est \\(4{,}5\\)."},{"q":"Quel rangement dans l'ordre croissant est juste ?","bonne":"\\(-7{,}5 \u003c -2{,}1 \u003c -2 \u003c 0 \u003c 1{,}5\\)","pieges":[["\\(-2 \u003c -2{,}1 \u003c -7{,}5 \u003c 0 \u003c 1{,}5\\)","Plus un nombre négatif est loin de zéro, plus il est petit : \\(-7{,}5\\) est le plus petit."],["\\(0 \u003c -2 \u003c -2{,}1 \u003c 1{,}5 \u003c -7{,}5\\)","Les nombres négatifs sont tous plus petits que 0."],["\\(-7{,}5 \u003c -2 \u003c -2{,}1 \u003c 0 \u003c 1{,}5\\)","\\(-2{,}1\\) est un peu plus loin de zéro que \\(-2\\), donc \\(-2{,}1 \u003c -2\\)."]],"explication":"Les négatifs d'abord, du plus éloigné de zéro au plus proche, puis 0, puis les positifs."},{"q":"Sur une droite graduée, où se trouve le point A d'abscisse \\(-2\\) ?","bonne":"2 unités à gauche de l'origine","pieges":[["2 unités à droite de l'origine","Les nombres négatifs sont à gauche de l'origine."],["Sur l'origine","L'origine a pour abscisse 0."],["2 unités au-dessus de l'origine","Une droite graduée n'a qu'une direction : on se déplace à gauche ou à droite."]],"explication":"Les nombres négatifs sont à gauche de l'origine O ; \\(-2\\) est à une distance 2 de zéro."},{"q":"Laquelle de ces affirmations est vraie ?","bonne":"Un nombre négatif est toujours plus petit qu'un nombre positif","pieges":[["\\(-10 > 1\\) car 10 est plus grand que 1","On ne compare pas seulement les distances à zéro : le signe compte d'abord."],["\\(-0{,}5 \u003c -1\\)","\\(-0{,}5\\) est plus proche de zéro que \\(-1\\), donc \\(-0{,}5 > -1\\)."],["Zéro est un nombre négatif seulement","Zéro est à la fois positif et négatif."]],"explication":"Sur la droite graduée, tous les négatifs sont à gauche de 0 et tous les positifs à droite."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
+</section>
 
 </main>
 <footer>
@@ -58,5 +63,6 @@
 <script src="../../js/mathjax.js"></script>
 <script src="../../js/chapitre.js"></script>
 <script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

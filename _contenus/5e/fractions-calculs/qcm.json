@@ -1,0 +1,97 @@
+[
+  {
+    "q": "Quelle fraction est égale à \\(\\dfrac{3}{4}\\) ?",
+    "bonne": "\\(\\dfrac{15}{20}\\)",
+    "pieges": [
+      [
+        "\\(\\dfrac{5}{6}\\)",
+        "Tu as ajouté 2 en haut et en bas. On doit multiplier (ou diviser) par un même nombre."
+      ],
+      [
+        "\\(\\dfrac{4}{3}\\)",
+        "C'est l'inverse de \\(\\dfrac{3}{4}\\)."
+      ],
+      [
+        "\\(\\dfrac{6}{12}\\)",
+        "Le numérateur est multiplié par 2 mais le dénominateur par 3."
+      ]
+    ],
+    "explication": "\\(\\dfrac{3}{4} = \\dfrac{3 \\times 5}{4 \\times 5} = \\dfrac{15}{20}\\)."
+  },
+  {
+    "q": "Combien vaut \\(\\dfrac{1}{4} + \\dfrac{5}{8}\\) ?",
+    "bonne": "\\(\\dfrac{7}{8}\\)",
+    "pieges": [
+      [
+        "\\(\\dfrac{6}{12}\\)",
+        "On n'additionne jamais les dénominateurs. On écrit d'abord les deux fractions avec le dénominateur 8."
+      ],
+      [
+        "\\(\\dfrac{6}{8}\\)",
+        "\\(\\dfrac{1}{4} = \\dfrac{2}{8}\\) : il faut aussi multiplier le numérateur par 2."
+      ],
+      [
+        "\\(\\dfrac{5}{32}\\)",
+        "Tu as multiplié les fractions au lieu de les additionner."
+      ]
+    ],
+    "explication": "\\(\\dfrac{1}{4} + \\dfrac{5}{8} = \\dfrac{2}{8} + \\dfrac{5}{8} = \\dfrac{7}{8}\\)."
+  },
+  {
+    "q": "Quelle fraction est la plus grande : \\(\\dfrac{2}{3}\\) ou \\(\\dfrac{7}{12}\\) ?",
+    "bonne": "\\(\\dfrac{2}{3}\\)",
+    "pieges": [
+      [
+        "\\(\\dfrac{7}{12}\\)",
+        "Ses nombres sont plus grands, mais il faut comparer au même dénominateur : \\(\\dfrac{2}{3} = \\dfrac{8}{12}\\)."
+      ],
+      [
+        "Elles sont égales",
+        "\\(\\dfrac{2}{3} = \\dfrac{8}{12}\\), et \\(8 \\neq 7\\)."
+      ],
+      [
+        "On ne peut pas les comparer",
+        "On peut, en les écrivant avec le même dénominateur."
+      ]
+    ],
+    "explication": "\\(\\dfrac{2}{3} = \\dfrac{8}{12}\\) et \\(\\dfrac{8}{12} > \\dfrac{7}{12}\\), donc \\(\\dfrac{2}{3} > \\dfrac{7}{12}\\)."
+  },
+  {
+    "q": "Combien valent les \\(\\dfrac{3}{4}\\) de 20 € ?",
+    "bonne": "15 €",
+    "pieges": [
+      [
+        "5 €",
+        "C'est un quart de 20 €. Il en faut trois."
+      ],
+      [
+        "26,67 €",
+        "Tu as divisé 20 par \\(\\dfrac{3}{4}\\). Prendre une fraction, c'est multiplier."
+      ],
+      [
+        "23 €",
+        "On ne fait pas \\(20 + 3\\) : on calcule \\(20 \\times \\dfrac{3}{4}\\)."
+      ]
+    ],
+    "explication": "\\(20 \\times \\dfrac{3}{4} = \\dfrac{60}{4} = 15\\) €."
+  },
+  {
+    "q": "Quelle est la forme simplifiée de \\(\\dfrac{18}{24}\\) ?",
+    "bonne": "\\(\\dfrac{3}{4}\\)",
+    "pieges": [
+      [
+        "\\(\\dfrac{9}{24}\\)",
+        "On ne divise que le numérateur. Il faut diviser les deux par le même nombre."
+      ],
+      [
+        "\\(\\dfrac{6}{12}\\)",
+        "On divise 18 par 3 et 24 par 2. Il faut le même diviseur en haut et en bas."
+      ],
+      [
+        "\\(\\dfrac{12}{18}\\)",
+        "Tu as retiré 6 en haut et en bas. On divise par 6."
+      ]
+    ],
+    "explication": "\\(\\dfrac{18}{24} = \\dfrac{18 \\div 6}{24 \\div 6} = \\dfrac{3}{4}\\)."
+  }
+]

@@ -17,7 +17,7 @@
 <div id="site-menu" data-root="../../"></div>
 <main id="contenu">
 <section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>C1 – Je connais le vocabulaire des statistiques et je calcule des effectifs et des fréquences.</li><li>C2 – Je calcule une moyenne (simple ou pondérée) et une étendue.</li><li>C3 – Je détermine une médiane et je l’interprète.</li></ul>
-  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (2020), thème « Organisation et gestion de données, fonctions » : effectifs, fréquences, moyenne, médiane, étendue.</p><p><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a></p></section>
+  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (2020), thème « Organisation et gestion de données, fonctions » : effectifs, fréquences, moyenne, médiane, étendue.</p><p class="liens-chapitre"><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a> <a class="button-link" href="#qcm">Faire le QCM</a></p></section>
 
 <section class="bloc seance" id="seance-1">
   <h2>Séance 1 – Le cours du chapitre <span class="date">12/10/2026</span></h2>
@@ -97,6 +97,11 @@ b) Notes d’un élève : 12 ; 8 ; 15 ; 14 ; 9 ; 18 ; 11 ; 13. Déterminer la m�
   <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois. Le coup de pouce se débloque après un premier essai.</p>
   <div class="auto" data-generateurs="3e/statistiques"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
 </section>
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="3e-statistiques"><script type="application/json" class="quiz-data">[{"q":"Quelle est la moyenne de la série 4 ; 8 ; 9 ; 11 ?","bonne":"8","pieges":[["8,5","C'est la médiane (la moyenne de 8 et 9). La moyenne est la somme des valeurs divisée par l'effectif."],["32","C'est la somme des valeurs. Il reste à diviser par l'effectif, 4."],["7","C'est l'étendue \\(11 - 4\\), un indicateur de dispersion."]],"explication":"\\(\\dfrac{4 + 8 + 9 + 11}{4}\\) \\(= \\dfrac{32}{4}\\) \\(= 8\\)."},{"q":"Quelle est la médiane de la série 12 ; 3 ; 7 ; 15 ; 9 ?","bonne":"9","pieges":[["7","Tu as pris la valeur du milieu sans ranger la série. On range d'abord : 3 ; 7 ; 9 ; 12 ; 15."],["9,2","C'est la moyenne. La médiane partage la série rangée en deux groupes de même effectif."],["12","Range la série dans l'ordre croissant, puis prends la valeur de rang 3."]],"explication":"Série rangée : 3 ; 7 ; 9 ; 12 ; 15. Il y a 5 valeurs, la médiane est la valeur de rang \\(\\dfrac{5+1}{2} = 3\\), soit 9."},{"q":"Quelle est la médiane de la série rangée 2 ; 5 ; 6 ; 10 ; 13 ; 20 ?","bonne":"8","pieges":[["6","L'effectif est pair : la médiane est la moyenne des deux valeurs centrales, 6 et 10."],["9,3","C'est environ la moyenne. Ce n'est pas la médiane."],["10","Il faut prendre la moyenne des valeurs de rangs 3 et 4."]],"explication":"Il y a 6 valeurs : la médiane est la moyenne des valeurs de rangs 3 et 4, soit \\(\\dfrac{6 + 10}{2} = 8\\)."},{"q":"Sur 20 élèves, 8 font 2 heures de devoirs. Quelle est la fréquence de la valeur 2 heures ?","bonne":"0,4 (soit 40 %)","pieges":[["8","8 est l'effectif. La fréquence est l'effectif divisé par l'effectif total."],["2,5","Tu as calculé \\(20 \\div 8\\). C'est l'inverse : \\(\\dfrac{8}{20}\\)."],["0,8","\\(\\dfrac{8}{10} = 0{,}8\\), mais l'effectif total est 20."]],"explication":"Fréquence \\(= \\dfrac{\\text{effectif}}{\\text{effectif total}}\\) \\(= \\dfrac{8}{20}\\) \\(= 0{,}4\\) \\(= 40\\ \\%\\)."},{"q":"Les salaires d'une entreprise sont 1 400 € ; 1 500 € ; 1 600 € ; 1 700 € et 9 000 €. Quel indicateur décrit le mieux le salaire « habituel » ?","bonne":"La médiane, car elle n'est pas influencée par la valeur extrême","pieges":[["La moyenne, car elle utilise toutes les valeurs","Justement : le salaire de 9 000 € tire la moyenne (3 040 €) bien au-dessus de presque tous les salaires."],["L'étendue","L'étendue mesure la dispersion des valeurs, pas une valeur habituelle."],["La plus grande valeur","Une seule personne gagne 9 000 € : ce n'est pas représentatif."]],"explication":"La médiane (1 600 €) partage les salaires en deux groupes de même effectif. La valeur extrême de 9 000 € ne la modifie pas, alors qu'elle fait monter la moyenne à 3 040 €."},{"q":"Quelle est l'étendue de la série 12 ; 14 ; 15 ; 11 ; 18 ; 17 ?","bonne":"7","pieges":[["6","Tu as fait \\(17 - 11\\) ou \\(18 - 12\\). On prend la plus grande valeur (18) moins la plus petite (11)."],["5","Tu as fait \\(17 - 12\\) : la première et la dernière valeur de la liste. Il faut la plus grande et la plus petite."],["14,5","C'est la moyenne. L'étendue est un écart entre deux valeurs."]],"explication":"Étendue \\(= 18 - 11 = 7\\)."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
+</section>
 
 </main>
 <footer>
@@ -107,5 +112,6 @@ b) Notes d’un élève : 12 ; 8 ; 15 ; 14 ; 9 ; 18 ; 11 ; 13. Déterminer la m�
 <script src="../../js/mathjax.js"></script>
 <script src="../../js/chapitre.js"></script>
 <script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

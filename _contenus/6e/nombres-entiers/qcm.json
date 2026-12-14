@@ -1,0 +1,97 @@
+[
+  {
+    "q": "Dans 458,206, quel est le chiffre des dixièmes ?",
+    "bonne": "2",
+    "pieges": [
+      [
+        "0",
+        "C'est le chiffre des centièmes. Les dixièmes sont juste après la virgule."
+      ],
+      [
+        "8",
+        "8 est le chiffre des unités, juste avant la virgule."
+      ],
+      [
+        "4 582",
+        "4 582 est le nombre de dixièmes. On demande le chiffre."
+      ]
+    ],
+    "explication": "Le premier chiffre après la virgule est celui des dixièmes : dans 458,206, c'est 2."
+  },
+  {
+    "q": "Quel est le plus grand nombre : 5,154 ou 5,2 ?",
+    "bonne": "5,2",
+    "pieges": [
+      [
+        "5,154",
+        "Avoir plus de chiffres ne rend pas un nombre plus grand. On compare les dixièmes : 1 < 2."
+      ],
+      [
+        "Ils sont égaux",
+        "Au rang des dixièmes, 1 et 2 sont différents."
+      ],
+      [
+        "On ne peut pas les comparer",
+        "On compare les parties entières, puis les chiffres un par un en partant de la gauche."
+      ]
+    ],
+    "explication": "Mêmes parties entières (5). Au rang des dixièmes : \\(1 < 2\\), donc \\(5{,}154 < 5{,}2\\)."
+  },
+  {
+    "q": "Quelle écriture est égale à 24,35 ?",
+    "bonne": "\\(\\dfrac{2\\,435}{100}\\)",
+    "pieges": [
+      [
+        "\\(\\dfrac{2\\,435}{10}\\)",
+        "\\(\\dfrac{2\\,435}{10} = 243{,}5\\). Il y a deux chiffres après la virgule : on divise par 100."
+      ],
+      [
+        "\\(24 + \\dfrac{35}{10}\\)",
+        "35 centièmes s'écrit \\(\\dfrac{35}{100}\\)."
+      ],
+      [
+        "\\(\\dfrac{24}{35}\\)",
+        "La virgule n'est pas une barre de fraction."
+      ]
+    ],
+    "explication": "\\(24{,}35 = \\dfrac{2\\,435}{100} = 24 + \\dfrac{35}{100}\\)."
+  },
+  {
+    "q": "Quel nombre peut-on intercaler entre 5,6 et 5,7 ?",
+    "bonne": "5,65",
+    "pieges": [
+      [
+        "5,8",
+        "5,8 est plus grand que 5,7."
+      ],
+      [
+        "5,06",
+        "5,06 est plus petit que 5,6 : regarde le chiffre des dixièmes."
+      ],
+      [
+        "Aucun, ils se suivent",
+        "Entre deux nombres décimaux, on peut toujours en trouver d'autres, par exemple 5,65."
+      ]
+    ],
+    "explication": "\\(5{,}6 = 5{,}60\\) et \\(5{,}7 = 5{,}70\\) : on peut intercaler \\(5{,}65\\) (et bien d'autres)."
+  },
+  {
+    "q": "Quel est l'encadrement de 8,7 à l'unité près ?",
+    "bonne": "\\(8 < 8{,}7 < 9\\)",
+    "pieges": [
+      [
+        "\\(8{,}6 < 8{,}7 < 8{,}8\\)",
+        "C'est un encadrement au dixième près. À l'unité, on utilise des nombres entiers consécutifs."
+      ],
+      [
+        "\\(7 < 8{,}7 < 8\\)",
+        "8,7 est plus grand que 8."
+      ],
+      [
+        "\\(8 < 8{,}7 < 10\\)",
+        "À l'unité près, les deux bornes sont des entiers qui se suivent."
+      ]
+    ],
+    "explication": "8,7 est entre les entiers consécutifs 8 et 9 : \\(8 < 8{,}7 < 9\\)."
+  }
+]

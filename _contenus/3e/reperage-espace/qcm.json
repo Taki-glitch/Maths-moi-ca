@@ -1,0 +1,97 @@
+[
+  {
+    "q": "Dans un repère de l'espace, dans quel ordre écrit-on les coordonnées d'un point A ?",
+    "bonne": "Abscisse, ordonnée, cote : \\(A(x\\,;\\,y\\,;\\,z)\\)",
+    "pieges": [
+      [
+        "Cote, abscisse, ordonnée",
+        "La cote (l'altitude) vient en dernier."
+      ],
+      [
+        "Ordonnée, abscisse, cote",
+        "Comme dans le plan, l'abscisse vient avant l'ordonnée."
+      ],
+      [
+        "L'ordre n'a pas d'importance",
+        "L'ordre est essentiel : \\(A(1\\,;\\,2\\,;\\,3)\\) et \\(B(3\\,;\\,2\\,;\\,1)\\) sont deux points différents."
+      ]
+    ],
+    "explication": "On écrit toujours \\(A(x\\,;\\,y\\,;\\,z)\\) : abscisse sur (Ox), ordonnée sur (Oy), cote sur (Oz)."
+  },
+  {
+    "q": "Un pavé droit a un sommet en O et mesure 3 selon (Ox), 7 selon (Oy) et 4 de haut. Quelles sont les coordonnées du sommet situé au-dessus de C(3 ; 7 ; 0) ?",
+    "bonne": "\\((3\\,;\\,7\\,;\\,4)\\)",
+    "pieges": [
+      [
+        "\\((3\\,;\\,7\\,;\\,0)\\)",
+        "C'est le point C lui-même, sur le sol. Le sommet du dessus a une cote égale à la hauteur."
+      ],
+      [
+        "\\((4\\,;\\,7\\,;\\,3)\\)",
+        "La hauteur se lit sur l'axe (Oz), donc en troisième position."
+      ],
+      [
+        "\\((0\\,;\\,0\\,;\\,4)\\)",
+        "C'est le sommet situé au-dessus de O."
+      ]
+    ],
+    "explication": "Le sommet au-dessus de C a la même abscisse et la même ordonnée que C, et une cote égale à 4 : \\((3\\,;\\,7\\,;\\,4)\\)."
+  },
+  {
+    "q": "Quelle est la cote d'un point posé sur le « sol » du repère (le plan formé par (Ox) et (Oy)) ?",
+    "bonne": "0",
+    "pieges": [
+      [
+        "1",
+        "Le sol est à l'altitude 0, comme l'origine O."
+      ],
+      [
+        "Elle est égale à son abscisse",
+        "La cote mesure la hauteur, indépendamment de l'abscisse."
+      ],
+      [
+        "On ne peut pas la connaître",
+        "Tous les points du sol ont la même altitude : 0."
+      ]
+    ],
+    "explication": "Les points du sol ont une cote (altitude) nulle, par exemple D(3 ; 0 ; 0)."
+  },
+  {
+    "q": "Sur une carte, l'équidistance est de 10 m. Un point est 4 lignes au-dessus de la ligne 1 960 m. Quelle est son altitude ?",
+    "bonne": "2 000 m",
+    "pieges": [
+      [
+        "1 964 m",
+        "Chaque ligne représente 10 m de plus, pas 1 m."
+      ],
+      [
+        "1 970 m",
+        "Il y a 4 lignes à franchir, soit \\(4 \\times 10 = 40\\) m."
+      ],
+      [
+        "2 400 m",
+        "Tu as ajouté \\(4 \\times 100\\). L'équidistance est de 10 m."
+      ]
+    ],
+    "explication": "\\(1\\,960 + 4 \\times 10 = 2\\,000\\) m."
+  },
+  {
+    "q": "Sur une carte, à quoi reconnaît-on une pente forte ?",
+    "bonne": "Les lignes de niveau sont très serrées",
+    "pieges": [
+      [
+        "Les lignes de niveau sont très espacées",
+        "Des lignes espacées signifient qu'on monte peu sur une grande distance : la pente est douce."
+      ],
+      [
+        "Les lignes de niveau se croisent",
+        "Deux lignes de niveau ne se croisent jamais : un point ne peut pas avoir deux altitudes."
+      ],
+      [
+        "Les altitudes sont grandes",
+        "On peut être très haut sur un plateau presque plat. C'est l'écart entre les lignes qui compte."
+      ]
+    ],
+    "explication": "Plus les lignes de niveau sont serrées, plus on monte vite sur une courte distance : la pente est forte."
+  }
+]

@@ -17,7 +17,7 @@
 <div id="site-menu" data-root="../../"></div>
 <main id="contenu">
 <section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je connais le vocabulaire des angles (sommet, côtés) et la notation.</li><li>Je reconnais un angle aigu, droit, obtus, plat.</li><li>Je mesure et je construis un angle avec un rapporteur.</li></ul>
-  <p class="programme-ref">Programme : Programme de mathématiques du cycle 3 (arrêté du 17 avril 2025, BOEN n° 16), classe de 6e. Thème « Grandeurs et mesures » et « Espace et géométrie ».</p></section>
+  <p class="programme-ref">Programme : Programme de mathématiques du cycle 3 (arrêté du 17 avril 2025, BOEN n° 16), classe de 6e. Thème « Grandeurs et mesures » et « Espace et géométrie ».</p><p class="liens-chapitre"><a class="button-link" href="#qcm">Faire le QCM</a></p></section>
 
 <section class="bloc seance" id="seance-1">
   <h2>Séance 1 – Le cours du chapitre <span class="date">02/11/2026</span></h2>
@@ -50,6 +50,11 @@
 </div></section>
 </section>
 
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="6e-angles"><script type="application/json" class="quiz-data">[{"q":"Comment s'appelle un angle de 127° ?","bonne":"Un angle obtus","pieges":[["Un angle aigu","Un angle aigu mesure moins de 90°."],["Un angle droit","Un angle droit mesure exactement 90°."],["Un angle plat","Un angle plat mesure 180°."]],"explication":"Un angle obtus mesure entre 90° et 180° : c'est le cas de 127°."},{"q":"L'angle de sommet B et de côtés [BA) et [BC) se note :","bonne":"\\(\\widehat{ABC}\\)","pieges":[["\\(\\widehat{BAC}\\)","La lettre du sommet est toujours au milieu. Ici, le sommet est B."],["\\(\\widehat{ACB}\\)","Cet angle a pour sommet C."],["\\(\\widehat{B}\\widehat{A}\\widehat{C}\\)","On écrit trois lettres sous un seul chapeau, le sommet au milieu."]],"explication":"Le sommet B est au milieu : \\(\\widehat{ABC}\\) (ou \\(\\widehat{CBA}\\))."},{"q":"On mesure un angle aigu au rapporteur et on lit 130° et 50°. Quelle est sa mesure ?","bonne":"50°","pieges":[["130°","130° est obtus. L'angle est aigu, donc il mesure moins de 90°. Tu as lu la mauvaise graduation."],["180°","180° est la somme des deux lectures : c'est l'angle plat."],["80°","On ne calcule pas d'écart : on lit la graduation qui part du 0 placé sur un côté."]],"explication":"On lit sur la graduation qui part du 0 placé sur un côté. On vérifie : un angle aigu mesure moins de 90°, donc 50°."},{"q":"Combien mesure un angle plat ?","bonne":"180°","pieges":[["0°","Un angle plat a ses deux côtés dans le prolongement l'un de l'autre : ils forment une droite."],["90°","90° est l'angle droit."],["360°","360° est un tour complet."]],"explication":"Un angle plat mesure 180° : ses côtés sont dans le prolongement l'un de l'autre."},{"q":"Où place-t-on le centre du rapporteur pour mesurer un angle ?","bonne":"Sur le sommet de l'angle","pieges":[["Sur l'un des côtés, n'importe où","Le centre doit être exactement sur le sommet, sinon la mesure est fausse."],["Au milieu de l'angle","Le centre du rapporteur va sur le sommet, et le 0 sur un côté."],["Sur le 0 de la règle","Le centre du rapporteur se place sur le sommet de l'angle."]],"explication":"Centre du rapporteur sur le sommet, graduation 0 sur un côté, puis lecture sur la graduation qui part de ce 0."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
+</section>
 
 </main>
 <footer>
@@ -59,5 +64,6 @@
 <script src="../../js/site-menu.js"></script>
 <script src="../../js/mathjax.js"></script>
 <script src="../../js/chapitre.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

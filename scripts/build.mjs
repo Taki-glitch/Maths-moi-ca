@@ -220,6 +220,32 @@ function blocFlash(questions, id) {
 </div>`;
 }
 
+// MathJax 3 ne coupe pas une formule en fin de ligne : sur téléphone, une longue chaîne
+// d'égalités déborde. On découpe donc \( A = B = C \) en \(A\) \(= B\) \(= C\), aux
+// signes = (et ≈) qui ne sont dans aucune accolade ni aucun \left…\right.
+function couperFormules(texte) {
+  return texte.replace(/\\\(([\s\S]*?)\\\)/g, (tout, f) => {
+    if (f.length < 30) return tout;
+    const morceaux = [];
+    let prof = 0, debut = 0;
+    for (let i = 0; i < f.length; i++) {
+      const c = f[i];
+      if (c === "{") prof++;
+      else if (c === "}") prof--;
+      else if (f.startsWith("\\left", i)) prof++;
+      else if (f.startsWith("\\right", i)) prof--;
+      const egal = c === "=" ? 1 : f.startsWith("\\approx", i) ? 7 : 0;
+      if (egal && prof === 0 && i > debut) {
+        morceaux.push(f.slice(debut, i).trim());
+        debut = i;
+        i += egal - 1;
+      }
+    }
+    morceaux.push(f.slice(debut).trim());
+    return morceaux.filter(Boolean).map((m) => `\\(${m}\\)`).join(" ");
+  });
+}
+
 function genererChapitre(niveau, infoNiveau, cheminJson, publies) {
   const dossier = dirname(cheminJson);
   const ch = lireJson(cheminJson);
@@ -288,13 +314,39 @@ function genererChapitre(niveau, infoNiveau, cheminJson, publies) {
 </section>`
     : "";
   const lienEntrainement = gens.length
-    ? `<p><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a></p>`
+    ? `<a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a>`
     : "";
 
-  const contenu = `${jeSais.replace("</section>", `${lienEntrainement}</section>`)}
+  // QCM : questions de _contenus/<niveau>/<chapitre>/qcm.json. Une question peut porter
+  // "seance": n pour n'apparaître qu'une fois la séance n en ligne.
+  const cheminQcm = join(dossier, "qcm.json");
+  const numerosPublies = new Set(seances.map((s) => s.numero));
+  const questionsQcm = seances.length && existsSync(cheminQcm)
+    ? lireJson(cheminQcm).filter((q) => !q.seance || numerosPublies.has(q.seance))
+    : [];
+  const aQcm = questionsQcm.length >= 3;
+  const qcm = aQcm
+    ? `<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="${esc(niveau)}-${esc(slug)}"><script type="application/json" class="quiz-data">${JSON.stringify(
+    questionsQcm.map(({ q, bonne, pieges, explication }) => ({
+      q: couperFormules(q),
+      bonne: couperFormules(bonne),
+      pieges: pieges.map(([t, pourquoi]) => [couperFormules(t), couperFormules(pourquoi)]),
+      explication: couperFormules(explication),
+    }))
+  ).replace(/</g, "\\u003c")}</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
+</section>`
+    : "";
+  const liens = [lienEntrainement, aQcm ? `<a class="button-link" href="#qcm">Faire le QCM</a>` : ""].filter(Boolean);
+  const blocLiens = liens.length ? `<p class="liens-chapitre">${liens.join(" ")}</p>` : "";
+
+  const contenu = `${jeSais.replace("</section>", `${blocLiens}</section>`)}
 ${sommaire}
 ${sections || `<section class="bloc"><p>Le chapitre commence le ${dateFr(ch.seances[0].date)}. Les documents seront en ligne au fil des séances.</p></section>`}
 ${entrainement}
+${qcm}
 ${aVenir}`;
 
   ecrire(
@@ -304,7 +356,7 @@ ${aVenir}`;
       sousTitre: `${esc(infoNiveau.label)}${ch.code ? ` · Chapitre ${esc(ch.code)}` : ""}`,
       racine: "../../",
       contenu,
-      scripts: ["js/mathjax.js", "js/chapitre.js", ...(gens.length ? ["js/exercices.js"] : [])],
+      scripts: ["js/mathjax.js", "js/chapitre.js", ...(gens.length ? ["js/exercices.js"] : []), ...(aQcm ? ["js/qcm.js"] : [])],
       description: `${ch.titre} – cours, exercices et corrigés (${infoNiveau.label})`,
     })
   );

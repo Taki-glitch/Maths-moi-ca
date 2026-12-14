@@ -17,7 +17,7 @@
 <div id="site-menu" data-root="../../"></div>
 <main id="contenu">
 <section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je calcule l’aire d’un rectangle, d’un carré, d’un triangle et d’un parallélogramme.</li><li>Je calcule l’aire d’un disque.</li><li>Je convertis des unités d’aire.</li></ul>
-  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026.</p><p><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a></p></section>
+  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), en vigueur en 5e depuis la rentrée 2026.</p><p class="liens-chapitre"><a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a> <a class="button-link" href="#qcm">Faire le QCM</a></p></section>
 
 <section class="bloc seance" id="seance-1">
   <h2>Séance 1 – Le cours du chapitre <span class="date">23/11/2026</span></h2>
@@ -52,6 +52,11 @@
   <p class="consigne">Choisis ton parcours : vert pour t'entraîner, bleu pour approfondir, rouge pour relever le défi. Une nouvelle question est créée à chaque fois. Le coup de pouce se débloque après un premier essai.</p>
   <div class="auto" data-generateurs="5e/aires"><noscript>Les exercices autocorrigés ont besoin de JavaScript.</noscript></div>
 </section>
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="5e-aires-volumes"><script type="application/json" class="quiz-data">[{"q":"Quelle est l'aire d'un triangle de base 8 cm et de hauteur 5 cm ?","bonne":"20 cm²","pieges":[["40 cm²","C'est l'aire du rectangle de mêmes dimensions. Pour un triangle, on divise par 2."],["13 cm²","Tu as additionné la base et la hauteur. On les multiplie, puis on divise par 2."],["26 cm","C'est une longueur, et le périmètre ne se calcule pas ainsi."]],"explication":"\\(\\dfrac{b \\times h}{2}\\) \\(= \\dfrac{8 \\times 5}{2}\\) \\(= 20\\) cm²."},{"q":"Quelle est l'aire d'un disque de rayon 3 cm ?","bonne":"\\(9\\pi \\approx 28{,}3\\) cm²","pieges":[["\\(6\\pi \\approx 18{,}8\\) cm²","C'est le périmètre (\\(2 \\times \\pi \\times r\\)). L'aire est \\(\\pi \\times r \\times r\\)."],["\\(36\\pi\\) cm²","Tu as utilisé le diamètre au carré. On prend le rayon : \\(3 \\times 3\\)."],["\\(3\\pi \\approx 9{,}4\\) cm²","Il faut multiplier deux fois par le rayon : \\(\\pi \\times 3 \\times 3\\)."]],"explication":"\\(\\pi \\times r \\times r\\) \\(= \\pi \\times 3 \\times 3\\) \\(= 9\\pi\\) \\(\\approx 28{,}3\\) cm²."},{"q":"Combien de dm² font 3,5 m² ?","bonne":"350 dm²","pieges":[["35 dm²","Pour les aires, on multiplie par 100 entre deux unités voisines, pas par 10."],["3 500 dm²","Tu as multiplié par 1 000. Pour les aires, c'est par 100."],["0,035 dm²","On passe d'une grande unité à une plus petite : le nombre augmente."]],"explication":"\\(1\\) m² = 100 dm², donc \\(3{,}5\\) m² = \\(3{,}5 \\times 100 = 350\\) dm²."},{"q":"Quelle est l'aire d'un parallélogramme de base 7 cm et de hauteur 4 cm ?","bonne":"28 cm²","pieges":[["14 cm²","On ne divise pas par 2 pour un parallélogramme : c'est pour le triangle."],["22 cm","C'est \\(2 \\times (7 + 4)\\), une longueur. L'aire est base × hauteur."],["11 cm²","On multiplie la base par la hauteur, on ne les additionne pas."]],"explication":"Aire du parallélogramme : \\(b \\times h = 7 \\times 4 = 28\\) cm²."},{"q":"Deux figures ont la même aire. Ont-elles forcément le même périmètre ?","bonne":"Non, pas forcément","pieges":[["Oui, toujours","Un rectangle de 1 cm sur 16 cm et un carré de 4 cm de côté ont la même aire (16 cm²) mais des périmètres de 34 cm et 16 cm."],["Oui, si ce sont des rectangles","Même entre rectangles, c'est faux : \\(1 \\times 16\\) et \\(2 \\times 8\\) font 16 cm², avec des périmètres de 34 cm et 20 cm."],["Le périmètre est toujours le double de l'aire","Aire et périmètre ne se mesurent même pas dans la même unité."]],"explication":"L'aire mesure la surface, le périmètre la longueur du contour. Deux figures de même aire peuvent avoir des périmètres différents."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
+</section>
 
 </main>
 <footer>
@@ -62,5 +67,6 @@
 <script src="../../js/mathjax.js"></script>
 <script src="../../js/chapitre.js"></script>
 <script src="../../js/exercices.js"></script>
+<script src="../../js/qcm.js"></script>
 </body>
 </html>

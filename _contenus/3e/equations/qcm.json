@@ -1,0 +1,140 @@
+[
+  {
+    "q": "Quelle est la solution de \\(3x + 5 = 20\\) ?",
+    "bonne": "5",
+    "pieges": [
+      [
+        "\\(\\dfrac{25}{3}\\)",
+        "Tu as ajouté 5 au lieu de le soustraire. On soustrait 5 des deux côtés : \\(3x = 15\\)."
+      ],
+      [
+        "12",
+        "Tu as fait \\(15 - 3\\). Pour isoler \\(x\\) dans \\(3x = 15\\), on divise par 3."
+      ],
+      [
+        "45",
+        "Tu as multiplié par 3 au lieu de diviser."
+      ]
+    ],
+    "explication": "\\(3x + 5 = 20\\), donc \\(3x = 15\\), donc \\(x = 5\\). Vérification : \\(3 \\times 5 + 5 = 20\\)."
+  },
+  {
+    "q": "Quelle est la solution de \\(5x - 4 = 2x + 11\\) ?",
+    "bonne": "5",
+    "pieges": [
+      [
+        "\\(\\dfrac{7}{3}\\)",
+        "Le \\(-4\\) passe de l'autre côté en devenant \\(+4\\) : \\(3x = 15\\), pas \\(3x = 7\\)."
+      ],
+      [
+        "\\(\\dfrac{15}{7}\\)",
+        "En soustrayant \\(2x\\) des deux côtés, on obtient \\(3x\\), pas \\(7x\\)."
+      ],
+      [
+        "15",
+        "On a bien \\(3x = 15\\), mais il reste à diviser par 3."
+      ]
+    ],
+    "explication": "\\(5x - 2x = 11 + 4\\), soit \\(3x = 15\\), donc \\(x = 5\\)."
+  },
+  {
+    "q": "Quelles sont les solutions de \\((x - 3)(x + 7) = 0\\) ?",
+    "bonne": "\\(3\\) et \\(-7\\)",
+    "pieges": [
+      [
+        "\\(-3\\) et \\(7\\)",
+        "Attention aux signes : \\(x - 3 = 0\\) donne \\(x = 3\\)."
+      ],
+      [
+        "\\(3\\) seulement",
+        "Un produit est nul si l'un au moins des facteurs est nul : il y a deux équations à résoudre."
+      ],
+      [
+        "\\(-21\\)",
+        "Inutile de développer : on utilise la règle du produit nul."
+      ]
+    ],
+    "explication": "Un produit est nul si l'un de ses facteurs est nul : \\(x - 3 = 0\\) ou \\(x + 7 = 0\\), donc \\(x = 3\\) ou \\(x = -7\\).",
+    "seance": 2
+  },
+  {
+    "q": "Quelles sont les solutions de \\(x(2x - 5) = 0\\) ?",
+    "bonne": "\\(0\\) et \\(\\dfrac{5}{2}\\)",
+    "pieges": [
+      [
+        "\\(\\dfrac{5}{2}\\) seulement",
+        "Le premier facteur est \\(x\\) : \\(x = 0\\) est aussi une solution."
+      ],
+      [
+        "\\(0\\) et \\(5\\)",
+        "\\(2x - 5 = 0\\) donne \\(2x = 5\\), donc \\(x = \\dfrac{5}{2}\\)."
+      ],
+      [
+        "\\(0\\) et \\(-\\dfrac{5}{2}\\)",
+        "\\(2x - 5 = 0\\) donne \\(2x = +5\\)."
+      ]
+    ],
+    "explication": "\\(x = 0\\) ou \\(2x - 5 = 0\\), donc \\(x = 0\\) ou \\(x = \\dfrac{5}{2}\\).",
+    "seance": 2
+  },
+  {
+    "q": "Quelle est la forme développée de \\((x + 4)(x - 4)\\) ?",
+    "bonne": "\\(x^2 - 16\\)",
+    "pieges": [
+      [
+        "\\(x^2 - 8\\)",
+        "\\(4 \\times 4 = 16\\), pas 8."
+      ],
+      [
+        "\\(x^2 + 16\\)",
+        "Le produit \\(4 \\times (-4)\\) est négatif."
+      ],
+      [
+        "\\(x^2 - 8x - 16\\)",
+        "Les termes \\(-4x\\) et \\(+4x\\) s'annulent."
+      ]
+    ],
+    "explication": "\\((a + b)(a - b) = a^2 - b^2\\), donc \\((x + 4)(x - 4) = x^2 - 16\\).",
+    "seance": 3
+  },
+  {
+    "q": "Comment factoriser \\(x^2 - 25\\) ?",
+    "bonne": "\\((x - 5)(x + 5)\\)",
+    "pieges": [
+      [
+        "\\((x - 5)^2\\)",
+        "\\((x - 5)^2 = x^2 - 10x + 25\\) : ce n'est pas la même expression."
+      ],
+      [
+        "\\((x - 25)(x + 25)\\)",
+        "\\(25 = 5^2\\) : on prend \\(b = 5\\), pas 25."
+      ],
+      [
+        "\\(x(x - 25)\\)",
+        "\\(x(x - 25) = x^2 - 25x\\)."
+      ]
+    ],
+    "explication": "\\(x^2 - 25 = x^2 - 5^2 = (x - 5)(x + 5)\\), car \\(a^2 - b^2 = (a - b)(a + b)\\).",
+    "seance": 3
+  },
+  {
+    "q": "Quelles sont les solutions de \\(x^2 = 49\\) ?",
+    "bonne": "\\(7\\) et \\(-7\\)",
+    "pieges": [
+      [
+        "\\(7\\) seulement",
+        "\\((-7)^2 = 49\\) aussi : il ne faut pas oublier la solution négative."
+      ],
+      [
+        "\\(24{,}5\\)",
+        "Tu as divisé par 2. On cherche les nombres dont le carré vaut 49."
+      ],
+      [
+        "\\(\\sqrt{7}\\)",
+        "\\(\\left(\\sqrt{7}\\right)^2 = 7\\), pas 49."
+      ]
+    ],
+    "explication": "\\(x^2 - 49 = 0\\), soit \\((x - 7)(x + 7) = 0\\), donc \\(x = 7\\) ou \\(x = -7\\).",
+    "seance": 3
+  }
+]
