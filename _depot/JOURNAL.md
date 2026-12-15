@@ -1,0 +1,36 @@
+# Journal des dépôts
+
+Les plus récents en haut.
+
+## 15/12/2026 05:50 (UTC) : récupération sur le Drive
+
+- 📥 Chapitre 7 : équations / Séance 3 (15/12/26, 55 min, identités remarquables) / 1. Activité de découverte corrigée.docx → 3e équations S3 Corrigé partie 2 2026-12-15.docx (corrigé : visible après la séance)
+- 📥 Chapitre 7 : équations / Séance 3 (15/12/26, 55 min, identités remarquables) / 1. Activité de découverte x2.docx → 3e équations S3 Activité 2026-12-15.docx
+- 📥 Chapitre 7 : Les triangles / Séance 1 (14/12/26, 1h25, construire un triangle connaissant ses trois côté, constructibilité) / 1. Activité de découverte.docx → 6e Les triangles S1 Activité 2026-12-14.docx
+- ⏭️ Chapitre 8 : Hauteurs et médiatrices d'un triangle / 1. Activité de découverte.docx : non publié, hors d'un dossier « Séance N (date, …) ».
+- ⏭️ Chapitre 7 : Les triangles / Séance 1 (14/12/26, 1h25, construire un triangle connaissant ses trois côté, constructibilité) / 1. bandes à découper x3.docx : non publié, type non reconnu (mets Cours, Activité, Exercices, Flash, Coups de pouce ou Corrigé dans le nom).
+- 📥 Chapitre 7 : équations / Séance 3 (15/12/26, 55 min, identités remarquables) / 2. CH G Equations partie 3.pdf → 3e équations S3 Document . CH G Equations partie 2026-12-15.pdf
+- ⏭️ Chapitre 8 : Hauteurs et médiatrices d'un triangle / 2. Cours hauteur partie 1-2.docx : non publié, hors d'un dossier « Séance N (date, …) ».
+- ⏭️ Chapitre 8 : Hauteurs et médiatrices d'un triangle / 2. Cours hauteur partie 3 (x2).docx : non publié, hors d'un dossier « Séance N (date, …) ».
+- 📥 Chapitre 7 : Les triangles / Séance 1 (14/12/26, 1h25, construire un triangle connaissant ses trois côté, constructibilité) / 2. Cours partie 1.docx → 6e Les triangles S1 Cours 2026-12-14.docx
+- 📥 Chapitre 7 : équations / Séance 3 (15/12/26, 55 min, identités remarquables) / 3. Correction exercices.docx → 3e équations S3 Corrigé 2026-12-15.docx
+- 📥 Chapitre 7 : équations / Séance 3 (15/12/26, 55 min, identités remarquables) / 3. Coups de pouce.docx → 3e équations S3 Coups de pouce 2026-12-15.docx
+- 📥 Chapitre 7 : équations / Séance 3 (15/12/26, 55 min, identités remarquables) / 3. Coups de pouce.pdf → 3e équations S3 Document . Coups de pouce 2026-12-15.pdf
+- 📥 Chapitre 7 : équations / Séance 3 (15/12/26, 55 min, identités remarquables) / 3. Exercices différenciés.docx → 3e équations S3 Exercices 2026-12-15.docx
+- ⏭️ Chapitre 8 : Hauteurs et médiatrices d'un triangle / 3. Exercices rouge x4.docx : non publié, hors d'un dossier « Séance N (date, …) ».
+- ⏭️ Chapitre 8 : Hauteurs et médiatrices d'un triangle / 3. Exercices vert et bleu.docx : non publié, hors d'un dossier « Séance N (date, …) ».
+- 📥 Chapitre 7 : Les triangles / Séance 1 (14/12/26, 1h25, construire un triangle connaissant ses trois côté, constructibilité) / 3. Exercices.docx → 6e Les triangles S1 Exercices 2026-12-14.docx
+- ⏭️ Chapitre 7 : Les triangles / 6e_Triangles_Activites_decouverte_v1.docx : non publié, hors d'un dossier « Séance N (date, …) ».
+- ⏭️ Chapitre 7 : Les triangles / 6e_Triangles_Cartes_coup_de_pouce_v1.docx : non publié, hors d'un dossier « Séance N (date, …) ».
+- ⏭️ Chapitre 7 : Les triangles / 6e_Triangles_Corriges_professeur_v1.docx : non publié, document réservé au professeur (« professeur » dans le nom).
+- ⏭️ Chapitre 7 : Les triangles / 6e_Triangles_Cours_v1.docx : non publié, hors d'un dossier « Séance N (date, …) ».
+- ⏭️ Chapitre 7 : Les triangles / 6e_Triangles_Exercices_v1.docx : non publié, hors d'un dossier « Séance N (date, …) ».
+- ⏭️ Chapitre 7 : Les triangles / 6e_Triangles_Fiche_sequence_v1.docx : non publié, document réservé au professeur (« sequence » dans le nom).
+- ⏭️ Chapitre 7 : Les triangles / 6e_Triangles_Questions_flash_v1.docx : non publié, hors d'un dossier « Séance N (date, …) ».
+- ⏭️ Chapitre 7 : Les triangles / 6e_Triangles_Tache_complexe_eleve_v1.docx : non publié, hors d'un dossier « Séance N (date, …) ».
+- ⏭️ Chapitre 7 : Les triangles / 6e_Triangles_Tache_complexe_professeur_v1.docx : non publié, document réservé au professeur (« professeur » dans le nom).
+- ⏭️ Chapitre 7 : équations / Séance 3 (15/12/26, 55 min, identités remarquables) / Préparation / 5 fichiers (questions flash, cours complété, exercices, cartes) et « 3e Equations S3 Fiche de preparation de seance » : non publiés, documents de préparation du professeur.
+- ⏭️ Chapitre 7 : équations / Séance 3 (15/12/26, 55 min, identités remarquables) / Identites remarquables animation.mp4 : non publié, format non publié.
+- ⏭️  / MA Progression 2026 - 2027 / 5ème : non publié, document réservé au professeur (« progression » dans le nom).
+- ⏭️ Chapitre 7 : Les triangles / sequence_Les_triangles_6eme (1).json : non publié, format non publié.
+

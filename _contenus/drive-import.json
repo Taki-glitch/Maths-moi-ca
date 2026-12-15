@@ -1,5 +1,181 @@
 {
  "_aide": "Fichiers du Drive déjà vus par scripts/drive_vers_depot.py (identifiant Drive → nom donné dans _depot/, ou raison pour laquelle il n'est pas publié).",
- "derniere_verification": "2026-12-14T20:30:00Z",
- "fichiers": {}
+ "derniere_verification": "2026-12-15T05:50:12Z",
+ "fichiers": {
+  "16tsGqqafTwHOoF3f_OKnKDTnWrv6YWN2": {
+   "ignore": "format non publié",
+   "modifie": "2026-12-13T22:57:21.511Z",
+   "titre": "sequence_Les_triangles_6eme (1).json"
+  },
+  "19THgNYHCyBxADpziGJ_e8Asmxgkhdf9N": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-13T22:12:24.613Z",
+   "titre": "3. Exercices rouge x4.docx"
+  },
+  "1Aj89NbwmArXBpHlm_r9autI2vsCva06I": {
+   "modifie": "2026-12-14T20:16:28.609Z",
+   "nom": "3e équations S3 Activité 2026-12-15.docx",
+   "signature": "3e|équations|3|activite|2026-12-15|",
+   "titre": "1. Activité de découverte x2.docx"
+  },
+  "1AwX2d4wPXbvmP7_4Jf8t9nNVyUHxjOoQ": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-13T22:55:29.842Z",
+   "titre": "6e_Triangles_Exercices_v1.docx"
+  },
+  "1HDGejeNZIMvjjhL_zoc1tBJ82h79rzm7": {
+   "ignore": "document réservé au professeur (« sequence » dans le nom)",
+   "modifie": "2026-12-13T22:57:19.096Z",
+   "titre": "6e_Triangles_Fiche_sequence_v1.docx"
+  },
+  "1JSGvb_abfxHFG915NanwzmBse8x9nzJ5": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-13T22:03:51.841Z",
+   "titre": "2. Cours hauteur partie 1-2.docx"
+  },
+  "1JylBppUlDP3Zi1xPwBoTMNBJ8VjpvUfaccZ2gBTtroI": {
+   "ignore": "document réservé au professeur (« progression » dans le nom)",
+   "modifie": "2026-12-14T07:07:04.997Z",
+   "titre": "MA Progression 2026 - 2027 / 5ème"
+  },
+  "1K3iWdJiww5P8mXi6Lho7XC8lssRQbCzP": {
+   "modifie": "2026-12-13T23:09:31.125Z",
+   "nom": "6e Les triangles S1 Exercices 2026-12-14.docx",
+   "signature": "6e|Les triangles|1|exercices|2026-12-14|",
+   "titre": "3. Exercices.docx"
+  },
+  "1Mi4d8VCJ-OJAV6mVLTgtUOSs_jfScbe1": {
+   "ignore": "non publié : document de préparation du professeur (dossier « Préparation » ou fiche de préparation), écarté à la main le 15/12",
+   "modifie": "2026-12-14T13:19:25.766Z",
+   "titre": "3e Equations S3 Fiche de preparation de seance.docx"
+  },
+  "1NPQZwudJgSPwD5XT5jbaIPOO6k_bz8Yt": {
+   "ignore": "non publié : document de préparation du professeur (dossier « Préparation » ou fiche de préparation), écarté à la main le 15/12",
+   "modifie": "2026-12-14T07:27:01.967Z",
+   "titre": "3e Equations S3 06 Exercices Vert Bleu Rouge.docx"
+  },
+  "1OocnPHsDx3QumRfGpZcq5u_KFHmxK-1C": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-13T22:55:28.158Z",
+   "titre": "6e_Triangles_Cours_v1.docx"
+  },
+  "1OvWdp1gesKLkcJpuqUw0OqH_HA3hZP2h": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-13T22:12:04.372Z",
+   "titre": "3. Exercices vert et bleu.docx"
+  },
+  "1SBY_2kji2AcMedfK4O3Ax23BR6OA_3px": {
+   "modifie": "2026-12-14T21:11:07.022Z",
+   "nom": "3e équations S3 Coups de pouce 2026-12-15.docx",
+   "signature": "3e|équations|3|coups-de-pouce|2026-12-15|",
+   "titre": "3. Coups de pouce.docx"
+  },
+  "1Vj-oUerQr_E6oqCk0n7VGOW3E0NQtiin": {
+   "modifie": "2026-12-14T20:22:33.747Z",
+   "nom": "3e équations S3 Document . CH G Equations partie 2026-12-15.pdf",
+   "signature": "3e|équations|3|document|2026-12-15|",
+   "titre": "2. CH G Equations partie 3.pdf"
+  },
+  "1VlMRiqySRc1b7fb0h7ZhtiEpR4xfXx2I": {
+   "modifie": "2026-12-14T21:10:41.028Z",
+   "nom": "3e équations S3 Corrigé 2026-12-15.docx",
+   "signature": "3e|équations|3|corrige|2026-12-15|",
+   "titre": "3. Correction exercices.docx"
+  },
+  "1WlNQNC9yD9D9C6ttO_oq-yI__pXpwbTC": {
+   "ignore": "format non publié",
+   "modifie": "2026-12-14T21:12:47.848Z",
+   "titre": "Identites remarquables animation.mp4"
+  },
+  "1X6dbEMOVS7jz6MgOFU31qwKY_PV7XvDA": {
+   "ignore": "type non reconnu",
+   "modifie": "2026-12-13T23:03:39.359Z",
+   "titre": "1. bandes à découper x3.docx"
+  },
+  "1ZY54nusEKoot288T5FwM6oAGrrc-F6nl": {
+   "ignore": "document réservé au professeur (« professeur » dans le nom)",
+   "modifie": "2026-12-13T22:55:32.811Z",
+   "titre": "6e_Triangles_Corriges_professeur_v1.docx"
+  },
+  "1_L22WfJkAiduhaJ_jHJeHwCkUc-le8ed": {
+   "modifie": "2026-12-14T21:09:19.589Z",
+   "nom": "3e équations S3 Document . Coups de pouce 2026-12-15.pdf",
+   "signature": "3e|équations|3|document|2026-12-15|",
+   "titre": "3. Coups de pouce.pdf"
+  },
+  "1_ZBNYnLIz0_oNobtIjozAyEMwugh1GUu": {
+   "ignore": "document réservé au professeur (« professeur » dans le nom)",
+   "modifie": "2026-12-13T22:55:38.108Z",
+   "titre": "6e_Triangles_Tache_complexe_professeur_v1.docx"
+  },
+  "1aSMOBXcGMoSqlWEoOtN4PIGJF_7Oz4-s": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-13T22:01:47.652Z",
+   "titre": "1. Activité de découverte.docx"
+  },
+  "1aXgUovgTcc_j4tO2yxk8JJnD2g2ZbUyN": {
+   "ignore": "non publié : document de préparation du professeur (dossier « Préparation » ou fiche de préparation), écarté à la main le 15/12",
+   "modifie": "2026-12-14T07:26:59.748Z",
+   "titre": "3e Equations S3 02 Questions flash.docx"
+  },
+  "1acmKTkqodcmIbKXnPT8hLc5OAs7HAaUX": {
+   "ignore": "non publié : document de préparation du professeur (dossier « Préparation » ou fiche de préparation), écarté à la main le 15/12",
+   "modifie": "2026-12-14T07:27:02.468Z",
+   "titre": "3e Equations S3 07 Cartes coup de pouce.docx"
+  },
+  "1ejak4Y5pR3SqJRjtRlKJQnZsNCClxqf6": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-13T22:55:36.543Z",
+   "titre": "6e_Triangles_Tache_complexe_eleve_v1.docx"
+  },
+  "1g6sMzrunCex0WKH51nPwDCxgLeAerzMe": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-13T22:55:24.699Z",
+   "titre": "6e_Triangles_Activites_decouverte_v1.docx"
+  },
+  "1gLeJ0Btpv2lswGaL0Md8RsiQqPp1lIOX": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-14T15:21:59.593Z",
+   "titre": "6e_Triangles_Questions_flash_v1.docx"
+  },
+  "1hNivLvWfaBMma-k_kx5DNLwArKyL9FO2": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-13T22:55:30.883Z",
+   "titre": "6e_Triangles_Cartes_coup_de_pouce_v1.docx"
+  },
+  "1lCwDGOka93e89j-ll0Itsbxtz9BMEMJO": {
+   "modifie": "2026-12-13T23:03:13.186Z",
+   "nom": "6e Les triangles S1 Activité 2026-12-14.docx",
+   "signature": "6e|Les triangles|1|activite|2026-12-14|",
+   "titre": "1. Activité de découverte.docx"
+  },
+  "1oPzRq7sH4m9W4iASgjmXjx9k9c39tYMm": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-13T22:05:06.605Z",
+   "titre": "2. Cours hauteur partie 3 (x2).docx"
+  },
+  "1r4kISDrn4vSOUgCZGMh3Oyp1nMYrxR7R": {
+   "ignore": "non publié : document de préparation du professeur (dossier « Préparation » ou fiche de préparation), écarté à la main le 15/12",
+   "modifie": "2026-12-14T07:27:01.108Z",
+   "titre": "3e Equations S3 05 Cours G3 complete et explique.docx"
+  },
+  "1uPV93TMm3d2IuYTeBWB6NoyFm0V28LYt": {
+   "modifie": "2026-12-14T21:05:28.495Z",
+   "nom": "3e équations S3 Exercices 2026-12-15.docx",
+   "signature": "3e|équations|3|exercices|2026-12-15|",
+   "titre": "3. Exercices différenciés.docx"
+  },
+  "1yregkVS-lUdGH-ODSGzlFU0YR10hNYSL": {
+   "modifie": "2026-12-14T20:42:38.591Z",
+   "nom": "3e équations S3 Corrigé partie 2 2026-12-15.docx",
+   "signature": "3e|équations|3|corrige|2026-12-15|",
+   "titre": "1. Activité de découverte corrigée.docx"
+  },
+  "1zz07ANzLs63vtc6ZGloYe7mnT433TWk9": {
+   "modifie": "2026-12-13T23:06:21.227Z",
+   "nom": "6e Les triangles S1 Cours 2026-12-14.docx",
+   "signature": "6e|Les triangles|1|cours|2026-12-14|",
+   "titre": "2. Cours partie 1.docx"
+  }
+ }
 }
