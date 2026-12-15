@@ -56,12 +56,16 @@
         },
         {
           "type": "cours",
+          "fichier": "s3-activite.html",
+          "titre": "Activité"
+        },
+        {
+          "type": "cours",
           "titre": "Cours complété et expliqué",
           "fichier": "s3-cours.html"
         },
         {
           "type": "exercices",
-          "titre": "Exercices (parcours vert, bleu, rouge)",
           "fichier": "s3-exercices.html"
         },
         {
@@ -69,8 +73,22 @@
           "fichier": "s3-coups-de-pouce.html"
         },
         {
+          "type": "document",
+          "lien": "docs/equations-s3-document-ch-g-partie.pdf",
+          "libelle": "Télécharger : . CH G partie (PDF)"
+        },
+        {
+          "type": "document",
+          "lien": "docs/equations-s3-document-coups-de-pouce.pdf",
+          "libelle": "Télécharger : . Coups de pouce (PDF)"
+        },
+        {
           "type": "corrige",
           "fichier": "s3-corrige.html"
+        },
+        {
+          "type": "corrige",
+          "fichier": "s3-corrige-2.html"
         }
       ]
     }

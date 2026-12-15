@@ -25,12 +25,15 @@
         },
         {
           "type": "cours",
-          "titre": "Cours (partie I)",
+          "fichier": "s1-activite.html",
+          "titre": "Activité"
+        },
+        {
+          "type": "cours",
           "fichier": "s1-cours.html"
         },
         {
           "type": "exercices",
-          "titre": "Exercices (parcours vert, bleu, rouge)",
           "fichier": "s1-exercices.html"
         }
       ]

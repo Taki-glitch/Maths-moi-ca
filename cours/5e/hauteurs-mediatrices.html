@@ -22,13 +22,145 @@
 <main id="contenu">
 
 <section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je sais construire un triangle à partir de trois longueurs.</li><li>Je connais et sais utiliser l’inégalité triangulaire.</li><li>Je sais construire le cercle circonscrit à un triangle.</li><li>Je sais définir et tracer les hauteurs d’un triangle.</li><li>Je sais que les hauteurs d’un triangle sont concourantes.</li></ul>
-  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), classe de 5e — géométrie du triangle.</p></section>
+  <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (arrêté du 18 février 2026, BOEN n° 10 du 5 mars 2026), classe de 5e — géométrie du triangle.</p><p class="liens-chapitre"><a class="button-link" href="hauteurs-mediatrices-essentiel.html">L'essentiel du chapitre</a> <a class="button-link" href="#figures">Manipuler la figure</a> <a class="button-link" href="#qcm">Faire le QCM</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer le chapitre</button></p></section>
 
-<section class="bloc"><p>Le chapitre commence le 15/12/2026. Les documents seront en ligne au fil des séances.</p></section>
+<section class="bloc seance" id="seance-1">
+  <h2>Séance 1 – Définir et tracer les hauteurs d’un triangle <span class="date">15/12/2026</span></h2>
+  <section class="sous-bloc cours"><h3>Cours</h3><div class="contenu-doc"><blockquote>
+<p><strong>Objectif : savoir définir et tracer les hauteurs d’un triangle.</strong></p>
+</blockquote>
+<h4 id="i.-rappel-construire-un-triangle-à-partir-de-ses-trois-côtés">I. Rappel : construire un triangle à partir de ses trois côtés</h4>
+<blockquote>
+<p><strong>Propriété (inégalité triangulaire, admise).</strong> Pour qu’on puisse construire un triangle dont on connaît les trois côtés, la longueur du plus grand côté doit être strictement inférieure à la somme des longueurs des deux autres côtés. Si elle lui est égale, les trois points sont alignés.</p>
+<p><strong>Méthode.</strong> Construire un triangle de côtés donnés. 1. Faire une figure à main levée et vérifier l’inégalité triangulaire. 2. Tracer un côté. 3. Au compas, tracer depuis chaque extrémité un arc de cercle dont le rayon est la longueur d’un autre côté. 4. Le point d’intersection des arcs est le troisième sommet : relier et coder la figure.</p>
+<p><strong>Exemple.</strong> Côtés de 4 cm, 5 cm et 8 cm : 8 &lt; 4 + 5 = 9, on peut construire le triangle. Côtés de 3 cm, 4 cm et 8 cm : 8 &gt; 3 + 4 = 7, la construction est impossible (dans l’activité, les arcs ne se coupaient pas).</p>
+</blockquote>
+<h4 id="ii.-la-hauteur-dun-triangle">II. La hauteur d’un triangle</h4>
+<blockquote>
+<p><strong>Définition.</strong> Dans un triangle, la <strong>hauteur issue d’un sommet</strong> est la droite qui passe par ce sommet et qui est perpendiculaire au côté opposé. Le point où elle coupe le côté opposé (ou son prolongement) s’appelle le <strong>pied</strong> de la hauteur.</p>
+</blockquote>
+<p><img src="img/hauteurs-mediatrices/s1-cours-image1.png" alt="Figure : triangle ABC avec la hauteur issue de A tracée en rouge. Elle coupe [BC] en H avec un angle droit codé en H." /></p>
+<p>Dans le triangle ABC, la droite (AH) passe par A et est perpendiculaire à (BC) : c’est la hauteur issue de A. Le point H est son pied.</p>
+<blockquote>
+<p><strong>Remarque.</strong> Un triangle a trois hauteurs, une par sommet. Selon le contexte, le mot « hauteur » désigne la droite, le segment [AH] ou sa longueur.</p>
+<p><strong>Méthode.</strong> Tracer la hauteur issue de A avec la règle et l’équerre. 1. Repérer le côté opposé à A : c’est [BC]. 2. Poser un côté de l’angle droit de l’équerre sur (BC). 3. Faire glisser l’équerre jusqu’à ce que l’autre côté de l’angle droit passe par A. 4. Tracer la droite, nommer son pied H et coder l’angle droit. Si le côté opposé est trop court pour y poser l’équerre (angle obtus en B ou en C), on le prolonge d’abord en pointillés.</p>
+<p><strong>Exemple.</strong> Dans le triangle DEF, la hauteur issue de E est la droite qui passe par E et qui est perpendiculaire à (DF). Son pied H est sur le prolongement de [DF], à l’extérieur du triangle, car l’angle en D est obtus.</p>
+</blockquote>
+<p><img src="img/hauteurs-mediatrices/s1-cours-image2.png" alt="Figure : triangle DEF dont l'angle en D est obtus. Le côté [FD] est prolongé en pointillés au-delà de D ; la hauteur issue de E, en rouge, coupe ce prolongement en H avec un angle droit : elle est à l'extérieur du triangle." /></p>
+</div></section>
+<section class="sous-bloc cours"><h3>Cours (suite) : où sont les hauteurs ?</h3><div class="contenu-doc"><h4 id="iii.-où-sont-les-hauteurs">III. Où sont les hauteurs ?</h4>
+<blockquote>
+<p><strong>Remarque.</strong> Dans un triangle qui a trois angles aigus, les trois hauteurs sont à l’intérieur du triangle. Dans un triangle rectangle en A, les côtés [AB] et [AC] sont deux hauteurs : par exemple (AB) passe par B et est perpendiculaire à (AC), côté opposé à B. Dans un triangle qui a un angle obtus, deux hauteurs sont à l’extérieur du triangle.</p>
+</blockquote>
+<p><img src="img/hauteurs-mediatrices/s1-cours-suite-image1.png" alt="Trois triangles avec leurs trois hauteurs : un triangle aux trois angles aigus (hauteurs à l'intérieur), un triangle rectangle (deux hauteurs sont les côtés de l'angle droit) et un triangle avec un angle obtus (deux hauteurs à l'extérieur)." /></p>
+<blockquote>
+<p><strong>Observation (conjecture).</strong> Dans chacun de ces trois triangles, les trois hauteurs semblent passer par un même point. Une mesure ne prouve rien : nous le vérifierons à la séance 2.</p>
+<p><strong>À retenir. La hauteur issue d’un sommet passe par ce sommet et est perpendiculaire au côté opposé. Un triangle a trois hauteurs. On les trace à l’équerre, en prolongeant le côté opposé si besoin. On ne peut construire un triangle de côtés donnés que si le plus grand côté est plus court que la somme des deux autres.</strong></p>
+</blockquote>
+</div></section>
+<section class="sous-bloc exercices"><h3>Exercices (parcours vert et bleu)</h3><div class="contenu-doc"><blockquote>
+<p><strong>Objectif : s'entraîner à reconnaître et à tracer des hauteurs, et à justifier avec la définition.</strong></p>
+</blockquote>
+<p>Je fais les exercices de mon parcours dans l’ordre. Pour justifier, je cite la définition de la hauteur : une mesure ne suffit pas. Instruments : règle graduée, équerre, compas, crayons de couleur.</p>
+<blockquote>
+<p><strong>Parcours Vert — je suis guidé(e) pas à pas</strong></p>
+</blockquote>
+<p><strong>V1. Hauteur ou pas ?</strong> Dans chaque figure, la droite rouge est-elle la hauteur issue de A du triangle ABC ? Réponds par oui ou non et justifie avec la définition. (Les petits traits identiques codent des longueurs égales.)</p>
+<table>
+<colgroup>
+<col />
+<col />
+<col />
+<col />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Figure a</strong></th>
+<th><strong>Figure b</strong></th>
+<th><strong>Figure c</strong></th>
+<th><strong>Figure d</strong></th>
+</tr>
+<tr class="odd">
+<th><img src="img/hauteurs-mediatrices/s1-exercices-vb-image5.png" alt="Figure a : triangle ABC. La droite rouge part de A et coupe [BC] en un point où un angle droit est codé." /></th>
+<th><img src="img/hauteurs-mediatrices/s1-exercices-vb-image7.png" alt="Figure b : triangle ABC. Le segment rouge part de A et arrive sur [BC] en un point qui partage [BC] en deux longueurs égales (codées). Aucun angle droit n'est codé." /></th>
+<th><img src="img/hauteurs-mediatrices/s1-exercices-vb-image4.png" alt="Figure c : triangle ABC. Le segment rouge part de A et arrive sur [BC] en formant avec [BC] un angle marqué 120°." /></th>
+<th><img src="img/hauteurs-mediatrices/s1-exercices-vb-image1.png" alt="Figure d : triangle ABC. La droite rouge coupe [BC] en son milieu (longueurs égales codées) avec un angle droit codé, mais elle ne passe pas par A." /></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col />
+<col />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>V2. Deux hauteurs</strong></th>
+<th><strong>V3. Une hauteur à l’extérieur</strong></th>
+</tr>
+<tr class="odd">
+<th>Dans le triangle RST, trace en rouge la hauteur issue de R et en vert la hauteur issue de S. Nomme leurs pieds et code les angles droits.</th>
+<th>Dans le triangle UVW : a) Quel est le côté opposé à U ? b) Prolonge ce côté en pointillés. c) Trace la hauteur issue de U et nomme son pied H. d) H est-il sur le segment [VW] ?</th>
+</tr>
+<tr class="header">
+<th><img src="img/hauteurs-mediatrices/s1-exercices-vb-image2.png" alt="Triangle RST, avec R en bas à gauche, T en haut et S en bas à droite." /></th>
+<th><img src="img/hauteurs-mediatrices/s1-exercices-vb-image3.png" alt="Triangle UVW dont l'angle en V est obtus : U en bas à gauche, V en haut, W à droite." /></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Parcours Bleu — niveau du contrôle.</strong></p>
+</blockquote>
+<p><strong>B1. Construction.</strong> Construis le triangle MNP tel que MN = 7 cm, NP = 3,5 cm et MP = 4,5 cm. a) Vérifie par un calcul que rouge la hauteur issue de P et en vert la hauteur issue de M. d) Que remarques-tu pour la hauteur issue de M ?</p>
+<p><strong>B2. Vrai ou faux ?</strong> Pour chaque affirmation, dis si elle est vraie ou fausse et justifie (une phrase ou un contre-exemple). 1. Une hauteur d’un triangle est toujours à l’intérieur de ce triangle. 2. Dans un triangle ABC rectangle en A, la droite (AB) est la hauteur issue de B. 3. La hauteur issue de A passe toujours par le milieu du côté [BC].</p>
+<table>
+<colgroup>
+<col />
+<col />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>B3. Copie d’élève</strong></th>
+<th><strong>Figure de Sam</strong></th>
+</tr>
+<tr class="odd">
+<th><p>Sam devait tracer la hauteur issue de B dans le triangle ABC. Voici sa figure (la droite rouge).</p>
+<p>a) Sam s’est-il trompé ? Explique son erreur avec la définition.</p>
+<p>b) Trace la bonne hauteur sur la figure.</p></th>
+<th><img src="img/hauteurs-mediatrices/s1-exercices-vb-image6.png" alt="Figure de Sam : triangle ABC. La droite rouge passe par B et est perpendiculaire au côté [BC] (angle droit codé en B)." /></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+</div></section>
+<section class="sous-bloc exercices"><h3>Exercices (parcours rouge)</h3><div class="contenu-doc"><blockquote>
+<p><strong>Parcours Rouge — je cherche et je généralise.</strong></p>
+</blockquote>
+<p><strong>R1. Triangle rectangle.</strong> Construis le triangle EFG rectangle en F tel que FE = 6 cm et FG = 4,5 cm. a) Trace ses trois hauteurs avec trois couleurs différentes. b) Deux de ces hauteurs étaient déjà tracées sur la figure : lesquelles ? Justifie. c) Où se coupent les trois hauteurs ? Que remarques-tu ?</p>
+<p><strong>R2. Construire à partir d’une hauteur.</strong> Un triangle ABC est tel que BC = 7 cm. La hauteur issue de A coupe la droite (BC) en H, avec BH = 4 cm, HC = 3 cm et AH = 2,5 cm. a) Écris un programme de construction de ce triangle, puis construis-le en vraie grandeur. b) Mesure AB et AC au millimètre près. c) En gardant B, C et H à leur place, existe-t-il une autre position possible pour le point A ? Si oui, laquelle ?</p>
+<blockquote>
+<p><strong>À la maison, pour la prochaine séance. Construis un triangle quelconque, assez grand, qui a trois angles aigus. Trace ses trois hauteurs avec trois couleurs différentes et note ce que tu observes.</strong></p>
+</blockquote>
+</div></section>
+</section>
+<section class="bloc figures" id="figures">
+  <h2>Manipuler la figure</h2>
+  <div class="figure-interactive" data-figure="mediatrices"></div>
+  <div class="figure-interactive" data-figure="hauteurs"></div>
+  <noscript>Les figures à manipuler ont besoin de JavaScript.</noscript>
+</section>
 
+<section class="bloc quiz-bloc" id="qcm">
+  <h2>Tester ma compréhension : QCM</h2>
+  <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
+  <div class="quiz" data-qcm="5e-hauteurs-mediatrices"><script type="application/json" class="quiz-data">[{"q":"Qu'est-ce que la hauteur issue du sommet A dans un triangle ABC ?","bonne":"La droite qui passe par A et qui est perpendiculaire à (BC)","pieges":[["La droite qui passe par A et par le milieu de [BC]","C'est la médiane, pas la hauteur. La hauteur est perpendiculaire au côté opposé."],["La droite perpendiculaire à [BC] en son milieu","C'est la médiatrice de [BC]. Elle ne passe pas forcément par A."],["Le côté le plus long du triangle","Une hauteur est une droite qui passe par un sommet."]],"explication":"La hauteur issue d'un sommet passe par ce sommet et est perpendiculaire au côté opposé."},{"q":"Combien un triangle a-t-il de hauteurs ?","bonne":"3","pieges":[["1","Il y en a une par sommet."],["2","Chacun des trois sommets a sa hauteur."],["6","Une seule hauteur par sommet, donc 3."]],"explication":"Un triangle a trois sommets, donc trois hauteurs."},{"q":"Dans un triangle rectangle en A, où sont deux des hauteurs ?","bonne":"Ce sont les côtés [AB] et [AC] (les côtés de l'angle droit)","pieges":[["À l'extérieur du triangle","C'est le cas d'un triangle qui a un angle obtus."],["Il n'y en a qu'une","Il y en a toujours trois ; deux d'entre elles sont les côtés de l'angle droit."],["Ce sont les médiatrices des côtés","Hauteurs et médiatrices sont deux droites différentes."]],"explication":"(AB) passe par B et est perpendiculaire à (AC), le côté opposé à B : c'est la hauteur issue de B. De même pour (AC)."},{"q":"Avec quel instrument trace-t-on une hauteur ?","bonne":"L'équerre (en prolongeant le côté opposé si besoin)","pieges":[["Le compas seulement","On cherche une perpendiculaire passant par un sommet : l'équerre est l'outil adapté."],["Le rapporteur, en mesurant 45°","Une hauteur forme un angle droit (90°) avec le côté opposé."],["La règle graduée, en prenant le milieu","Le milieu sert pour la médiane ou la médiatrice, pas pour la hauteur."]],"explication":"On place l'équerre le long du côté opposé (prolongé si besoin) et on trace la perpendiculaire passant par le sommet."},{"q":"Peut-on construire un triangle de côtés 3 cm, 4 cm et 8 cm ?","bonne":"Non, car \\(8 > 3 + 4\\)","pieges":[["Oui, toujours","Le plus grand côté doit être plus court que la somme des deux autres."],["Oui, car \\(3 + 4 + 8 = 15\\)","On compare le plus grand côté à la somme des deux autres."],["Oui, mais il sera aplati","Il est aplati quand le plus grand côté est égal à la somme des deux autres. Ici il est plus grand : impossible."]],"explication":"Inégalité triangulaire : \\(8 > 3 + 4 = 7\\), donc les deux arcs de cercle ne se coupent pas. Le triangle n'est pas constructible."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
+</section>
 
-
-<p class="bloc a-venir-seance">Prochaine séance le 15/12/2026 : Définir et tracer les hauteurs d’un triangle.</p>
 </main>
 <footer>
   <p>© 2026 – Maths-moi-ça · <a href="../../parents.html">Espace parents</a></p>
@@ -37,5 +169,7 @@
 <script src="../../js/site-menu.js"></script>
 <script src="../../js/mathjax.js"></script>
 <script src="../../js/chapitre.js"></script>
+<script src="../../js/qcm.js"></script>
+<script src="../../js/figures.js"></script>
 </body>
 </html>

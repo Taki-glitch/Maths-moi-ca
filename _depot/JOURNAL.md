@@ -2,6 +2,19 @@
 
 Les plus récents en haut.
 
+## 15/12/2026 05:51 (UTC)
+
+- ✅ 3e équations S3 Activité 2026-12-15.docx → 3e/equations, séance 3 du 2026-12-15 : « L’identité remarquable (a + b)(a − b) = a² − b² »
+- ✅ 3e équations S3 Corrigé 2026-12-15.docx → 3e/equations, séance 3 du 2026-12-15 : « L’identité remarquable (a + b)(a − b) = a² − b² »
+- ✅ 3e équations S3 Corrigé partie 2 2026-12-15.docx → 3e/equations, séance 3 du 2026-12-15 : « L’identité remarquable (a + b)(a − b) = a² − b² »
+- ✅ 3e équations S3 Coups de pouce 2026-12-15.docx → 3e/equations, séance 3 du 2026-12-15 : « L’identité remarquable (a + b)(a − b) = a² − b² »
+- ✅ 3e équations S3 Document . CH G Equations partie 2026-12-15.pdf → 3e/equations, séance 3 du 2026-12-15 : « L’identité remarquable (a + b)(a − b) = a² − b² »
+- ✅ 3e équations S3 Document . Coups de pouce 2026-12-15.pdf → 3e/equations, séance 3 du 2026-12-15 : « L’identité remarquable (a + b)(a − b) = a² − b² »
+- ✅ 3e équations S3 Exercices 2026-12-15.docx → 3e/equations, séance 3 du 2026-12-15 : « L’identité remarquable (a + b)(a − b) = a² − b² »
+- ✅ 6e Les triangles S1 Activité 2026-12-14.docx → 6e/triangles, séance 1 du 2026-12-14 : « Construire un triangle connaissant ses trois côtés ; constructibilité »
+- ✅ 6e Les triangles S1 Cours 2026-12-14.docx → 6e/triangles, séance 1 du 2026-12-14 : « Construire un triangle connaissant ses trois côtés ; constructibilité »
+- ✅ 6e Les triangles S1 Exercices 2026-12-14.docx → 6e/triangles, séance 1 du 2026-12-14 : « Construire un triangle connaissant ses trois côtés ; constructibilité »
+
 ## 15/12/2026 05:50 (UTC) : récupération sur le Drive
 
 - 📥 Chapitre 7 : équations / Séance 3 (15/12/26, 55 min, identités remarquables) / 1. Activité de découverte corrigée.docx → 3e équations S3 Corrigé partie 2 2026-12-15.docx (corrigé : visible après la séance)

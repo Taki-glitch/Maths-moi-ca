@@ -1,6 +1,6 @@
 // Service worker de Maths-moi-ça : le site reste consultable sans réseau.
 // Fichier généré par scripts/build.mjs à partir de scripts/sw-modele.js : ne pas modifier sw.js.
-const VERSION = "bc038520fe4c";
+const VERSION = "b671f432fc39";
 const CACHE = "mmc-" + VERSION;
 const FICHIERS = [
  "automatismes/1ere-tc.html",
@@ -54,6 +54,8 @@ const FICHIERS = [
  "cours/3e/arithmetique.html",
  "cours/3e/calcul-litteral-essentiel.html",
  "cours/3e/calcul-litteral.html",
+ "cours/3e/docs/equations-s3-document-ch-g-partie.pdf",
+ "cours/3e/docs/equations-s3-document-coups-de-pouce.pdf",
  "cours/3e/equations-essentiel.html",
  "cours/3e/equations.html",
  "cours/3e/espace-volumes-essentiel.html",
@@ -65,6 +67,7 @@ const FICHIERS = [
  "cours/3e/img/equations/s1-exercices-image2.png",
  "cours/3e/img/equations/s2-cours-image1.png",
  "cours/3e/img/equations/s2-cours-image2.png",
+ "cours/3e/img/equations/s3-exercices-image1.png",
  "cours/3e/img/equations/s3-exercices-rId20.png",
  "cours/3e/probabilites.html",
  "cours/3e/racines-puissances-essentiel.html",
@@ -98,6 +101,7 @@ const FICHIERS = [
  "cours/5e/distributivite.html",
  "cours/5e/fractions-calculs-essentiel.html",
  "cours/5e/fractions-calculs.html",
+ "cours/5e/hauteurs-mediatrices-essentiel.html",
  "cours/5e/hauteurs-mediatrices.html",
  "cours/5e/img/hauteurs-mediatrices/s1-cours-image1.png",
  "cours/5e/img/hauteurs-mediatrices/s1-cours-image2.png",

@@ -23,7 +23,553 @@
 
 <section class="bloc je-sais"><h2>Ce que je dois savoir faire</h2><ul><li>Je sais traduire un problème par une mise en équation.</li><li>Je sais résoudre une équation produit nul.</li><li>Je sais reconnaître et utiliser l’identité remarquable  a² − b² = (a + b)(a − b).</li></ul>
   <p class="programme-ref">Programme : Programme de mathématiques du cycle 4 (2020), thème « Nombres et calculs » : utiliser le calcul littéral, résoudre des équations du premier degré et des équations produit nul.</p><p class="liens-chapitre"><a class="button-link" href="equations-essentiel.html">L'essentiel du chapitre</a> <a class="button-link" href="#entrainement">S'entraîner sur ce chapitre</a> <a class="button-link" href="#qcm">Faire le QCM</a> <button type="button" class="button-link bouton-imprimer" onclick="window.print()">Imprimer le chapitre</button></p></section>
-<section class="bloc sommaire-seances" aria-label="Séances du chapitre"><h2>Séances</h2><ul><li><a href="#seance-1">Séance 1 – Résoudre un problème par la mise en équation</a></li><li><a href="#seance-2">Séance 2 – Résoudre une équation de la forme A × B = 0</a></li></ul></section>
+<section class="bloc sommaire-seances" aria-label="Séances du chapitre"><h2>Séances</h2><ul><li><a href="#seance-1">Séance 1 – Résoudre un problème par la mise en équation</a></li><li><a href="#seance-2">Séance 2 – Résoudre une équation de la forme A × B = 0</a></li><li><a href="#seance-3">Séance 3 – L’identité remarquable (a + b)(a − b) = a² − b²</a></li></ul></section>
+<section class="bloc seance" id="seance-3">
+  <h2>Séance 3 – L’identité remarquable (a + b)(a − b) = a² − b² <span class="date">15/12/2026</span></h2>
+  <section class="sous-bloc flash"><h3>Questions flash</h3><div class="contenu-doc"><div class="flash" data-flash="s3-b0">
+  <p class="consigne">Réponds dans ta tête ou sur ton brouillon, puis vérifie.</p>
+  <ol>
+    <li class="flash-q">
+      <div class="flash-enonce">Calculer \(12^{2}\).</div>
+      <button type="button" class="btn btn-small" aria-expanded="false" aria-controls="s3-b0-r0">Voir la réponse</button>
+      <div class="flash-reponse" id="s3-b0-r0" hidden>\(144\)</div>
+    </li>
+    <li class="flash-q">
+      <div class="flash-enonce">Calculer \((-7)^{2}\), puis \(-7^{2}\).</div>
+      <button type="button" class="btn btn-small" aria-expanded="false" aria-controls="s3-b0-r1">Voir la réponse</button>
+      <div class="flash-reponse" id="s3-b0-r1" hidden>\(49\) puis \(-49\). Un carré est toujours positif : attention aux parenthèses.</div>
+    </li>
+    <li class="flash-q">
+      <div class="flash-enonce">Développer \(3(x-4)\).</div>
+      <button type="button" class="btn btn-small" aria-expanded="false" aria-controls="s3-b0-r2">Voir la réponse</button>
+      <div class="flash-reponse" id="s3-b0-r2" hidden>\(3x-12\) (on multiplie les deux termes par 3).</div>
+    </li>
+    <li class="flash-q">
+      <div class="flash-enonce">Développer \((x+2)(x+5)\).</div>
+      <button type="button" class="btn btn-small" aria-expanded="false" aria-controls="s3-b0-r3">Voir la réponse</button>
+      <div class="flash-reponse" id="s3-b0-r3" hidden>\(x^{2}+7x+10\) (n’oublie pas les termes croisés).</div>
+    </li>
+    <li class="flash-q">
+      <div class="flash-enonce">Résoudre \(3x+5=20\).</div>
+      <button type="button" class="btn btn-small" aria-expanded="false" aria-controls="s3-b0-r4">Voir la réponse</button>
+      <div class="flash-reponse" id="s3-b0-r4" hidden>\(x=5\)</div>
+    </li>
+    <li class="flash-q">
+      <div class="flash-enonce">Résoudre \((x-3)(x+1)=0\).</div>
+      <button type="button" class="btn btn-small" aria-expanded="false" aria-controls="s3-b0-r5">Voir la réponse</button>
+      <div class="flash-reponse" id="s3-b0-r5" hidden>\(x=3\) ou \(x=-1\) (attention aux signes).</div>
+    </li>
+  </ol>
+</div></div></section>
+<section class="sous-bloc cours"><h3>Activité</h3><div class="contenu-doc"><p><strong>Activité de découverte :</strong> <em>Découvrir une astuce pour calculer vite certains produits et comprendre pourquoi elle marche.</em></p>
+<p><strong>Partie A — Observer</strong> (individuel, 5 min)</p>
+<ol type="1">
+<li><p>Complète le tableau.</p></li>
+</ol>
+<table>
+<colgroup>
+<col />
+<col />
+<col />
+<col />
+<col />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Produit</strong></th>
+<th style="text-align: left;"><strong>Résultat</strong></th>
+<th style="text-align: left;"><strong>Carré du nombre du milieu</strong></th>
+<th style="text-align: left;"><strong>Résultat</strong></th>
+<th style="text-align: left;"><strong>Écart entre les deux résultats</strong></th>
+</tr>
+<tr>
+<th style="text-align: left;"><span class="math inline">\(9 \times 11\)</span></th>
+<th></th>
+<th style="text-align: left;"><span class="math inline">\(10^{2}\)</span></th>
+<th></th>
+<th></th>
+</tr>
+<tr>
+<th style="text-align: left;"><span class="math inline">\(19 \times 21\)</span></th>
+<th></th>
+<th style="text-align: left;"><span class="math inline">\(20^{2}\)</span></th>
+<th></th>
+<th></th>
+</tr>
+<tr>
+<th style="text-align: left;"><span class="math inline">\(29 \times 31\)</span></th>
+<th></th>
+<th style="text-align: left;"><span class="math inline">\(30^{2}\)</span></th>
+<th></th>
+<th></th>
+</tr>
+<tr>
+<th style="text-align: left;"><span class="math inline">\(4 \times 6\)</span></th>
+<th></th>
+<th style="text-align: left;"><span class="math inline">\(5^{2}\)</span></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<ol start="2" type="1">
+<li><p>Qu’observes-tu ? Écris une phrase.</p></li>
+<li><p>Sans poser l’opération, que vaut <span class="math inline">\(49 \times 51\)</span> ? Vérifie à la calculatrice.</p></li>
+</ol>
+<blockquote>
+<p><strong>Partie B — Généraliser</strong> (binômes, 5 min)</p>
+</blockquote>
+<ol start="4" type="1">
+<li><p>Léa propose de calculer <span class="math inline">\(7 \times 13\)</span>. Les nombres 7 et 13 sont de part et d’autre de 10, à la même distance. Quelle distance ? Que prévois-tu pour le résultat ? Vérifie.</p></li>
+<li><p>Même question pour <span class="math inline">\(8 \times 12\)</span>, puis pour <span class="math inline">\(15 \times 25\)</span>.</p></li>
+<li><p>Complète la conjecture : « Le produit de deux nombres situés de part et d’autre d’un nombre <span class="math inline">\(n\)</span>, à la même distance <span class="math inline">\(d\)</span> de <span class="math inline">\(n\)</span>, est égal à … »</p></li>
+</ol>
+<blockquote>
+<p><strong>Partie C — Prouver</strong> (classe entière, 5 min)</p>
+</blockquote>
+<ol start="7" type="1">
+<li><p>Développe et réduis : <span class="math inline">\((x - 3)(x + 3)\)</span> puis <span class="math inline">\((x + 5)(x - 5)\)</span>.</p></li>
+</ol>
+<blockquote>
+<p><strong>Question bilan :</strong> Développe et réduis <span class="math inline">\((a - b)(a + b)\)</span>.</p>
+</blockquote>
+<ol start="2" type="1">
+<li><p>Complète le tableau.</p></li>
+</ol>
+<table>
+<colgroup>
+<col />
+<col />
+<col />
+<col />
+<col />
+</colgroup>
+<thead>
+<tr>
+<th><strong>Produit</strong></th>
+<th><strong>Résultat</strong></th>
+<th><strong>Carré du nombre du milieu</strong></th>
+<th><strong>Résultat</strong></th>
+<th><strong>Écart entre les deux résultats</strong></th>
+</tr>
+<tr>
+<th><span class="math inline">\(9 \times 11\)</span></th>
+<th></th>
+<th><span class="math inline">\(10^{2}\)</span></th>
+<th></th>
+<th></th>
+</tr>
+<tr>
+<th><span class="math inline">\(19 \times 21\)</span></th>
+<th></th>
+<th><span class="math inline">\(20^{2}\)</span></th>
+<th></th>
+<th></th>
+</tr>
+<tr>
+<th><span class="math inline">\(29 \times 31\)</span></th>
+<th></th>
+<th><span class="math inline">\(30^{2}\)</span></th>
+<th></th>
+<th></th>
+</tr>
+<tr>
+<th><span class="math inline">\(4 \times 6\)</span></th>
+<th></th>
+<th><span class="math inline">\(5^{2}\)</span></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<ol start="4" type="1">
+<li><p>Qu’observes-tu ? Écris une phrase.</p></li>
+<li><p>Sans poser l’opération, que vaut <span class="math inline">\(49 \times 51\)</span> ? Vérifie à la calculatrice.</p></li>
+</ol>
+
+<ol start="7" type="1">
+<li><p>Léa propose de calculer <span class="math inline">\(7 \times 13\)</span>. Les nombres 7 et 13 sont de part et d’autre de 10, à la même distance. Quelle distance ? Que prévois-tu pour le résultat ? Vérifie.</p></li>
+<li><p>Même question pour <span class="math inline">\(8 \times 12\)</span>, puis pour <span class="math inline">\(15 \times 25\)</span>.</p></li>
+<li><p>Complète la conjecture : « Le produit de deux nombres situés de part et d’autre d’un nombre <span class="math inline">\(n\)</span>, à la même distance <span class="math inline">\(d\)</span> de <span class="math inline">\(n\)</span>, est égal à … »</p></li>
+</ol>
+
+<ol start="8" type="1">
+<li><p>Développe et réduis : <span class="math inline">\((x - 3)(x + 3)\)</span> puis <span class="math inline">\((x + 5)(x - 5)\)</span>.</p></li>
+</ol>
+</div></section>
+<section class="sous-bloc cours"><h3>Cours complété et expliqué</h3><div class="contenu-doc"><p><strong>Objectif.</strong> Connaître et utiliser l’identité <span class="math inline">\((a + b)(a - b) = a^{2} - b^{2}\)</span> pour développer, factoriser, résoudre une équation et calculer astucieusement.</p>
+<p>Ce document reprend la partie G3 de ta feuille de cours, avec les blancs remplis et des explications (cadres « Explication »). Il sert à compléter ou corriger ta feuille.</p>
+<h4 id="i.-la-propriété">I. La propriété</h4>
+<p><strong>Propriété G3 (démontrée).</strong> Pour tous nombres <span class="math inline">\(a\)</span> et <span class="math inline">\(b\)</span> :</p>
+<p><span class="math display">\[(a + b)(a - b) = a^{2} - b^{2}\]</span></p>
+<p><strong>Explication.</strong> On lit l’égalité dans les deux sens.</p>
+<ul>
+<li>De gauche à droite : on <strong>développe</strong> (un produit devient une différence de deux carrés).</li>
+<li>De droite à gauche : on <strong>factorise</strong> (une différence de deux carrés devient un produit).</li>
+</ul>
+<p>La lettre <span class="math inline">\(a\)</span> et la lettre <span class="math inline">\(b\)</span> peuvent représenter n’importe quoi : un nombre (<span class="math inline">\(10\)</span>), une lettre (<span class="math inline">\(x\)</span>), une expression (<span class="math inline">\(8x\)</span>).</p>
+<h4 id="ii.-deux-démonstrations">II. Deux démonstrations</h4>
+<p><strong>Méthode 1 : avec des aires.</strong> On part d’un grand carré de côté <span class="math inline">\(a\)</span> dont on retire un petit carré de côté <span class="math inline">\(b\)</span>. L’aire de la partie hachurée est <span class="math inline">\(A = a^{2} - b^{2}\)</span>.</p>
+<p>On découpe cette partie le long de la diagonale pour obtenir deux trapèzes identiques et on les recolle (figure 2). Chaque trapèze a pour grande base <span class="math inline">\(a\)</span>, pour petite base <span class="math inline">\(b\)</span> et pour hauteur <span class="math inline">\(a - b\)</span>. Son aire est</p>
+<p><span class="math display">\[B = \frac{(a + b) \times (a - b)}{2}.\]</span></p>
+<p>La figure 2 est formée de deux trapèzes, donc son aire est</p>
+<p><span class="math display">\[C = \frac{(a + b) \times (a - b)}{2} \times 2 = (a + b) \times (a - b).\]</span></p>
+<p>Comme les deux figures ont la même aire : <span class="math inline">\(A = C\)</span>, donc <span class="math inline">\((a + b)(a - b) = a^{2} - b^{2}\)</span>.</p>
+<p><strong>Méthode 2 : avec un développement.</strong></p>
+<p><span class="math display">\[(a + b)(a - b) = a^{2} - ab + ba - b^{2} = a^{2} - b^{2}\]</span></p>
+<p>car <span class="math inline">\(- ab + ba = 0\)</span> (le produit est commutatif).</p>
+<p><strong>Explication.</strong> La méthode 1 se voit (l’aire ne change pas quand on découpe et recolle), la méthode 2 se calcule. Les deux prouvent l’égalité pour <strong>toutes</strong> les valeurs de <span class="math inline">\(a\)</span> et <span class="math inline">\(b\)</span> ; essayer quelques exemples ne suffirait pas.</p>
+<h4 id="iii.-utiliser-lidentité">III. Utiliser l’identité</h4>
+<p><strong>Méthode : factoriser</strong> <span class="math inline">\(a^{2} - b^{2}\)</span><strong>.</strong></p>
+<ol type="1">
+<li>Repérer une <strong>différence</strong> de deux carrés (le signe <span class="math inline">\(-\)</span> entre deux carrés).</li>
+<li>Écrire chaque terme sous la forme d’un carré : <span class="math inline">\(a^{2}\)</span> et <span class="math inline">\(b^{2}\)</span>.</li>
+<li>Écrire <span class="math inline">\((a + b)(a - b)\)</span>.</li>
+<li>Pour résoudre : utiliser la propriété du produit nul (G2).</li>
+</ol>
+<p><strong>Exemple G3 a) : résoudre</strong> <span class="math inline">\(64x^{2} - 49 = 0\)</span><strong>.</strong></p>
+<p>Puisque <span class="math inline">\(64x^{2} - 49 = (8x)^{2} - 7^{2}\)</span>, avec <span class="math inline">\(a = 8x\)</span> et <span class="math inline">\(b = 7\)</span>, on factorise :</p>
+<p><span class="math display">\[(8x - 7)(8x + 7) = 0\]</span></p>
+<p>Un produit est nul si l’un de ses facteurs est nul :</p>
+<p><span class="math display">\[8x - 7 = 0\quad\text{ou}\quad 8x + 7 = 0\]</span></p>
+<p><span class="math display">\[8x = 7\quad\text{ou}\quad 8x = - 7\]</span></p>
+<p><span class="math display">\[x = \frac{7}{8}\quad\text{ou}\quad x = - \frac{7}{8}\]</span></p>
+<p>Les solutions de l’équation sont <span class="math inline">\(\frac{7}{8}\)</span> et <span class="math inline">\(- \frac{7}{8}\)</span>.</p>
+<p><strong>Exemple G3 b) : calculer astucieusement (de tête)</strong> <span class="math inline">\(A = 112 \times 88\)</span><strong>.</strong></p>
+<p>On cherche le nombre du milieu : <span class="math inline">\(100\)</span> ; <span class="math inline">\(112 = 100 + 12\)</span> et <span class="math inline">\(88 = 100 - 12\)</span>.</p>
+<p><span class="math display">\[A = (100 + 12)(100 - 12) = 100^{2} - 12^{2} = 10\, 000 - 144 = 9\, 856\]</span></p>
+<p><strong>Attention.</strong></p>
+<ul>
+<li><span class="math inline">\(a^{2} - b^{2}\)</span> n’est <strong>pas</strong> égal à <span class="math inline">\((a - b)^{2}\)</span>.</li>
+<li>Une <strong>somme</strong> de deux carrés (<span class="math inline">\(x^{2} + 9\)</span>) ne se factorise pas avec cette identité.</li>
+<li>Ne pas oublier la <strong>deuxième solution</strong> : <span class="math inline">\(x = \frac{7}{8}\)</span> <strong>et</strong> <span class="math inline">\(x = - \frac{7}{8}\)</span>.</li>
+<li>Pour <span class="math inline">\(a = 8x\)</span> : <span class="math inline">\((8x)^{2} = 64x^{2}\)</span> (et non <span class="math inline">\(8x^{2}\)</span>).</li>
+</ul>
+<p><strong>À retenir (à savoir par cœur).</strong></p>
+<p>Développer : <span class="math inline">\((x + 3)(x - 3) = x^{2} - 9\)</span>. Factoriser : <span class="math inline">\(x^{2} - 9 = (x + 3)(x - 3)\)</span>.</p>
+<p>Une équation <span class="math inline">\(a^{2} - b^{2} = 0\)</span> a pour solutions celles de <span class="math inline">\(a - b = 0\)</span> et de <span class="math inline">\(a + b = 0\)</span>.</p>
+<h4 id="iv.-applications-corrigées">IV. Applications (corrigées)</h4>
+<p><strong>Application G3 a) : résoudre</strong> <span class="math inline">\(81x^{2} - 25 = 0\)</span><strong>.</strong></p>
+<p><span class="math inline">\(81x^{2} - 25 = (9x)^{2} - 5^{2} = (9x - 5)(9x + 5)\)</span>, donc <span class="math inline">\(9x - 5 = 0\)</span> ou <span class="math inline">\(9x + 5 = 0\)</span>, soit <span class="math inline">\(x = \frac{5}{9}\)</span> ou <span class="math inline">\(x = - \frac{5}{9}\)</span>.</p>
+<p>Les solutions sont <span class="math inline">\(\frac{5}{9}\)</span> et <span class="math inline">\(- \frac{5}{9}\)</span>.</p>
+<p><strong>Application G3 b) : résoudre</strong> <span class="math inline">\(121x^{2} - 2 = 0\)</span><strong>.</strong></p>
+<p>Ici <span class="math inline">\(2\)</span> n’est pas le carré d’un nombre entier, mais <span class="math inline">\(2 = \left( \sqrt{2} \right)^{2}\)</span>. Donc <span class="math inline">\(121x^{2} - 2 = (11x)^{2} - \left( \sqrt{2} \right)^{2} = \left( 11x - \sqrt{2} \right)\left( 11x + \sqrt{2} \right)\)</span>.</p>
+<p><span class="math inline">\(11x - \sqrt{2} = 0\)</span> ou <span class="math inline">\(11x + \sqrt{2} = 0\)</span>, soit <span class="math inline">\(x = \frac{\sqrt{2}}{11}\)</span> ou <span class="math inline">\(x = - \frac{\sqrt{2}}{11}\)</span>.</p>
+<p><em>Autre méthode (équation</em> <span class="math inline">\(x^{2} = a\)</span><em>) :</em> <span class="math inline">\(121x^{2} = 2\)</span>, donc <span class="math inline">\(x^{2} = \frac{2}{121}\)</span>, d’où <span class="math inline">\(x = \frac{\sqrt{2}}{11}\)</span> ou <span class="math inline">\(x = - \frac{\sqrt{2}}{11}\)</span>.</p>
+<p><strong>Application G3 c) : calculer astucieusement</strong> <span class="math inline">\(B = 211 \times 189\)</span><strong>.</strong></p>
+<p>Nombre du milieu : <span class="math inline">\(200\)</span> ; <span class="math inline">\(211 = 200 + 11\)</span> et <span class="math inline">\(189 = 200 - 11\)</span>.</p>
+<p><span class="math display">\[B = (200 + 11)(200 - 11) = 200^{2} - 11^{2} = 40\, 000 - 121 = 39\, 879\]</span></p>
+<p>Compétences : calculer, raisonner, communiquer.</p>
+</div></section>
+<section class="sous-bloc exercices"><h3>Exercices</h3><div class="contenu-doc"><table>
+<colgroup>
+<col />
+<col />
+<col />
+</colgroup>
+<thead>
+<tr>
+<th><p>Exercices d’entraînement</p>
+<blockquote>
+<p><em><strong>Consigne.</strong> Choisis ton parcours : <strong>Vert</strong> pour t’entraîner pas à pas, <strong>Bleu</strong> pour le niveau du contrôle, <strong>Rouge</strong> pour chercher davantage. Tu peux changer de parcours. Des <strong>cartes coup de pouce</strong> sont disponibles pour chaque couleur : demande-les après avoir cherché. Rédige tes réponses sur ton cahier.</em></p>
+</blockquote>
+<table>
+<colgroup>
+<col />
+<col />
+<col />
+<col />
+<col />
+</colgroup>
+<thead>
+<tr>
+<th><blockquote>
+<p><strong>PARCOURS VERT — Je m’entraîne pas à pas</strong></p>
+</blockquote>
+<p><strong>Exercice V1 — Développer</strong></p>
+<p>Développe et réduis.</p>
+<blockquote>
+<p>a) <span class="math inline">\((x + 4)(x - 4)\)</span>    b) <span class="math inline">\((2x + 3)(2x - 3)\)</span>    c) <span class="math inline">\((5 - x)(5 + x)\)</span></p>
+</blockquote>
+<p><strong>Exercice V2 — Factoriser</strong></p>
+<p>Complète puis factorise.</p>
+<blockquote>
+<p>a) <span class="math inline">\(x^{2} - 36 = x^{2} - \ldots^{2} = (x - \ldots)(x + \ldots)\)</span>    b) <span class="math inline">\(16x^{2} - 9 = (\ldots x)^{2} - \ldots^{2} = (\ldots x - \ldots)(\ldots x + \ldots)\)</span></p>
+</blockquote>
+<p><strong>Exercice V3 — Calculer de tête</strong></p>
+<p>Calcule astucieusement.</p>
+<blockquote>
+<p>a) <span class="math inline">\(21 \times 19\)</span>    b) <span class="math inline">\(31 \times 29\)</span>    c) <span class="math inline">\(51 \times 49\)</span></p>
+</blockquote>
+<p><strong>Exercice V4 — Résoudre</strong></p>
+<p>On veut résoudre <span class="math inline">\(x^{2} - 25 = 0\)</span>.</p>
+<ol type="a">
+<li><p>Factorise <span class="math inline">\(x^{2} - 25\)</span>.</p></li>
+<li><p>Utilise la propriété du produit nul.</p></li>
+<li><p>Écris les solutions.</p></li>
+</ol></th>
+<th></th>
+<th><blockquote>
+<p><strong>PARCOURS BLEU — Niveau du contrôle</strong></p>
+</blockquote>
+<p><strong>Exercice B1 — Développer</strong></p>
+<blockquote>
+<p>a) <span class="math inline">\((7x - 2)(7x + 2)\)</span>    b) <span class="math inline">\((3 - 5x)(3 + 5x)\)</span></p>
+</blockquote>
+<p><strong>Exercice B2 — Factoriser</strong></p>
+<blockquote>
+<p>a) <span class="math inline">\(100x^{2} - 81\)</span>    b) <span class="math inline">\(4x^{2} - 49\)</span>    c) <span class="math inline">\(9 - 64x^{2}\)</span></p>
+</blockquote>
+<p><strong>Exercice B3 — Résoudre</strong></p>
+<ol type="a">
+<li><p><span class="math inline">\(49x^{2} - 36 = 0\)</span></p></li>
+<li><p><span class="math inline">\(4x^{2} - 9 = 0\)</span></p></li>
+<li><p><span class="math inline">\(121x^{2} - 2 = 0\)</span> (application G3 b)</p></li>
+</ol>
+<p><strong>Exercice B4 — Calculer de tête</strong></p>
+<blockquote>
+<p>a) <span class="math inline">\(98 \times 102\)</span>    b) <span class="math inline">\(305 \times 295\)</span>    c) <span class="math inline">\(1\, 002 \times 998\)</span></p>
+</blockquote>
+<p><strong>Exercice B5 — Le jardin</strong></p>
+<p>Un jardinier a un terrain carré de côté <span class="math inline">\(x\)</span> mètres. Il y creuse une mare carrée de <span class="math inline">\(5\)</span> m de côté. Il reste <span class="math inline">\(56\)</span> m² de pelouse.</p>
+<p>Quelle est la longueur du côté du terrain ? Rédige : inconnue, équation, résolution, vérification, conclusion.</p>
+<p><img src="img/equations/s3-exercices-image1.png" alt="Le terrain carré (côté x) et la mare carrée (côté 5 m). Schéma non à l’échelle." /></p>
+<p><em>Le terrain carré (côté x) et la mare carrée (côté 5 m). Schéma non à l’échelle.</em></p></th>
+<th></th>
+<th><blockquote>
+<p><strong>PARCOURS ROUGE — Je cherche, je généralise</strong></p>
+</blockquote>
+<p><strong>Exercice R1 — Avec une expression</strong></p>
+<ol type="a">
+<li><p>Factorise <span class="math inline">\((2x + 1)^{2} - 9\)</span> (ici <span class="math inline">\(a = 2x + 1\)</span>).</p></li>
+<li><p>En déduire les solutions de <span class="math inline">\((2x + 1)^{2} - 9 = 0\)</span>.</p></li>
+<li><p>Résoudre <span class="math inline">\((x + 3)^{2} - 16 = 0\)</span>.</p></li>
+</ol>
+<p><strong>Exercice R2 — Grands nombres</strong></p>
+<p>Sans calculatrice, calcule <span class="math inline">\(2\, 026^{2} - 2\, 024^{2}\)</span>. Explique ta méthode.</p>
+<p><strong>Exercice R3 — Deux nombres impairs consécutifs</strong></p>
+<p>La différence des carrés de deux nombres entiers impairs consécutifs vaut <span class="math inline">\(56\)</span>. Quels sont ces deux nombres ? Justifie.</p>
+<p><strong>Exercice R4 — Problème ouvert</strong></p>
+<p>Trouve tous les couples d’entiers naturels <span class="math inline">\((a\,;\, b)\)</span> tels que <span class="math inline">\(a^{2} - b^{2} = 15\)</span>. Explique comment tu es sûr de les avoir tous trouvés.</p></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<h4 id="à-la-maison">À la maison</h4>
+<ul>
+<li><p>Parcours Vert : fait en classe</p></li>
+<li><p>Parcours Bleu : terminer B1 à B5.</p></li>
+<li><p>Parcours Rouge : terminer R1 à R4, puis B5 si vous souhaitez mieux vous entrainez pour le contrôle.</p></li>
+</ul></th>
+<th></th>
+<th><p>Exercices d’entraînement</p>
+
+<table>
+<colgroup>
+<col />
+<col />
+<col />
+<col />
+<col />
+</colgroup>
+<thead>
+<tr>
+<th>
+
+
+
+<ol type="a">
+<li><p>Factorise <span class="math inline">\(x^{2} - 25\)</span>.</p></li>
+<li><p>Utilise la propriété du produit nul.</p></li>
+<li><p>Écris les solutions.</p></li>
+</ol></th>
+<th></th>
+<th>
+
+
+<ol type="a">
+<li><p><span class="math inline">\(49x^{2} - 36 = 0\)</span></p></li>
+<li><p><span class="math inline">\(4x^{2} - 9 = 0\)</span></p></li>
+<li><p><span class="math inline">\(121x^{2} - 2 = 0\)</span> (application G3 b)</p></li>
+</ol>
+
+<th></th>
+<th>
+<ol type="a">
+<li><p>Factorise <span class="math inline">\((2x + 1)^{2} - 9\)</span> (ici <span class="math inline">\(a = 2x + 1\)</span>).</p></li>
+<li><p>En déduire les solutions de <span class="math inline">\((2x + 1)^{2} - 9 = 0\)</span>.</p></li>
+<li><p>Résoudre <span class="math inline">\((x + 3)^{2} - 16 = 0\)</span>.</p></li>
+</ol>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<h4 id="à-la-maison-1">À la maison</h4>
+<ul>
+<li><p>Parcours Vert : fait en classe</p></li>
+<li><p>Parcours Bleu : terminer B1 à B5.</p></li>
+<li><p>Parcours Rouge : terminer R1 à R4, puis B5 si vous souhaitez mieux vous entrainez pour le contrôle.</p></li>
+</ul></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+</div></section>
+<section class="sous-bloc coups-de-pouce"><h3>Coups de pouce</h3><p class="consigne">Cherche d'abord seul(e). Ouvre la carte de ton exercice seulement si tu bloques.</p><details><summary>Afficher les coups de pouce</summary><div class="contenu-doc"><table>
+<colgroup>
+<col />
+<col />
+<col />
+</colgroup>
+<thead>
+<tr>
+<th><p><strong>VERT · Carte V1</strong></p>
+<p><strong>Développer</strong></p>
+<blockquote>
+<p>Écris d’abord les quatre produits :</p>
+<p>(x + 4)(x − 4) = x × x − x × 4 + 4 × x − 4 × 4.</p>
+<p>Que deviennent les deux termes du milieu ?</p>
+</blockquote></th>
+<th></th>
+<th><p><strong>VERT · Carte V2</strong></p>
+<p><strong>Factoriser</strong></p>
+<blockquote>
+<p>Le signe − entre deux carrés : on pense à a² − b².</p>
+<p>Quel nombre élevé au carré donne 36 ? Quel nombre donne 9 ?</p>
+<p>Pour 16x² : 16x² = (4x)².</p>
+</blockquote></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><p><strong>VERT · Carte V3</strong></p>
+<p><strong>Calculer de tête</strong></p>
+<blockquote>
+<p>Pour 21 × 19, cherche le nombre du milieu : 20.</p>
+<p>Écris 21 = 20 + 1 et 19 = 20 − 1, puis utilise (a + b)(a − b).</p>
+</blockquote></td>
+<td></td>
+<td><p><strong>VERT · Carte V4</strong></p>
+<p><strong>Résoudre</strong></p>
+<blockquote>
+<p>Après la factorisation, tu as un produit égal à 0 : l’un des facteurs est nul.</p>
+<p>Écris … = 0 ou … = 0 et résous chaque équation.</p>
+<p>Il y a deux solutions.</p>
+</blockquote></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><p><strong>BLEU · Carte B1 / B2</strong></p>
+<p><strong>Développer ou factoriser</strong></p>
+<blockquote>
+<p>Repère a et b : dans 100x² − 81, a = 10x et b = 9.</p>
+<p>Vérifie ta factorisation en redéveloppant : tu dois retrouver l’expression de départ.</p>
+</blockquote></td>
+<td></td>
+<td><p><strong>BLEU · Carte B3</strong></p>
+<blockquote>
+<p>Plan :</p>
+<p>1) écrire a² − b² ; 2) factoriser ; 3) produit nul ;</p>
+<p>4) résoudre les deux équations ; 5) conclure par une phrase.</p>
+<p>Pour c) : 2 = (√2)².</p>
+</blockquote></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><p><strong>BLEU · Carte B4</strong></p>
+<blockquote>
+<p>Cherche le nombre du milieu :</p>
+<p>pour 98 × 102, c’est 100 ; pour 305 × 295, c’est 300 ;</p>
+<p>pour 1 002 × 998, c’est 1 000.</p>
+<p>Quelle est la distance à ce nombre ?</p>
+</blockquote></td>
+<td></td>
+<td><p><strong>BLEU · Carte B5</strong></p>
+<p><strong>Le jardin</strong></p>
+<blockquote>
+<p>Aire du terrain : x². Aire de la mare : 5².</p>
+<p>Équation : aire du terrain − aire de la mare = 56.</p>
+<p>Tu obtiens x² = … ; une longueur est un nombre positif.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col />
+<col />
+<col />
+</colgroup>
+<thead>
+<tr>
+<th><p><strong>ROUGE · Carte R1</strong></p>
+<p><strong>Avec une expression</strong></p>
+<blockquote>
+<p>Dans (2x + 1)² − 9, ce qui est au carré est a = 2x + 1 et 9 = 3².</p>
+<p>Écris (a + 3)(a − 3) en remplaçant a, puis réduis chaque parenthèse.</p>
+<p>Pas besoin de développer (2x + 1)².</p>
+</blockquote></th>
+<th></th>
+<th><p><strong>ROUGE · Carte R2</strong></p>
+<p><strong>Grands nombres</strong></p>
+<blockquote>
+<p>2 026² − 2 024² est de la forme a² − b².</p>
+<p>Factorise avec a = 2 026 et b = 2 024 : l’une des parenthèses est très simple.</p>
+</blockquote></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><p><strong>ROUGE · Carte R3</strong></p>
+<p><strong>Deux impairs consécutifs</strong></p>
+<blockquote>
+<p>Appelle n le plus petit des deux nombres : l’autre est n + 2.</p>
+<p>Écris (n + 2)² − n² comme a² − b² avec a = n + 2 et b = n, factorise, puis résous.</p>
+<p>Vérifie ensuite avec les carrés.</p>
+</blockquote></td>
+<td></td>
+<td><p><strong>ROUGE · Carte R4</strong></p>
+<p><strong>Problème ouvert</strong></p>
+<blockquote>
+<p>Factorise a² − b². Le produit (a − b)(a + b) vaut 15 :</p>
+<p>quelles sont les façons d’écrire 15 comme produit de deux entiers ?</p>
+<p>Lequel est le plus grand, a − b ou a + b ?</p>
+<p>Déduis a et b pour chaque cas, puis vérifie.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+</div></details></section>
+<section class="sous-bloc document"><h3>Document</h3><div class="contenu-doc"><p><a class="button-link" href="docs/equations-s3-document-ch-g-partie.pdf">Télécharger : . CH G partie (PDF)</a></p></div></section>
+<section class="sous-bloc document"><h3>Document</h3><div class="contenu-doc"><p><a class="button-link" href="docs/equations-s3-document-coups-de-pouce.pdf">Télécharger : . Coups de pouce (PDF)</a></p></div></section>
+<section class="sous-bloc corrige-attente"><h3>Corrigé</h3><p>Le corrigé sera en ligne après la séance du 15/12/2026.</p></section>
+<section class="sous-bloc corrige-attente"><h3>Corrigé</h3><p>Le corrigé sera en ligne après la séance du 15/12/2026.</p></section>
+</section>
 <section class="bloc seance" id="seance-2">
   <h2>Séance 2 – Résoudre une équation de la forme A × B = 0 <span class="date">11/12/2026</span></h2>
   <section class="sous-bloc cours"><h3>Cours</h3><div class="contenu-doc"><blockquote>
@@ -270,9 +816,9 @@
 <section class="bloc quiz-bloc" id="qcm">
   <h2>Tester ma compréhension : QCM</h2>
   <p class="consigne">Une seule bonne réponse par question. Si tu te trompes, lis l'explication et fais un second essai.</p>
-  <div class="quiz" data-qcm="3e-equations"><script type="application/json" class="quiz-data">[{"q":"Quelle est la solution de \\(3x + 5 = 20\\) ?","bonne":"5","pieges":[["\\(\\dfrac{25}{3}\\)","Tu as ajouté 5 au lieu de le soustraire. On soustrait 5 des deux côtés : \\(3x = 15\\)."],["12","Tu as fait \\(15 - 3\\). Pour isoler \\(x\\) dans \\(3x = 15\\), on divise par 3."],["45","Tu as multiplié par 3 au lieu de diviser."]],"explication":"\\(3x + 5 = 20\\), donc \\(3x = 15\\), donc \\(x = 5\\). Vérification : \\(3 \\times 5 + 5 = 20\\)."},{"q":"Quelle est la solution de \\(5x - 4 = 2x + 11\\) ?","bonne":"5","pieges":[["\\(\\dfrac{7}{3}\\)","Le \\(-4\\) passe de l'autre côté en devenant \\(+4\\) : \\(3x = 15\\), pas \\(3x = 7\\)."],["\\(\\dfrac{15}{7}\\)","En soustrayant \\(2x\\) des deux côtés, on obtient \\(3x\\), pas \\(7x\\)."],["15","On a bien \\(3x = 15\\), mais il reste à diviser par 3."]],"explication":"\\(5x - 2x = 11 + 4\\), soit \\(3x = 15\\), donc \\(x = 5\\)."},{"q":"Quelles sont les solutions de \\((x - 3)(x + 7) = 0\\) ?","bonne":"\\(3\\) et \\(-7\\)","pieges":[["\\(-3\\) et \\(7\\)","Attention aux signes : \\(x - 3 = 0\\) donne \\(x = 3\\)."],["\\(3\\) seulement","Un produit est nul si l'un au moins des facteurs est nul : il y a deux équations à résoudre."],["\\(-21\\)","Inutile de développer : on utilise la règle du produit nul."]],"explication":"Un produit est nul si l'un de ses facteurs est nul : \\(x - 3 = 0\\) ou \\(x + 7 = 0\\), donc \\(x = 3\\) ou \\(x = -7\\)."},{"q":"Quelles sont les solutions de \\(x(2x - 5) = 0\\) ?","bonne":"\\(0\\) et \\(\\dfrac{5}{2}\\)","pieges":[["\\(\\dfrac{5}{2}\\) seulement","Le premier facteur est \\(x\\) : \\(x = 0\\) est aussi une solution."],["\\(0\\) et \\(5\\)","\\(2x - 5 = 0\\) donne \\(2x = 5\\), donc \\(x = \\dfrac{5}{2}\\)."],["\\(0\\) et \\(-\\dfrac{5}{2}\\)","\\(2x - 5 = 0\\) donne \\(2x = +5\\)."]],"explication":"\\(x = 0\\) ou \\(2x - 5 = 0\\), donc \\(x = 0\\) ou \\(x = \\dfrac{5}{2}\\)."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
+  <div class="quiz" data-qcm="3e-equations"><script type="application/json" class="quiz-data">[{"q":"Quelle est la solution de \\(3x + 5 = 20\\) ?","bonne":"5","pieges":[["\\(\\dfrac{25}{3}\\)","Tu as ajouté 5 au lieu de le soustraire. On soustrait 5 des deux côtés : \\(3x = 15\\)."],["12","Tu as fait \\(15 - 3\\). Pour isoler \\(x\\) dans \\(3x = 15\\), on divise par 3."],["45","Tu as multiplié par 3 au lieu de diviser."]],"explication":"\\(3x + 5 = 20\\), donc \\(3x = 15\\), donc \\(x = 5\\). Vérification : \\(3 \\times 5 + 5 = 20\\)."},{"q":"Quelle est la solution de \\(5x - 4 = 2x + 11\\) ?","bonne":"5","pieges":[["\\(\\dfrac{7}{3}\\)","Le \\(-4\\) passe de l'autre côté en devenant \\(+4\\) : \\(3x = 15\\), pas \\(3x = 7\\)."],["\\(\\dfrac{15}{7}\\)","En soustrayant \\(2x\\) des deux côtés, on obtient \\(3x\\), pas \\(7x\\)."],["15","On a bien \\(3x = 15\\), mais il reste à diviser par 3."]],"explication":"\\(5x - 2x = 11 + 4\\), soit \\(3x = 15\\), donc \\(x = 5\\)."},{"q":"Quelles sont les solutions de \\((x - 3)(x + 7) = 0\\) ?","bonne":"\\(3\\) et \\(-7\\)","pieges":[["\\(-3\\) et \\(7\\)","Attention aux signes : \\(x - 3 = 0\\) donne \\(x = 3\\)."],["\\(3\\) seulement","Un produit est nul si l'un au moins des facteurs est nul : il y a deux équations à résoudre."],["\\(-21\\)","Inutile de développer : on utilise la règle du produit nul."]],"explication":"Un produit est nul si l'un de ses facteurs est nul : \\(x - 3 = 0\\) ou \\(x + 7 = 0\\), donc \\(x = 3\\) ou \\(x = -7\\)."},{"q":"Quelles sont les solutions de \\(x(2x - 5) = 0\\) ?","bonne":"\\(0\\) et \\(\\dfrac{5}{2}\\)","pieges":[["\\(\\dfrac{5}{2}\\) seulement","Le premier facteur est \\(x\\) : \\(x = 0\\) est aussi une solution."],["\\(0\\) et \\(5\\)","\\(2x - 5 = 0\\) donne \\(2x = 5\\), donc \\(x = \\dfrac{5}{2}\\)."],["\\(0\\) et \\(-\\dfrac{5}{2}\\)","\\(2x - 5 = 0\\) donne \\(2x = +5\\)."]],"explication":"\\(x = 0\\) ou \\(2x - 5 = 0\\), donc \\(x = 0\\) ou \\(x = \\dfrac{5}{2}\\)."},{"q":"Quelle est la forme développée de \\((x + 4)(x - 4)\\) ?","bonne":"\\(x^2 - 16\\)","pieges":[["\\(x^2 - 8\\)","\\(4 \\times 4 = 16\\), pas 8."],["\\(x^2 + 16\\)","Le produit \\(4 \\times (-4)\\) est négatif."],["\\(x^2 - 8x - 16\\)","Les termes \\(-4x\\) et \\(+4x\\) s'annulent."]],"explication":"\\((a + b)(a - b) = a^2 - b^2\\), donc \\((x + 4)(x - 4) = x^2 - 16\\)."},{"q":"Comment factoriser \\(x^2 - 25\\) ?","bonne":"\\((x - 5)(x + 5)\\)","pieges":[["\\((x - 5)^2\\)","\\((x - 5)^2 = x^2 - 10x + 25\\) : ce n'est pas la même expression."],["\\((x - 25)(x + 25)\\)","\\(25 = 5^2\\) : on prend \\(b = 5\\), pas 25."],["\\(x(x - 25)\\)","\\(x(x - 25) = x^2 - 25x\\)."]],"explication":"\\(x^2 - 25\\) \\(= x^2 - 5^2\\) \\(= (x - 5)(x + 5)\\), car \\(a^2 - b^2 = (a - b)(a + b)\\)."},{"q":"Quelles sont les solutions de \\(x^2 = 49\\) ?","bonne":"\\(7\\) et \\(-7\\)","pieges":[["\\(7\\) seulement","\\((-7)^2 = 49\\) aussi : il ne faut pas oublier la solution négative."],["\\(24{,}5\\)","Tu as divisé par 2. On cherche les nombres dont le carré vaut 49."],["\\(\\sqrt{7}\\)","\\(\\left(\\sqrt{7}\\right)^2 = 7\\), pas 49."]],"explication":"\\(x^2 - 49 = 0\\), soit \\((x - 7)(x + 7) = 0\\), donc \\(x = 7\\) ou \\(x = -7\\)."}]</script><noscript>Le QCM a besoin de JavaScript.</noscript></div>
 </section>
-<p class="bloc a-venir-seance">Prochaine séance le 15/12/2026 : L’identité remarquable (a + b)(a − b) = a² − b².</p>
+
 </main>
 <footer>
   <p>© 2026 – Maths-moi-ça · <a href="../../parents.html">Espace parents</a></p>
