@@ -2,6 +2,25 @@
 
 Les plus récents en haut.
 
+## 16/12/2026 05:51 (UTC)
+
+- ✅ 3e équations S3 Activité 2026-12-15.docx → 3e/equations, séance 3 du 2026-12-15 : « L’identité remarquable (a + b)(a − b) = a² − b² »
+- ✅ 3e équations S3 Exercices 2026-12-15.docx → 3e/equations, séance 3 du 2026-12-15 : « L’identité remarquable (a + b)(a − b) = a² − b² »
+- ✅ 5e Hauteurs et médiatrices d'un triangle S1 Activité 2026-12-14.docx → 5e/hauteurs-mediatrices, séance 1 du 2026-12-14 : « Définir et tracer les hauteurs d’un triangle »
+- ✅ 5e Hauteurs et médiatrices d'un triangle S1 Cours 2026-12-14.docx → 5e/hauteurs-mediatrices, séance 1 du 2026-12-14 : « Définir et tracer les hauteurs d’un triangle »
+- ✅ 5e Hauteurs et médiatrices d'un triangle S1 Cours partie 2 2026-12-14.docx → 5e/hauteurs-mediatrices, séance 1 du 2026-12-14 : « Définir et tracer les hauteurs d’un triangle »
+- ✅ 5e Hauteurs et médiatrices d'un triangle S1 Exercices 2026-12-14.docx → 5e/hauteurs-mediatrices, séance 1 du 2026-12-14 : « Définir et tracer les hauteurs d’un triangle »
+- ✅ 5e Hauteurs et médiatrices d'un triangle S1 Exercices partie 2 2026-12-14.docx → 5e/hauteurs-mediatrices, séance 1 du 2026-12-14 : « Définir et tracer les hauteurs d’un triangle »
+- ✅ 5e Hauteurs et médiatrices d'un triangle S2 Activité 2026-12-15.docx → 5e/hauteurs-mediatrices, séance 2 du 2026-12-15 : « Séance 2 »
+- ✅ 5e Hauteurs et médiatrices d'un triangle S2 Cours 2026-12-15.docx → 5e/hauteurs-mediatrices, séance 2 du 2026-12-15 : « Séance 2 »
+- ✅ 5e Hauteurs et médiatrices d'un triangle S2 Document Correction feuille de route mediatrices hauteurs 2026-12-15.pdf → 5e/hauteurs-mediatrices, séance 2 du 2026-12-15 : « Séance 2 »
+- ✅ 5e Hauteurs et médiatrices d'un triangle S2 Document Feuille de route mediatrices hauteurs x 2026-12-15.pdf → 5e/hauteurs-mediatrices, séance 2 du 2026-12-15 : « Séance 2 »
+- ✅ 6e Les triangles S2 Activité 2026-12-17.docx → 6e/triangles, séance 2 du 2026-12-17 : « Somme des angles d’un triangle »
+- ✅ 6e Les triangles S2 Cours 2026-12-17.docx → 6e/triangles, séance 2 du 2026-12-17 : « Somme des angles d’un triangle »
+- ✅ 6e Les triangles S2 Document . Cartes coup de pouce recto-verso 2026-12-17.pdf → 6e/triangles, séance 2 du 2026-12-17 : « Somme des angles d’un triangle »
+- ✅ 6e Les triangles S2 Document . Cartes coup de pouce simple-face 2026-12-17.pdf → 6e/triangles, séance 2 du 2026-12-17 : « Somme des angles d’un triangle »
+- ✅ 6e Les triangles S2 Exercices 2026-12-17.docx → 6e/triangles, séance 2 du 2026-12-17 : « Somme des angles d’un triangle »
+
 ## 16/12/2026 05:50 (UTC) : récupération sur le Drive
 
 - 📥 Chapitre 8 : Hauteurs et médiatrices d'un triangle / Séance 2 (15/12/26, 1h25, hauteurs et médiatrices) / 1. Activité de découverte médiatrices et cercle x3.docx → 5e Hauteurs et médiatrices d'un triangle S2 Activité 2026-12-15.docx

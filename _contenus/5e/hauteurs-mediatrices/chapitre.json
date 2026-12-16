@@ -14,11 +14,28 @@
     {
       "numero": 1,
       "titre": "Définir et tracer les hauteurs d’un triangle",
-      "date": "2026-12-15",
+      "date": "2026-12-14",
       "blocs": [
         {
           "type": "cours",
+          "fichier": "s1-activite.html",
+          "titre": "Activité"
+        },
+        {
+          "type": "cours",
           "fichier": "s1-cours.html"
+        },
+        {
+          "type": "cours",
+          "fichier": "s1-cours-2.html"
+        },
+        {
+          "type": "exercices",
+          "fichier": "s1-exercices.html"
+        },
+        {
+          "type": "exercices",
+          "fichier": "s1-exercices-2.html"
         },
         {
           "type": "cours",
@@ -34,6 +51,32 @@
           "type": "exercices",
           "titre": "Exercices (parcours rouge)",
           "fichier": "s1-exercices-r.html"
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titre": "Séance 2",
+      "date": "2026-12-15",
+      "blocs": [
+        {
+          "type": "cours",
+          "fichier": "s2-activite.html",
+          "titre": "Activité"
+        },
+        {
+          "type": "cours",
+          "fichier": "s2-cours.html"
+        },
+        {
+          "type": "document",
+          "lien": "docs/hauteurs-mediatrices-s2-document-et-d-un-correction-feuille-de-route.pdf",
+          "libelle": "Télécharger : Et d'un Correction feuille de route (PDF)"
+        },
+        {
+          "type": "document",
+          "lien": "docs/hauteurs-mediatrices-s2-document-et-d-un-feuille-de-route-x.pdf",
+          "libelle": "Télécharger : Et d'un Feuille de route x (PDF)"
         }
       ]
     }

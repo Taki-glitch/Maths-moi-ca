@@ -42,7 +42,31 @@
       "numero": 2,
       "titre": "Somme des angles d’un triangle",
       "date": "2026-12-17",
-      "blocs": []
+      "blocs": [
+        {
+          "type": "cours",
+          "fichier": "s2-activite.html",
+          "titre": "Activité"
+        },
+        {
+          "type": "cours",
+          "fichier": "s2-cours.html"
+        },
+        {
+          "type": "exercices",
+          "fichier": "s2-exercices.html"
+        },
+        {
+          "type": "document",
+          "lien": "docs/triangles-s2-document-les-cartes-coup-de-pouce-recto-verso.pdf",
+          "libelle": "Télécharger : Les . Cartes coup de pouce recto-verso (PDF)"
+        },
+        {
+          "type": "document",
+          "lien": "docs/triangles-s2-document-les-cartes-coup-de-pouce-simple-face.pdf",
+          "libelle": "Télécharger : Les . Cartes coup de pouce simple-face (PDF)"
+        }
+      ]
     },
     {
       "numero": 3,
