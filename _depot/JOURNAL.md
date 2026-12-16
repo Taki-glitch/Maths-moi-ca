@@ -2,6 +2,34 @@
 
 Les plus récents en haut.
 
+## 16/12/2026 05:50 (UTC) : récupération sur le Drive
+
+- 📥 Chapitre 8 : Hauteurs et médiatrices d'un triangle / Séance 2 (15/12/26, 1h25, hauteurs et médiatrices) / 1. Activité de découverte médiatrices et cercle x3.docx → 5e Hauteurs et médiatrices d'un triangle S2 Activité 2026-12-15.docx
+- 📥 Chapitre 7 : équations / Séance 3 (15/12/26, 55 min, identités remarquables) / 1. Activité de découverte x2.docx → 3e équations S3 Activité 2026-12-15.docx
+- 📥 Chapitre 7 : Les triangles / Séance 2 (17/12/26, 55 min, somme des angles d'un triangle) / 1. Activité de découverte.docx → 6e Les triangles S2 Activité 2026-12-17.docx
+- 📥 Chapitre 8 : Hauteurs et médiatrices d'un triangle / Séance 1 (14/12/26, 55 min, hauteurs d'un triangle) / 1. Activité de découverte.docx → 5e Hauteurs et médiatrices d'un triangle S1 Activité 2026-12-14.docx
+- ⏭️ Chapitre 5 : Suites géométriques / 1ere_Suites geometriques_Corrige du livret_v3.docx : non publié, hors d'un dossier « Séance N (date, …) ».
+- ⏭️ Chapitre 5 : Suites géométriques / 1ere_Suites geometriques_Dossier professeur_v1.docx : non publié, document réservé au professeur (« professeur » dans le nom).
+- ⏭️ Chapitre 5 : Suites géométriques / 1ere_Suites geometriques_Evaluation eleve_v1.docx : non publié, document réservé au professeur (« evaluation » dans le nom).
+- ⏭️ Chapitre 5 : Suites géométriques / 1ere_Suites geometriques_Livret eleve_v1.docx : non publié, hors d'un dossier « Séance N (date, …) ».
+- 📥 Chapitre 8 : Hauteurs et médiatrices d'un triangle / Séance 1 (14/12/26, 55 min, hauteurs d'un triangle) / 2. Cours hauteur partie 1-2.docx → 5e Hauteurs et médiatrices d'un triangle S1 Cours 2026-12-14.docx
+- 📥 Chapitre 8 : Hauteurs et médiatrices d'un triangle / Séance 1 (14/12/26, 55 min, hauteurs d'un triangle) / 2. Cours hauteur partie 3 (x2).docx → 5e Hauteurs et médiatrices d'un triangle S1 Cours partie 2 2026-12-14.docx
+- 📥 Chapitre 8 : Hauteurs et médiatrices d'un triangle / Séance 2 (15/12/26, 1h25, hauteurs et médiatrices) / 2. Cours médiatrices.docx → 5e Hauteurs et médiatrices d'un triangle S2 Cours 2026-12-15.docx
+- 📥 Chapitre 7 : Les triangles / Séance 2 (17/12/26, 55 min, somme des angles d'un triangle) / 2. Cours partie 2.docx → 6e Les triangles S2 Cours 2026-12-17.docx
+- 📥 Chapitre 7 : équations / Séance 3 (15/12/26, 55 min, identités remarquables) / 3. Exercices différenciés.docx → 3e équations S3 Exercices 2026-12-15.docx
+- 📥 Chapitre 8 : Hauteurs et médiatrices d'un triangle / Séance 1 (14/12/26, 55 min, hauteurs d'un triangle) / 3. Exercices rouge x4.docx → 5e Hauteurs et médiatrices d'un triangle S1 Exercices 2026-12-14.docx
+- 📥 Chapitre 8 : Hauteurs et médiatrices d'un triangle / Séance 1 (14/12/26, 55 min, hauteurs d'un triangle) / 3. Exercices vert et bleu.docx → 5e Hauteurs et médiatrices d'un triangle S1 Exercices partie 2 2026-12-14.docx
+- 📥 Chapitre 7 : Les triangles / Séance 2 (17/12/26, 55 min, somme des angles d'un triangle) / 3. Exercices.docx → 6e Les triangles S2 Exercices 2026-12-17.docx
+- 📥 Chapitre 7 : Les triangles / Séance 2 (17/12/26, 55 min, somme des angles d'un triangle) / 4. Cartes coup de pouce recto-verso.pdf → 6e Les triangles S2 Document . Cartes coup de pouce recto-verso 2026-12-17.pdf
+- 📥 Chapitre 7 : Les triangles / Séance 2 (17/12/26, 55 min, somme des angles d'un triangle) / 4. Cartes coup de pouce simple-face.pdf → 6e Les triangles S2 Document . Cartes coup de pouce simple-face 2026-12-17.pdf
+- ⏭️ Chapitre 7 : Les triangles / Séance 2 (17/12/26, 55 min, somme des angles d'un triangle) / 5. Fiche professeur et corrigés.docx : non publié, document réservé au professeur (« professeur » dans le nom).
+- ⏭️ Chapitre 5 : Suites géométriques / Préparation / C4- Suites géométriques exercices.docx : non publié, hors d'un dossier « Séance N (date, …) ».
+- ⏭️ Chapitre 5 : Suites géométriques / Préparation / C4- Suites géométriques exercices.pdf : non publié, hors d'un dossier « Séance N (date, …) ».
+- ⏭️ Chapitre 5 : Suites géométriques / Préparation / C4- Suites géométriques élèves.pdf : non publié, hors d'un dossier « Séance N (date, …) ».
+- 📥 Chapitre 8 : Hauteurs et médiatrices d'un triangle / Séance 2 (15/12/26, 1h25, hauteurs et médiatrices) / Correction_feuille_de_route_mediatrices_hauteurs.pdf → 5e Hauteurs et médiatrices d'un triangle S2 Document Correction feuille de route mediatrices hauteurs 2026-12-15.pdf
+- 📥 Chapitre 8 : Hauteurs et médiatrices d'un triangle / Séance 2 (15/12/26, 1h25, hauteurs et médiatrices) / Feuille_de_route_mediatrices_hauteurs_x2.pdf → 5e Hauteurs et médiatrices d'un triangle S2 Document Feuille de route mediatrices hauteurs x 2026-12-15.pdf
+- ⏭️ Chapitre 5 : Suites géométriques / Livret compact .docx : non publié, hors d'un dossier « Séance N (date, …) ».
+
 ## 15/12/2026 05:51 (UTC)
 
 - ✅ 3e équations S3 Activité 2026-12-15.docx → 3e/equations, séance 3 du 2026-12-15 : « L’identité remarquable (a + b)(a − b) = a² − b² »

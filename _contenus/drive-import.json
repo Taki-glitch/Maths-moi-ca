@@ -1,19 +1,42 @@
 {
  "_aide": "Fichiers du Drive déjà vus par scripts/drive_vers_depot.py (identifiant Drive → nom donné dans _depot/, ou raison pour laquelle il n'est pas publié).",
- "derniere_verification": "2026-12-15T05:50:12Z",
+ "derniere_verification": "2026-12-16T05:50:43Z",
  "fichiers": {
+  "1-KONFRbbCXdX9rZrEYEcFD3bXRhHJg2r": {
+   "ignore": "document réservé au professeur (« professeur » dans le nom)",
+   "modifie": "2026-12-15T17:39:58.940Z",
+   "titre": "5. Fiche professeur et corrigés.docx"
+  },
+  "12qP6snghZ-hUzFlml4QTTkdzXUXkR6wL": {
+   "ignore": "document réservé au professeur (« evaluation » dans le nom)",
+   "modifie": "2026-12-15T14:00:31.712Z",
+   "titre": "1ere_Suites geometriques_Evaluation eleve_v1.docx"
+  },
   "16tsGqqafTwHOoF3f_OKnKDTnWrv6YWN2": {
    "ignore": "format non publié",
    "modifie": "2026-12-13T22:57:21.511Z",
    "titre": "sequence_Les_triangles_6eme (1).json"
   },
+  "17FtyvBvIAZuRi8hwCk6oUgWV85pjyQYc": {
+   "modifie": "2026-12-15T07:51:40.094Z",
+   "nom": "5e Hauteurs et médiatrices d'un triangle S2 Cours 2026-12-15.docx",
+   "signature": "5e|Hauteurs et médiatrices d'un triangle|2|cours|2026-12-15|",
+   "titre": "2. Cours médiatrices.docx"
+  },
   "19THgNYHCyBxADpziGJ_e8Asmxgkhdf9N": {
-   "ignore": "hors d'un dossier « Séance N (date, …) »",
    "modifie": "2026-12-13T22:12:24.613Z",
+   "nom": "5e Hauteurs et médiatrices d'un triangle S1 Exercices 2026-12-14.docx",
+   "signature": "5e|Hauteurs et médiatrices d'un triangle|1|exercices|2026-12-14|",
    "titre": "3. Exercices rouge x4.docx"
   },
+  "1A38t0fDp4Abd3EKYVwFZ9IP96lSwa_kp": {
+   "modifie": "2026-12-15T17:39:57.935Z",
+   "nom": "6e Les triangles S2 Document . Cartes coup de pouce simple-face 2026-12-17.pdf",
+   "signature": "6e|Les triangles|2|document|2026-12-17|",
+   "titre": "4. Cartes coup de pouce simple-face.pdf"
+  },
   "1Aj89NbwmArXBpHlm_r9autI2vsCva06I": {
-   "modifie": "2026-12-14T20:16:28.609Z",
+   "modifie": "2026-12-15T06:49:54.974Z",
    "nom": "3e équations S3 Activité 2026-12-15.docx",
    "signature": "3e|équations|3|activite|2026-12-15|",
    "titre": "1. Activité de découverte x2.docx"
@@ -28,9 +51,16 @@
    "modifie": "2026-12-13T22:57:19.096Z",
    "titre": "6e_Triangles_Fiche_sequence_v1.docx"
   },
+  "1IoB4jbmp1vWw0WFsjBwm8hkVOF-sH44X": {
+   "modifie": "2026-12-15T09:52:38.239Z",
+   "nom": "5e Hauteurs et médiatrices d'un triangle S2 Document Correction feuille de route mediatrices hauteurs 2026-12-15.pdf",
+   "signature": "5e|Hauteurs et médiatrices d'un triangle|2|document|2026-12-15|",
+   "titre": "Correction_feuille_de_route_mediatrices_hauteurs.pdf"
+  },
   "1JSGvb_abfxHFG915NanwzmBse8x9nzJ5": {
-   "ignore": "hors d'un dossier « Séance N (date, …) »",
    "modifie": "2026-12-13T22:03:51.841Z",
+   "nom": "5e Hauteurs et médiatrices d'un triangle S1 Cours 2026-12-14.docx",
+   "signature": "5e|Hauteurs et médiatrices d'un triangle|1|cours|2026-12-14|",
    "titre": "2. Cours hauteur partie 1-2.docx"
   },
   "1JylBppUlDP3Zi1xPwBoTMNBJ8VjpvUfaccZ2gBTtroI": {
@@ -43,6 +73,12 @@
    "nom": "6e Les triangles S1 Exercices 2026-12-14.docx",
    "signature": "6e|Les triangles|1|exercices|2026-12-14|",
    "titre": "3. Exercices.docx"
+  },
+  "1KgsKxemaFeEB1pyo-fEe3XntFT9l3lS3": {
+   "modifie": "2026-12-15T17:39:56.902Z",
+   "nom": "6e Les triangles S2 Document . Cartes coup de pouce recto-verso 2026-12-17.pdf",
+   "signature": "6e|Les triangles|2|document|2026-12-17|",
+   "titre": "4. Cartes coup de pouce recto-verso.pdf"
   },
   "1Mi4d8VCJ-OJAV6mVLTgtUOSs_jfScbe1": {
    "ignore": "non publié : document de préparation du professeur (dossier « Préparation » ou fiche de préparation), écarté à la main le 15/12",
@@ -60,15 +96,39 @@
    "titre": "6e_Triangles_Cours_v1.docx"
   },
   "1OvWdp1gesKLkcJpuqUw0OqH_HA3hZP2h": {
-   "ignore": "hors d'un dossier « Séance N (date, …) »",
-   "modifie": "2026-12-13T22:12:04.372Z",
+   "modifie": "2026-12-15T12:55:36.220Z",
+   "nom": "5e Hauteurs et médiatrices d'un triangle S1 Exercices partie 2 2026-12-14.docx",
+   "signature": "5e|Hauteurs et médiatrices d'un triangle|1|exercices|2026-12-14|",
    "titre": "3. Exercices vert et bleu.docx"
+  },
+  "1P3dCS1eYu8WGVCL6_UnpNPkHOnn7AxIZ": {
+   "modifie": "2026-12-15T17:39:55.908Z",
+   "nom": "6e Les triangles S2 Exercices 2026-12-17.docx",
+   "signature": "6e|Les triangles|2|exercices|2026-12-17|",
+   "titre": "3. Exercices.docx"
+  },
+  "1RusACPi8hKQocRtXojfoQoqEBi5ij91O": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-15T13:21:24.907Z",
+   "titre": "C4- Suites géométriques exercices.pdf"
   },
   "1SBY_2kji2AcMedfK4O3Ax23BR6OA_3px": {
    "modifie": "2026-12-14T21:11:07.022Z",
    "nom": "3e équations S3 Coups de pouce 2026-12-15.docx",
    "signature": "3e|équations|3|coups-de-pouce|2026-12-15|",
    "titre": "3. Coups de pouce.docx"
+  },
+  "1SznGixvtyt9rfM3VJRVMfnITDR00gqB3": {
+   "modifie": "2026-12-15T18:31:22.401Z",
+   "nom": "6e Les triangles S2 Activité 2026-12-17.docx",
+   "signature": "6e|Les triangles|2|activite|2026-12-17|",
+   "titre": "1. Activité de découverte.docx"
+  },
+  "1TciGV9BnjcTJxbk_eCt9EdY8pumFxWKT": {
+   "modifie": "2026-12-15T07:52:54.303Z",
+   "nom": "5e Hauteurs et médiatrices d'un triangle S2 Document Feuille de route mediatrices hauteurs x 2026-12-15.pdf",
+   "signature": "5e|Hauteurs et médiatrices d'un triangle|2|document|2026-12-15|",
+   "titre": "Feuille_de_route_mediatrices_hauteurs_x2.pdf"
   },
   "1Vj-oUerQr_E6oqCk0n7VGOW3E0NQtiin": {
    "modifie": "2026-12-14T20:22:33.747Z",
@@ -92,6 +152,17 @@
    "modifie": "2026-12-13T23:03:39.359Z",
    "titre": "1. bandes à découper x3.docx"
   },
+  "1XXHjt-TNwaLhdGR9nFlIEvdXNK4Tk0DJ": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-15T13:21:24.344Z",
+   "titre": "C4- Suites géométriques exercices.docx"
+  },
+  "1YN8ikLH2BeNPA1sxB4o0kDX0U4DkN0ZQ": {
+   "modifie": "2026-12-15T07:41:31.620Z",
+   "nom": "5e Hauteurs et médiatrices d'un triangle S2 Activité 2026-12-15.docx",
+   "signature": "5e|Hauteurs et médiatrices d'un triangle|2|activite|2026-12-15|",
+   "titre": "1. Activité de découverte médiatrices et cercle x3.docx"
+  },
   "1ZY54nusEKoot288T5FwM6oAGrrc-F6nl": {
    "ignore": "document réservé au professeur (« professeur » dans le nom)",
    "modifie": "2026-12-13T22:55:32.811Z",
@@ -109,8 +180,9 @@
    "titre": "6e_Triangles_Tache_complexe_professeur_v1.docx"
   },
   "1aSMOBXcGMoSqlWEoOtN4PIGJF_7Oz4-s": {
-   "ignore": "hors d'un dossier « Séance N (date, …) »",
    "modifie": "2026-12-13T22:01:47.652Z",
+   "nom": "5e Hauteurs et médiatrices d'un triangle S1 Activité 2026-12-14.docx",
+   "signature": "5e|Hauteurs et médiatrices d'un triangle|1|activite|2026-12-14|",
    "titre": "1. Activité de découverte.docx"
   },
   "1aXgUovgTcc_j4tO2yxk8JJnD2g2ZbUyN": {
@@ -128,6 +200,11 @@
    "modifie": "2026-12-13T22:55:36.543Z",
    "titre": "6e_Triangles_Tache_complexe_eleve_v1.docx"
   },
+  "1f_fwhDRvcUXAN6sm26KsCJZ0AwBrAyWw": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-15T16:01:28.892Z",
+   "titre": "1ere_Suites geometriques_Corrige du livret_v3.docx"
+  },
   "1g6sMzrunCex0WKH51nPwDCxgLeAerzMe": {
    "ignore": "hors d'un dossier « Séance N (date, …) »",
    "modifie": "2026-12-13T22:55:24.699Z",
@@ -143,6 +220,11 @@
    "modifie": "2026-12-13T22:55:30.883Z",
    "titre": "6e_Triangles_Cartes_coup_de_pouce_v1.docx"
   },
+  "1imWZkyzIpTYO_bh6kZ9D10tDTBftPY4H": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-15T14:07:43.646Z",
+   "titre": "1ere_Suites geometriques_Livret eleve_v1.docx"
+  },
   "1lCwDGOka93e89j-ll0Itsbxtz9BMEMJO": {
    "modifie": "2026-12-13T23:03:13.186Z",
    "nom": "6e Les triangles S1 Activité 2026-12-14.docx",
@@ -150,9 +232,20 @@
    "titre": "1. Activité de découverte.docx"
   },
   "1oPzRq7sH4m9W4iASgjmXjx9k9c39tYMm": {
-   "ignore": "hors d'un dossier « Séance N (date, …) »",
-   "modifie": "2026-12-13T22:05:06.605Z",
+   "modifie": "2026-12-15T13:08:31.083Z",
+   "nom": "5e Hauteurs et médiatrices d'un triangle S1 Cours partie 2 2026-12-14.docx",
+   "signature": "5e|Hauteurs et médiatrices d'un triangle|1|cours|2026-12-14|",
    "titre": "2. Cours hauteur partie 3 (x2).docx"
+  },
+  "1qDKk8e1HcFc_Vj9fFZe-OFtYsOzqmooT": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-15T14:22:48.681Z",
+   "titre": "Livret compact .docx"
+  },
+  "1qOq7sgdDuWrB39fSWKWykFcPn-yV6KG2": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-15T13:21:21.875Z",
+   "titre": "C4- Suites géométriques élèves.pdf"
   },
   "1r4kISDrn4vSOUgCZGMh3Oyp1nMYrxR7R": {
    "ignore": "non publié : document de préparation du professeur (dossier « Préparation » ou fiche de préparation), écarté à la main le 15/12",
@@ -160,10 +253,21 @@
    "titre": "3e Equations S3 05 Cours G3 complete et explique.docx"
   },
   "1uPV93TMm3d2IuYTeBWB6NoyFm0V28LYt": {
-   "modifie": "2026-12-14T21:05:28.495Z",
+   "modifie": "2026-12-15T08:06:10.717Z",
    "nom": "3e équations S3 Exercices 2026-12-15.docx",
    "signature": "3e|équations|3|exercices|2026-12-15|",
    "titre": "3. Exercices différenciés.docx"
+  },
+  "1wpApWLUDGCvySClqXnwoooJaN2Xht-xH": {
+   "modifie": "2026-12-15T18:34:25.473Z",
+   "nom": "6e Les triangles S2 Cours 2026-12-17.docx",
+   "signature": "6e|Les triangles|2|cours|2026-12-17|",
+   "titre": "2. Cours partie 2.docx"
+  },
+  "1xavDgpgTUkPysxSfeVt-La26r3r4hdSN": {
+   "ignore": "document réservé au professeur (« professeur » dans le nom)",
+   "modifie": "2026-12-15T14:00:32.399Z",
+   "titre": "1ere_Suites geometriques_Dossier professeur_v1.docx"
   },
   "1yregkVS-lUdGH-ODSGzlFU0YR10hNYSL": {
    "modifie": "2026-12-14T20:42:38.591Z",
