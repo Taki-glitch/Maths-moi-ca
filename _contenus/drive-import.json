@@ -1,6 +1,6 @@
 {
  "_aide": "Fichiers du Drive déjà vus par scripts/drive_vers_depot.py (identifiant Drive → nom donné dans _depot/, ou raison pour laquelle il n'est pas publié).",
- "derniere_verification": "2026-12-16T05:50:43Z",
+ "derniere_verification": "2026-12-17T05:50:27Z",
  "fichiers": {
   "1-KONFRbbCXdX9rZrEYEcFD3bXRhHJg2r": {
    "ignore": "document réservé au professeur (« professeur » dans le nom)",
@@ -11,6 +11,11 @@
    "ignore": "document réservé au professeur (« evaluation » dans le nom)",
    "modifie": "2026-12-15T14:00:31.712Z",
    "titre": "1ere_Suites geometriques_Evaluation eleve_v1.docx"
+  },
+  "16IQRA1WOraM2uJQMuuYrFCPwDzE9MSqo": {
+   "ignore": "document réservé au professeur (« professeur » dans le nom)",
+   "modifie": "2026-12-16T10:56:24.332Z",
+   "titre": "1. Fiche professeur et corrigé.pdf"
   },
   "16tsGqqafTwHOoF3f_OKnKDTnWrv6YWN2": {
    "ignore": "format non publié",
@@ -45,6 +50,11 @@
    "ignore": "hors d'un dossier « Séance N (date, …) »",
    "modifie": "2026-12-13T22:55:29.842Z",
    "titre": "6e_Triangles_Exercices_v1.docx"
+  },
+  "1B2r-sucXUWivXT48j-LE0RsABH3MFzwv": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-16T10:56:30.587Z",
+   "titre": "3. Cartes réponse à découper.pdf"
   },
   "1HDGejeNZIMvjjhL_zoc1tBJ82h79rzm7": {
    "ignore": "document réservé au professeur (« sequence » dans le nom)",
@@ -102,15 +112,25 @@
    "titre": "3. Exercices vert et bleu.docx"
   },
   "1P3dCS1eYu8WGVCL6_UnpNPkHOnn7AxIZ": {
-   "modifie": "2026-12-15T17:39:55.908Z",
+   "modifie": "2026-12-16T09:01:50.795Z",
    "nom": "6e Les triangles S2 Exercices 2026-12-17.docx",
    "signature": "6e|Les triangles|2|exercices|2026-12-17|",
-   "titre": "3. Exercices.docx"
+   "titre": "3. Exercices sur deux pages.docx"
+  },
+  "1QFibGGwq9LlBsBT43UZD4iCF9pZM4DwW": {
+   "ignore": "format non publié",
+   "modifie": "2026-12-15T13:21:23.235Z",
+   "titre": "C4- Suites géométriques exercices.docm"
   },
   "1RusACPi8hKQocRtXojfoQoqEBi5ij91O": {
    "ignore": "hors d'un dossier « Séance N (date, …) »",
    "modifie": "2026-12-15T13:21:24.907Z",
    "titre": "C4- Suites géométriques exercices.pdf"
+  },
+  "1S9rBBvkAL_4O3Cc1S-EAgu-CTwlOpTbD": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-16T10:56:35.500Z",
+   "titre": "4. Diaporama manches 1 et 3.pdf"
   },
   "1SBY_2kji2AcMedfK4O3Ax23BR6OA_3px": {
    "modifie": "2026-12-14T21:11:07.022Z",
@@ -146,6 +166,11 @@
    "ignore": "format non publié",
    "modifie": "2026-12-14T21:12:47.848Z",
    "titre": "Identites remarquables animation.mp4"
+  },
+  "1X0RQZCQci8OLV-orfyDMjTdAvJiIWxpQ": {
+   "ignore": "format non publié",
+   "modifie": "2026-12-15T13:21:23.391Z",
+   "titre": "C4- Suites géométriques élèves.docm"
   },
   "1X6dbEMOVS7jz6MgOFU31qwKY_PV7XvDA": {
    "ignore": "type non reconnu",
@@ -231,11 +256,22 @@
    "signature": "6e|Les triangles|1|activite|2026-12-14|",
    "titre": "1. Activité de découverte.docx"
   },
+  "1m7DBWV_gC_Qx2Y-GmebX6PI3LBbbuloX": {
+   "ignore": "hors d'un dossier « Séance N (date, …) »",
+   "modifie": "2026-12-16T10:56:25.822Z",
+   "titre": "2. Fiches code secret (5 équipes).pdf"
+  },
   "1oPzRq7sH4m9W4iASgjmXjx9k9c39tYMm": {
    "modifie": "2026-12-15T13:08:31.083Z",
    "nom": "5e Hauteurs et médiatrices d'un triangle S1 Cours partie 2 2026-12-14.docx",
    "signature": "5e|Hauteurs et médiatrices d'un triangle|1|cours|2026-12-14|",
    "titre": "2. Cours hauteur partie 3 (x2).docx"
+  },
+  "1qCdUJiR13PBvJiUzuD87EuV_Kjr39V5I": {
+   "modifie": "2026-12-16T09:01:32.749Z",
+   "nom": "6e Les triangles S2 Exercices partie 2 2026-12-17.docx",
+   "signature": "6e|Les triangles|2|exercices|2026-12-17|",
+   "titre": "3._Exercices.docx"
   },
   "1qDKk8e1HcFc_Vj9fFZe-OFtYsOzqmooT": {
    "ignore": "hors d'un dossier « Séance N (date, …) »",
