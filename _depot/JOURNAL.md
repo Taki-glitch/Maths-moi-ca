@@ -2,6 +2,17 @@
 
 Les plus récents en haut.
 
+## 17/12/2026 05:50 (UTC) : récupération sur le Drive
+
+- ⏭️ Groupes du vendredi / 5. Jeu fin d'année triangle / 1. Fiche professeur et corrigé.pdf : non publié, document réservé au professeur (« professeur » dans le nom).
+- ⏭️ Groupes du vendredi / 5. Jeu fin d'année triangle / 2. Fiches code secret (5 équipes).pdf : non publié, hors d'un dossier « Séance N (date, …) ».
+- ⏭️ Groupes du vendredi / 5. Jeu fin d'année triangle / 3. Cartes réponse à découper.pdf : non publié, hors d'un dossier « Séance N (date, …) ».
+- 📥 Chapitre 7 : Les triangles / Séance 2 (17/12/26, 55 min, somme des angles d'un triangle) / 3. Exercices sur deux pages.docx → 6e Les triangles S2 Exercices 2026-12-17.docx
+- 📥 Chapitre 7 : Les triangles / Séance 2 (17/12/26, 55 min, somme des angles d'un triangle) / 3._Exercices.docx → 6e Les triangles S2 Exercices partie 2 2026-12-17.docx
+- ⏭️ Groupes du vendredi / 5. Jeu fin d'année triangle / 4. Diaporama manches 1 et 3.pdf : non publié, hors d'un dossier « Séance N (date, …) ».
+- ⏭️ Chapitre 5 : Suites géométriques / Préparation / C4- Suites géométriques exercices.docm : non publié, format non publié.
+- ⏭️ Chapitre 5 : Suites géométriques / Préparation / C4- Suites géométriques élèves.docm : non publié, format non publié.
+
 ## 16/12/2026 05:51 (UTC)
 
 - ✅ 3e équations S3 Activité 2026-12-15.docx → 3e/equations, séance 3 du 2026-12-15 : « L’identité remarquable (a + b)(a − b) = a² − b² »
