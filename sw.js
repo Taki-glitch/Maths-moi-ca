@@ -1,6 +1,6 @@
 // Service worker de Maths-moi-ça : le site reste consultable sans réseau.
 // Fichier généré par scripts/build.mjs à partir de scripts/sw-modele.js : ne pas modifier sw.js.
-const VERSION = "7d6741b86331";
+const VERSION = "9c6a8798c6a1";
 const CACHE = "mmc-" + VERSION;
 const FICHIERS = [
  "automatismes/1ere-tc.html",
@@ -151,6 +151,10 @@ const FICHIERS = [
  "cours/6e/geometrie.html",
  "cours/6e/img/triangles/s2-activite-image1.png",
  "cours/6e/img/triangles/s2-activite-image2.png",
+ "cours/6e/img/triangles/s2-exercices-2-image1.png",
+ "cours/6e/img/triangles/s2-exercices-2-image2.png",
+ "cours/6e/img/triangles/s2-exercices-image1.png",
+ "cours/6e/img/triangles/s2-exercices-image2.png",
  "cours/6e/img/triangles/s2-exercices-rId20.png",
  "cours/6e/img/triangles/s2-exercices-rId23.png",
  "cours/6e/nombres-entiers-essentiel.html",

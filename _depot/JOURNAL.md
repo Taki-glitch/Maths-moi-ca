@@ -2,6 +2,11 @@
 
 Les plus récents en haut.
 
+## 17/12/2026 05:51 (UTC)
+
+- ✅ 6e Les triangles S2 Exercices 2026-12-17.docx → 6e/triangles, séance 2 du 2026-12-17 : « Somme des angles d’un triangle »
+- ✅ 6e Les triangles S2 Exercices partie 2 2026-12-17.docx → 6e/triangles, séance 2 du 2026-12-17 : « Somme des angles d’un triangle »
+
 ## 17/12/2026 05:50 (UTC) : récupération sur le Drive
 
 - ⏭️ Groupes du vendredi / 5. Jeu fin d'année triangle / 1. Fiche professeur et corrigé.pdf : non publié, document réservé au professeur (« professeur » dans le nom).

@@ -57,6 +57,10 @@
           "fichier": "s2-exercices.html"
         },
         {
+          "type": "exercices",
+          "fichier": "s2-exercices-2.html"
+        },
+        {
           "type": "document",
           "lien": "docs/triangles-s2-document-les-cartes-coup-de-pouce-recto-verso.pdf",
           "libelle": "Télécharger : Les . Cartes coup de pouce recto-verso (PDF)"
